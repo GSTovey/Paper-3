@@ -1,0 +1,4 @@
+requested_pi,fold_model_records,zero_positive_reference_records,infinite_threshold_records,reference_pure_min,reference_pure_max,achieved_pi_min,achieved_pi_max
+0.001,180,180,51,80,145,0.0,0.0
+0.01,180,48,51,80,145,0.0,0.01
+0.05,180,0,51,80,145,0.04081632653061224,0.05

@@ -1,0 +1,225 @@
+{
+  "status": "complete",
+  "aggregates": [
+    {
+      "direction": "down",
+      "pure_sites": "100",
+      "cohort": "seen_wrapper_unseen_site",
+      "mean_actual_pure_sites": 100.0,
+      "macro_recall": 0.5298423803570597,
+      "macro_fpr": 0.006367024282076623,
+      "macro_coverage": 0.565726522948622
+    },
+    {
+      "direction": "down",
+      "pure_sites": "100",
+      "cohort": "unseen_wrapper_seen_site",
+      "mean_actual_pure_sites": 100.0,
+      "macro_recall": 0.5594175889364963,
+      "macro_fpr": 0.013980408563826274,
+      "macro_coverage": 0.5975511041653767
+    },
+    {
+      "direction": "down",
+      "pure_sites": "100",
+      "cohort": "unseen_wrapper_unseen_site",
+      "mean_actual_pure_sites": 100.0,
+      "macro_recall": 0.5581865353672336,
+      "macro_fpr": 0.015221937933647182,
+      "macro_coverage": 0.5973933905398693
+    },
+    {
+      "direction": "down",
+      "pure_sites": "200",
+      "cohort": "seen_wrapper_unseen_site",
+      "mean_actual_pure_sites": 200.0,
+      "macro_recall": 0.6251977475395338,
+      "macro_fpr": 0.0061514768567137185,
+      "macro_coverage": 0.565726522948622
+    },
+    {
+      "direction": "down",
+      "pure_sites": "200",
+      "cohort": "unseen_wrapper_seen_site",
+      "mean_actual_pure_sites": 200.0,
+      "macro_recall": 0.6588161597725375,
+      "macro_fpr": 0.02529903084012509,
+      "macro_coverage": 0.5975511041653767
+    },
+    {
+      "direction": "down",
+      "pure_sites": "200",
+      "cohort": "unseen_wrapper_unseen_site",
+      "mean_actual_pure_sites": 200.0,
+      "macro_recall": 0.657466390075212,
+      "macro_fpr": 0.02634320947572789,
+      "macro_coverage": 0.5973933905398693
+    },
+    {
+      "direction": "down",
+      "pure_sites": "50",
+      "cohort": "seen_wrapper_unseen_site",
+      "mean_actual_pure_sites": 50.0,
+      "macro_recall": 0.4728279550380645,
+      "macro_fpr": 0.0057518908777981406,
+      "macro_coverage": 0.565726522948622
+    },
+    {
+      "direction": "down",
+      "pure_sites": "50",
+      "cohort": "unseen_wrapper_seen_site",
+      "mean_actual_pure_sites": 50.0,
+      "macro_recall": 0.4867493332111301,
+      "macro_fpr": 0.00996184087496946,
+      "macro_coverage": 0.5975511041653767
+    },
+    {
+      "direction": "down",
+      "pure_sites": "50",
+      "cohort": "unseen_wrapper_unseen_site",
+      "mean_actual_pure_sites": 50.0,
+      "macro_recall": 0.48576571663889817,
+      "macro_fpr": 0.009790441340267013,
+      "macro_coverage": 0.5973933905398693
+    },
+    {
+      "direction": "down",
+      "pure_sites": "all",
+      "cohort": "seen_wrapper_unseen_site",
+      "mean_actual_pure_sites": 256.98,
+      "macro_recall": 0.6383272392519979,
+      "macro_fpr": 0.005534673442709659,
+      "macro_coverage": 0.565726522948622
+    },
+    {
+      "direction": "down",
+      "pure_sites": "all",
+      "cohort": "unseen_wrapper_seen_site",
+      "mean_actual_pure_sites": 256.98,
+      "macro_recall": 0.6710642109360091,
+      "macro_fpr": 0.02607349212574216,
+      "macro_coverage": 0.5975511041653767
+    },
+    {
+      "direction": "down",
+      "pure_sites": "all",
+      "cohort": "unseen_wrapper_unseen_site",
+      "mean_actual_pure_sites": 256.98,
+      "macro_recall": 0.6695406008402532,
+      "macro_fpr": 0.02711729195046578,
+      "macro_coverage": 0.5973933905398693
+    },
+    {
+      "direction": "up",
+      "pure_sites": "100",
+      "cohort": "seen_wrapper_unseen_site",
+      "mean_actual_pure_sites": 100.0,
+      "macro_recall": 0.5935725460536648,
+      "macro_fpr": 0.005258140127378499,
+      "macro_coverage": 0.5234443986707347
+    },
+    {
+      "direction": "up",
+      "pure_sites": "100",
+      "cohort": "unseen_wrapper_seen_site",
+      "mean_actual_pure_sites": 100.0,
+      "macro_recall": 0.6192577938400453,
+      "macro_fpr": 0.03414664267434699,
+      "macro_coverage": 0.5538749400371645
+    },
+    {
+      "direction": "up",
+      "pure_sites": "100",
+      "cohort": "unseen_wrapper_unseen_site",
+      "mean_actual_pure_sites": 100.0,
+      "macro_recall": 0.6187206000916721,
+      "macro_fpr": 0.034197429844611854,
+      "macro_coverage": 0.5536825279272389
+    },
+    {
+      "direction": "up",
+      "pure_sites": "200",
+      "cohort": "seen_wrapper_unseen_site",
+      "mean_actual_pure_sites": 200.0,
+      "macro_recall": 0.6352863806991323,
+      "macro_fpr": 0.004996889374551832,
+      "macro_coverage": 0.5234443986707347
+    },
+    {
+      "direction": "up",
+      "pure_sites": "200",
+      "cohort": "unseen_wrapper_seen_site",
+      "mean_actual_pure_sites": 200.0,
+      "macro_recall": 0.6595817449867941,
+      "macro_fpr": 0.038973597302400596,
+      "macro_coverage": 0.5538749400371645
+    },
+    {
+      "direction": "up",
+      "pure_sites": "200",
+      "cohort": "unseen_wrapper_unseen_site",
+      "mean_actual_pure_sites": 200.0,
+      "macro_recall": 0.6571318113665989,
+      "macro_fpr": 0.03857827164441712,
+      "macro_coverage": 0.5536825279272389
+    },
+    {
+      "direction": "up",
+      "pure_sites": "50",
+      "cohort": "seen_wrapper_unseen_site",
+      "mean_actual_pure_sites": 50.0,
+      "macro_recall": 0.5218673155645045,
+      "macro_fpr": 0.005671623782664784,
+      "macro_coverage": 0.5234443986707347
+    },
+    {
+      "direction": "up",
+      "pure_sites": "50",
+      "cohort": "unseen_wrapper_seen_site",
+      "mean_actual_pure_sites": 50.0,
+      "macro_recall": 0.545330605662453,
+      "macro_fpr": 0.02433345407968245,
+      "macro_coverage": 0.5538749400371645
+    },
+    {
+      "direction": "up",
+      "pure_sites": "50",
+      "cohort": "unseen_wrapper_unseen_site",
+      "mean_actual_pure_sites": 50.0,
+      "macro_recall": 0.5431392167507095,
+      "macro_fpr": 0.023482241305279646,
+      "macro_coverage": 0.5536825279272389
+    },
+    {
+      "direction": "up",
+      "pure_sites": "all",
+      "cohort": "seen_wrapper_unseen_site",
+      "mean_actual_pure_sites": 258.3,
+      "macro_recall": 0.6482707897480403,
+      "macro_fpr": 0.004903538224989574,
+      "macro_coverage": 0.5234443986707347
+    },
+    {
+      "direction": "up",
+      "pure_sites": "all",
+      "cohort": "unseen_wrapper_seen_site",
+      "mean_actual_pure_sites": 258.3,
+      "macro_recall": 0.6746602058882338,
+      "macro_fpr": 0.03813076095617126,
+      "macro_coverage": 0.5538749400371645
+    },
+    {
+      "direction": "up",
+      "pure_sites": "all",
+      "cohort": "unseen_wrapper_unseen_site",
+      "mean_actual_pure_sites": 258.3,
+      "macro_recall": 0.6742018957591387,
+      "macro_fpr": 0.038409653754206095,
+      "macro_coverage": 0.5536825279272389
+    }
+  ],
+  "positive_pool_fixed": true,
+  "capacity_source": "M0 calibration selected",
+  "nested_site_subsets": true,
+  "site_seed": 42
+}

@@ -1,0 +1,20 @@
+{
+  "total_pcaps": 139950,
+  "status_counts": {
+    "ok": 139949,
+    "tshark_error": 1
+  },
+  "group_counts": {
+    "Tor_over_Proxy": 69950,
+    "Pure_Proxy": 69999
+  },
+  "pcaps_with_ambiguous_stream": 45,
+  "pcaps_with_multiple_remote_endpoints": 4760,
+  "pcaps_with_no_payload_stream": 11121,
+  "total_tcp_streams": 715246,
+  "total_ambiguous_streams": 335,
+  "total_no_payload_streams": 131037,
+  "workers": 24,
+  "timeout_s": 90,
+  "elapsed_s": 1531.5
+}

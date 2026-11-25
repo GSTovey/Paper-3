@@ -1,0 +1,52 @@
+{
+  "status": "frozen",
+  "frozen_at": "2026-11-23T09:11:14.710614+00:00",
+  "run_id": "paper3-m1-20261123T090709Z",
+  "base_run": "paper3-m0-prime-20261120T083542Z",
+  "source_sha256": {
+    "source/evaluation/paper3_frozen_checkpoint.py": "236be2d87c04b7e453c8360989b6ad29f7c2aad80dbd609de1234c0454ad26df",
+    "source/evaluation/paper3_m0_prime_capture_qa.py": "277ea0252d834bd0a0996f6e69267bafab0e0eb9a65bdaf4f8ac23e9cfcb4869",
+    "source/evaluation/paper3_m0_prime_data.py": "4daa13c4b5d4846122621b95079b6e9aebfbc21d20a43fb8091bfc122a7e04a2",
+    "source/evaluation/paper3_m0_prime_preflight.py": "f2a89ede121991961eb8a173264171c896ba9af69fe576104c229df18b1516b3",
+    "source/evaluation/paper3_m0_prime_protocol.py": "edf8cbe6969d7695c8de62d0cc9cf459528e08158cef75b042bd471381a49217",
+    "source/evaluation/paper3_m1_threshold_audit.py": "aca17ffd8e929c9fd4d6562942794574f578293295f782c371f6e39491e5b109",
+    "source/evaluation/paper3_supplement_sites.py": "c8de2a367c2a16ae622acd0ba7d74ad71d56c16a6c1a0b43b5885ee1a5350a97",
+    "source/evaluation/run_m0_baselines.py": "d8b609ca674f7462917589b07d69cf62110e376697398f91a92d1d4b9143e57c",
+    "source/evaluation/run_m0_prime.py": "e2f3edb1ee7d83cca1c1065096082d58f9d2a19411cb44edcd32a69dfbc7fb6a",
+    "source/evaluation/run_m1_protocol.py": "98b3b960007b277a124c0a14f7f97441624e855b90a6ff862b855074f350c07e",
+    "source/evaluation/summarize_m0_prime.py": "4f2630f273e418583ef39f8442619cdaa62ecbc599ac2e0c11cce5b694820c86",
+    "source/evaluation/test_m1_stratified_tail.py": "48abab904a52552ae626be462dc10b376cd3c7d279251ec7c98acad323c5a344",
+    "source/evaluation/ws0_physical_data.py": "b6acdc4066d6baa5a4b33a0498a81ee6a8e4eb0c62a304c7cb14cb5c21f31612",
+    "source/models/m1_environment_tail.py": "44e448e27eb0a92d35b92d567d25fc24f819cab8bc79c04481ab54090937fc40",
+    "source/models/outer_gate_models.py": "28bdbee6e40a797c6a6d450fb1b941e3c640db4404303ff8254c800b020a56ee"
+  },
+  "threshold_audit_sha256": "ecda4e687292f1378e075c181ddf66afd8fee472d72a8d79edd71e97e4a4964a",
+  "snapshot_sha256": "ae47e79a7b90b56d58f2af28eba7e67a8c817688d09e052ece696de13da9904d",
+  "split_plan_sha256": "e4cfa2e1916a0e14a090639e3df5ec4b0811711d8dde393207c4478e43bb213d",
+  "primary_threshold": "full_source",
+  "sensitivity_threshold": "w1_common",
+  "source_model_calibration_epoch_selection": "minimum calibration BCE (same as M0 prime)",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "epochs": 12,
+  "lambda_grid": [
+    0.3,
+    1.0,
+    3.0
+  ],
+  "batch_size": 256,
+  "pure_environments_per_step": 8,
+  "pure_flows_per_environment": 32,
+  "resampling": "without replacement within each environment where support permits",
+  "tail_statistic": "cvar",
+  "top_fraction": 0.1,
+  "margin": 0,
+  "relative_branch": "execute once if the primary layer A decision fails",
+  "calibration_positive_recall_floor": 0.5,
+  "calibration_recall_noninferiority": 0.02,
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "sealed_inputs_used": false
+}

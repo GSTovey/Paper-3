@@ -1,0 +1,3864 @@
+{
+  "status": "complete",
+  "run_id": "paper3-m0-20261112",
+  "completed_contexts": 100,
+  "expected_contexts": 100,
+  "update_utc": "2026-11-12T08:12:56.709959+00:00",
+  "aggregates": [
+    {
+      "method": "bce_gru",
+      "direction": "down",
+      "cohort": "unseen_wrapper_unseen_site",
+      "completed_evaluation_rows": 150,
+      "macro_recall": 0.6695406008402532,
+      "macro_fpr": 0.02711729195046578,
+      "macro_coverage": 0.5973933905398693,
+      "macro_site_any_false_alert_rate": 0.05497387107879464
+    },
+    {
+      "method": "bce_gru",
+      "direction": "down",
+      "cohort": "seen_wrapper_unseen_site",
+      "completed_evaluation_rows": 150,
+      "macro_recall": 0.6383272392519979,
+      "macro_fpr": 0.005534673442709659,
+      "macro_coverage": 0.565726522948622,
+      "macro_site_any_false_alert_rate": 0.12605552042470006
+    },
+    {
+      "method": "bce_gru",
+      "direction": "down",
+      "cohort": "unseen_wrapper_seen_site",
+      "completed_evaluation_rows": 150,
+      "macro_recall": 0.6710642109360091,
+      "macro_fpr": 0.02607349212574216,
+      "macro_coverage": 0.5975511041653767,
+      "macro_site_any_false_alert_rate": 0.052156859623813084
+    },
+    {
+      "method": "generative_gru",
+      "direction": "down",
+      "cohort": "unseen_wrapper_unseen_site",
+      "completed_evaluation_rows": 150,
+      "macro_recall": 0.3173652326159268,
+      "macro_fpr": 0.011671589542622212,
+      "macro_coverage": 0.5973933905398693,
+      "macro_site_any_false_alert_rate": 0.044918100834896786
+    },
+    {
+      "method": "generative_gru",
+      "direction": "down",
+      "cohort": "seen_wrapper_unseen_site",
+      "completed_evaluation_rows": 150,
+      "macro_recall": 0.3057120879243275,
+      "macro_fpr": 0.005352814858128334,
+      "macro_coverage": 0.565726522948622,
+      "macro_site_any_false_alert_rate": 0.18681161617945924
+    },
+    {
+      "method": "generative_gru",
+      "direction": "down",
+      "cohort": "unseen_wrapper_seen_site",
+      "completed_evaluation_rows": 150,
+      "macro_recall": 0.3150438574929179,
+      "macro_fpr": 0.01078357191179994,
+      "macro_coverage": 0.5975511041653767,
+      "macro_site_any_false_alert_rate": 0.04249945104601432
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "down",
+      "cohort": "unseen_wrapper_unseen_site",
+      "completed_evaluation_rows": 150,
+      "macro_recall": 0.48087359934673146,
+      "macro_fpr": 0.01231455625192957,
+      "macro_coverage": 0.5973933905398693,
+      "macro_site_any_false_alert_rate": 0.022623548362381483
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "down",
+      "cohort": "seen_wrapper_unseen_site",
+      "completed_evaluation_rows": 150,
+      "macro_recall": 0.4451101386423125,
+      "macro_fpr": 0.007257102281859374,
+      "macro_coverage": 0.565726522948622,
+      "macro_site_any_false_alert_rate": 0.07930008397443286
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "down",
+      "cohort": "unseen_wrapper_seen_site",
+      "completed_evaluation_rows": 150,
+      "macro_recall": 0.47889264548706856,
+      "macro_fpr": 0.011269277379581721,
+      "macro_coverage": 0.5975511041653767,
+      "macro_site_any_false_alert_rate": 0.02130022733858804
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "down",
+      "cohort": "unseen_wrapper_unseen_site",
+      "completed_evaluation_rows": 50,
+      "macro_recall": 0.5042738229248276,
+      "macro_fpr": 0.028244475437889577,
+      "macro_coverage": 0.5973933905398694,
+      "macro_site_any_false_alert_rate": 0.04601681611323127
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "down",
+      "cohort": "seen_wrapper_unseen_site",
+      "completed_evaluation_rows": 50,
+      "macro_recall": 0.5414413767178433,
+      "macro_fpr": 0.005074442389182743,
+      "macro_coverage": 0.5657265229486219,
+      "macro_site_any_false_alert_rate": 0.13465249073795835
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "down",
+      "cohort": "unseen_wrapper_seen_site",
+      "completed_evaluation_rows": 50,
+      "macro_recall": 0.5047091411578691,
+      "macro_fpr": 0.0283025424497318,
+      "macro_coverage": 0.5975511041653767,
+      "macro_site_any_false_alert_rate": 0.046297880348365614
+    },
+    {
+      "method": "bce_gru",
+      "direction": "up",
+      "cohort": "unseen_wrapper_unseen_site",
+      "completed_evaluation_rows": 150,
+      "macro_recall": 0.6742018957591387,
+      "macro_fpr": 0.038409653754206095,
+      "macro_coverage": 0.5536825279272389,
+      "macro_site_any_false_alert_rate": 0.084519966610026
+    },
+    {
+      "method": "bce_gru",
+      "direction": "up",
+      "cohort": "seen_wrapper_unseen_site",
+      "completed_evaluation_rows": 150,
+      "macro_recall": 0.6482707897480403,
+      "macro_fpr": 0.004903538224989574,
+      "macro_coverage": 0.5234443986707347,
+      "macro_site_any_false_alert_rate": 0.16243074363133606
+    },
+    {
+      "method": "bce_gru",
+      "direction": "up",
+      "cohort": "unseen_wrapper_seen_site",
+      "completed_evaluation_rows": 150,
+      "macro_recall": 0.6746602058882338,
+      "macro_fpr": 0.03813076095617126,
+      "macro_coverage": 0.5538749400371645,
+      "macro_site_any_false_alert_rate": 0.08412166211750922
+    },
+    {
+      "method": "generative_gru",
+      "direction": "up",
+      "cohort": "unseen_wrapper_unseen_site",
+      "completed_evaluation_rows": 150,
+      "macro_recall": 0.5399012521122478,
+      "macro_fpr": 0.027115327765409886,
+      "macro_coverage": 0.5536825279272389,
+      "macro_site_any_false_alert_rate": 0.04947509095225976
+    },
+    {
+      "method": "generative_gru",
+      "direction": "up",
+      "cohort": "seen_wrapper_unseen_site",
+      "completed_evaluation_rows": 150,
+      "macro_recall": 0.5459931180409618,
+      "macro_fpr": 0.005403024357326733,
+      "macro_coverage": 0.5234443986707347,
+      "macro_site_any_false_alert_rate": 0.1616504511194393
+    },
+    {
+      "method": "generative_gru",
+      "direction": "up",
+      "cohort": "unseen_wrapper_seen_site",
+      "completed_evaluation_rows": 150,
+      "macro_recall": 0.5440766515426599,
+      "macro_fpr": 0.027117980465069535,
+      "macro_coverage": 0.5538749400371645,
+      "macro_site_any_false_alert_rate": 0.04972668878359527
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "up",
+      "cohort": "unseen_wrapper_unseen_site",
+      "completed_evaluation_rows": 150,
+      "macro_recall": 0.5493411438209971,
+      "macro_fpr": 0.009874945646918936,
+      "macro_coverage": 0.5536825279272389,
+      "macro_site_any_false_alert_rate": 0.020693763549882966
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "up",
+      "cohort": "seen_wrapper_unseen_site",
+      "completed_evaluation_rows": 150,
+      "macro_recall": 0.5178293236204019,
+      "macro_fpr": 0.005972494396272333,
+      "macro_coverage": 0.5234443986707347,
+      "macro_site_any_false_alert_rate": 0.09593397807384729
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "up",
+      "cohort": "unseen_wrapper_seen_site",
+      "completed_evaluation_rows": 150,
+      "macro_recall": 0.5511889236743754,
+      "macro_fpr": 0.00995705382147299,
+      "macro_coverage": 0.5538749400371645,
+      "macro_site_any_false_alert_rate": 0.021694138748849737
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "up",
+      "cohort": "unseen_wrapper_unseen_site",
+      "completed_evaluation_rows": 50,
+      "macro_recall": 0.11397020514808048,
+      "macro_fpr": 0.041181845738560104,
+      "macro_coverage": 0.5536825279272389,
+      "macro_site_any_false_alert_rate": 0.0946014096068697
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "up",
+      "cohort": "seen_wrapper_unseen_site",
+      "completed_evaluation_rows": 50,
+      "macro_recall": 0.09879115306851918,
+      "macro_fpr": 0.004317910157609191,
+      "macro_coverage": 0.5234443986707347,
+      "macro_site_any_false_alert_rate": 0.22278477885225711
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "up",
+      "cohort": "unseen_wrapper_seen_site",
+      "completed_evaluation_rows": 50,
+      "macro_recall": 0.11534891577674601,
+      "macro_fpr": 0.040124230317446746,
+      "macro_coverage": 0.5538749400371645,
+      "macro_site_any_false_alert_rate": 0.09616804925895162
+    }
+  ],
+  "seed_count_is_not_independent_sample_multiplier": true,
+  "decision": "interpret joint-shift FPR and Recall jointly; M1 remains conditional",
+  "confirmation_used": false,
+  "supplement_protocol": {
+    "registered_utc": "2026-11-12T06:19:36.705139+00:00",
+    "m0_contexts_complete_at_registration": 47,
+    "preregistration_scope": "supplement before complete M0 result; baseline already partially executed",
+    "decision_metrics": [
+      "macro_fpr",
+      "worst_carrier_fpr",
+      "carrier_count_fpr_gt_5pct"
+    ],
+    "rules": {
+      "deployment_candidate": "macro<=.02 and worst<=.02, subject to recall interpretation",
+      "m1_intermediate": "macro or worst in (.02,.05]; success lower FPR and no Recall loss vs same-backbone BCE",
+      "m1_high_risk": "any carrier FPR>.05"
+    },
+    "family_reporting": "seen family new carrier vs absent training family; strict family holdout assigned to WS5",
+    "pure_site_curve": {
+      "sizes": [
+        50,
+        100,
+        200,
+        "all"
+      ],
+      "nested": true,
+      "site_seed": 42,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "backbone": "M0 calibration-selected BCE",
+      "positive_training_pool": "fixed",
+      "calibration": "fixed source fold",
+      "all_size": "reuse M0 checkpoint"
+    },
+    "m1_preparation_only": true,
+    "m1_defaults": {
+      "quantile": 0.99,
+      "margin": 0,
+      "weight": 1
+    },
+    "ws6_observer": {
+      "primary_visit_index": 6,
+      "view": "observer_suffix_offset32",
+      "budget": 256,
+      "state": "reset at observer start"
+    }
+  },
+  "carrier_metrics": [
+    {
+      "method": "bce_gru",
+      "direction": "down",
+      "carrier": "anytls",
+      "fpr_site_ci95": [
+        0.178747291493019,
+        0.25752266786757894
+      ],
+      "recall_site_ci95": [
+        0.574640432770267,
+        0.6763616926342344
+      ],
+      "negative_sites": 468,
+      "fpr": 0.21488901983893147,
+      "recall": 0.6243940275353889,
+      "independent_negative_flows": 3394,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 699,
+          "negative": 3394,
+          "tp": 2141,
+          "positive": 3438,
+          "fpr": 0.20595167943429582,
+          "recall": 0.6227457824316464
+        },
+        {
+          "seed": 43,
+          "fp": 756,
+          "negative": 3394,
+          "tp": 2145,
+          "positive": 3438,
+          "fpr": 0.22274602239245728,
+          "recall": 0.6239092495636999
+        },
+        {
+          "seed": 44,
+          "fp": 733,
+          "negative": 3394,
+          "tp": 2154,
+          "positive": 3438,
+          "fpr": 0.21596935769004125,
+          "recall": 0.6265270506108203
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "bce_gru",
+      "direction": "down",
+      "carrier": "hysteria1",
+      "fpr_site_ci95": [
+        0.012469345335610537,
+        0.029068603917690526
+      ],
+      "recall_site_ci95": [
+        0.8420489296636086,
+        0.9252419753527628
+      ],
+      "negative_sites": 421,
+      "fpr": 0.02,
+      "recall": 0.88327721661055,
+      "independent_negative_flows": 1600,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 29,
+          "negative": 1600,
+          "tp": 523,
+          "positive": 594,
+          "fpr": 0.018125,
+          "recall": 0.8804713804713805
+        },
+        {
+          "seed": 43,
+          "fp": 34,
+          "negative": 1600,
+          "tp": 529,
+          "positive": 594,
+          "fpr": 0.02125,
+          "recall": 0.8905723905723906
+        },
+        {
+          "seed": 44,
+          "fp": 33,
+          "negative": 1600,
+          "tp": 522,
+          "positive": 594,
+          "fpr": 0.020625,
+          "recall": 0.8787878787878788
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "bce_gru",
+      "direction": "down",
+      "carrier": "hysteria2",
+      "fpr_site_ci95": [
+        0.008398621026298127,
+        0.02173078949862607
+      ],
+      "recall_site_ci95": [
+        0.8680987027444564,
+        0.9499326393640245
+      ],
+      "negative_sites": 468,
+      "fpr": 0.014937106918238996,
+      "recall": 0.9107815442561206,
+      "independent_negative_flows": 3392,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 61,
+          "negative": 3392,
+          "tp": 1306,
+          "positive": 1416,
+          "fpr": 0.017983490566037735,
+          "recall": 0.922316384180791
+        },
+        {
+          "seed": 43,
+          "fp": 39,
+          "negative": 3392,
+          "tp": 1276,
+          "positive": 1416,
+          "fpr": 0.011497641509433961,
+          "recall": 0.9011299435028248
+        },
+        {
+          "seed": 44,
+          "fp": 52,
+          "negative": 3392,
+          "tp": 1287,
+          "positive": 1416,
+          "fpr": 0.015330188679245283,
+          "recall": 0.9088983050847458
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "bce_gru",
+      "direction": "down",
+      "carrier": "shadowtls3",
+      "fpr_site_ci95": [
+        0.0,
+        0.00030947596052007106
+      ],
+      "recall_site_ci95": [
+        0.5205112285617253,
+        0.6319528395959143
+      ],
+      "negative_sites": 421,
+      "fpr": 9.992006394884092e-05,
+      "recall": 0.5759023354564755,
+      "independent_negative_flows": 3336,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 0,
+          "negative": 3336,
+          "tp": 723,
+          "positive": 1256,
+          "fpr": 0.0,
+          "recall": 0.5756369426751592
+        },
+        {
+          "seed": 43,
+          "fp": 0,
+          "negative": 3336,
+          "tp": 731,
+          "positive": 1256,
+          "fpr": 0.0,
+          "recall": 0.5820063694267515
+        },
+        {
+          "seed": 44,
+          "fp": 1,
+          "negative": 3336,
+          "tp": 716,
+          "positive": 1256,
+          "fpr": 0.00029976019184652276,
+          "recall": 0.5700636942675159
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "bce_gru",
+      "direction": "down",
+      "carrier": "ss",
+      "fpr_site_ci95": [
+        0.0,
+        0.0007288978424527461
+      ],
+      "recall_site_ci95": [
+        0.4972021759923481,
+        0.5994848182474182
+      ],
+      "negative_sites": 467,
+      "fpr": 0.0002764531066417859,
+      "recall": 0.5450061652281134,
+      "independent_negative_flows": 4823,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 1,
+          "negative": 4823,
+          "tp": 443,
+          "positive": 811,
+          "fpr": 0.00020733982998133942,
+          "recall": 0.5462392108508015
+        },
+        {
+          "seed": 43,
+          "fp": 2,
+          "negative": 4823,
+          "tp": 437,
+          "positive": 811,
+          "fpr": 0.00041467965996267884,
+          "recall": 0.5388409371146733
+        },
+        {
+          "seed": 44,
+          "fp": 1,
+          "negative": 4823,
+          "tp": 446,
+          "positive": 811,
+          "fpr": 0.00020733982998133942,
+          "recall": 0.5499383477188656
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "bce_gru",
+      "direction": "down",
+      "carrier": "trojan",
+      "fpr_site_ci95": [
+        0.0,
+        0.00043541578692224295
+      ],
+      "recall_site_ci95": [
+        0.49407991638721754,
+        0.5879045146438477
+      ],
+      "negative_sites": 468,
+      "fpr": 0.00013802622498274673,
+      "recall": 0.5419382877009995,
+      "independent_negative_flows": 4830,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 1,
+          "negative": 4830,
+          "tp": 422,
+          "positive": 767,
+          "fpr": 0.00020703933747412008,
+          "recall": 0.5501955671447197
+        },
+        {
+          "seed": 43,
+          "fp": 1,
+          "negative": 4830,
+          "tp": 406,
+          "positive": 767,
+          "fpr": 0.00020703933747412008,
+          "recall": 0.529335071707953
+        },
+        {
+          "seed": 44,
+          "fp": 0,
+          "negative": 4830,
+          "tp": 419,
+          "positive": 767,
+          "fpr": 0.0,
+          "recall": 0.546284224250326
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "bce_gru",
+      "direction": "down",
+      "carrier": "tuic",
+      "fpr_site_ci95": [
+        0.013592934522695608,
+        0.028492634430719976
+      ],
+      "recall_site_ci95": [
+        0.8707856274194709,
+        0.9509789793431083
+      ],
+      "negative_sites": 421,
+      "fpr": 0.021028523839267125,
+      "recall": 0.9106359649122807,
+      "independent_negative_flows": 1601,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 39,
+          "negative": 1601,
+          "tp": 555,
+          "positive": 608,
+          "fpr": 0.024359775140537165,
+          "recall": 0.912828947368421
+        },
+        {
+          "seed": 43,
+          "fp": 32,
+          "negative": 1601,
+          "tp": 553,
+          "positive": 608,
+          "fpr": 0.019987507807620236,
+          "recall": 0.9095394736842105
+        },
+        {
+          "seed": 44,
+          "fp": 30,
+          "negative": 1601,
+          "tp": 553,
+          "positive": 608,
+          "fpr": 0.018738288569643973,
+          "recall": 0.9095394736842105
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "bce_gru",
+      "direction": "down",
+      "carrier": "vless",
+      "fpr_site_ci95": [
+        0.0,
+        0.00042487491579634793
+      ],
+      "recall_site_ci95": [
+        0.49623599613549596,
+        0.58032763252149
+      ],
+      "negative_sites": 468,
+      "fpr": 0.0001380548077586802,
+      "recall": 0.5366581415174766,
+      "independent_negative_flows": 4829,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 1,
+          "negative": 4829,
+          "tp": 426,
+          "positive": 782,
+          "fpr": 0.0002070822116380203,
+          "recall": 0.5447570332480819
+        },
+        {
+          "seed": 43,
+          "fp": 0,
+          "negative": 4829,
+          "tp": 409,
+          "positive": 782,
+          "fpr": 0.0,
+          "recall": 0.5230179028132992
+        },
+        {
+          "seed": 44,
+          "fp": 1,
+          "negative": 4829,
+          "tp": 424,
+          "positive": 782,
+          "fpr": 0.0002070822116380203,
+          "recall": 0.5421994884910486
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "bce_gru",
+      "direction": "down",
+      "carrier": "vless-reality",
+      "fpr_site_ci95": [
+        0.0,
+        0.0027714271816324547
+      ],
+      "recall_site_ci95": [
+        0.5876709799010865,
+        0.7063661466800409
+      ],
+      "negative_sites": 421,
+      "fpr": 0.000896057347670251,
+      "recall": 0.6473895582329318,
+      "independent_negative_flows": 1116,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 1,
+          "negative": 1116,
+          "tp": 266,
+          "positive": 415,
+          "fpr": 0.0008960573476702509,
+          "recall": 0.6409638554216868
+        },
+        {
+          "seed": 43,
+          "fp": 1,
+          "negative": 1116,
+          "tp": 263,
+          "positive": 415,
+          "fpr": 0.0008960573476702509,
+          "recall": 0.6337349397590362
+        },
+        {
+          "seed": 44,
+          "fp": 1,
+          "negative": 1116,
+          "tp": 277,
+          "positive": 415,
+          "fpr": 0.0008960573476702509,
+          "recall": 0.6674698795180722
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "bce_gru",
+      "direction": "down",
+      "carrier": "vmess",
+      "fpr_site_ci95": [
+        0.0,
+        0.00021304715248787986
+      ],
+      "recall_site_ci95": [
+        0.4905839449436404,
+        0.5847853530528274
+      ],
+      "negative_sites": 468,
+      "fpr": 6.884207627702052e-05,
+      "recall": 0.5346846846846848,
+      "independent_negative_flows": 4842,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 0,
+          "negative": 4842,
+          "tp": 402,
+          "positive": 740,
+          "fpr": 0.0,
+          "recall": 0.5432432432432432
+        },
+        {
+          "seed": 43,
+          "fp": 0,
+          "negative": 4842,
+          "tp": 383,
+          "positive": 740,
+          "fpr": 0.0,
+          "recall": 0.5175675675675676
+        },
+        {
+          "seed": 44,
+          "fp": 1,
+          "negative": 4842,
+          "tp": 402,
+          "positive": 740,
+          "fpr": 0.00020652622883106156,
+          "recall": 0.5432432432432432
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "bce_gru",
+      "direction": "up",
+      "carrier": "anytls",
+      "fpr_site_ci95": [
+        0.2655981265741493,
+        0.35051868036762784
+      ],
+      "recall_site_ci95": [
+        0.49046736903174837,
+        0.5968759549953693
+      ],
+      "negative_sites": 468,
+      "fpr": 0.3015124729915537,
+      "recall": 0.5413030831878999,
+      "independent_negative_flows": 3394,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 1021,
+          "negative": 3394,
+          "tp": 1875,
+          "positive": 3438,
+          "fpr": 0.30082498526812024,
+          "recall": 0.5453752181500873
+        },
+        {
+          "seed": 43,
+          "fp": 1003,
+          "negative": 3394,
+          "tp": 1849,
+          "positive": 3438,
+          "fpr": 0.2955215085444903,
+          "recall": 0.5378126817917394
+        },
+        {
+          "seed": 44,
+          "fp": 1046,
+          "negative": 3394,
+          "tp": 1859,
+          "positive": 3438,
+          "fpr": 0.30819092516205066,
+          "recall": 0.5407213496218732
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "bce_gru",
+      "direction": "up",
+      "carrier": "hysteria1",
+      "fpr_site_ci95": [
+        0.014460092726687034,
+        0.027291119095403448
+      ],
+      "recall_site_ci95": [
+        0.888011241842287,
+        0.949785234795321
+      ],
+      "negative_sites": 421,
+      "fpr": 0.021041666666666667,
+      "recall": 0.9214365881032549,
+      "independent_negative_flows": 1600,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 34,
+          "negative": 1600,
+          "tp": 550,
+          "positive": 594,
+          "fpr": 0.02125,
+          "recall": 0.9259259259259259
+        },
+        {
+          "seed": 43,
+          "fp": 34,
+          "negative": 1600,
+          "tp": 548,
+          "positive": 594,
+          "fpr": 0.02125,
+          "recall": 0.9225589225589226
+        },
+        {
+          "seed": 44,
+          "fp": 33,
+          "negative": 1600,
+          "tp": 544,
+          "positive": 594,
+          "fpr": 0.020625,
+          "recall": 0.9158249158249159
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "bce_gru",
+      "direction": "up",
+      "carrier": "hysteria2",
+      "fpr_site_ci95": [
+        0.03569803768061826,
+        0.06623281832476459
+      ],
+      "recall_site_ci95": [
+        0.8733703916067688,
+        0.952316540648262
+      ],
+      "negative_sites": 468,
+      "fpr": 0.04893867924528302,
+      "recall": 0.9159604519774011,
+      "independent_negative_flows": 3392,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 167,
+          "negative": 3392,
+          "tp": 1297,
+          "positive": 1416,
+          "fpr": 0.049233490566037735,
+          "recall": 0.9159604519774012
+        },
+        {
+          "seed": 43,
+          "fp": 174,
+          "negative": 3392,
+          "tp": 1292,
+          "positive": 1416,
+          "fpr": 0.05129716981132076,
+          "recall": 0.9124293785310734
+        },
+        {
+          "seed": 44,
+          "fp": 157,
+          "negative": 3392,
+          "tp": 1302,
+          "positive": 1416,
+          "fpr": 0.046285377358490566,
+          "recall": 0.9194915254237288
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "bce_gru",
+      "direction": "up",
+      "carrier": "shadowtls3",
+      "fpr_site_ci95": [
+        0.0,
+        0.0
+      ],
+      "recall_site_ci95": [
+        0.5327702405149051,
+        0.6517496965832592
+      ],
+      "negative_sites": 421,
+      "fpr": 0.0,
+      "recall": 0.5928874734607218,
+      "independent_negative_flows": 3336,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 0,
+          "negative": 3336,
+          "tp": 748,
+          "positive": 1256,
+          "fpr": 0.0,
+          "recall": 0.5955414012738853
+        },
+        {
+          "seed": 43,
+          "fp": 0,
+          "negative": 3336,
+          "tp": 744,
+          "positive": 1256,
+          "fpr": 0.0,
+          "recall": 0.5923566878980892
+        },
+        {
+          "seed": 44,
+          "fp": 0,
+          "negative": 3336,
+          "tp": 742,
+          "positive": 1256,
+          "fpr": 0.0,
+          "recall": 0.5907643312101911
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "bce_gru",
+      "direction": "up",
+      "carrier": "ss",
+      "fpr_site_ci95": [
+        0.0,
+        0.0
+      ],
+      "recall_site_ci95": [
+        0.5405862305320728,
+        0.6180599723551153
+      ],
+      "negative_sites": 467,
+      "fpr": 0.0,
+      "recall": 0.5782983970406905,
+      "independent_negative_flows": 4823,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 0,
+          "negative": 4823,
+          "tp": 478,
+          "positive": 811,
+          "fpr": 0.0,
+          "recall": 0.5893958076448829
+        },
+        {
+          "seed": 43,
+          "fp": 0,
+          "negative": 4823,
+          "tp": 460,
+          "positive": 811,
+          "fpr": 0.0,
+          "recall": 0.5672009864364982
+        },
+        {
+          "seed": 44,
+          "fp": 0,
+          "negative": 4823,
+          "tp": 469,
+          "positive": 811,
+          "fpr": 0.0,
+          "recall": 0.5782983970406905
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "bce_gru",
+      "direction": "up",
+      "carrier": "trojan",
+      "fpr_site_ci95": [
+        0.0,
+        0.0
+      ],
+      "recall_site_ci95": [
+        0.48934750321130377,
+        0.5738404270764936
+      ],
+      "negative_sites": 468,
+      "fpr": 0.0,
+      "recall": 0.5336810082572794,
+      "independent_negative_flows": 4830,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 0,
+          "negative": 4830,
+          "tp": 414,
+          "positive": 767,
+          "fpr": 0.0,
+          "recall": 0.5397653194263363
+        },
+        {
+          "seed": 43,
+          "fp": 0,
+          "negative": 4830,
+          "tp": 404,
+          "positive": 767,
+          "fpr": 0.0,
+          "recall": 0.5267275097783573
+        },
+        {
+          "seed": 44,
+          "fp": 0,
+          "negative": 4830,
+          "tp": 410,
+          "positive": 767,
+          "fpr": 0.0,
+          "recall": 0.5345501955671447
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "bce_gru",
+      "direction": "up",
+      "carrier": "tuic",
+      "fpr_site_ci95": [
+        0.008110014969453593,
+        0.020339940604078854
+      ],
+      "recall_site_ci95": [
+        0.8749776152299089,
+        0.9556528596637218
+      ],
+      "negative_sites": 421,
+      "fpr": 0.013533208411409536,
+      "recall": 0.9150219298245613,
+      "independent_negative_flows": 1601,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 22,
+          "negative": 1601,
+          "tp": 559,
+          "positive": 608,
+          "fpr": 0.013741411617738912,
+          "recall": 0.9194078947368421
+        },
+        {
+          "seed": 43,
+          "fp": 23,
+          "negative": 1601,
+          "tp": 562,
+          "positive": 608,
+          "fpr": 0.014366021236727046,
+          "recall": 0.9243421052631579
+        },
+        {
+          "seed": 44,
+          "fp": 20,
+          "negative": 1601,
+          "tp": 548,
+          "positive": 608,
+          "fpr": 0.012492192379762648,
+          "recall": 0.9013157894736842
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "bce_gru",
+      "direction": "up",
+      "carrier": "vless",
+      "fpr_site_ci95": [
+        0.0,
+        0.0
+      ],
+      "recall_site_ci95": [
+        0.5188981792065552,
+        0.6120875986809908
+      ],
+      "negative_sites": 468,
+      "fpr": 0.0,
+      "recall": 0.5673486786018755,
+      "independent_negative_flows": 4829,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 0,
+          "negative": 4829,
+          "tp": 446,
+          "positive": 782,
+          "fpr": 0.0,
+          "recall": 0.5703324808184144
+        },
+        {
+          "seed": 43,
+          "fp": 0,
+          "negative": 4829,
+          "tp": 448,
+          "positive": 782,
+          "fpr": 0.0,
+          "recall": 0.5728900255754475
+        },
+        {
+          "seed": 44,
+          "fp": 0,
+          "negative": 4829,
+          "tp": 437,
+          "positive": 782,
+          "fpr": 0.0,
+          "recall": 0.5588235294117647
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "bce_gru",
+      "direction": "up",
+      "carrier": "vless-reality",
+      "fpr_site_ci95": [
+        0.0,
+        0.0
+      ],
+      "recall_site_ci95": [
+        0.5898964192193866,
+        0.7072879147945985
+      ],
+      "negative_sites": 421,
+      "fpr": 0.0,
+      "recall": 0.6497991967871486,
+      "independent_negative_flows": 1116,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 0,
+          "negative": 1116,
+          "tp": 273,
+          "positive": 415,
+          "fpr": 0.0,
+          "recall": 0.6578313253012048
+        },
+        {
+          "seed": 43,
+          "fp": 0,
+          "negative": 1116,
+          "tp": 266,
+          "positive": 415,
+          "fpr": 0.0,
+          "recall": 0.6409638554216868
+        },
+        {
+          "seed": 44,
+          "fp": 0,
+          "negative": 1116,
+          "tp": 270,
+          "positive": 415,
+          "fpr": 0.0,
+          "recall": 0.6506024096385542
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "bce_gru",
+      "direction": "up",
+      "carrier": "vmess",
+      "fpr_site_ci95": [
+        0.0,
+        0.0
+      ],
+      "recall_site_ci95": [
+        0.49926264044943824,
+        0.5957691523111867
+      ],
+      "negative_sites": 468,
+      "fpr": 0.0,
+      "recall": 0.5432432432432431,
+      "independent_negative_flows": 4842,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 0,
+          "negative": 4842,
+          "tp": 397,
+          "positive": 740,
+          "fpr": 0.0,
+          "recall": 0.5364864864864864
+        },
+        {
+          "seed": 43,
+          "fp": 0,
+          "negative": 4842,
+          "tp": 405,
+          "positive": 740,
+          "fpr": 0.0,
+          "recall": 0.5472972972972973
+        },
+        {
+          "seed": 44,
+          "fp": 0,
+          "negative": 4842,
+          "tp": 404,
+          "positive": 740,
+          "fpr": 0.0,
+          "recall": 0.5459459459459459
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "down",
+      "carrier": "anytls",
+      "fpr_site_ci95": [
+        0.228104235407974,
+        0.31781093423957507
+      ],
+      "recall_site_ci95": [
+        0.5494504432134106,
+        0.6389924753699034
+      ],
+      "negative_sites": 468,
+      "fpr": 0.26959340011785504,
+      "recall": 0.5945317044793484,
+      "independent_negative_flows": 3394,
+      "seed_integer_counts": [
+        {
+          "seed": 0,
+          "fp": 915,
+          "negative": 3394,
+          "tp": 2044,
+          "positive": 3438,
+          "fpr": 0.26959340011785504,
+          "recall": 0.5945317044793484
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "down",
+      "carrier": "hysteria1",
+      "fpr_site_ci95": [
+        0.002800738024759389,
+        0.012860221614280933
+      ],
+      "recall_site_ci95": [
+        0.31635416666666666,
+        0.41638225255972694
+      ],
+      "negative_sites": 421,
+      "fpr": 0.0075,
+      "recall": 0.3653198653198653,
+      "independent_negative_flows": 1600,
+      "seed_integer_counts": [
+        {
+          "seed": 0,
+          "fp": 12,
+          "negative": 1600,
+          "tp": 217,
+          "positive": 594,
+          "fpr": 0.0075,
+          "recall": 0.3653198653198653
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "down",
+      "carrier": "hysteria2",
+      "fpr_site_ci95": [
+        0.0020458877052066623,
+        0.008486247573668355
+      ],
+      "recall_site_ci95": [
+        0.45601509152464564,
+        0.5598505950873639
+      ],
+      "negative_sites": 468,
+      "fpr": 0.0047169811320754715,
+      "recall": 0.5056497175141242,
+      "independent_negative_flows": 3392,
+      "seed_integer_counts": [
+        {
+          "seed": 0,
+          "fp": 16,
+          "negative": 3392,
+          "tp": 716,
+          "positive": 1416,
+          "fpr": 0.0047169811320754715,
+          "recall": 0.5056497175141242
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "down",
+      "carrier": "shadowtls3",
+      "fpr_site_ci95": [
+        0.0,
+        0.0
+      ],
+      "recall_site_ci95": [
+        0.47030820304133647,
+        0.5802151438378554
+      ],
+      "negative_sites": 421,
+      "fpr": 0.0,
+      "recall": 0.5254777070063694,
+      "independent_negative_flows": 3336,
+      "seed_integer_counts": [
+        {
+          "seed": 0,
+          "fp": 0,
+          "negative": 3336,
+          "tp": 660,
+          "positive": 1256,
+          "fpr": 0.0,
+          "recall": 0.5254777070063694
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "down",
+      "carrier": "ss",
+      "fpr_site_ci95": [
+        0.0,
+        0.0
+      ],
+      "recall_site_ci95": [
+        0.451422334261773,
+        0.5477911674822356
+      ],
+      "negative_sites": 467,
+      "fpr": 0.0,
+      "recall": 0.4956843403205919,
+      "independent_negative_flows": 4823,
+      "seed_integer_counts": [
+        {
+          "seed": 0,
+          "fp": 0,
+          "negative": 4823,
+          "tp": 402,
+          "positive": 811,
+          "fpr": 0.0,
+          "recall": 0.4956843403205919
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "down",
+      "carrier": "trojan",
+      "fpr_site_ci95": [
+        0.0,
+        0.0
+      ],
+      "recall_site_ci95": [
+        0.4680560930375195,
+        0.5646352736345197
+      ],
+      "negative_sites": 468,
+      "fpr": 0.0,
+      "recall": 0.5189048239895697,
+      "independent_negative_flows": 4830,
+      "seed_integer_counts": [
+        {
+          "seed": 0,
+          "fp": 0,
+          "negative": 4830,
+          "tp": 398,
+          "positive": 767,
+          "fpr": 0.0,
+          "recall": 0.5189048239895697
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "down",
+      "carrier": "tuic",
+      "fpr_site_ci95": [
+        0.0,
+        0.003147879029503124
+      ],
+      "recall_site_ci95": [
+        0.38738847835429085,
+        0.4964114724480578
+      ],
+      "negative_sites": 421,
+      "fpr": 0.0012492192379762648,
+      "recall": 0.44243421052631576,
+      "independent_negative_flows": 1601,
+      "seed_integer_counts": [
+        {
+          "seed": 0,
+          "fp": 2,
+          "negative": 1601,
+          "tp": 269,
+          "positive": 608,
+          "fpr": 0.0012492192379762648,
+          "recall": 0.44243421052631576
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "down",
+      "carrier": "vless",
+      "fpr_site_ci95": [
+        0.0,
+        0.0
+      ],
+      "recall_site_ci95": [
+        0.46447724158364506,
+        0.5513933434359015
+      ],
+      "negative_sites": 468,
+      "fpr": 0.0,
+      "recall": 0.5063938618925832,
+      "independent_negative_flows": 4829,
+      "seed_integer_counts": [
+        {
+          "seed": 0,
+          "fp": 0,
+          "negative": 4829,
+          "tp": 396,
+          "positive": 782,
+          "fpr": 0.0,
+          "recall": 0.5063938618925832
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "down",
+      "carrier": "vless-reality",
+      "fpr_site_ci95": [
+        0.0,
+        0.0
+      ],
+      "recall_site_ci95": [
+        0.5440680661577608,
+        0.6752247191011236
+      ],
+      "negative_sites": 421,
+      "fpr": 0.0,
+      "recall": 0.6072289156626506,
+      "independent_negative_flows": 1116,
+      "seed_integer_counts": [
+        {
+          "seed": 0,
+          "fp": 0,
+          "negative": 1116,
+          "tp": 252,
+          "positive": 415,
+          "fpr": 0.0,
+          "recall": 0.6072289156626506
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "down",
+      "carrier": "vmess",
+      "fpr_site_ci95": [
+        0.0,
+        0.0
+      ],
+      "recall_site_ci95": [
+        0.45837903971830146,
+        0.5541202376626697
+      ],
+      "negative_sites": 468,
+      "fpr": 0.0,
+      "recall": 0.5054054054054054,
+      "independent_negative_flows": 4842,
+      "seed_integer_counts": [
+        {
+          "seed": 0,
+          "fp": 0,
+          "negative": 4842,
+          "tp": 374,
+          "positive": 740,
+          "fpr": 0.0,
+          "recall": 0.5054054054054054
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "up",
+      "carrier": "anytls",
+      "fpr_site_ci95": [
+        0.2836125448253937,
+        0.3704901658939438
+      ],
+      "recall_site_ci95": [
+        0.35550855329588843,
+        0.43518942227469704
+      ],
+      "negative_sites": 468,
+      "fpr": 0.3226281673541544,
+      "recall": 0.3955788248981966,
+      "independent_negative_flows": 3394,
+      "seed_integer_counts": [
+        {
+          "seed": 0,
+          "fp": 1095,
+          "negative": 3394,
+          "tp": 1360,
+          "positive": 3438,
+          "fpr": 0.3226281673541544,
+          "recall": 0.3955788248981966
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "up",
+      "carrier": "hysteria1",
+      "fpr_site_ci95": [
+        0.013914809006385124,
+        0.028077128962084696
+      ],
+      "recall_site_ci95": [
+        0.024136330330230313,
+        0.05760475546817399
+      ],
+      "negative_sites": 421,
+      "fpr": 0.02,
+      "recall": 0.04040404040404041,
+      "independent_negative_flows": 1600,
+      "seed_integer_counts": [
+        {
+          "seed": 0,
+          "fp": 32,
+          "negative": 1600,
+          "tp": 24,
+          "positive": 594,
+          "fpr": 0.02,
+          "recall": 0.04040404040404041
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "up",
+      "carrier": "hysteria2",
+      "fpr_site_ci95": [
+        0.040314674237895996,
+        0.05566279942495896
+      ],
+      "recall_site_ci95": [
+        0.04364320593554159,
+        0.07047888790464202
+      ],
+      "negative_sites": 468,
+      "fpr": 0.04834905660377359,
+      "recall": 0.057203389830508475,
+      "independent_negative_flows": 3392,
+      "seed_integer_counts": [
+        {
+          "seed": 0,
+          "fp": 164,
+          "negative": 3392,
+          "tp": 81,
+          "positive": 1416,
+          "fpr": 0.04834905660377359,
+          "recall": 0.057203389830508475
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "up",
+      "carrier": "shadowtls3",
+      "fpr_site_ci95": [
+        0.0,
+        0.0
+      ],
+      "recall_site_ci95": [
+        0.11714997474548848,
+        0.1782863333752041
+      ],
+      "negative_sites": 421,
+      "fpr": 0.0,
+      "recall": 0.14570063694267515,
+      "independent_negative_flows": 3336,
+      "seed_integer_counts": [
+        {
+          "seed": 0,
+          "fp": 0,
+          "negative": 3336,
+          "tp": 183,
+          "positive": 1256,
+          "fpr": 0.0,
+          "recall": 0.14570063694267515
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "up",
+      "carrier": "ss",
+      "fpr_site_ci95": [
+        0.0,
+        0.0
+      ],
+      "recall_site_ci95": [
+        0.0670474236578827,
+        0.10602529520771668
+      ],
+      "negative_sites": 467,
+      "fpr": 0.0,
+      "recall": 0.08508014796547472,
+      "independent_negative_flows": 4823,
+      "seed_integer_counts": [
+        {
+          "seed": 0,
+          "fp": 0,
+          "negative": 4823,
+          "tp": 69,
+          "positive": 811,
+          "fpr": 0.0,
+          "recall": 0.08508014796547472
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "up",
+      "carrier": "trojan",
+      "fpr_site_ci95": [
+        0.0,
+        0.0
+      ],
+      "recall_site_ci95": [
+        0.07434157449577097,
+        0.12564633383882726
+      ],
+      "negative_sites": 468,
+      "fpr": 0.0,
+      "recall": 0.10039113428943937,
+      "independent_negative_flows": 4830,
+      "seed_integer_counts": [
+        {
+          "seed": 0,
+          "fp": 0,
+          "negative": 4830,
+          "tp": 77,
+          "positive": 767,
+          "fpr": 0.0,
+          "recall": 0.10039113428943937
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "up",
+      "carrier": "tuic",
+      "fpr_site_ci95": [
+        0.012458220770887572,
+        0.025664676783498715
+      ],
+      "recall_site_ci95": [
+        0.01691789349753592,
+        0.04306251856803324
+      ],
+      "negative_sites": 421,
+      "fpr": 0.018738288569643973,
+      "recall": 0.029605263157894735,
+      "independent_negative_flows": 1601,
+      "seed_integer_counts": [
+        {
+          "seed": 0,
+          "fp": 30,
+          "negative": 1601,
+          "tp": 18,
+          "positive": 608,
+          "fpr": 0.018738288569643973,
+          "recall": 0.029605263157894735
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "up",
+      "carrier": "vless",
+      "fpr_site_ci95": [
+        0.0,
+        0.0
+      ],
+      "recall_site_ci95": [
+        0.056257592710997444,
+        0.10470231908535793
+      ],
+      "negative_sites": 468,
+      "fpr": 0.0,
+      "recall": 0.07800511508951406,
+      "independent_negative_flows": 4829,
+      "seed_integer_counts": [
+        {
+          "seed": 0,
+          "fp": 0,
+          "negative": 4829,
+          "tp": 61,
+          "positive": 782,
+          "fpr": 0.0,
+          "recall": 0.07800511508951406
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "up",
+      "carrier": "vless-reality",
+      "fpr_site_ci95": [
+        0.0,
+        0.0
+      ],
+      "recall_site_ci95": [
+        0.09497493734335839,
+        0.16765966909802518
+      ],
+      "negative_sites": 421,
+      "fpr": 0.0,
+      "recall": 0.12771084337349398,
+      "independent_negative_flows": 1116,
+      "seed_integer_counts": [
+        {
+          "seed": 0,
+          "fp": 0,
+          "negative": 1116,
+          "tp": 53,
+          "positive": 415,
+          "fpr": 0.0,
+          "recall": 0.12771084337349398
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "up",
+      "carrier": "vmess",
+      "fpr_site_ci95": [
+        0.0,
+        0.0
+      ],
+      "recall_site_ci95": [
+        0.058691628245765695,
+        0.09867623814541622
+      ],
+      "negative_sites": 468,
+      "fpr": 0.0,
+      "recall": 0.07702702702702703,
+      "independent_negative_flows": 4842,
+      "seed_integer_counts": [
+        {
+          "seed": 0,
+          "fp": 0,
+          "negative": 4842,
+          "tp": 57,
+          "positive": 740,
+          "fpr": 0.0,
+          "recall": 0.07702702702702703
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "generative_gru",
+      "direction": "down",
+      "carrier": "anytls",
+      "fpr_site_ci95": [
+        0.03195469027324192,
+        0.07102998648230431
+      ],
+      "recall_site_ci95": [
+        0.3543057591724908,
+        0.47060392678993357
+      ],
+      "negative_sites": 468,
+      "fpr": 0.049695541151050876,
+      "recall": 0.41273996509598604,
+      "independent_negative_flows": 3394,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 133,
+          "negative": 3394,
+          "tp": 1383,
+          "positive": 3438,
+          "fpr": 0.03918680023571008,
+          "recall": 0.40226876090750435
+        },
+        {
+          "seed": 43,
+          "fp": 221,
+          "negative": 3394,
+          "tp": 1524,
+          "positive": 3438,
+          "fpr": 0.06511490866234532,
+          "recall": 0.4432809773123909
+        },
+        {
+          "seed": 44,
+          "fp": 152,
+          "negative": 3394,
+          "tp": 1350,
+          "positive": 3438,
+          "fpr": 0.04478491455509723,
+          "recall": 0.39267015706806285
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "generative_gru",
+      "direction": "down",
+      "carrier": "hysteria1",
+      "fpr_site_ci95": [
+        0.0,
+        0.0025089973686384173
+      ],
+      "recall_site_ci95": [
+        0.12972046044488994,
+        0.22409611735309992
+      ],
+      "negative_sites": 421,
+      "fpr": 0.0010416666666666667,
+      "recall": 0.17732884399551066,
+      "independent_negative_flows": 1600,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 4,
+          "negative": 1600,
+          "tp": 165,
+          "positive": 594,
+          "fpr": 0.0025,
+          "recall": 0.2777777777777778
+        },
+        {
+          "seed": 43,
+          "fp": 1,
+          "negative": 1600,
+          "tp": 107,
+          "positive": 594,
+          "fpr": 0.000625,
+          "recall": 0.18013468013468015
+        },
+        {
+          "seed": 44,
+          "fp": 0,
+          "negative": 1600,
+          "tp": 44,
+          "positive": 594,
+          "fpr": 0.0,
+          "recall": 0.07407407407407407
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "generative_gru",
+      "direction": "down",
+      "carrier": "hysteria2",
+      "fpr_site_ci95": [
+        0.0010418879862012676,
+        0.004502255154639174
+      ],
+      "recall_site_ci95": [
+        0.05668973372699674,
+        0.12340646512219107
+      ],
+      "negative_sites": 468,
+      "fpr": 0.002456761006289308,
+      "recall": 0.09016007532956687,
+      "independent_negative_flows": 3392,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 9,
+          "negative": 3392,
+          "tp": 68,
+          "positive": 1416,
+          "fpr": 0.0026533018867924527,
+          "recall": 0.0480225988700565
+        },
+        {
+          "seed": 43,
+          "fp": 7,
+          "negative": 3392,
+          "tp": 154,
+          "positive": 1416,
+          "fpr": 0.002063679245283019,
+          "recall": 0.10875706214689265
+        },
+        {
+          "seed": 44,
+          "fp": 9,
+          "negative": 3392,
+          "tp": 161,
+          "positive": 1416,
+          "fpr": 0.0026533018867924527,
+          "recall": 0.1137005649717514
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "generative_gru",
+      "direction": "down",
+      "carrier": "shadowtls3",
+      "fpr_site_ci95": [
+        0.00199171730540073,
+        0.008764928317309208
+      ],
+      "recall_site_ci95": [
+        0.27795652655553493,
+        0.3770268405194999
+      ],
+      "negative_sites": 421,
+      "fpr": 0.004696243005595523,
+      "recall": 0.3288216560509554,
+      "independent_negative_flows": 3336,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 15,
+          "negative": 3336,
+          "tp": 402,
+          "positive": 1256,
+          "fpr": 0.0044964028776978415,
+          "recall": 0.3200636942675159
+        },
+        {
+          "seed": 43,
+          "fp": 15,
+          "negative": 3336,
+          "tp": 428,
+          "positive": 1256,
+          "fpr": 0.0044964028776978415,
+          "recall": 0.34076433121019106
+        },
+        {
+          "seed": 44,
+          "fp": 17,
+          "negative": 3336,
+          "tp": 409,
+          "positive": 1256,
+          "fpr": 0.005095923261390888,
+          "recall": 0.32563694267515925
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "generative_gru",
+      "direction": "down",
+      "carrier": "ss",
+      "fpr_site_ci95": [
+        0.0016688651822477406,
+        0.004832493679006754
+      ],
+      "recall_site_ci95": [
+        0.3153107817053085,
+        0.39507200346833776
+      ],
+      "negative_sites": 467,
+      "fpr": 0.0032483240030409845,
+      "recall": 0.35429510891903,
+      "independent_negative_flows": 4823,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 15,
+          "negative": 4823,
+          "tp": 306,
+          "positive": 811,
+          "fpr": 0.003110097449720091,
+          "recall": 0.37731196054254007
+        },
+        {
+          "seed": 43,
+          "fp": 16,
+          "negative": 4823,
+          "tp": 283,
+          "positive": 811,
+          "fpr": 0.0033174372797014308,
+          "recall": 0.34895191122071517
+        },
+        {
+          "seed": 44,
+          "fp": 16,
+          "negative": 4823,
+          "tp": 273,
+          "positive": 811,
+          "fpr": 0.0033174372797014308,
+          "recall": 0.3366214549938348
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "generative_gru",
+      "direction": "down",
+      "carrier": "trojan",
+      "fpr_site_ci95": [
+        0.003075681528382833,
+        0.00684635666679582
+      ],
+      "recall_site_ci95": [
+        0.2812940651494868,
+        0.3677464700737223
+      ],
+      "negative_sites": 468,
+      "fpr": 0.0047619047619047615,
+      "recall": 0.3259452411994785,
+      "independent_negative_flows": 4830,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 26,
+          "negative": 4830,
+          "tp": 247,
+          "positive": 767,
+          "fpr": 0.005383022774327122,
+          "recall": 0.3220338983050847
+        },
+        {
+          "seed": 43,
+          "fp": 21,
+          "negative": 4830,
+          "tp": 247,
+          "positive": 767,
+          "fpr": 0.004347826086956522,
+          "recall": 0.3220338983050847
+        },
+        {
+          "seed": 44,
+          "fp": 22,
+          "negative": 4830,
+          "tp": 256,
+          "positive": 767,
+          "fpr": 0.004554865424430642,
+          "recall": 0.33376792698826596
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "generative_gru",
+      "direction": "down",
+      "carrier": "tuic",
+      "fpr_site_ci95": [
+        0.029844653704130728,
+        0.05037477797674941
+      ],
+      "recall_site_ci95": [
+        0.28569133519468676,
+        0.4049549874583375
+      ],
+      "negative_sites": 421,
+      "fpr": 0.03914220278992297,
+      "recall": 0.34758771929824567,
+      "independent_negative_flows": 1601,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 65,
+          "negative": 1601,
+          "tp": 220,
+          "positive": 608,
+          "fpr": 0.04059962523422861,
+          "recall": 0.3618421052631579
+        },
+        {
+          "seed": 43,
+          "fp": 61,
+          "negative": 1601,
+          "tp": 225,
+          "positive": 608,
+          "fpr": 0.038101186758276076,
+          "recall": 0.37006578947368424
+        },
+        {
+          "seed": 44,
+          "fp": 62,
+          "negative": 1601,
+          "tp": 189,
+          "positive": 608,
+          "fpr": 0.03872579637726421,
+          "recall": 0.31085526315789475
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "generative_gru",
+      "direction": "down",
+      "carrier": "vless",
+      "fpr_site_ci95": [
+        0.0006738212428121488,
+        0.0038922555860263727
+      ],
+      "recall_site_ci95": [
+        0.33353100291302556,
+        0.42169089701380463
+      ],
+      "negative_sites": 468,
+      "fpr": 0.0020708221163802027,
+      "recall": 0.38064791133844844,
+      "independent_negative_flows": 4829,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 10,
+          "negative": 4829,
+          "tp": 315,
+          "positive": 782,
+          "fpr": 0.0020708221163802027,
+          "recall": 0.40281329923273657
+        },
+        {
+          "seed": 43,
+          "fp": 10,
+          "negative": 4829,
+          "tp": 291,
+          "positive": 782,
+          "fpr": 0.0020708221163802027,
+          "recall": 0.3721227621483376
+        },
+        {
+          "seed": 44,
+          "fp": 10,
+          "negative": 4829,
+          "tp": 287,
+          "positive": 782,
+          "fpr": 0.0020708221163802027,
+          "recall": 0.3670076726342711
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "generative_gru",
+      "direction": "down",
+      "carrier": "vless-reality",
+      "fpr_site_ci95": [
+        0.002071970745617114,
+        0.013455658669063604
+      ],
+      "recall_site_ci95": [
+        0.34600075266326996,
+        0.4707068311195446
+      ],
+      "negative_sites": 421,
+      "fpr": 0.006869772998805257,
+      "recall": 0.41285140562248995,
+      "independent_negative_flows": 1116,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 8,
+          "negative": 1116,
+          "tp": 175,
+          "positive": 415,
+          "fpr": 0.007168458781362007,
+          "recall": 0.42168674698795183
+        },
+        {
+          "seed": 43,
+          "fp": 6,
+          "negative": 1116,
+          "tp": 177,
+          "positive": 415,
+          "fpr": 0.005376344086021506,
+          "recall": 0.42650602409638555
+        },
+        {
+          "seed": 44,
+          "fp": 9,
+          "negative": 1116,
+          "tp": 162,
+          "positive": 415,
+          "fpr": 0.008064516129032258,
+          "recall": 0.39036144578313253
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "generative_gru",
+      "direction": "down",
+      "carrier": "vmess",
+      "fpr_site_ci95": [
+        0.0018207588117567215,
+        0.00555547700279141
+      ],
+      "recall_site_ci95": [
+        0.3164608266797207,
+        0.40417151642727417
+      ],
+      "negative_sites": 468,
+      "fpr": 0.0035797879664050667,
+      "recall": 0.35495495495495494,
+      "independent_negative_flows": 4842,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 17,
+          "negative": 4842,
+          "tp": 265,
+          "positive": 740,
+          "fpr": 0.003510945890128046,
+          "recall": 0.3581081081081081
+        },
+        {
+          "seed": 43,
+          "fp": 17,
+          "negative": 4842,
+          "tp": 256,
+          "positive": 740,
+          "fpr": 0.003510945890128046,
+          "recall": 0.34594594594594597
+        },
+        {
+          "seed": 44,
+          "fp": 18,
+          "negative": 4842,
+          "tp": 267,
+          "positive": 740,
+          "fpr": 0.0037174721189591076,
+          "recall": 0.3608108108108108
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "generative_gru",
+      "direction": "up",
+      "carrier": "anytls",
+      "fpr_site_ci95": [
+        0.2038038613376256,
+        0.28689686673923176
+      ],
+      "recall_site_ci95": [
+        0.4711662607576607,
+        0.5856130087860856
+      ],
+      "negative_sites": 468,
+      "fpr": 0.24248674130819092,
+      "recall": 0.5269536552259065,
+      "independent_negative_flows": 3394,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 830,
+          "negative": 3394,
+          "tp": 1820,
+          "positive": 3438,
+          "fpr": 0.24454920447849146,
+          "recall": 0.5293775450843514
+        },
+        {
+          "seed": 43,
+          "fp": 831,
+          "negative": 3394,
+          "tp": 1814,
+          "positive": 3438,
+          "fpr": 0.24484384207424867,
+          "recall": 0.527632344386271
+        },
+        {
+          "seed": 44,
+          "fp": 808,
+          "negative": 3394,
+          "tp": 1801,
+          "positive": 3438,
+          "fpr": 0.23806717737183264,
+          "recall": 0.5238510762070971
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "generative_gru",
+      "direction": "up",
+      "carrier": "hysteria1",
+      "fpr_site_ci95": [
+        0.013521824248876633,
+        0.026301995926275624
+      ],
+      "recall_site_ci95": [
+        0.5631601993015036,
+        0.7022742488449427
+      ],
+      "negative_sites": 421,
+      "fpr": 0.02,
+      "recall": 0.6341189674523008,
+      "independent_negative_flows": 1600,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 33,
+          "negative": 1600,
+          "tp": 375,
+          "positive": 594,
+          "fpr": 0.020625,
+          "recall": 0.6313131313131313
+        },
+        {
+          "seed": 43,
+          "fp": 30,
+          "negative": 1600,
+          "tp": 366,
+          "positive": 594,
+          "fpr": 0.01875,
+          "recall": 0.6161616161616161
+        },
+        {
+          "seed": 44,
+          "fp": 33,
+          "negative": 1600,
+          "tp": 389,
+          "positive": 594,
+          "fpr": 0.020625,
+          "recall": 0.6548821548821548
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "generative_gru",
+      "direction": "up",
+      "carrier": "hysteria2",
+      "fpr_site_ci95": [
+        0.0008266807422762157,
+        0.004574452093436548
+      ],
+      "recall_site_ci95": [
+        0.472187354606857,
+        0.6730509572540884
+      ],
+      "negative_sites": 468,
+      "fpr": 0.0025550314465408804,
+      "recall": 0.5725047080979284,
+      "independent_negative_flows": 3392,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 11,
+          "negative": 3392,
+          "tp": 828,
+          "positive": 1416,
+          "fpr": 0.003242924528301887,
+          "recall": 0.5847457627118644
+        },
+        {
+          "seed": 43,
+          "fp": 11,
+          "negative": 3392,
+          "tp": 788,
+          "positive": 1416,
+          "fpr": 0.003242924528301887,
+          "recall": 0.556497175141243
+        },
+        {
+          "seed": 44,
+          "fp": 4,
+          "negative": 3392,
+          "tp": 816,
+          "positive": 1416,
+          "fpr": 0.0011792452830188679,
+          "recall": 0.576271186440678
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "generative_gru",
+      "direction": "up",
+      "carrier": "shadowtls3",
+      "fpr_site_ci95": [
+        0.0,
+        0.0
+      ],
+      "recall_site_ci95": [
+        0.5203562108963018,
+        0.6388542302578211
+      ],
+      "negative_sites": 421,
+      "fpr": 0.0,
+      "recall": 0.5793524416135881,
+      "independent_negative_flows": 3336,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 0,
+          "negative": 3336,
+          "tp": 731,
+          "positive": 1256,
+          "fpr": 0.0,
+          "recall": 0.5820063694267515
+        },
+        {
+          "seed": 43,
+          "fp": 0,
+          "negative": 3336,
+          "tp": 723,
+          "positive": 1256,
+          "fpr": 0.0,
+          "recall": 0.5756369426751592
+        },
+        {
+          "seed": 44,
+          "fp": 0,
+          "negative": 3336,
+          "tp": 729,
+          "positive": 1256,
+          "fpr": 0.0,
+          "recall": 0.5804140127388535
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "generative_gru",
+      "direction": "up",
+      "carrier": "ss",
+      "fpr_site_ci95": [
+        0.0,
+        0.0
+      ],
+      "recall_site_ci95": [
+        0.48837311678804,
+        0.574028573890215
+      ],
+      "negative_sites": 467,
+      "fpr": 0.0,
+      "recall": 0.530209617755857,
+      "independent_negative_flows": 4823,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 0,
+          "negative": 4823,
+          "tp": 429,
+          "positive": 811,
+          "fpr": 0.0,
+          "recall": 0.528976572133169
+        },
+        {
+          "seed": 43,
+          "fp": 0,
+          "negative": 4823,
+          "tp": 433,
+          "positive": 811,
+          "fpr": 0.0,
+          "recall": 0.5339087546239211
+        },
+        {
+          "seed": 44,
+          "fp": 0,
+          "negative": 4823,
+          "tp": 428,
+          "positive": 811,
+          "fpr": 0.0,
+          "recall": 0.5277435265104808
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "generative_gru",
+      "direction": "up",
+      "carrier": "trojan",
+      "fpr_site_ci95": [
+        0.0,
+        0.0
+      ],
+      "recall_site_ci95": [
+        0.4471691266912668,
+        0.5310407388001048
+      ],
+      "negative_sites": 468,
+      "fpr": 0.0,
+      "recall": 0.48891786179921776,
+      "independent_negative_flows": 4830,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 0,
+          "negative": 4830,
+          "tp": 374,
+          "positive": 767,
+          "fpr": 0.0,
+          "recall": 0.4876140808344198
+        },
+        {
+          "seed": 43,
+          "fp": 0,
+          "negative": 4830,
+          "tp": 373,
+          "positive": 767,
+          "fpr": 0.0,
+          "recall": 0.4863102998696219
+        },
+        {
+          "seed": 44,
+          "fp": 0,
+          "negative": 4830,
+          "tp": 378,
+          "positive": 767,
+          "fpr": 0.0,
+          "recall": 0.49282920469361147
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "generative_gru",
+      "direction": "up",
+      "carrier": "tuic",
+      "fpr_site_ci95": [
+        0.002664502379820364,
+        0.009548139394465742
+      ],
+      "recall_site_ci95": [
+        0.370510958958922,
+        0.50125
+      ],
+      "negative_sites": 421,
+      "fpr": 0.006037892983551947,
+      "recall": 0.4385964912280702,
+      "independent_negative_flows": 1601,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 13,
+          "negative": 1601,
+          "tp": 289,
+          "positive": 608,
+          "fpr": 0.008119925046845722,
+          "recall": 0.4753289473684211
+        },
+        {
+          "seed": 43,
+          "fp": 7,
+          "negative": 1601,
+          "tp": 233,
+          "positive": 608,
+          "fpr": 0.004372267332916927,
+          "recall": 0.3832236842105263
+        },
+        {
+          "seed": 44,
+          "fp": 9,
+          "negative": 1601,
+          "tp": 278,
+          "positive": 608,
+          "fpr": 0.005621486570893191,
+          "recall": 0.45723684210526316
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "generative_gru",
+      "direction": "up",
+      "carrier": "vless",
+      "fpr_site_ci95": [
+        0.0,
+        0.0
+      ],
+      "recall_site_ci95": [
+        0.4963869369565623,
+        0.5830382928912043
+      ],
+      "negative_sites": 468,
+      "fpr": 0.0,
+      "recall": 0.5392156862745098,
+      "independent_negative_flows": 4829,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 0,
+          "negative": 4829,
+          "tp": 418,
+          "positive": 782,
+          "fpr": 0.0,
+          "recall": 0.5345268542199488
+        },
+        {
+          "seed": 43,
+          "fp": 0,
+          "negative": 4829,
+          "tp": 423,
+          "positive": 782,
+          "fpr": 0.0,
+          "recall": 0.540920716112532
+        },
+        {
+          "seed": 44,
+          "fp": 0,
+          "negative": 4829,
+          "tp": 424,
+          "positive": 782,
+          "fpr": 0.0,
+          "recall": 0.5421994884910486
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "generative_gru",
+      "direction": "up",
+      "carrier": "vless-reality",
+      "fpr_site_ci95": [
+        0.0,
+        0.0
+      ],
+      "recall_site_ci95": [
+        0.5321317829457365,
+        0.6636745923570094
+      ],
+      "negative_sites": 421,
+      "fpr": 0.0,
+      "recall": 0.5967871485943775,
+      "independent_negative_flows": 1116,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 0,
+          "negative": 1116,
+          "tp": 250,
+          "positive": 415,
+          "fpr": 0.0,
+          "recall": 0.6024096385542169
+        },
+        {
+          "seed": 43,
+          "fp": 0,
+          "negative": 1116,
+          "tp": 249,
+          "positive": 415,
+          "fpr": 0.0,
+          "recall": 0.6
+        },
+        {
+          "seed": 44,
+          "fp": 0,
+          "negative": 1116,
+          "tp": 244,
+          "positive": 415,
+          "fpr": 0.0,
+          "recall": 0.5879518072289157
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "generative_gru",
+      "direction": "up",
+      "carrier": "vmess",
+      "fpr_site_ci95": [
+        0.0,
+        0.0
+      ],
+      "recall_site_ci95": [
+        0.47847270239519424,
+        0.5741849309391448
+      ],
+      "negative_sites": 468,
+      "fpr": 0.0,
+      "recall": 0.5216216216216216,
+      "independent_negative_flows": 4842,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 0,
+          "negative": 4842,
+          "tp": 384,
+          "positive": 740,
+          "fpr": 0.0,
+          "recall": 0.518918918918919
+        },
+        {
+          "seed": 43,
+          "fp": 0,
+          "negative": 4842,
+          "tp": 390,
+          "positive": 740,
+          "fpr": 0.0,
+          "recall": 0.527027027027027
+        },
+        {
+          "seed": 44,
+          "fp": 0,
+          "negative": 4842,
+          "tp": 384,
+          "positive": 740,
+          "fpr": 0.0,
+          "recall": 0.518918918918919
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "down",
+      "carrier": "anytls",
+      "fpr_site_ci95": [
+        0.023087927406754926,
+        0.06391886899361028
+      ],
+      "recall_site_ci95": [
+        0.3169432244959861,
+        0.4129067081383789
+      ],
+      "negative_sites": 468,
+      "fpr": 0.04095462581025339,
+      "recall": 0.36358347876672487,
+      "independent_negative_flows": 3394,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 139,
+          "negative": 3394,
+          "tp": 1246,
+          "positive": 3438,
+          "fpr": 0.04095462581025339,
+          "recall": 0.3624200116346713
+        },
+        {
+          "seed": 43,
+          "fp": 135,
+          "negative": 3394,
+          "tp": 1227,
+          "positive": 3438,
+          "fpr": 0.039776075427224514,
+          "recall": 0.3568935427574171
+        },
+        {
+          "seed": 44,
+          "fp": 143,
+          "negative": 3394,
+          "tp": 1277,
+          "positive": 3438,
+          "fpr": 0.04213317619328226,
+          "recall": 0.3714368819080861
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "down",
+      "carrier": "hysteria1",
+      "fpr_site_ci95": [
+        0.014572410010147589,
+        0.04284792694838577
+      ],
+      "recall_site_ci95": [
+        0.7552237320193121,
+        0.8719886907363051
+      ],
+      "negative_sites": 421,
+      "fpr": 0.028333333333333335,
+      "recall": 0.8176206509539843,
+      "independent_negative_flows": 1600,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 45,
+          "negative": 1600,
+          "tp": 486,
+          "positive": 594,
+          "fpr": 0.028125,
+          "recall": 0.8181818181818182
+        },
+        {
+          "seed": 43,
+          "fp": 45,
+          "negative": 1600,
+          "tp": 484,
+          "positive": 594,
+          "fpr": 0.028125,
+          "recall": 0.8148148148148148
+        },
+        {
+          "seed": 44,
+          "fp": 46,
+          "negative": 1600,
+          "tp": 487,
+          "positive": 594,
+          "fpr": 0.02875,
+          "recall": 0.8198653198653199
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "down",
+      "carrier": "hysteria2",
+      "fpr_site_ci95": [
+        0.014478702366895371,
+        0.05038702369303349
+      ],
+      "recall_site_ci95": [
+        0.7551981382978722,
+        0.8947507662050823
+      ],
+      "negative_sites": 468,
+      "fpr": 0.030365566037735853,
+      "recall": 0.8274482109227872,
+      "independent_negative_flows": 3392,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 103,
+          "negative": 3392,
+          "tp": 1173,
+          "positive": 1416,
+          "fpr": 0.03036556603773585,
+          "recall": 0.8283898305084746
+        },
+        {
+          "seed": 43,
+          "fp": 107,
+          "negative": 3392,
+          "tp": 1172,
+          "positive": 1416,
+          "fpr": 0.03154481132075472,
+          "recall": 0.827683615819209
+        },
+        {
+          "seed": 44,
+          "fp": 99,
+          "negative": 3392,
+          "tp": 1170,
+          "positive": 1416,
+          "fpr": 0.02918632075471698,
+          "recall": 0.826271186440678
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "down",
+      "carrier": "shadowtls3",
+      "fpr_site_ci95": [
+        0.0,
+        0.0008705745792222867
+      ],
+      "recall_site_ci95": [
+        0.30216067276810665,
+        0.4048884198764704
+      ],
+      "negative_sites": 421,
+      "fpr": 0.0002997601918465228,
+      "recall": 0.35376857749469215,
+      "independent_negative_flows": 3336,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 0,
+          "negative": 3336,
+          "tp": 432,
+          "positive": 1256,
+          "fpr": 0.0,
+          "recall": 0.34394904458598724
+        },
+        {
+          "seed": 43,
+          "fp": 0,
+          "negative": 3336,
+          "tp": 444,
+          "positive": 1256,
+          "fpr": 0.0,
+          "recall": 0.3535031847133758
+        },
+        {
+          "seed": 44,
+          "fp": 3,
+          "negative": 3336,
+          "tp": 457,
+          "positive": 1256,
+          "fpr": 0.0008992805755395684,
+          "recall": 0.3638535031847134
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "down",
+      "carrier": "ss",
+      "fpr_site_ci95": [
+        0.0,
+        0.0005517850075525079
+      ],
+      "recall_site_ci95": [
+        0.2688652594994384,
+        0.3623403298831172
+      ],
+      "negative_sites": 467,
+      "fpr": 0.0002073398299813394,
+      "recall": 0.31113851212494864,
+      "independent_negative_flows": 4823,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 2,
+          "negative": 4823,
+          "tp": 253,
+          "positive": 811,
+          "fpr": 0.00041467965996267884,
+          "recall": 0.311960542540074
+        },
+        {
+          "seed": 43,
+          "fp": 1,
+          "negative": 4823,
+          "tp": 248,
+          "positive": 811,
+          "fpr": 0.00020733982998133942,
+          "recall": 0.30579531442663377
+        },
+        {
+          "seed": 44,
+          "fp": 0,
+          "negative": 4823,
+          "tp": 256,
+          "positive": 811,
+          "fpr": 0.0,
+          "recall": 0.3156596794081381
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "down",
+      "carrier": "trojan",
+      "fpr_site_ci95": [
+        0.0,
+        0.00043541578692224295
+      ],
+      "recall_site_ci95": [
+        0.2531826104747138,
+        0.34864972651707654
+      ],
+      "negative_sites": 468,
+      "fpr": 0.00013802622498274673,
+      "recall": 0.3068231203824424,
+      "independent_negative_flows": 4830,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 1,
+          "negative": 4830,
+          "tp": 233,
+          "positive": 767,
+          "fpr": 0.00020703933747412008,
+          "recall": 0.30378096479791394
+        },
+        {
+          "seed": 43,
+          "fp": 1,
+          "negative": 4830,
+          "tp": 237,
+          "positive": 767,
+          "fpr": 0.00020703933747412008,
+          "recall": 0.3089960886571056
+        },
+        {
+          "seed": 44,
+          "fp": 0,
+          "negative": 4830,
+          "tp": 236,
+          "positive": 767,
+          "fpr": 0.0,
+          "recall": 0.3076923076923077
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "down",
+      "carrier": "tuic",
+      "fpr_site_ci95": [
+        0.01466777349003808,
+        0.035786471906002836
+      ],
+      "recall_site_ci95": [
+        0.7883694659228083,
+        0.9012959546602844
+      ],
+      "negative_sites": 421,
+      "fpr": 0.024359775140537162,
+      "recall": 0.8432017543859649,
+      "independent_negative_flows": 1601,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 36,
+          "negative": 1601,
+          "tp": 511,
+          "positive": 608,
+          "fpr": 0.022485946283572766,
+          "recall": 0.8404605263157895
+        },
+        {
+          "seed": 43,
+          "fp": 37,
+          "negative": 1601,
+          "tp": 515,
+          "positive": 608,
+          "fpr": 0.0231105559025609,
+          "recall": 0.8470394736842105
+        },
+        {
+          "seed": 44,
+          "fp": 44,
+          "negative": 1601,
+          "tp": 512,
+          "positive": 608,
+          "fpr": 0.027482823235477825,
+          "recall": 0.8421052631578947
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "down",
+      "carrier": "vless",
+      "fpr_site_ci95": [
+        6.756493532110635e-05,
+        0.0012991150550939082
+      ],
+      "recall_site_ci95": [
+        0.26108977021797597,
+        0.35223993417023886
+      ],
+      "negative_sites": 468,
+      "fpr": 0.0006212466349140609,
+      "recall": 0.30605285592497866,
+      "independent_negative_flows": 4829,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 3,
+          "negative": 4829,
+          "tp": 234,
+          "positive": 782,
+          "fpr": 0.0006212466349140609,
+          "recall": 0.29923273657289
+        },
+        {
+          "seed": 43,
+          "fp": 3,
+          "negative": 4829,
+          "tp": 247,
+          "positive": 782,
+          "fpr": 0.0006212466349140609,
+          "recall": 0.31585677749360613
+        },
+        {
+          "seed": 44,
+          "fp": 3,
+          "negative": 4829,
+          "tp": 237,
+          "positive": 782,
+          "fpr": 0.0006212466349140609,
+          "recall": 0.3030690537084399
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "down",
+      "carrier": "vless-reality",
+      "fpr_site_ci95": [
+        0.0,
+        0.0
+      ],
+      "recall_site_ci95": [
+        0.3325418848167539,
+        0.4610105191004718
+      ],
+      "negative_sites": 421,
+      "fpr": 0.0,
+      "recall": 0.39839357429718875,
+      "independent_negative_flows": 1116,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 0,
+          "negative": 1116,
+          "tp": 168,
+          "positive": 415,
+          "fpr": 0.0,
+          "recall": 0.40481927710843374
+        },
+        {
+          "seed": 43,
+          "fp": 0,
+          "negative": 1116,
+          "tp": 158,
+          "positive": 415,
+          "fpr": 0.0,
+          "recall": 0.38072289156626504
+        },
+        {
+          "seed": 44,
+          "fp": 0,
+          "negative": 1116,
+          "tp": 170,
+          "positive": 415,
+          "fpr": 0.0,
+          "recall": 0.40963855421686746
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "down",
+      "carrier": "vmess",
+      "fpr_site_ci95": [
+        0.0,
+        0.0
+      ],
+      "recall_site_ci95": [
+        0.26726452449116217,
+        0.3492553478476972
+      ],
+      "negative_sites": 468,
+      "fpr": 0.0,
+      "recall": 0.3058558558558559,
+      "independent_negative_flows": 4842,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 0,
+          "negative": 4842,
+          "tp": 225,
+          "positive": 740,
+          "fpr": 0.0,
+          "recall": 0.30405405405405406
+        },
+        {
+          "seed": 43,
+          "fp": 0,
+          "negative": 4842,
+          "tp": 223,
+          "positive": 740,
+          "fpr": 0.0,
+          "recall": 0.3013513513513513
+        },
+        {
+          "seed": 44,
+          "fp": 0,
+          "negative": 4842,
+          "tp": 231,
+          "positive": 740,
+          "fpr": 0.0,
+          "recall": 0.31216216216216214
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "up",
+      "carrier": "anytls",
+      "fpr_site_ci95": [
+        0.0226457389146055,
+        0.06756291522307893
+      ],
+      "recall_site_ci95": [
+        0.26620391758654627,
+        0.3744672326787683
+      ],
+      "negative_sites": 468,
+      "fpr": 0.043704576703987426,
+      "recall": 0.3190808609656777,
+      "independent_negative_flows": 3394,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 163,
+          "negative": 3394,
+          "tp": 1134,
+          "positive": 3438,
+          "fpr": 0.04802592810842664,
+          "recall": 0.3298429319371728
+        },
+        {
+          "seed": 43,
+          "fp": 143,
+          "negative": 3394,
+          "tp": 1052,
+          "positive": 3438,
+          "fpr": 0.04213317619328226,
+          "recall": 0.30599185573007565
+        },
+        {
+          "seed": 44,
+          "fp": 139,
+          "negative": 3394,
+          "tp": 1105,
+          "positive": 3438,
+          "fpr": 0.04095462581025339,
+          "recall": 0.32140779522978474
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "up",
+      "carrier": "hysteria1",
+      "fpr_site_ci95": [
+        0.007693747840028272,
+        0.0261453823953824
+      ],
+      "recall_site_ci95": [
+        0.8367121857113248,
+        0.9212822954348104
+      ],
+      "negative_sites": 421,
+      "fpr": 0.016458333333333335,
+      "recall": 0.878226711560045,
+      "independent_negative_flows": 1600,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 19,
+          "negative": 1600,
+          "tp": 526,
+          "positive": 594,
+          "fpr": 0.011875,
+          "recall": 0.8855218855218855
+        },
+        {
+          "seed": 43,
+          "fp": 37,
+          "negative": 1600,
+          "tp": 523,
+          "positive": 594,
+          "fpr": 0.023125,
+          "recall": 0.8804713804713805
+        },
+        {
+          "seed": 44,
+          "fp": 23,
+          "negative": 1600,
+          "tp": 516,
+          "positive": 594,
+          "fpr": 0.014375,
+          "recall": 0.8686868686868687
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "up",
+      "carrier": "hysteria2",
+      "fpr_site_ci95": [
+        0.01265676159827456,
+        0.0366708567909298
+      ],
+      "recall_site_ci95": [
+        0.7894347626706782,
+        0.9212464314748643
+      ],
+      "negative_sites": 468,
+      "fpr": 0.022995283018867926,
+      "recall": 0.8587570621468927,
+      "independent_negative_flows": 3392,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 84,
+          "negative": 3392,
+          "tp": 1237,
+          "positive": 1416,
+          "fpr": 0.024764150943396228,
+          "recall": 0.873587570621469
+        },
+        {
+          "seed": 43,
+          "fp": 86,
+          "negative": 3392,
+          "tp": 1217,
+          "positive": 1416,
+          "fpr": 0.02535377358490566,
+          "recall": 0.8594632768361582
+        },
+        {
+          "seed": 44,
+          "fp": 64,
+          "negative": 3392,
+          "tp": 1194,
+          "positive": 1416,
+          "fpr": 0.018867924528301886,
+          "recall": 0.8432203389830508
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "up",
+      "carrier": "shadowtls3",
+      "fpr_site_ci95": [
+        0.0,
+        0.0
+      ],
+      "recall_site_ci95": [
+        0.3341291049855368,
+        0.45208484213889183
+      ],
+      "negative_sites": 421,
+      "fpr": 0.0,
+      "recall": 0.39596602972399153,
+      "independent_negative_flows": 3336,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 0,
+          "negative": 3336,
+          "tp": 523,
+          "positive": 1256,
+          "fpr": 0.0,
+          "recall": 0.4164012738853503
+        },
+        {
+          "seed": 43,
+          "fp": 0,
+          "negative": 3336,
+          "tp": 514,
+          "positive": 1256,
+          "fpr": 0.0,
+          "recall": 0.40923566878980894
+        },
+        {
+          "seed": 44,
+          "fp": 0,
+          "negative": 3336,
+          "tp": 455,
+          "positive": 1256,
+          "fpr": 0.0,
+          "recall": 0.3622611464968153
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "up",
+      "carrier": "ss",
+      "fpr_site_ci95": [
+        0.0,
+        0.0008500173355917755
+      ],
+      "recall_site_ci95": [
+        0.3839812008978676,
+        0.4767067366945965
+      ],
+      "negative_sites": 467,
+      "fpr": 0.0003455663833022324,
+      "recall": 0.4295108919030004,
+      "independent_negative_flows": 4823,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 1,
+          "negative": 4823,
+          "tp": 362,
+          "positive": 811,
+          "fpr": 0.00020733982998133942,
+          "recall": 0.44636251541307026
+        },
+        {
+          "seed": 43,
+          "fp": 1,
+          "negative": 4823,
+          "tp": 342,
+          "positive": 811,
+          "fpr": 0.00020733982998133942,
+          "recall": 0.4217016029593095
+        },
+        {
+          "seed": 44,
+          "fp": 3,
+          "negative": 4823,
+          "tp": 341,
+          "positive": 811,
+          "fpr": 0.0006220194899440182,
+          "recall": 0.4204685573366215
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "up",
+      "carrier": "trojan",
+      "fpr_site_ci95": [
+        0.0,
+        0.00021770789346112147
+      ],
+      "recall_site_ci95": [
+        0.35427910554192665,
+        0.4449178320591708
+      ],
+      "negative_sites": 468,
+      "fpr": 6.901311249137337e-05,
+      "recall": 0.3998261625380269,
+      "independent_negative_flows": 4830,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 1,
+          "negative": 4830,
+          "tp": 315,
+          "positive": 767,
+          "fpr": 0.00020703933747412008,
+          "recall": 0.4106910039113429
+        },
+        {
+          "seed": 43,
+          "fp": 0,
+          "negative": 4830,
+          "tp": 316,
+          "positive": 767,
+          "fpr": 0.0,
+          "recall": 0.41199478487614083
+        },
+        {
+          "seed": 44,
+          "fp": 0,
+          "negative": 4830,
+          "tp": 289,
+          "positive": 767,
+          "fpr": 0.0,
+          "recall": 0.3767926988265971
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "up",
+      "carrier": "tuic",
+      "fpr_site_ci95": [
+        0.00822437477181453,
+        0.02698514601809405
+      ],
+      "recall_site_ci95": [
+        0.8080387666477475,
+        0.9113695038858725
+      ],
+      "negative_sites": 421,
+      "fpr": 0.0166562565063502,
+      "recall": 0.8601973684210527,
+      "independent_negative_flows": 1601,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 23,
+          "negative": 1601,
+          "tp": 530,
+          "positive": 608,
+          "fpr": 0.014366021236727046,
+          "recall": 0.8717105263157895
+        },
+        {
+          "seed": 43,
+          "fp": 26,
+          "negative": 1601,
+          "tp": 524,
+          "positive": 608,
+          "fpr": 0.016239850093691444,
+          "recall": 0.8618421052631579
+        },
+        {
+          "seed": 44,
+          "fp": 31,
+          "negative": 1601,
+          "tp": 515,
+          "positive": 608,
+          "fpr": 0.019362898188632106,
+          "recall": 0.8470394736842105
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "up",
+      "carrier": "vless",
+      "fpr_site_ci95": [
+        0.0,
+        0.0002113740463472127
+      ],
+      "recall_site_ci95": [
+        0.38833207795313246,
+        0.4853681615508159
+      ],
+      "negative_sites": 468,
+      "fpr": 6.90274038793401e-05,
+      "recall": 0.4364876385336743,
+      "independent_negative_flows": 4829,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 1,
+          "negative": 4829,
+          "tp": 358,
+          "positive": 782,
+          "fpr": 0.0002070822116380203,
+          "recall": 0.4578005115089514
+        },
+        {
+          "seed": 43,
+          "fp": 0,
+          "negative": 4829,
+          "tp": 328,
+          "positive": 782,
+          "fpr": 0.0,
+          "recall": 0.4194373401534527
+        },
+        {
+          "seed": 44,
+          "fp": 0,
+          "negative": 4829,
+          "tp": 338,
+          "positive": 782,
+          "fpr": 0.0,
+          "recall": 0.4322250639386189
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "up",
+      "carrier": "vless-reality",
+      "fpr_site_ci95": [
+        0.0,
+        0.0
+      ],
+      "recall_site_ci95": [
+        0.436217706165521,
+        0.5542305104069177
+      ],
+      "negative_sites": 421,
+      "fpr": 0.0,
+      "recall": 0.49638554216867464,
+      "independent_negative_flows": 1116,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 0,
+          "negative": 1116,
+          "tp": 216,
+          "positive": 415,
+          "fpr": 0.0,
+          "recall": 0.5204819277108433
+        },
+        {
+          "seed": 43,
+          "fp": 0,
+          "negative": 1116,
+          "tp": 200,
+          "positive": 415,
+          "fpr": 0.0,
+          "recall": 0.4819277108433735
+        },
+        {
+          "seed": 44,
+          "fp": 0,
+          "negative": 1116,
+          "tp": 202,
+          "positive": 415,
+          "fpr": 0.0,
+          "recall": 0.4867469879518072
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "up",
+      "carrier": "vmess",
+      "fpr_site_ci95": [
+        0.0,
+        0.0
+      ],
+      "recall_site_ci95": [
+        0.4006774176294395,
+        0.49316724169938014
+      ],
+      "negative_sites": 468,
+      "fpr": 0.0,
+      "recall": 0.4427927927927928,
+      "independent_negative_flows": 4842,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fp": 0,
+          "negative": 4842,
+          "tp": 339,
+          "positive": 740,
+          "fpr": 0.0,
+          "recall": 0.4581081081081081
+        },
+        {
+          "seed": 43,
+          "fp": 0,
+          "negative": 4842,
+          "tp": 328,
+          "positive": 740,
+          "fpr": 0.0,
+          "recall": 0.44324324324324327
+        },
+        {
+          "seed": 44,
+          "fp": 0,
+          "negative": 4842,
+          "tp": 316,
+          "positive": 740,
+          "fpr": 0.0,
+          "recall": 0.42702702702702705
+        }
+      ],
+      "site_cluster_intervals_source": "contexts/*/metrics.jsonl"
+    }
+  ],
+  "decision_reports": [
+    {
+      "method": "bce_gru",
+      "direction": "down",
+      "cohort": "unseen_wrapper_unseen_site",
+      "macro_fpr": 0.027247200422371685,
+      "worst_carrier_fpr": 0.21488901983893147,
+      "worst_carriers": [
+        "anytls"
+      ],
+      "carrier_count_fpr_gt_5pct": 1,
+      "carriers_fpr_gt_5pct": [
+        "anytls"
+      ],
+      "macro_recall": 0.6710667926135021,
+      "suggested_branch": "M1_high_risk"
+    },
+    {
+      "method": "bce_gru",
+      "direction": "up",
+      "cohort": "unseen_wrapper_unseen_site",
+      "macro_fpr": 0.038502602731491295,
+      "worst_carrier_fpr": 0.3015124729915537,
+      "worst_carriers": [
+        "anytls"
+      ],
+      "carrier_count_fpr_gt_5pct": 1,
+      "carriers_fpr_gt_5pct": [
+        "anytls"
+      ],
+      "macro_recall": 0.6758980050484075,
+      "suggested_branch": "M1_high_risk"
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "down",
+      "cohort": "unseen_wrapper_unseen_site",
+      "macro_fpr": 0.028305960048790678,
+      "worst_carrier_fpr": 0.26959340011785504,
+      "worst_carriers": [
+        "anytls"
+      ],
+      "carrier_count_fpr_gt_5pct": 1,
+      "carriers_fpr_gt_5pct": [
+        "anytls"
+      ],
+      "macro_recall": 0.5067030552116825,
+      "suggested_branch": "M1_high_risk"
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "up",
+      "cohort": "unseen_wrapper_unseen_site",
+      "macro_fpr": 0.0409715512527572,
+      "worst_carrier_fpr": 0.3226281673541544,
+      "worst_carriers": [
+        "anytls"
+      ],
+      "carrier_count_fpr_gt_5pct": 1,
+      "carriers_fpr_gt_5pct": [
+        "anytls"
+      ],
+      "macro_recall": 0.11367064229782646,
+      "suggested_branch": "M1_high_risk"
+    },
+    {
+      "method": "generative_gru",
+      "direction": "down",
+      "cohort": "unseen_wrapper_unseen_site",
+      "macro_fpr": 0.011756302646606162,
+      "worst_carrier_fpr": 0.049695541151050876,
+      "worst_carriers": [
+        "anytls"
+      ],
+      "carrier_count_fpr_gt_5pct": 0,
+      "carriers_fpr_gt_5pct": [],
+      "macro_recall": 0.31853328818046667,
+      "suggested_branch": "M1_relative_FPR_reduction_without_recall_loss"
+    },
+    {
+      "method": "generative_gru",
+      "direction": "up",
+      "cohort": "unseen_wrapper_unseen_site",
+      "macro_fpr": 0.027107966573828378,
+      "worst_carrier_fpr": 0.24248674130819092,
+      "worst_carriers": [
+        "anytls"
+      ],
+      "carrier_count_fpr_gt_5pct": 1,
+      "carriers_fpr_gt_5pct": [
+        "anytls"
+      ],
+      "macro_recall": 0.5428278199663378,
+      "suggested_branch": "M1_high_risk"
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "down",
+      "cohort": "unseen_wrapper_unseen_site",
+      "macro_fpr": 0.01252796732035844,
+      "worst_carrier_fpr": 0.04095462581025339,
+      "worst_carriers": [
+        "anytls"
+      ],
+      "carrier_count_fpr_gt_5pct": 0,
+      "carriers_fpr_gt_5pct": [],
+      "macro_recall": 0.4833886591109568,
+      "suggested_branch": "M1_relative_FPR_reduction_without_recall_loss"
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "up",
+      "cohort": "unseen_wrapper_unseen_site",
+      "macro_fpr": 0.010029805646221182,
+      "worst_carrier_fpr": 0.043704576703987426,
+      "worst_carriers": [
+        "anytls"
+      ],
+      "carrier_count_fpr_gt_5pct": 0,
+      "carriers_fpr_gt_5pct": [],
+      "macro_recall": 0.5517231060753829,
+      "suggested_branch": "M1_relative_FPR_reduction_without_recall_loss"
+    }
+  ],
+  "ws5_family_summary": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m0-20261112/ws5_family/summary.json",
+  "ws5_strict_family_summary": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m0-20261112/ws5_strict_family/summary.json",
+  "family_regimes_reported_separately": true,
+  "pure_site_curve_summary": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m0-20261112/pure_site_curve/summary.json",
+  "ws6_stress_summary": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m0-20261112/ws6_stress/summary.json",
+  "supplement_artifacts": {
+    "pure_site_curve": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m0-20261112/pure_site_curve/summary.json",
+    "strict_family_evaluation": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m0-20261112/ws5_strict_family/summary.json",
+    "ws6_stress": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m0-20261112/ws6_stress/summary.json",
+    "m1_preparation": {
+      "status": "code_prepared_three_tests_passed",
+      "evaluation_fold_runs": 0
+    },
+    "all_supplement_jobs_complete": true
+  },
+  "aggregation_notes": {
+    "aggregates": "equal weight per completed evaluation context/seed",
+    "decision_reports": "pool site folds per carrier and seed, average seeds within carrier, then macro-average 10 carriers",
+    "confidence_intervals": "site-cluster bootstrap; repeated seeds do not multiply independent units"
+  },
+  "completion_inventory": {
+    "m0_contexts": 100,
+    "m0_neural_checkpoints": 2700,
+    "m0_statistical_lr_models": 100,
+    "pure_curve_contexts": 100,
+    "pure_curve_neural_checkpoints": 900,
+    "strict_family_contexts": 30,
+    "strict_family_neural_checkpoints": 810,
+    "strict_family_lr_models": 30,
+    "ws6_contexts": 100
+  },
+  "m1_status": {
+    "code_prepared": true,
+    "tests_passed": 3,
+    "training_runs": 0,
+    "evaluation_fold_runs": 0,
+    "decision_owner": "user after reviewing this summary"
+  },
+  "finalized_utc": "2026-11-12T08:17:43.151693+00:00"
+}

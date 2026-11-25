@@ -1,0 +1,16 @@
+{
+  "rows": 69950,
+  "wrappers": [
+    "anytls",
+    "hysteria2",
+    "mieru",
+    "ss",
+    "trojan",
+    "vless",
+    "vmess"
+  ],
+  "sites": 7000,
+  "pre_present": 68943,
+  "post_present": 69182,
+  "status": "path_candidate_only"
+}

@@ -1,0 +1,11 @@
+{
+  "m0_contexts": 100,
+  "m0_neural_checkpoints": 2700,
+  "m0_statistical_lr_models": 100,
+  "pure_curve_contexts": 100,
+  "pure_curve_neural_checkpoints": 900,
+  "strict_family_contexts": 30,
+  "strict_family_neural_checkpoints": 810,
+  "strict_family_lr_models": 30,
+  "ws6_contexts": 100
+}

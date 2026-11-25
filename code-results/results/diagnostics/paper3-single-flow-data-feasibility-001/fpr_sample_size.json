@@ -1,0 +1,17 @@
+{
+  "confidence": 0.95,
+  "zero_false_alarm_upper_bound_formula": "1 - confidence^(1/n)",
+  "available_primary_pure_proxy_rows": 256,
+  "available_primary_positive_rows": 260,
+  "zero_false_alarm_upper_bound_at_available_negative_n": 0.011633876163163248,
+  "required_independent_negative_samples_for_zero_false_alarm": {
+    "0.1": 29,
+    "0.05": 59,
+    "0.01": 299,
+    "0.005": 598,
+    "0.001": 2995,
+    "0.0005": 5990,
+    "0.0001": 29956
+  },
+  "note": "Counts are available manifest rows. Independent session/capture correlation must be checked before using them as effective sample size."
+}

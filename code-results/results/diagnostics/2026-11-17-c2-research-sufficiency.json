@@ -1,0 +1,4534 @@
+{
+  "assessment": {
+    "checked_epoch": 1794887395.2938206,
+    "decision": {
+      "C1": "complete_by_user",
+      "C4": "complete_by_user",
+      "C2_W1": "no_further_capture_needed",
+      "C2_W3": "no_further_capture_needed",
+      "C2_W4": "no_further_capture_needed",
+      "C2_W5": "no_further_capture_needed",
+      "C2_W2": "targeted_site_label_coverage_capture_needed"
+    },
+    "basis": "current M0-prime/M1 carrier by workload design, frozen five site folds, and shared W2 site cohort with C5",
+    "C2_W2_base_carrier_coverage": [
+      {
+        "carrier": "ss",
+        "Pure_sites": 44,
+        "ToP_sites": 16,
+        "both_label_sites": 16,
+        "within_C5_W2_site_list": 14,
+        "both_label_sites_per_C5_fold": [
+          5,
+          3,
+          3,
+          0,
+          3
+        ],
+        "reusable_uninterrupted_pairs": 14
+      },
+      {
+        "carrier": "trojan",
+        "Pure_sites": 44,
+        "ToP_sites": 16,
+        "both_label_sites": 16,
+        "within_C5_W2_site_list": 14,
+        "both_label_sites_per_C5_fold": [
+          5,
+          3,
+          3,
+          0,
+          3
+        ],
+        "reusable_uninterrupted_pairs": 14
+      },
+      {
+        "carrier": "vless",
+        "Pure_sites": 44,
+        "ToP_sites": 16,
+        "both_label_sites": 16,
+        "within_C5_W2_site_list": 14,
+        "both_label_sites_per_C5_fold": [
+          4,
+          3,
+          3,
+          1,
+          3
+        ],
+        "reusable_uninterrupted_pairs": 14
+      },
+      {
+        "carrier": "vmess",
+        "Pure_sites": 44,
+        "ToP_sites": 16,
+        "both_label_sites": 16,
+        "within_C5_W2_site_list": 14,
+        "both_label_sites_per_C5_fold": [
+          5,
+          3,
+          3,
+          0,
+          3
+        ],
+        "reusable_uninterrupted_pairs": 14
+      },
+      {
+        "carrier": "anytls",
+        "Pure_sites": 44,
+        "ToP_sites": 16,
+        "both_label_sites": 16,
+        "within_C5_W2_site_list": 14,
+        "both_label_sites_per_C5_fold": [
+          5,
+          3,
+          3,
+          0,
+          3
+        ],
+        "reusable_uninterrupted_pairs": 13
+      },
+      {
+        "carrier": "hysteria2",
+        "Pure_sites": 44,
+        "ToP_sites": 16,
+        "both_label_sites": 16,
+        "within_C5_W2_site_list": 14,
+        "both_label_sites_per_C5_fold": [
+          6,
+          3,
+          3,
+          0,
+          2
+        ],
+        "reusable_uninterrupted_pairs": 13
+      }
+    ],
+    "C2_existing_workload_class_counts": {
+      "W5|pure": 1063,
+      "W3|pure": 1060,
+      "W4|pure": 1073,
+      "W4|top": 523,
+      "W2|pure": 781,
+      "W2|top": 250
+    },
+    "C5_W2_carriers": [
+      "tuic",
+      "hysteria1",
+      "shadowtls3",
+      "vless-reality"
+    ],
+    "C5_W2_site_count": 60,
+    "C5_W2_sites_per_fold": {
+      "0": 12,
+      "1": 12,
+      "2": 12,
+      "3": 12,
+      "4": 12
+    },
+    "proposed_base_W2_cohort_tasks": 720,
+    "verified_reusable_pairs": 82,
+    "verified_reusable_tasks": 164,
+    "targeted_new_successful_visits": 556,
+    "targeted_new_complete_pairs": 278,
+    "reuse_rule": "both successful visits share domain/carrier/region/pair ID, are consecutive in their source activity, have no intervening recorded regional capture, and retain all four PCAP views",
+    "proposal": [
+      {
+        "carrier": "ss",
+        "domain": "discord.gg",
+        "site_fold": 0,
+        "region": "singapore",
+        "action": "reuse_pair",
+        "source": {
+          "region": "singapore",
+          "source_pair_id": "singapore-c2-workload-stress-r24-ss-W2",
+          "gap_seconds": 0.4892253875732422,
+          "attempt_ids": [
+            "singapore-c2-workload-stress-i00882-ss-pure-a01",
+            "singapore-c2-workload-stress-i00883-ss-top-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "ss",
+        "domain": "googlesyndication.com",
+        "site_fold": 0,
+        "region": "tokyo",
+        "action": "reuse_pair",
+        "source": {
+          "region": "tokyo",
+          "source_pair_id": "tokyo-c2-workload-stress-r7-ss-W2",
+          "gap_seconds": 0.38268542289733887,
+          "attempt_ids": [
+            "tokyo-c2-workload-stress-i00285-ss-top-a01",
+            "tokyo-c2-workload-stress-i00286-ss-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "ss",
+        "domain": "roblox.com",
+        "site_fold": 0,
+        "region": "singapore",
+        "action": "reuse_pair",
+        "source": {
+          "region": "singapore",
+          "source_pair_id": "singapore-c2-workload-stress-r12-ss-W2",
+          "gap_seconds": 0.44588136672973633,
+          "attempt_ids": [
+            "singapore-c2-workload-stress-i00453-ss-top-a01",
+            "singapore-c2-workload-stress-i00454-ss-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "ss",
+        "domain": "skybridge.click",
+        "site_fold": 0,
+        "region": "singapore",
+        "action": "reuse_pair",
+        "source": {
+          "region": "singapore",
+          "source_pair_id": "singapore-c2-workload-stress-r23-ss-W2",
+          "gap_seconds": 0.5077455043792725,
+          "attempt_ids": [
+            "singapore-c2-workload-stress-i00837-ss-top-a01",
+            "singapore-c2-workload-stress-i00838-ss-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "ss",
+        "domain": "triplinkintl.com",
+        "site_fold": 0,
+        "region": "singapore",
+        "action": "reuse_pair",
+        "source": {
+          "region": "singapore",
+          "source_pair_id": "singapore-c2-workload-stress-r0-ss-W2",
+          "gap_seconds": 0.5042893886566162,
+          "attempt_ids": [
+            "singapore-c2-workload-stress-i00032-ss-top-a01",
+            "singapore-c2-workload-stress-i00033-ss-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "ss",
+        "domain": "ntp.org",
+        "site_fold": 1,
+        "region": "tokyo",
+        "action": "reuse_pair",
+        "source": {
+          "region": "tokyo",
+          "source_pair_id": "tokyo-c2-workload-stress-r13-ss-W2",
+          "gap_seconds": 0.4824979305267334,
+          "attempt_ids": [
+            "tokyo-c2-workload-stress-i00500-ss-pure-a01",
+            "tokyo-c2-workload-stress-i00501-ss-top-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "ss",
+        "domain": "ui.com",
+        "site_fold": 1,
+        "region": "tokyo",
+        "action": "reuse_pair",
+        "source": {
+          "region": "tokyo",
+          "source_pair_id": "tokyo-c2-workload-stress-r18-ss-W2",
+          "gap_seconds": 0.48626089096069336,
+          "attempt_ids": [
+            "tokyo-c2-workload-stress-i00661-ss-pure-a01",
+            "tokyo-c2-workload-stress-i00662-ss-top-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "ss",
+        "domain": "x.com",
+        "site_fold": 1,
+        "region": "tokyo",
+        "action": "reuse_pair",
+        "source": {
+          "region": "tokyo",
+          "source_pair_id": "tokyo-c2-workload-stress-r5-ss-W2",
+          "gap_seconds": 0.35809993743896484,
+          "attempt_ids": [
+            "tokyo-c2-workload-stress-i00207-ss-top-a01",
+            "tokyo-c2-workload-stress-i00208-ss-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "ss",
+        "domain": "adobe.io",
+        "site_fold": 2,
+        "region": "tokyo",
+        "action": "reuse_pair",
+        "source": {
+          "region": "tokyo",
+          "source_pair_id": "tokyo-c2-workload-stress-r21-ss-W2",
+          "gap_seconds": 0.6340012550354004,
+          "attempt_ids": [
+            "tokyo-c2-workload-stress-i00772-ss-pure-a01",
+            "tokyo-c2-workload-stress-i00773-ss-top-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "ss",
+        "domain": "ipify.org",
+        "site_fold": 2,
+        "region": "singapore",
+        "action": "reuse_pair",
+        "source": {
+          "region": "singapore",
+          "source_pair_id": "singapore-c2-workload-stress-r20-ss-W2",
+          "gap_seconds": 0.4433560371398926,
+          "attempt_ids": [
+            "singapore-c2-workload-stress-i00748-ss-top-a01",
+            "singapore-c2-workload-stress-i00749-ss-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "ss",
+        "domain": "lencr.org",
+        "site_fold": 2,
+        "region": "chicago",
+        "action": "reuse_pair",
+        "source": {
+          "region": "chicago",
+          "source_pair_id": "chicago-c2-workload-stress-r17-ss-W2",
+          "gap_seconds": 0.598809003829956,
+          "attempt_ids": [
+            "chicago-c2-workload-stress-i00640-ss-pure-a01",
+            "chicago-c2-workload-stress-i00641-ss-top-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "ss",
+        "domain": "cloudflare-dns.com",
+        "site_fold": 4,
+        "region": "singapore",
+        "action": "reuse_pair",
+        "source": {
+          "region": "singapore",
+          "source_pair_id": "singapore-c2-workload-stress-r22-ss-W2",
+          "gap_seconds": 0.4382445812225342,
+          "attempt_ids": [
+            "singapore-c2-workload-stress-i00795-ss-top-a01",
+            "singapore-c2-workload-stress-i00796-ss-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "ss",
+        "domain": "googledomains.com",
+        "site_fold": 4,
+        "region": "singapore",
+        "action": "reuse_pair",
+        "source": {
+          "region": "singapore",
+          "source_pair_id": "singapore-c2-workload-stress-r11-ss-W2",
+          "gap_seconds": 0.4383885860443115,
+          "attempt_ids": [
+            "singapore-c2-workload-stress-i00408-ss-top-a01",
+            "singapore-c2-workload-stress-i00409-ss-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "ss",
+        "domain": "vk.ru",
+        "site_fold": 4,
+        "region": "singapore",
+        "action": "reuse_pair",
+        "source": {
+          "region": "singapore",
+          "source_pair_id": "singapore-c2-workload-stress-r25-ss-W2",
+          "gap_seconds": 0.5170261859893799,
+          "attempt_ids": [
+            "singapore-c2-workload-stress-i00911-ss-top-a01",
+            "singapore-c2-workload-stress-i00912-ss-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "ss",
+        "domain": "biblegateway.com",
+        "site_fold": 0,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "chess.com",
+        "site_fold": 0,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "crashlytics.com",
+        "site_fold": 0,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "elconfidencial.com",
+        "site_fold": 0,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "f5.com",
+        "site_fold": 0,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "firefox.com",
+        "site_fold": 0,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "wyzecam.com",
+        "site_fold": 0,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "cnn.com",
+        "site_fold": 1,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "deloitte.com",
+        "site_fold": 1,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "launchpad.net",
+        "site_fold": 1,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "life360.com",
+        "site_fold": 1,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "mega.co.nz",
+        "site_fold": 1,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "mikrotik.com",
+        "site_fold": 1,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "one.com",
+        "site_fold": 1,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "threema.ch",
+        "site_fold": 1,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "wikipedia.org",
+        "site_fold": 1,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "arcgis.com",
+        "site_fold": 2,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "ea.com",
+        "site_fold": 2,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "klaviyo.com",
+        "site_fold": 2,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "liftoff.io",
+        "site_fold": 2,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "mercadolibre.com.ar",
+        "site_fold": 2,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "name.com",
+        "site_fold": 2,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "pushy.io",
+        "site_fold": 2,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "tailscale.com",
+        "site_fold": 2,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "vungle.com",
+        "site_fold": 2,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "cpmstar.com",
+        "site_fold": 3,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "g.page",
+        "site_fold": 3,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "google.ca",
+        "site_fold": 3,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "hbr.org",
+        "site_fold": 3,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "huffpost.com",
+        "site_fold": 3,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "intercom.com",
+        "site_fold": 3,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "nasa.gov",
+        "site_fold": 3,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "playrix.com",
+        "site_fold": 3,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "rustore.ru",
+        "site_fold": 3,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "sentry.io",
+        "site_fold": 3,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "xnxx.com",
+        "site_fold": 3,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "youtube.com",
+        "site_fold": 3,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "afternic.com",
+        "site_fold": 4,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "bing.com",
+        "site_fold": 4,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "buzzfeed.com",
+        "site_fold": 4,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "dailymail.co.uk",
+        "site_fold": 4,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "eepurl.com",
+        "site_fold": 4,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "slideshare.net",
+        "site_fold": 4,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "trendyol.com",
+        "site_fold": 4,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "whitehouse.gov",
+        "site_fold": 4,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "ss",
+        "domain": "wp.com",
+        "site_fold": 4,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "crashlytics.com",
+        "site_fold": 0,
+        "region": "chicago",
+        "action": "reuse_pair",
+        "source": {
+          "region": "chicago",
+          "source_pair_id": "chicago-c2-workload-stress-r27-trojan-W2",
+          "gap_seconds": 0.6877768039703369,
+          "attempt_ids": [
+            "chicago-c2-workload-stress-i01007-trojan-top-a01",
+            "chicago-c2-workload-stress-i01008-trojan-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "trojan",
+        "domain": "discord.gg",
+        "site_fold": 0,
+        "region": "singapore",
+        "action": "reuse_pair",
+        "source": {
+          "region": "singapore",
+          "source_pair_id": "singapore-c2-workload-stress-r24-trojan-W2",
+          "gap_seconds": 0.47238898277282715,
+          "attempt_ids": [
+            "singapore-c2-workload-stress-i00884-trojan-pure-a01",
+            "singapore-c2-workload-stress-i00885-trojan-top-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "trojan",
+        "domain": "googlesyndication.com",
+        "site_fold": 0,
+        "region": "tokyo",
+        "action": "reuse_pair",
+        "source": {
+          "region": "tokyo",
+          "source_pair_id": "tokyo-c2-workload-stress-r7-trojan-W2",
+          "gap_seconds": 0.34198713302612305,
+          "attempt_ids": [
+            "tokyo-c2-workload-stress-i00275-trojan-top-a01",
+            "tokyo-c2-workload-stress-i00276-trojan-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "trojan",
+        "domain": "roblox.com",
+        "site_fold": 0,
+        "region": "singapore",
+        "action": "reuse_pair",
+        "source": {
+          "region": "singapore",
+          "source_pair_id": "singapore-c2-workload-stress-r12-trojan-W2",
+          "gap_seconds": 0.3491182327270508,
+          "attempt_ids": [
+            "singapore-c2-workload-stress-i00436-trojan-pure-a01",
+            "singapore-c2-workload-stress-i00437-trojan-top-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "trojan",
+        "domain": "triplinkintl.com",
+        "site_fold": 0,
+        "region": "singapore",
+        "action": "reuse_pair",
+        "source": {
+          "region": "singapore",
+          "source_pair_id": "singapore-c2-workload-stress-r0-trojan-W2",
+          "gap_seconds": 0.6262331008911133,
+          "attempt_ids": [
+            "singapore-c2-workload-stress-i00026-trojan-pure-a01",
+            "singapore-c2-workload-stress-i00027-trojan-top-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "trojan",
+        "domain": "ntp.org",
+        "site_fold": 1,
+        "region": "singapore",
+        "action": "reuse_pair",
+        "source": {
+          "region": "singapore",
+          "source_pair_id": "singapore-c2-workload-stress-r13-trojan-W2",
+          "gap_seconds": 0.48439741134643555,
+          "attempt_ids": [
+            "singapore-c2-workload-stress-i00475-trojan-top-a01",
+            "singapore-c2-workload-stress-i00476-trojan-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "trojan",
+        "domain": "ui.com",
+        "site_fold": 1,
+        "region": "tokyo",
+        "action": "reuse_pair",
+        "source": {
+          "region": "tokyo",
+          "source_pair_id": "tokyo-c2-workload-stress-r18-trojan-W2",
+          "gap_seconds": 0.5390462875366211,
+          "attempt_ids": [
+            "tokyo-c2-workload-stress-i00667-trojan-pure-a01",
+            "tokyo-c2-workload-stress-i00668-trojan-top-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "trojan",
+        "domain": "x.com",
+        "site_fold": 1,
+        "region": "tokyo",
+        "action": "reuse_pair",
+        "source": {
+          "region": "tokyo",
+          "source_pair_id": "tokyo-c2-workload-stress-r5-trojan-W2",
+          "gap_seconds": 0.3588709831237793,
+          "attempt_ids": [
+            "tokyo-c2-workload-stress-i00181-trojan-top-a01",
+            "tokyo-c2-workload-stress-i00182-trojan-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "trojan",
+        "domain": "adobe.io",
+        "site_fold": 2,
+        "region": "tokyo",
+        "action": "reuse_pair",
+        "source": {
+          "region": "tokyo",
+          "source_pair_id": "tokyo-c2-workload-stress-r21-trojan-W2",
+          "gap_seconds": 0.4613471031188965,
+          "attempt_ids": [
+            "tokyo-c2-workload-stress-i00774-trojan-pure-a01",
+            "tokyo-c2-workload-stress-i00775-trojan-top-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "trojan",
+        "domain": "ipify.org",
+        "site_fold": 2,
+        "region": "singapore",
+        "action": "reuse_pair",
+        "source": {
+          "region": "singapore",
+          "source_pair_id": "singapore-c2-workload-stress-r20-trojan-W2",
+          "gap_seconds": 0.5915188789367676,
+          "attempt_ids": [
+            "singapore-c2-workload-stress-i00738-trojan-top-a01",
+            "singapore-c2-workload-stress-i00739-trojan-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "trojan",
+        "domain": "lencr.org",
+        "site_fold": 2,
+        "region": "tokyo",
+        "action": "reuse_pair",
+        "source": {
+          "region": "tokyo",
+          "source_pair_id": "tokyo-c2-workload-stress-r17-trojan-W2",
+          "gap_seconds": 0.48755788803100586,
+          "attempt_ids": [
+            "tokyo-c2-workload-stress-i00619-trojan-top-a01",
+            "tokyo-c2-workload-stress-i00620-trojan-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "trojan",
+        "domain": "cloudflare-dns.com",
+        "site_fold": 4,
+        "region": "singapore",
+        "action": "reuse_pair",
+        "source": {
+          "region": "singapore",
+          "source_pair_id": "singapore-c2-workload-stress-r22-trojan-W2",
+          "gap_seconds": 0.3644073009490967,
+          "attempt_ids": [
+            "singapore-c2-workload-stress-i00818-trojan-top-a01",
+            "singapore-c2-workload-stress-i00819-trojan-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "trojan",
+        "domain": "googledomains.com",
+        "site_fold": 4,
+        "region": "tokyo",
+        "action": "reuse_pair",
+        "source": {
+          "region": "tokyo",
+          "source_pair_id": "tokyo-c2-workload-stress-r11-trojan-W2",
+          "gap_seconds": 0.39229631423950195,
+          "attempt_ids": [
+            "tokyo-c2-workload-stress-i00413-trojan-pure-a01",
+            "tokyo-c2-workload-stress-i00414-trojan-top-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "trojan",
+        "domain": "vk.ru",
+        "site_fold": 4,
+        "region": "singapore",
+        "action": "reuse_pair",
+        "source": {
+          "region": "singapore",
+          "source_pair_id": "singapore-c2-workload-stress-r25-trojan-W2",
+          "gap_seconds": 0.388810396194458,
+          "attempt_ids": [
+            "singapore-c2-workload-stress-i00921-trojan-pure-a01",
+            "singapore-c2-workload-stress-i00922-trojan-top-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "trojan",
+        "domain": "biblegateway.com",
+        "site_fold": 0,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "chess.com",
+        "site_fold": 0,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "elconfidencial.com",
+        "site_fold": 0,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "f5.com",
+        "site_fold": 0,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "firefox.com",
+        "site_fold": 0,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "skybridge.click",
+        "site_fold": 0,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "wyzecam.com",
+        "site_fold": 0,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "cnn.com",
+        "site_fold": 1,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "deloitte.com",
+        "site_fold": 1,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "launchpad.net",
+        "site_fold": 1,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "life360.com",
+        "site_fold": 1,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "mega.co.nz",
+        "site_fold": 1,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "mikrotik.com",
+        "site_fold": 1,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "one.com",
+        "site_fold": 1,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "threema.ch",
+        "site_fold": 1,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "wikipedia.org",
+        "site_fold": 1,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "arcgis.com",
+        "site_fold": 2,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "ea.com",
+        "site_fold": 2,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "klaviyo.com",
+        "site_fold": 2,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "liftoff.io",
+        "site_fold": 2,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "mercadolibre.com.ar",
+        "site_fold": 2,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "name.com",
+        "site_fold": 2,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "pushy.io",
+        "site_fold": 2,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "tailscale.com",
+        "site_fold": 2,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "vungle.com",
+        "site_fold": 2,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "cpmstar.com",
+        "site_fold": 3,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "g.page",
+        "site_fold": 3,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "google.ca",
+        "site_fold": 3,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "hbr.org",
+        "site_fold": 3,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "huffpost.com",
+        "site_fold": 3,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "intercom.com",
+        "site_fold": 3,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "nasa.gov",
+        "site_fold": 3,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "playrix.com",
+        "site_fold": 3,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "rustore.ru",
+        "site_fold": 3,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "sentry.io",
+        "site_fold": 3,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "xnxx.com",
+        "site_fold": 3,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "youtube.com",
+        "site_fold": 3,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "afternic.com",
+        "site_fold": 4,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "bing.com",
+        "site_fold": 4,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "buzzfeed.com",
+        "site_fold": 4,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "dailymail.co.uk",
+        "site_fold": 4,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "eepurl.com",
+        "site_fold": 4,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "slideshare.net",
+        "site_fold": 4,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "trendyol.com",
+        "site_fold": 4,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "whitehouse.gov",
+        "site_fold": 4,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "trojan",
+        "domain": "wp.com",
+        "site_fold": 4,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "discord.gg",
+        "site_fold": 0,
+        "region": "singapore",
+        "action": "reuse_pair",
+        "source": {
+          "region": "singapore",
+          "source_pair_id": "singapore-c2-workload-stress-r24-vless-W2",
+          "gap_seconds": 0.4824998378753662,
+          "attempt_ids": [
+            "singapore-c2-workload-stress-i00899-vless-top-a01",
+            "singapore-c2-workload-stress-i00900-vless-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "vless",
+        "domain": "googlesyndication.com",
+        "site_fold": 0,
+        "region": "tokyo",
+        "action": "reuse_pair",
+        "source": {
+          "region": "tokyo",
+          "source_pair_id": "tokyo-c2-workload-stress-r7-vless-W2",
+          "gap_seconds": 0.35494327545166016,
+          "attempt_ids": [
+            "tokyo-c2-workload-stress-i00282-vless-top-a01",
+            "tokyo-c2-workload-stress-i00283-vless-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "vless",
+        "domain": "roblox.com",
+        "site_fold": 0,
+        "region": "singapore",
+        "action": "reuse_pair",
+        "source": {
+          "region": "singapore",
+          "source_pair_id": "singapore-c2-workload-stress-r12-vless-W2",
+          "gap_seconds": 0.34763216972351074,
+          "attempt_ids": [
+            "singapore-c2-workload-stress-i00455-vless-top-a01",
+            "singapore-c2-workload-stress-i00456-vless-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "vless",
+        "domain": "triplinkintl.com",
+        "site_fold": 0,
+        "region": "singapore",
+        "action": "reuse_pair",
+        "source": {
+          "region": "singapore",
+          "source_pair_id": "singapore-c2-workload-stress-r0-vless-W2",
+          "gap_seconds": 1.0258424282073975,
+          "attempt_ids": [
+            "singapore-c2-workload-stress-i00030-vless-top-a01",
+            "singapore-c2-workload-stress-i00031-vless-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "vless",
+        "domain": "ntp.org",
+        "site_fold": 1,
+        "region": "singapore",
+        "action": "reuse_pair",
+        "source": {
+          "region": "singapore",
+          "source_pair_id": "singapore-c2-workload-stress-r13-vless-W2",
+          "gap_seconds": 0.3375849723815918,
+          "attempt_ids": [
+            "singapore-c2-workload-stress-i00483-vless-top-a01",
+            "singapore-c2-workload-stress-i00484-vless-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "vless",
+        "domain": "ui.com",
+        "site_fold": 1,
+        "region": "singapore",
+        "action": "reuse_pair",
+        "source": {
+          "region": "singapore",
+          "source_pair_id": "singapore-c2-workload-stress-r18-vless-W2",
+          "gap_seconds": 0.6026308536529541,
+          "attempt_ids": [
+            "singapore-c2-workload-stress-i00655-vless-top-a01",
+            "singapore-c2-workload-stress-i00656-vless-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "vless",
+        "domain": "x.com",
+        "site_fold": 1,
+        "region": "singapore",
+        "action": "reuse_pair",
+        "source": {
+          "region": "singapore",
+          "source_pair_id": "singapore-c2-workload-stress-r5-vless-W2",
+          "gap_seconds": 0.33104467391967773,
+          "attempt_ids": [
+            "singapore-c2-workload-stress-i00185-vless-top-a01",
+            "singapore-c2-workload-stress-i00186-vless-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "vless",
+        "domain": "adobe.io",
+        "site_fold": 2,
+        "region": "tokyo",
+        "action": "reuse_pair",
+        "source": {
+          "region": "tokyo",
+          "source_pair_id": "tokyo-c2-workload-stress-r21-vless-W2",
+          "gap_seconds": 0.469160795211792,
+          "attempt_ids": [
+            "tokyo-c2-workload-stress-i00791-vless-top-a01",
+            "tokyo-c2-workload-stress-i00792-vless-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "vless",
+        "domain": "ipify.org",
+        "site_fold": 2,
+        "region": "singapore",
+        "action": "reuse_pair",
+        "source": {
+          "region": "singapore",
+          "source_pair_id": "singapore-c2-workload-stress-r20-vless-W2",
+          "gap_seconds": 0.529707670211792,
+          "attempt_ids": [
+            "singapore-c2-workload-stress-i00728-vless-pure-a01",
+            "singapore-c2-workload-stress-i00729-vless-top-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "vless",
+        "domain": "lencr.org",
+        "site_fold": 2,
+        "region": "singapore",
+        "action": "reuse_pair",
+        "source": {
+          "region": "singapore",
+          "source_pair_id": "singapore-c2-workload-stress-r17-vless-W2",
+          "gap_seconds": 0.9181702136993408,
+          "attempt_ids": [
+            "singapore-c2-workload-stress-i00647-vless-top-a01",
+            "singapore-c2-workload-stress-i00648-vless-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "vless",
+        "domain": "sentry.io",
+        "site_fold": 3,
+        "region": "chicago",
+        "action": "reuse_pair",
+        "source": {
+          "region": "chicago",
+          "source_pair_id": "chicago-c2-workload-stress-r16-vless-W2",
+          "gap_seconds": 0.754807710647583,
+          "attempt_ids": [
+            "chicago-c2-workload-stress-i00609-vless-pure-a01",
+            "chicago-c2-workload-stress-i00610-vless-top-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "vless",
+        "domain": "cloudflare-dns.com",
+        "site_fold": 4,
+        "region": "singapore",
+        "action": "reuse_pair",
+        "source": {
+          "region": "singapore",
+          "source_pair_id": "singapore-c2-workload-stress-r22-vless-W2",
+          "gap_seconds": 0.4355130195617676,
+          "attempt_ids": [
+            "singapore-c2-workload-stress-i00810-vless-top-a01",
+            "singapore-c2-workload-stress-i00811-vless-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "vless",
+        "domain": "googledomains.com",
+        "site_fold": 4,
+        "region": "tokyo",
+        "action": "reuse_pair",
+        "source": {
+          "region": "tokyo",
+          "source_pair_id": "tokyo-c2-workload-stress-r11-vless-W2",
+          "gap_seconds": 0.38010120391845703,
+          "attempt_ids": [
+            "tokyo-c2-workload-stress-i00429-vless-pure-a01",
+            "tokyo-c2-workload-stress-i00430-vless-top-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "vless",
+        "domain": "vk.ru",
+        "site_fold": 4,
+        "region": "tokyo",
+        "action": "reuse_pair",
+        "source": {
+          "region": "tokyo",
+          "source_pair_id": "tokyo-c2-workload-stress-r25-vless-W2",
+          "gap_seconds": 0.5910930633544922,
+          "attempt_ids": [
+            "tokyo-c2-workload-stress-i00913-vless-pure-a01",
+            "tokyo-c2-workload-stress-i00914-vless-top-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "vless",
+        "domain": "biblegateway.com",
+        "site_fold": 0,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "chess.com",
+        "site_fold": 0,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "crashlytics.com",
+        "site_fold": 0,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "elconfidencial.com",
+        "site_fold": 0,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "f5.com",
+        "site_fold": 0,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "firefox.com",
+        "site_fold": 0,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "skybridge.click",
+        "site_fold": 0,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "wyzecam.com",
+        "site_fold": 0,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "cnn.com",
+        "site_fold": 1,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "deloitte.com",
+        "site_fold": 1,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "launchpad.net",
+        "site_fold": 1,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "life360.com",
+        "site_fold": 1,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "mega.co.nz",
+        "site_fold": 1,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "mikrotik.com",
+        "site_fold": 1,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "one.com",
+        "site_fold": 1,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "threema.ch",
+        "site_fold": 1,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "wikipedia.org",
+        "site_fold": 1,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "arcgis.com",
+        "site_fold": 2,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "ea.com",
+        "site_fold": 2,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "klaviyo.com",
+        "site_fold": 2,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "liftoff.io",
+        "site_fold": 2,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "mercadolibre.com.ar",
+        "site_fold": 2,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "name.com",
+        "site_fold": 2,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "pushy.io",
+        "site_fold": 2,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "tailscale.com",
+        "site_fold": 2,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "vungle.com",
+        "site_fold": 2,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "cpmstar.com",
+        "site_fold": 3,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "g.page",
+        "site_fold": 3,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "google.ca",
+        "site_fold": 3,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "hbr.org",
+        "site_fold": 3,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "huffpost.com",
+        "site_fold": 3,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "intercom.com",
+        "site_fold": 3,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "nasa.gov",
+        "site_fold": 3,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "playrix.com",
+        "site_fold": 3,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "rustore.ru",
+        "site_fold": 3,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "xnxx.com",
+        "site_fold": 3,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "youtube.com",
+        "site_fold": 3,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "afternic.com",
+        "site_fold": 4,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "bing.com",
+        "site_fold": 4,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "buzzfeed.com",
+        "site_fold": 4,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "dailymail.co.uk",
+        "site_fold": 4,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "eepurl.com",
+        "site_fold": 4,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "slideshare.net",
+        "site_fold": 4,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "trendyol.com",
+        "site_fold": 4,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "whitehouse.gov",
+        "site_fold": 4,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vless",
+        "domain": "wp.com",
+        "site_fold": 4,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "discord.gg",
+        "site_fold": 0,
+        "region": "tokyo",
+        "action": "reuse_pair",
+        "source": {
+          "region": "tokyo",
+          "source_pair_id": "tokyo-c2-workload-stress-r24-vmess-W2",
+          "gap_seconds": 0.5217151641845703,
+          "attempt_ids": [
+            "tokyo-c2-workload-stress-i00877-vmess-top-a01",
+            "tokyo-c2-workload-stress-i00878-vmess-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "vmess",
+        "domain": "googlesyndication.com",
+        "site_fold": 0,
+        "region": "singapore",
+        "action": "reuse_pair",
+        "source": {
+          "region": "singapore",
+          "source_pair_id": "singapore-c2-workload-stress-r7-vmess-W2",
+          "gap_seconds": 0.47452616691589355,
+          "attempt_ids": [
+            "singapore-c2-workload-stress-i00287-vmess-pure-a01",
+            "singapore-c2-workload-stress-i00288-vmess-top-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "vmess",
+        "domain": "roblox.com",
+        "site_fold": 0,
+        "region": "singapore",
+        "action": "reuse_pair",
+        "source": {
+          "region": "singapore",
+          "source_pair_id": "singapore-c2-workload-stress-r12-vmess-W2",
+          "gap_seconds": 0.33574676513671875,
+          "attempt_ids": [
+            "singapore-c2-workload-stress-i00459-vmess-pure-a01",
+            "singapore-c2-workload-stress-i00460-vmess-top-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "vmess",
+        "domain": "skybridge.click",
+        "site_fold": 0,
+        "region": "tokyo",
+        "action": "reuse_pair",
+        "source": {
+          "region": "tokyo",
+          "source_pair_id": "tokyo-c2-workload-stress-r23-vmess-W2",
+          "gap_seconds": 0.5150852203369141,
+          "attempt_ids": [
+            "tokyo-c2-workload-stress-i00839-vmess-top-a01",
+            "tokyo-c2-workload-stress-i00840-vmess-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "vmess",
+        "domain": "triplinkintl.com",
+        "site_fold": 0,
+        "region": "chicago",
+        "action": "reuse_pair",
+        "source": {
+          "region": "chicago",
+          "source_pair_id": "chicago-c2-workload-stress-r0-vmess-W2",
+          "gap_seconds": 0.736893892288208,
+          "attempt_ids": [
+            "chicago-c2-workload-stress-i00016-vmess-pure-a01",
+            "chicago-c2-workload-stress-i00017-vmess-top-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "vmess",
+        "domain": "ntp.org",
+        "site_fold": 1,
+        "region": "singapore",
+        "action": "reuse_pair",
+        "source": {
+          "region": "singapore",
+          "source_pair_id": "singapore-c2-workload-stress-r13-vmess-W2",
+          "gap_seconds": 0.36230945587158203,
+          "attempt_ids": [
+            "singapore-c2-workload-stress-i00503-vmess-top-a01",
+            "singapore-c2-workload-stress-i00504-vmess-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "vmess",
+        "domain": "ui.com",
+        "site_fold": 1,
+        "region": "tokyo",
+        "action": "reuse_pair",
+        "source": {
+          "region": "tokyo",
+          "source_pair_id": "tokyo-c2-workload-stress-r18-vmess-W2",
+          "gap_seconds": 0.5813870429992676,
+          "attempt_ids": [
+            "tokyo-c2-workload-stress-i00679-vmess-pure-a01",
+            "tokyo-c2-workload-stress-i00680-vmess-top-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "vmess",
+        "domain": "x.com",
+        "site_fold": 1,
+        "region": "singapore",
+        "action": "reuse_pair",
+        "source": {
+          "region": "singapore",
+          "source_pair_id": "singapore-c2-workload-stress-r5-vmess-W2",
+          "gap_seconds": 0.33222389221191406,
+          "attempt_ids": [
+            "singapore-c2-workload-stress-i00192-vmess-pure-a01",
+            "singapore-c2-workload-stress-i00193-vmess-top-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "vmess",
+        "domain": "adobe.io",
+        "site_fold": 2,
+        "region": "singapore",
+        "action": "reuse_pair",
+        "source": {
+          "region": "singapore",
+          "source_pair_id": "singapore-c2-workload-stress-r21-vmess-W2",
+          "gap_seconds": 0.4600527286529541,
+          "attempt_ids": [
+            "singapore-c2-workload-stress-i00768-vmess-pure-a01",
+            "singapore-c2-workload-stress-i00769-vmess-top-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "vmess",
+        "domain": "ipify.org",
+        "site_fold": 2,
+        "region": "singapore",
+        "action": "reuse_pair",
+        "source": {
+          "region": "singapore",
+          "source_pair_id": "singapore-c2-workload-stress-r20-vmess-W2",
+          "gap_seconds": 0.4552001953125,
+          "attempt_ids": [
+            "singapore-c2-workload-stress-i00742-vmess-pure-a01",
+            "singapore-c2-workload-stress-i00743-vmess-top-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "vmess",
+        "domain": "lencr.org",
+        "site_fold": 2,
+        "region": "singapore",
+        "action": "reuse_pair",
+        "source": {
+          "region": "singapore",
+          "source_pair_id": "singapore-c2-workload-stress-r17-vmess-W2",
+          "gap_seconds": 0.3514831066131592,
+          "attempt_ids": [
+            "singapore-c2-workload-stress-i00617-vmess-top-a01",
+            "singapore-c2-workload-stress-i00618-vmess-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "vmess",
+        "domain": "cloudflare-dns.com",
+        "site_fold": 4,
+        "region": "singapore",
+        "action": "reuse_pair",
+        "source": {
+          "region": "singapore",
+          "source_pair_id": "singapore-c2-workload-stress-r22-vmess-W2",
+          "gap_seconds": 0.356095552444458,
+          "attempt_ids": [
+            "singapore-c2-workload-stress-i00825-vmess-top-a01",
+            "singapore-c2-workload-stress-i00826-vmess-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "vmess",
+        "domain": "googledomains.com",
+        "site_fold": 4,
+        "region": "tokyo",
+        "action": "reuse_pair",
+        "source": {
+          "region": "tokyo",
+          "source_pair_id": "tokyo-c2-workload-stress-r11-vmess-W2",
+          "gap_seconds": 0.38585829734802246,
+          "attempt_ids": [
+            "tokyo-c2-workload-stress-i00425-vmess-top-a01",
+            "tokyo-c2-workload-stress-i00426-vmess-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "vmess",
+        "domain": "vk.ru",
+        "site_fold": 4,
+        "region": "singapore",
+        "action": "reuse_pair",
+        "source": {
+          "region": "singapore",
+          "source_pair_id": "singapore-c2-workload-stress-r25-vmess-W2",
+          "gap_seconds": 0.5568130016326904,
+          "attempt_ids": [
+            "singapore-c2-workload-stress-i00930-vmess-top-a01",
+            "singapore-c2-workload-stress-i00931-vmess-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "vmess",
+        "domain": "biblegateway.com",
+        "site_fold": 0,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "chess.com",
+        "site_fold": 0,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "crashlytics.com",
+        "site_fold": 0,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "elconfidencial.com",
+        "site_fold": 0,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "f5.com",
+        "site_fold": 0,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "firefox.com",
+        "site_fold": 0,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "wyzecam.com",
+        "site_fold": 0,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "cnn.com",
+        "site_fold": 1,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "deloitte.com",
+        "site_fold": 1,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "launchpad.net",
+        "site_fold": 1,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "life360.com",
+        "site_fold": 1,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "mega.co.nz",
+        "site_fold": 1,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "mikrotik.com",
+        "site_fold": 1,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "one.com",
+        "site_fold": 1,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "threema.ch",
+        "site_fold": 1,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "wikipedia.org",
+        "site_fold": 1,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "arcgis.com",
+        "site_fold": 2,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "ea.com",
+        "site_fold": 2,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "klaviyo.com",
+        "site_fold": 2,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "liftoff.io",
+        "site_fold": 2,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "mercadolibre.com.ar",
+        "site_fold": 2,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "name.com",
+        "site_fold": 2,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "pushy.io",
+        "site_fold": 2,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "tailscale.com",
+        "site_fold": 2,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "vungle.com",
+        "site_fold": 2,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "cpmstar.com",
+        "site_fold": 3,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "g.page",
+        "site_fold": 3,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "google.ca",
+        "site_fold": 3,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "hbr.org",
+        "site_fold": 3,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "huffpost.com",
+        "site_fold": 3,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "intercom.com",
+        "site_fold": 3,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "nasa.gov",
+        "site_fold": 3,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "playrix.com",
+        "site_fold": 3,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "rustore.ru",
+        "site_fold": 3,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "sentry.io",
+        "site_fold": 3,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "xnxx.com",
+        "site_fold": 3,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "youtube.com",
+        "site_fold": 3,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "afternic.com",
+        "site_fold": 4,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "bing.com",
+        "site_fold": 4,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "buzzfeed.com",
+        "site_fold": 4,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "dailymail.co.uk",
+        "site_fold": 4,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "eepurl.com",
+        "site_fold": 4,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "slideshare.net",
+        "site_fold": 4,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "trendyol.com",
+        "site_fold": 4,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "whitehouse.gov",
+        "site_fold": 4,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "vmess",
+        "domain": "wp.com",
+        "site_fold": 4,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "discord.gg",
+        "site_fold": 0,
+        "region": "singapore",
+        "action": "reuse_pair",
+        "source": {
+          "region": "singapore",
+          "source_pair_id": "singapore-c2-workload-stress-r24-anytls-W2",
+          "gap_seconds": 0.44910454750061035,
+          "attempt_ids": [
+            "singapore-c2-workload-stress-i00897-anytls-top-a01",
+            "singapore-c2-workload-stress-i00898-anytls-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "anytls",
+        "domain": "googlesyndication.com",
+        "site_fold": 0,
+        "region": "tokyo",
+        "action": "reuse_pair",
+        "source": {
+          "region": "tokyo",
+          "source_pair_id": "tokyo-c2-workload-stress-r7-anytls-W2",
+          "gap_seconds": 0.36301326751708984,
+          "attempt_ids": [
+            "tokyo-c2-workload-stress-i00272-anytls-pure-a01",
+            "tokyo-c2-workload-stress-i00273-anytls-top-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "anytls",
+        "domain": "roblox.com",
+        "site_fold": 0,
+        "region": "tokyo",
+        "action": "reuse_pair",
+        "source": {
+          "region": "tokyo",
+          "source_pair_id": "tokyo-c2-workload-stress-r12-anytls-W2",
+          "gap_seconds": 0.43170952796936035,
+          "attempt_ids": [
+            "tokyo-c2-workload-stress-i00462-anytls-top-a01",
+            "tokyo-c2-workload-stress-i00463-anytls-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "anytls",
+        "domain": "triplinkintl.com",
+        "site_fold": 0,
+        "region": "tokyo",
+        "action": "reuse_pair",
+        "source": {
+          "region": "tokyo",
+          "source_pair_id": "tokyo-c2-workload-stress-r0-anytls-W2",
+          "gap_seconds": 0.5522522926330566,
+          "attempt_ids": [
+            "tokyo-c2-workload-stress-i00013-anytls-pure-a01",
+            "tokyo-c2-workload-stress-i00014-anytls-top-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "anytls",
+        "domain": "ntp.org",
+        "site_fold": 1,
+        "region": "singapore",
+        "action": "reuse_pair",
+        "source": {
+          "region": "singapore",
+          "source_pair_id": "singapore-c2-workload-stress-r13-anytls-W2",
+          "gap_seconds": 0.514725923538208,
+          "attempt_ids": [
+            "singapore-c2-workload-stress-i00486-anytls-top-a01",
+            "singapore-c2-workload-stress-i00487-anytls-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "anytls",
+        "domain": "ui.com",
+        "site_fold": 1,
+        "region": "chicago",
+        "action": "reuse_pair",
+        "source": {
+          "region": "chicago",
+          "source_pair_id": "chicago-c2-workload-stress-r18-anytls-W2",
+          "gap_seconds": 0.6856424808502197,
+          "attempt_ids": [
+            "chicago-c2-workload-stress-i00649-anytls-top-a01",
+            "chicago-c2-workload-stress-i00650-anytls-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "anytls",
+        "domain": "x.com",
+        "site_fold": 1,
+        "region": "singapore",
+        "action": "reuse_pair",
+        "source": {
+          "region": "singapore",
+          "source_pair_id": "singapore-c2-workload-stress-r5-anytls-W2",
+          "gap_seconds": 0.36634111404418945,
+          "attempt_ids": [
+            "singapore-c2-workload-stress-i00203-anytls-top-a01",
+            "singapore-c2-workload-stress-i00204-anytls-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "anytls",
+        "domain": "adobe.io",
+        "site_fold": 2,
+        "region": "singapore",
+        "action": "reuse_pair",
+        "source": {
+          "region": "singapore",
+          "source_pair_id": "singapore-c2-workload-stress-r21-anytls-W2",
+          "gap_seconds": 0.47850918769836426,
+          "attempt_ids": [
+            "singapore-c2-workload-stress-i00787-anytls-pure-a01",
+            "singapore-c2-workload-stress-i00788-anytls-top-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "anytls",
+        "domain": "ipify.org",
+        "site_fold": 2,
+        "region": "chicago",
+        "action": "reuse_pair",
+        "source": {
+          "region": "chicago",
+          "source_pair_id": "chicago-c2-workload-stress-r20-anytls-W2",
+          "gap_seconds": 0.7301900386810303,
+          "attempt_ids": [
+            "chicago-c2-workload-stress-i00732-anytls-top-a01",
+            "chicago-c2-workload-stress-i00733-anytls-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "anytls",
+        "domain": "lencr.org",
+        "site_fold": 2,
+        "region": "tokyo",
+        "action": "reuse_pair",
+        "source": {
+          "region": "tokyo",
+          "source_pair_id": "tokyo-c2-workload-stress-r17-anytls-W2",
+          "gap_seconds": 0.44795703887939453,
+          "attempt_ids": [
+            "tokyo-c2-workload-stress-i00632-anytls-top-a01",
+            "tokyo-c2-workload-stress-i00633-anytls-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "anytls",
+        "domain": "cloudflare-dns.com",
+        "site_fold": 4,
+        "region": "tokyo",
+        "action": "reuse_pair",
+        "source": {
+          "region": "tokyo",
+          "source_pair_id": "tokyo-c2-workload-stress-r22-anytls-W2",
+          "gap_seconds": 0.5226523876190186,
+          "attempt_ids": [
+            "tokyo-c2-workload-stress-i00793-anytls-top-a01",
+            "tokyo-c2-workload-stress-i00794-anytls-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "anytls",
+        "domain": "googledomains.com",
+        "site_fold": 4,
+        "region": "tokyo",
+        "action": "reuse_pair",
+        "source": {
+          "region": "tokyo",
+          "source_pair_id": "tokyo-c2-workload-stress-r11-anytls-W2",
+          "gap_seconds": 0.38498830795288086,
+          "attempt_ids": [
+            "tokyo-c2-workload-stress-i00417-anytls-pure-a01",
+            "tokyo-c2-workload-stress-i00418-anytls-top-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "anytls",
+        "domain": "vk.ru",
+        "site_fold": 4,
+        "region": "singapore",
+        "action": "reuse_pair",
+        "source": {
+          "region": "singapore",
+          "source_pair_id": "singapore-c2-workload-stress-r25-anytls-W2",
+          "gap_seconds": 0.5793347358703613,
+          "attempt_ids": [
+            "singapore-c2-workload-stress-i00919-anytls-pure-a01",
+            "singapore-c2-workload-stress-i00920-anytls-top-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "anytls",
+        "domain": "biblegateway.com",
+        "site_fold": 0,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "chess.com",
+        "site_fold": 0,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "crashlytics.com",
+        "site_fold": 0,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "elconfidencial.com",
+        "site_fold": 0,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "f5.com",
+        "site_fold": 0,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "firefox.com",
+        "site_fold": 0,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "skybridge.click",
+        "site_fold": 0,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "wyzecam.com",
+        "site_fold": 0,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "cnn.com",
+        "site_fold": 1,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "deloitte.com",
+        "site_fold": 1,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "launchpad.net",
+        "site_fold": 1,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "life360.com",
+        "site_fold": 1,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "mega.co.nz",
+        "site_fold": 1,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "mikrotik.com",
+        "site_fold": 1,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "one.com",
+        "site_fold": 1,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "threema.ch",
+        "site_fold": 1,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "wikipedia.org",
+        "site_fold": 1,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "arcgis.com",
+        "site_fold": 2,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "ea.com",
+        "site_fold": 2,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "klaviyo.com",
+        "site_fold": 2,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "liftoff.io",
+        "site_fold": 2,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "mercadolibre.com.ar",
+        "site_fold": 2,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "name.com",
+        "site_fold": 2,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "pushy.io",
+        "site_fold": 2,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "tailscale.com",
+        "site_fold": 2,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "vungle.com",
+        "site_fold": 2,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "cpmstar.com",
+        "site_fold": 3,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "g.page",
+        "site_fold": 3,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "google.ca",
+        "site_fold": 3,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "hbr.org",
+        "site_fold": 3,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "huffpost.com",
+        "site_fold": 3,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "intercom.com",
+        "site_fold": 3,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "nasa.gov",
+        "site_fold": 3,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "playrix.com",
+        "site_fold": 3,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "rustore.ru",
+        "site_fold": 3,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "sentry.io",
+        "site_fold": 3,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "xnxx.com",
+        "site_fold": 3,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "youtube.com",
+        "site_fold": 3,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "afternic.com",
+        "site_fold": 4,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "bing.com",
+        "site_fold": 4,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "buzzfeed.com",
+        "site_fold": 4,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "dailymail.co.uk",
+        "site_fold": 4,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "eepurl.com",
+        "site_fold": 4,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "slideshare.net",
+        "site_fold": 4,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "trendyol.com",
+        "site_fold": 4,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "whitehouse.gov",
+        "site_fold": 4,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "anytls",
+        "domain": "wp.com",
+        "site_fold": 4,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "crashlytics.com",
+        "site_fold": 0,
+        "region": "tokyo",
+        "action": "reuse_pair",
+        "source": {
+          "region": "tokyo",
+          "source_pair_id": "tokyo-c2-workload-stress-r27-hysteria2-W2",
+          "gap_seconds": 0.4576599597930908,
+          "attempt_ids": [
+            "tokyo-c2-workload-stress-i00993-hysteria2-pure-a01",
+            "tokyo-c2-workload-stress-i00994-hysteria2-top-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "discord.gg",
+        "site_fold": 0,
+        "region": "tokyo",
+        "action": "reuse_pair",
+        "source": {
+          "region": "tokyo",
+          "source_pair_id": "tokyo-c2-workload-stress-r24-hysteria2-W2",
+          "gap_seconds": 0.5676510334014893,
+          "attempt_ids": [
+            "tokyo-c2-workload-stress-i00870-hysteria2-pure-a01",
+            "tokyo-c2-workload-stress-i00871-hysteria2-top-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "googlesyndication.com",
+        "site_fold": 0,
+        "region": "singapore",
+        "action": "reuse_pair",
+        "source": {
+          "region": "singapore",
+          "source_pair_id": "singapore-c2-workload-stress-r7-hysteria2-W2",
+          "gap_seconds": 0.44010472297668457,
+          "attempt_ids": [
+            "singapore-c2-workload-stress-i00265-hysteria2-top-a01",
+            "singapore-c2-workload-stress-i00266-hysteria2-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "roblox.com",
+        "site_fold": 0,
+        "region": "tokyo",
+        "action": "reuse_pair",
+        "source": {
+          "region": "tokyo",
+          "source_pair_id": "tokyo-c2-workload-stress-r12-hysteria2-W2",
+          "gap_seconds": 0.34627795219421387,
+          "attempt_ids": [
+            "tokyo-c2-workload-stress-i00450-hysteria2-pure-a01",
+            "tokyo-c2-workload-stress-i00451-hysteria2-top-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "triplinkintl.com",
+        "site_fold": 0,
+        "region": "tokyo",
+        "action": "reuse_pair",
+        "source": {
+          "region": "tokyo",
+          "source_pair_id": "tokyo-c2-workload-stress-r0-hysteria2-W2",
+          "gap_seconds": 0.5887794494628906,
+          "attempt_ids": [
+            "tokyo-c2-workload-stress-i00035-hysteria2-pure-a01",
+            "tokyo-c2-workload-stress-i00036-hysteria2-top-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "ntp.org",
+        "site_fold": 1,
+        "region": "tokyo",
+        "action": "reuse_pair",
+        "source": {
+          "region": "tokyo",
+          "source_pair_id": "tokyo-c2-workload-stress-r13-hysteria2-W2",
+          "gap_seconds": 0.38288068771362305,
+          "attempt_ids": [
+            "tokyo-c2-workload-stress-i00497-hysteria2-pure-a01",
+            "tokyo-c2-workload-stress-i00498-hysteria2-top-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "ui.com",
+        "site_fold": 1,
+        "region": "tokyo",
+        "action": "reuse_pair",
+        "source": {
+          "region": "tokyo",
+          "source_pair_id": "tokyo-c2-workload-stress-r18-hysteria2-W2",
+          "gap_seconds": 0.5009415149688721,
+          "attempt_ids": [
+            "tokyo-c2-workload-stress-i00677-hysteria2-top-a01",
+            "tokyo-c2-workload-stress-i00678-hysteria2-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "x.com",
+        "site_fold": 1,
+        "region": "singapore",
+        "action": "reuse_pair",
+        "source": {
+          "region": "singapore",
+          "source_pair_id": "singapore-c2-workload-stress-r5-hysteria2-W2",
+          "gap_seconds": 0.35584568977355957,
+          "attempt_ids": [
+            "singapore-c2-workload-stress-i00188-hysteria2-pure-a01",
+            "singapore-c2-workload-stress-i00189-hysteria2-top-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "adobe.io",
+        "site_fold": 2,
+        "region": "singapore",
+        "action": "reuse_pair",
+        "source": {
+          "region": "singapore",
+          "source_pair_id": "singapore-c2-workload-stress-r21-hysteria2-W2",
+          "gap_seconds": 0.5092408657073975,
+          "attempt_ids": [
+            "singapore-c2-workload-stress-i00780-hysteria2-top-a01",
+            "singapore-c2-workload-stress-i00781-hysteria2-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "ipify.org",
+        "site_fold": 2,
+        "region": "singapore",
+        "action": "reuse_pair",
+        "source": {
+          "region": "singapore",
+          "source_pair_id": "singapore-c2-workload-stress-r20-hysteria2-W2",
+          "gap_seconds": 0.5417947769165039,
+          "attempt_ids": [
+            "singapore-c2-workload-stress-i00755-hysteria2-pure-a01",
+            "singapore-c2-workload-stress-i00756-hysteria2-top-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "lencr.org",
+        "site_fold": 2,
+        "region": "singapore",
+        "action": "reuse_pair",
+        "source": {
+          "region": "singapore",
+          "source_pair_id": "singapore-c2-workload-stress-r17-hysteria2-W2",
+          "gap_seconds": 0.4691469669342041,
+          "attempt_ids": [
+            "singapore-c2-workload-stress-i00614-hysteria2-pure-a01",
+            "singapore-c2-workload-stress-i00615-hysteria2-top-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "cloudflare-dns.com",
+        "site_fold": 4,
+        "region": "singapore",
+        "action": "reuse_pair",
+        "source": {
+          "region": "singapore",
+          "source_pair_id": "singapore-c2-workload-stress-r22-hysteria2-W2",
+          "gap_seconds": 0.44182348251342773,
+          "attempt_ids": [
+            "singapore-c2-workload-stress-i00800-hysteria2-pure-a01",
+            "singapore-c2-workload-stress-i00801-hysteria2-top-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "googledomains.com",
+        "site_fold": 4,
+        "region": "tokyo",
+        "action": "reuse_pair",
+        "source": {
+          "region": "tokyo",
+          "source_pair_id": "tokyo-c2-workload-stress-r11-hysteria2-W2",
+          "gap_seconds": 0.3587679862976074,
+          "attempt_ids": [
+            "tokyo-c2-workload-stress-i00415-hysteria2-top-a01",
+            "tokyo-c2-workload-stress-i00416-hysteria2-pure-a01"
+          ]
+        }
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "biblegateway.com",
+        "site_fold": 0,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "chess.com",
+        "site_fold": 0,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "elconfidencial.com",
+        "site_fold": 0,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "f5.com",
+        "site_fold": 0,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "firefox.com",
+        "site_fold": 0,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "skybridge.click",
+        "site_fold": 0,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "wyzecam.com",
+        "site_fold": 0,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "cnn.com",
+        "site_fold": 1,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "deloitte.com",
+        "site_fold": 1,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "launchpad.net",
+        "site_fold": 1,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "life360.com",
+        "site_fold": 1,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "mega.co.nz",
+        "site_fold": 1,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "mikrotik.com",
+        "site_fold": 1,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "one.com",
+        "site_fold": 1,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "threema.ch",
+        "site_fold": 1,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "wikipedia.org",
+        "site_fold": 1,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "arcgis.com",
+        "site_fold": 2,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "ea.com",
+        "site_fold": 2,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "klaviyo.com",
+        "site_fold": 2,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "liftoff.io",
+        "site_fold": 2,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "mercadolibre.com.ar",
+        "site_fold": 2,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "name.com",
+        "site_fold": 2,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "pushy.io",
+        "site_fold": 2,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "tailscale.com",
+        "site_fold": 2,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "vungle.com",
+        "site_fold": 2,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "cpmstar.com",
+        "site_fold": 3,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "g.page",
+        "site_fold": 3,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "google.ca",
+        "site_fold": 3,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "hbr.org",
+        "site_fold": 3,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "huffpost.com",
+        "site_fold": 3,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "intercom.com",
+        "site_fold": 3,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "nasa.gov",
+        "site_fold": 3,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "playrix.com",
+        "site_fold": 3,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "rustore.ru",
+        "site_fold": 3,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "sentry.io",
+        "site_fold": 3,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "xnxx.com",
+        "site_fold": 3,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "youtube.com",
+        "site_fold": 3,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "afternic.com",
+        "site_fold": 4,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "bing.com",
+        "site_fold": 4,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "buzzfeed.com",
+        "site_fold": 4,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "dailymail.co.uk",
+        "site_fold": 4,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "eepurl.com",
+        "site_fold": 4,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "slideshare.net",
+        "site_fold": 4,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "trendyol.com",
+        "site_fold": 4,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "vk.ru",
+        "site_fold": 4,
+        "region": "chicago",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "whitehouse.gov",
+        "site_fold": 4,
+        "region": "tokyo",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      },
+      {
+        "carrier": "hysteria2",
+        "domain": "wp.com",
+        "site_fold": 4,
+        "region": "singapore",
+        "action": "capture_pair",
+        "conditions": [
+          "pure",
+          "top"
+        ]
+      }
+    ],
+    "known_Tor_rejected_C5_W2_targets": [
+      "f5.com",
+      "trendyol.com",
+      "life360.com"
+    ],
+    "target_selection_requirement": "recheck complete W2 Pure/ToP at target sites; replace unusable sites within the same existing development fold before freezing the final shared target list",
+    "execution_status": "assessment_and_proposed_task_matrix_prepared; supplementary capture not started",
+    "new_site_pool_protocols_or_regions": false,
+    "model_features_scores_or_training_accessed": false
+  },
+  "validation": {
+    "checked_epoch": 1794887604.6698372,
+    "status": "passed",
+    "tests": 64,
+    "errors": 0,
+    "failures": 0
+  },
+  "execution_update": {
+    "source": "/mnt/data/zcx/Tor_crawl/reports/w2-shared-execution-result.json",
+    "local_evidence": "2026-11-17-w2-shared-execution.json",
+    "shared_sites": 60,
+    "sites_per_fold": 12,
+    "reused_complete_pairs": 59,
+    "new_capture_goal": 602,
+    "previous_estimate": 556,
+    "estimate_correction": "actual registered destination, frozen development membership and current paired W2 qualification",
+    "status": "shared_W2_capture_running"
+  }
+}

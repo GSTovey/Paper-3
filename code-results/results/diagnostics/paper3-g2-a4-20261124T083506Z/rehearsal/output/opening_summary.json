@@ -1,0 +1,545 @@
+{
+  "status": "complete",
+  "completed_at": "2026-11-25T03:08:52.671042+00:00",
+  "mode": "rehearsal",
+  "method": "M0-prime + G2-A4 carrier naive q99 n100",
+  "main_configuration": {
+    "prevalence": 0.001,
+    "target_fraction": 1.0,
+    "n_min": 100
+  },
+  "raw_metric_rows": 53532,
+  "summaries": [
+    {
+      "direction": "up",
+      "seed": 42,
+      "population": "C6_W4",
+      "unit": "flow",
+      "negative": 1028,
+      "positive": 1773,
+      "scored": 2236,
+      "original_fp": 81,
+      "original_tp": 1183,
+      "original_fpr": 0.07879377431906615,
+      "original_recall": 0.6672306824591089,
+      "fp_median": 81.0,
+      "tp_median": 1183.0,
+      "fpr_median": 0.07879377431906615,
+      "recall_median": 0.6672306824591089,
+      "independent_clusters": 100,
+      "oracle": {
+        "threshold": 5.791232109069824,
+        "fp": 10,
+        "tp": 1063,
+        "negative": 1028,
+        "positive": 1773,
+        "fpr": 0.009727626459143969,
+        "recall": 0.5995487873660462,
+        "partial_auroc": 0.8487867128824725
+      },
+      "fpr_mixture_interval": [
+        0.07879377431906615,
+        0.07879377431906615
+      ],
+      "fpr_cluster_interval": [
+        0.05060635831152747,
+        0.11030748360206044
+      ],
+      "recall_mixture_interval": [
+        0.6672306824591089,
+        0.6672306824591089
+      ],
+      "recall_cluster_interval": [
+        0.6519254810788245,
+        0.6837959662444459
+      ]
+    },
+    {
+      "direction": "up",
+      "seed": 42,
+      "population": "confirmation_W1",
+      "unit": "flow",
+      "negative": 32879,
+      "positive": 10451,
+      "scored": 22574,
+      "original_fp": 198,
+      "original_tp": 6844,
+      "original_fpr": 0.006022080963532954,
+      "original_recall": 0.6548655631040092,
+      "fp_median": 356.0,
+      "tp_median": 6955.0,
+      "fpr_median": 0.010827579914230967,
+      "recall_median": 0.6654865563104009,
+      "independent_clusters": 426,
+      "oracle": {
+        "threshold": 1.6190992593765259,
+        "fp": 327,
+        "tp": 6945,
+        "negative": 32879,
+        "positive": 10451,
+        "fpr": 0.009945557954925636,
+        "recall": 0.6645297100755908,
+        "partial_auroc": 0.941958667244477
+      },
+      "fpr_mixture_interval": [
+        0.010340947109096991,
+        0.011740016423857174
+      ],
+      "fpr_cluster_interval": [
+        0.00861532279959486,
+        0.013612282431322661
+      ],
+      "recall_mixture_interval": [
+        0.6625035881733805,
+        0.6661563486747679
+      ],
+      "recall_cluster_interval": [
+        0.632636717942814,
+        0.7010681483216106
+      ]
+    },
+    {
+      "direction": "up",
+      "seed": 43,
+      "population": "C6_W4",
+      "unit": "flow",
+      "negative": 1028,
+      "positive": 1773,
+      "scored": 2236,
+      "original_fp": 74,
+      "original_tp": 1184,
+      "original_fpr": 0.07198443579766536,
+      "original_recall": 0.667794698251551,
+      "fp_median": 74.0,
+      "tp_median": 1184.0,
+      "fpr_median": 0.07198443579766536,
+      "recall_median": 0.667794698251551,
+      "independent_clusters": 100,
+      "oracle": {
+        "threshold": 5.478582859039307,
+        "fp": 10,
+        "tp": 1060,
+        "negative": 1028,
+        "positive": 1773,
+        "fpr": 0.009727626459143969,
+        "recall": 0.5978567399887197,
+        "partial_auroc": 0.8152598034027654
+      },
+      "fpr_mixture_interval": [
+        0.07198443579766536,
+        0.07198443579766536
+      ],
+      "fpr_cluster_interval": [
+        0.04764218755175727,
+        0.097881916276524
+      ],
+      "recall_mixture_interval": [
+        0.667794698251551,
+        0.667794698251551
+      ],
+      "recall_cluster_interval": [
+        0.6507604558206841,
+        0.6849325668592416
+      ]
+    },
+    {
+      "direction": "up",
+      "seed": 43,
+      "population": "confirmation_W1",
+      "unit": "flow",
+      "negative": 32879,
+      "positive": 10451,
+      "scored": 22574,
+      "original_fp": 209,
+      "original_tp": 6837,
+      "original_fpr": 0.006356641017062563,
+      "original_recall": 0.6541957707396422,
+      "fp_median": 367.0,
+      "tp_median": 6948.0,
+      "fpr_median": 0.011162139967760576,
+      "recall_median": 0.6648167639460338,
+      "independent_clusters": 426,
+      "oracle": {
+        "threshold": 1.6908930540084839,
+        "fp": 326,
+        "tp": 6887,
+        "negative": 32879,
+        "positive": 10451,
+        "fpr": 0.009915143404604762,
+        "recall": 0.6589800019136924,
+        "partial_auroc": 0.945521826490588
+      },
+      "fpr_mixture_interval": [
+        0.009974451777730466,
+        0.01195367863986131
+      ],
+      "fpr_cluster_interval": [
+        0.008769033325119234,
+        0.013813152575721474
+      ],
+      "recall_mixture_interval": [
+        0.6619462252416036,
+        0.66568031767295
+      ],
+      "recall_cluster_interval": [
+        0.6318444884142559,
+        0.7009291799424313
+      ]
+    },
+    {
+      "direction": "up",
+      "seed": 44,
+      "population": "C6_W4",
+      "unit": "flow",
+      "negative": 1028,
+      "positive": 1773,
+      "scored": 2236,
+      "original_fp": 73,
+      "original_tp": 1186,
+      "original_fpr": 0.07101167315175097,
+      "original_recall": 0.6689227298364354,
+      "fp_median": 73.0,
+      "tp_median": 1186.0,
+      "fpr_median": 0.07101167315175097,
+      "recall_median": 0.6689227298364354,
+      "independent_clusters": 100,
+      "oracle": {
+        "threshold": 5.207728862762451,
+        "fp": 10,
+        "tp": 1129,
+        "negative": 1028,
+        "positive": 1773,
+        "fpr": 0.009727626459143969,
+        "recall": 0.6367738296672307,
+        "partial_auroc": 0.9050451114140348
+      },
+      "fpr_mixture_interval": [
+        0.07101167315175097,
+        0.07101167315175097
+      ],
+      "fpr_cluster_interval": [
+        0.04422087800637497,
+        0.10539393302422204
+      ],
+      "recall_mixture_interval": [
+        0.6689227298364354,
+        0.6689227298364354
+      ],
+      "recall_cluster_interval": [
+        0.65345273378749,
+        0.6861617174652462
+      ]
+    },
+    {
+      "direction": "up",
+      "seed": 44,
+      "population": "confirmation_W1",
+      "unit": "flow",
+      "negative": 32879,
+      "positive": 10451,
+      "scored": 22574,
+      "original_fp": 196,
+      "original_tp": 6850,
+      "original_fpr": 0.005961251862891207,
+      "original_recall": 0.6554396708448952,
+      "fp_median": 416.0,
+      "tp_median": 6841.0,
+      "fpr_median": 0.012652452933483379,
+      "recall_median": 0.6545785092335662,
+      "independent_clusters": 426,
+      "oracle": {
+        "threshold": 1.6454956531524658,
+        "fp": 326,
+        "tp": 6890,
+        "negative": 32879,
+        "positive": 10451,
+        "fpr": 0.009915143404604762,
+        "recall": 0.6592670557841355,
+        "partial_auroc": 0.9203042928283491
+      },
+      "fpr_mixture_interval": [
+        0.011189513063049362,
+        0.013656893457830227
+      ],
+      "fpr_cluster_interval": [
+        0.010270219067859162,
+        0.015953200206915118
+      ],
+      "recall_mixture_interval": [
+        0.6511290785570759,
+        0.6561094632092622
+      ],
+      "recall_cluster_interval": [
+        0.6181795245976119,
+        0.6907579337650205
+      ]
+    },
+    {
+      "direction": "down",
+      "seed": 42,
+      "population": "C6_W4",
+      "unit": "flow",
+      "negative": 1028,
+      "positive": 1773,
+      "scored": 2297,
+      "original_fp": 77,
+      "original_tp": 1148,
+      "original_fpr": 0.07490272373540856,
+      "original_recall": 0.6474901297236323,
+      "fp_median": 77.0,
+      "tp_median": 1148.0,
+      "fpr_median": 0.07490272373540856,
+      "recall_median": 0.6474901297236323,
+      "independent_clusters": 100,
+      "oracle": {
+        "threshold": 5.617602348327637,
+        "fp": 10,
+        "tp": 861,
+        "negative": 1028,
+        "positive": 1773,
+        "fpr": 0.009727626459143969,
+        "recall": 0.4856175972927242,
+        "partial_auroc": 0.7211052279768908
+      },
+      "fpr_mixture_interval": [
+        0.07490272373540856,
+        0.07490272373540856
+      ],
+      "fpr_cluster_interval": [
+        0.04921357175433262,
+        0.09973790740388516
+      ],
+      "recall_mixture_interval": [
+        0.6474901297236323,
+        0.6474901297236323
+      ],
+      "recall_cluster_interval": [
+        0.6231475800735283,
+        0.6672415416589133
+      ]
+    },
+    {
+      "direction": "down",
+      "seed": 42,
+      "population": "confirmation_W1",
+      "unit": "flow",
+      "negative": 32879,
+      "positive": 10451,
+      "scored": 24434,
+      "original_fp": 204,
+      "original_tp": 6898,
+      "original_fpr": 0.006204568265458195,
+      "original_recall": 0.6600325327719836,
+      "fp_median": 180.0,
+      "tp_median": 7195.0,
+      "fpr_median": 0.005474619057757231,
+      "recall_median": 0.6884508659458425,
+      "independent_clusters": 426,
+      "oracle": {
+        "threshold": 2.3692626953125,
+        "fp": 328,
+        "tp": 7246,
+        "negative": 32879,
+        "positive": 10451,
+        "fpr": 0.00997597250524651,
+        "recall": 0.6933307817433738,
+        "partial_auroc": 0.8502835830978495
+      },
+      "fpr_mixture_interval": [
+        0.005231302655190243,
+        0.005688281273761368
+      ],
+      "fpr_cluster_interval": [
+        0.003859964920574603,
+        0.007642929854368544
+      ],
+      "recall_mixture_interval": [
+        0.6834680891780691,
+        0.6909386661563487
+      ],
+      "recall_cluster_interval": [
+        0.6503587926041505,
+        0.7212651374481567
+      ]
+    },
+    {
+      "direction": "down",
+      "seed": 43,
+      "population": "C6_W4",
+      "unit": "flow",
+      "negative": 1028,
+      "positive": 1773,
+      "scored": 2297,
+      "original_fp": 54,
+      "original_tp": 1068,
+      "original_fpr": 0.05252918287937743,
+      "original_recall": 0.6023688663282571,
+      "fp_median": 54.0,
+      "tp_median": 1068.0,
+      "fpr_median": 0.05252918287937743,
+      "recall_median": 0.6023688663282571,
+      "independent_clusters": 100,
+      "oracle": {
+        "threshold": 4.643017292022705,
+        "fp": 10,
+        "tp": 809,
+        "negative": 1028,
+        "positive": 1773,
+        "fpr": 0.009727626459143969,
+        "recall": 0.4562887760857304,
+        "partial_auroc": 0.7130933376756685
+      },
+      "fpr_mixture_interval": [
+        0.05252918287937743,
+        0.05252918287937743
+      ],
+      "fpr_cluster_interval": [
+        0.03662854588463186,
+        0.07295176660798053
+      ],
+      "recall_mixture_interval": [
+        0.6023688663282571,
+        0.6023688663282571
+      ],
+      "recall_cluster_interval": [
+        0.5816766661261553,
+        0.624571426653016
+      ]
+    },
+    {
+      "direction": "down",
+      "seed": 43,
+      "population": "confirmation_W1",
+      "unit": "flow",
+      "negative": 32879,
+      "positive": 10451,
+      "scored": 24434,
+      "original_fp": 196,
+      "original_tp": 6738,
+      "original_fpr": 0.005961251862891207,
+      "original_recall": 0.6447229930150224,
+      "fp_median": 179.0,
+      "tp_median": 7172.5,
+      "fpr_median": 0.005444204507436358,
+      "recall_median": 0.6862979619175198,
+      "independent_clusters": 426,
+      "oracle": {
+        "threshold": 2.0550293922424316,
+        "fp": 328,
+        "tp": 7135,
+        "negative": 32879,
+        "positive": 10451,
+        "fpr": 0.00997597250524651,
+        "recall": 0.682709788536982,
+        "partial_auroc": 0.8706297270595091
+      },
+      "fpr_mixture_interval": [
+        0.005261717205511117,
+        0.005626691809361598
+      ],
+      "fpr_cluster_interval": [
+        0.0039324518558211995,
+        0.007395489742913316
+      ],
+      "recall_mixture_interval": [
+        0.6817529423021721,
+        0.6889292890632476
+      ],
+      "recall_cluster_interval": [
+        0.6468848192474815,
+        0.718971914656194
+      ]
+    },
+    {
+      "direction": "down",
+      "seed": 44,
+      "population": "C6_W4",
+      "unit": "flow",
+      "negative": 1028,
+      "positive": 1773,
+      "scored": 2297,
+      "original_fp": 55,
+      "original_tp": 1054,
+      "original_fpr": 0.053501945525291826,
+      "original_recall": 0.5944726452340665,
+      "fp_median": 55.0,
+      "tp_median": 1054.0,
+      "fpr_median": 0.053501945525291826,
+      "recall_median": 0.5944726452340665,
+      "independent_clusters": 100,
+      "oracle": {
+        "threshold": 5.253571510314941,
+        "fp": 10,
+        "tp": 817,
+        "negative": 1028,
+        "positive": 1773,
+        "fpr": 0.009727626459143969,
+        "recall": 0.4608009024252679,
+        "partial_auroc": 0.6992696379429
+      },
+      "fpr_mixture_interval": [
+        0.053501945525291826,
+        0.053501945525291826
+      ],
+      "fpr_cluster_interval": [
+        0.03429134312848195,
+        0.07606560850637592
+      ],
+      "recall_mixture_interval": [
+        0.5944726452340665,
+        0.5944726452340665
+      ],
+      "recall_cluster_interval": [
+        0.5717024309446597,
+        0.6179840986716291
+      ]
+    },
+    {
+      "direction": "down",
+      "seed": 44,
+      "population": "confirmation_W1",
+      "unit": "flow",
+      "negative": 32879,
+      "positive": 10451,
+      "scored": 24434,
+      "original_fp": 208,
+      "original_tp": 6733,
+      "original_fpr": 0.0063262264667416895,
+      "original_recall": 0.6442445698976175,
+      "fp_median": 184.0,
+      "tp_median": 7121.0,
+      "fpr_median": 0.005596277259040725,
+      "recall_median": 0.681370203808248,
+      "independent_clusters": 426,
+      "oracle": {
+        "threshold": 2.321075201034546,
+        "fp": 326,
+        "tp": 7065,
+        "negative": 32879,
+        "positive": 10451,
+        "fpr": 0.009915143404604762,
+        "recall": 0.6760118648933117,
+        "partial_auroc": 0.8619741404709158
+      },
+      "fpr_mixture_interval": [
+        0.00538337540679461,
+        0.005809179111286839
+      ],
+      "fpr_cluster_interval": [
+        0.003828139208944415,
+        0.007753302791852867
+      ],
+      "recall_mixture_interval": [
+        0.6773490575064587,
+        0.6832886805090421
+      ],
+      "recall_cluster_interval": [
+        0.6411543004310701,
+        0.7160222849395076
+      ]
+    }
+  ],
+  "sealed_inputs_used": false,
+  "repeated_models": "Each target fold is evaluated by its frozen corresponding source model; aggregate unique candidates within each seed.",
+  "interpretation": "Source-policy fallback is part of operational FPR; unsupported groups do not test the recalibration prediction."
+}

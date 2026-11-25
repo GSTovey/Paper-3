@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "completed_at": "2026-11-24T15:33:53.828228+00:00",
+  "outputs_sha256": {
+    "recalibration_metrics.csv": "86243c0bf8622fbac84af7d69991bc113b21d418376304f0e177c739011ad293",
+    "failure_decomposition.csv": "bda902035d04c68d1ff69963b577612dfa9d21cedc2586ff745f8671d62e6b02",
+    "group_support.csv": "6e469aa88a2ec877423c95408448b27f36f0f32e39843387a34b262f4b34d769",
+    "summary.json": "923f58900a4dc5d348685f261d2a68b2c51a325551d9289a4b1876f5f5d10d5b"
+  },
+  "sealed_inputs_used": false
+}

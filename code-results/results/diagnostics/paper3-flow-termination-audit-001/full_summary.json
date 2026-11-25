@@ -1,0 +1,51 @@
+{
+  "manifest": "/mnt/data/zcx/Vast_World_Traffic_Dataset/Experiments/paper3_min_validation_001/results/vast_full_tcp_endpoint_audit_002/target_flow_candidates_full_001/target_flow_candidates.csv",
+  "requested_pcaps": 99710,
+  "audited_rows": 637930,
+  "failures": [],
+  "termination_counts": {
+    "fin_seen": 319667,
+    "termination_unknown": 125059,
+    "rst_seen": 20925,
+    "fin_and_rst": 172279
+  },
+  "wrapper_termination_counts": {
+    "anytls": {
+      "fin_seen": 15353,
+      "termination_unknown": 21992,
+      "rst_seen": 5954,
+      "fin_and_rst": 86
+    },
+    "hysteria2": {
+      "fin_seen": 17299,
+      "termination_unknown": 19895,
+      "fin_and_rst": 157,
+      "rst_seen": 67
+    },
+    "mieru": {
+      "fin_seen": 12819,
+      "fin_and_rst": 132,
+      "rst_seen": 13448,
+      "termination_unknown": 21685
+    },
+    "ss": {
+      "fin_seen": 3,
+      "termination_unknown": 1
+    },
+    "trojan": {
+      "fin_seen": 256853,
+      "fin_and_rst": 171754,
+      "rst_seen": 1381,
+      "termination_unknown": 41215
+    },
+    "vless": {
+      "fin_seen": 17340,
+      "fin_and_rst": 150,
+      "termination_unknown": 20271,
+      "rst_seen": 75
+    }
+  },
+  "payload_free_rows": 129309,
+  "arrival_order_available": false,
+  "label_scope": "user_confirmed_operational_scope_conditional"
+}

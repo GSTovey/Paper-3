@@ -1,0 +1,6 @@
+{
+  "reason": "Separate 256-event truncation from actual end of observed slice in experiment B",
+  "method": "Checkpoint replay on original stored pilot events, no refitting. Source full-horizon threshold and frozen source-256 threshold reported separately.",
+  "scope": "Beyond-training-horizon diagnostic, not deployment validation",
+  "confirmation_used": false
+}

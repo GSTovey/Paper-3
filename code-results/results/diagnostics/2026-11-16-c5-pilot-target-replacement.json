@@ -1,0 +1,188 @@
+{
+  "checked_epoch": 1794810369.1639957,
+  "status": "pilot_gate_passed_with_approved_target_replacements",
+  "original_required_pilot_tasks": 68,
+  "original_successful_tasks": 65,
+  "replacement_successful_tasks": 6,
+  "replacement_valid_pcaps": 24,
+  "all_actual_pilot_successful_tasks": 71,
+  "failed_pcap_remnants_in_replacement_activity": 0,
+  "round_state": "formal_before_anchors",
+  "formal_schedule_sha256": "8f7f247dfb351dbd03a49aaa1a03172ad6f9cc0d6644584ad72916557c265f1a",
+  "replacement_policy": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/c5-workload-train/registry/pilot_target_replacements.json",
+  "validation": {
+    "checked_epoch": 1794809706.7733176,
+    "status": "passed",
+    "tests": 58,
+    "errors": 0,
+    "failures": 0
+  },
+  "regions": [
+    {
+      "region": "chicago",
+      "original_domain": "f5.com",
+      "replacement_domain": "ntp.org",
+      "carrier_id": "shadowtls3",
+      "attempt_ids": [
+        "chicago-c5-pilot-target-replacement-W2-shadowtls3-top-a01",
+        "chicago-c5-pilot-target-replacement-W2-shadowtls3-pure-a01"
+      ],
+      "resources_per_condition": {
+        "top": 10,
+        "pure": 10
+      },
+      "valid_pcap_files": [
+        {
+          "path": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/chicago/c5-pilot-target-replacement/raw/chicago-c5-pilot-target-replacement-W2-shadowtls3-top-a01/pre.pcap",
+          "bytes": 3077836
+        },
+        {
+          "path": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/chicago/c5-pilot-target-replacement/raw/chicago-c5-pilot-target-replacement-W2-shadowtls3-top-a01/client_outer.pcap",
+          "bytes": 3229856
+        },
+        {
+          "path": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/chicago/c5-pilot-target-replacement/raw/chicago-c5-pilot-target-replacement-W2-shadowtls3-top-a01/vps_ingress.pcap",
+          "bytes": 3321133
+        },
+        {
+          "path": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/chicago/c5-pilot-target-replacement/raw/chicago-c5-pilot-target-replacement-W2-shadowtls3-top-a01/vps_egress.pcap",
+          "bytes": 3132529
+        },
+        {
+          "path": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/chicago/c5-pilot-target-replacement/raw/chicago-c5-pilot-target-replacement-W2-shadowtls3-pure-a01/pre.pcap",
+          "bytes": 271904
+        },
+        {
+          "path": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/chicago/c5-pilot-target-replacement/raw/chicago-c5-pilot-target-replacement-W2-shadowtls3-pure-a01/client_outer.pcap",
+          "bytes": 353738
+        },
+        {
+          "path": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/chicago/c5-pilot-target-replacement/raw/chicago-c5-pilot-target-replacement-W2-shadowtls3-pure-a01/vps_ingress.pcap",
+          "bytes": 362511
+        },
+        {
+          "path": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/chicago/c5-pilot-target-replacement/raw/chicago-c5-pilot-target-replacement-W2-shadowtls3-pure-a01/vps_egress.pcap",
+          "bytes": 356142
+        }
+      ]
+    },
+    {
+      "region": "tokyo",
+      "original_domain": "trendyol.com",
+      "replacement_domain": "ntp.org",
+      "carrier_id": "tuic",
+      "attempt_ids": [
+        "tokyo-c5-pilot-target-replacement-W2-tuic-top-a01",
+        "tokyo-c5-pilot-target-replacement-W2-tuic-pure-a01"
+      ],
+      "resources_per_condition": {
+        "top": 10,
+        "pure": 10
+      },
+      "valid_pcap_files": [
+        {
+          "path": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/tokyo/c5-pilot-target-replacement/raw/tokyo-c5-pilot-target-replacement-W2-tuic-top-a01/pre.pcap",
+          "bytes": 4448421
+        },
+        {
+          "path": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/tokyo/c5-pilot-target-replacement/raw/tokyo-c5-pilot-target-replacement-W2-tuic-top-a01/client_outer.pcap",
+          "bytes": 4486571
+        },
+        {
+          "path": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/tokyo/c5-pilot-target-replacement/raw/tokyo-c5-pilot-target-replacement-W2-tuic-top-a01/vps_ingress.pcap",
+          "bytes": 4994652
+        },
+        {
+          "path": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/tokyo/c5-pilot-target-replacement/raw/tokyo-c5-pilot-target-replacement-W2-tuic-top-a01/vps_egress.pcap",
+          "bytes": 4472834
+        },
+        {
+          "path": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/tokyo/c5-pilot-target-replacement/raw/tokyo-c5-pilot-target-replacement-W2-tuic-pure-a01/pre.pcap",
+          "bytes": 283257
+        },
+        {
+          "path": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/tokyo/c5-pilot-target-replacement/raw/tokyo-c5-pilot-target-replacement-W2-tuic-pure-a01/client_outer.pcap",
+          "bytes": 296590
+        },
+        {
+          "path": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/tokyo/c5-pilot-target-replacement/raw/tokyo-c5-pilot-target-replacement-W2-tuic-pure-a01/vps_ingress.pcap",
+          "bytes": 324874
+        },
+        {
+          "path": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/tokyo/c5-pilot-target-replacement/raw/tokyo-c5-pilot-target-replacement-W2-tuic-pure-a01/vps_egress.pcap",
+          "bytes": 279943
+        }
+      ]
+    },
+    {
+      "region": "singapore",
+      "original_domain": "life360.com",
+      "replacement_domain": "ntp.org",
+      "carrier_id": "hysteria1",
+      "attempt_ids": [
+        "singapore-c5-pilot-target-replacement-W2-hysteria1-pure-a01",
+        "singapore-c5-pilot-target-replacement-W2-hysteria1-top-a01"
+      ],
+      "resources_per_condition": {
+        "pure": 10,
+        "top": 10
+      },
+      "valid_pcap_files": [
+        {
+          "path": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/singapore/c5-pilot-target-replacement/raw/singapore-c5-pilot-target-replacement-W2-hysteria1-pure-a01/pre.pcap",
+          "bytes": 272786
+        },
+        {
+          "path": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/singapore/c5-pilot-target-replacement/raw/singapore-c5-pilot-target-replacement-W2-hysteria1-pure-a01/client_outer.pcap",
+          "bytes": 301604
+        },
+        {
+          "path": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/singapore/c5-pilot-target-replacement/raw/singapore-c5-pilot-target-replacement-W2-hysteria1-pure-a01/vps_ingress.pcap",
+          "bytes": 324175
+        },
+        {
+          "path": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/singapore/c5-pilot-target-replacement/raw/singapore-c5-pilot-target-replacement-W2-hysteria1-pure-a01/vps_egress.pcap",
+          "bytes": 282122
+        },
+        {
+          "path": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/singapore/c5-pilot-target-replacement/raw/singapore-c5-pilot-target-replacement-W2-hysteria1-top-a01/pre.pcap",
+          "bytes": 3002536
+        },
+        {
+          "path": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/singapore/c5-pilot-target-replacement/raw/singapore-c5-pilot-target-replacement-W2-hysteria1-top-a01/client_outer.pcap",
+          "bytes": 3260500
+        },
+        {
+          "path": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/singapore/c5-pilot-target-replacement/raw/singapore-c5-pilot-target-replacement-W2-hysteria1-top-a01/vps_ingress.pcap",
+          "bytes": 3603927
+        },
+        {
+          "path": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/singapore/c5-pilot-target-replacement/raw/singapore-c5-pilot-target-replacement-W2-hysteria1-top-a01/vps_egress.pcap",
+          "bytes": 3151957
+        }
+      ]
+    }
+  ],
+  "service": "MainPID=3372033\nActiveState=active\nSubState=running\n",
+  "anchor_snapshot_epoch": 1794810401.440589,
+  "before_anchors": {
+    "chicago": {
+      "state": "running",
+      "successful_tasks": 1,
+      "planned_success_slots": 80,
+      "reason": null
+    },
+    "tokyo": {
+      "state": "running",
+      "successful_tasks": 1,
+      "planned_success_slots": 80,
+      "reason": null
+    },
+    "singapore": {
+      "state": "running",
+      "successful_tasks": 0,
+      "planned_success_slots": 80,
+      "reason": null
+    }
+  }
+}

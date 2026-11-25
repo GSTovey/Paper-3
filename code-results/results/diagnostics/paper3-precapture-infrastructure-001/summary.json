@@ -1,0 +1,20 @@
+{
+  "status": "development_infrastructure_validated",
+  "formal_dataset_policy": "post-recapture dataset only",
+  "old_data_formal_use": false,
+  "tests": {
+    "command": "python3 -m unittest -v test_paper3_precapture.py",
+    "passed": 4,
+    "failed": 0
+  },
+  "implemented_interfaces": [
+    "metadata-label-event contract",
+    "causal single-direction prefix replay",
+    "packet-direction and strict-behavior observation views",
+    "RQ1 train-select-freeze-calibrate-confirm protocol",
+    "RQ2 state replay interface",
+    "RQ3 flow-level sequential metrics",
+    "capture and split QA"
+  ],
+  "validated_at": "2026-10-30"
+}

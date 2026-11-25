@@ -1,0 +1,47 @@
+{
+  "amendment_id": "A4",
+  "updated_epoch": 1794542165.944022,
+  "regions": {
+    "chicago": {
+      "original_successes": 4068,
+      "additional_successes": 61,
+      "combined_successes": 4129,
+      "goal": 4256,
+      "remaining": 127,
+      "valid_pcap_files": 16516,
+      "original_site_coverage_gaps": 188,
+      "additional_partitions": {
+        "train": 54,
+        "cal": 7
+      }
+    },
+    "tokyo": {
+      "original_successes": 3952,
+      "additional_successes": 60,
+      "combined_successes": 4012,
+      "goal": 4256,
+      "remaining": 244,
+      "valid_pcap_files": 16048,
+      "original_site_coverage_gaps": 304,
+      "additional_partitions": {
+        "train": 49,
+        "cal": 11
+      }
+    },
+    "singapore": {
+      "original_successes": 3958,
+      "additional_successes": 61,
+      "combined_successes": 4019,
+      "goal": 4256,
+      "remaining": 237,
+      "valid_pcap_files": 16076,
+      "original_site_coverage_gaps": 298,
+      "additional_partitions": {
+        "train": 52,
+        "cal": 8,
+        "dev_v3": 1
+      }
+    }
+  },
+  "complete": false
+}

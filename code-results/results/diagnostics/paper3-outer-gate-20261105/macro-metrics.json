@@ -1,0 +1,7202 @@
+[
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "bce_gru",
+    "policy": "ever_alert",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.7331043409000398,
+    "fpr": 0.016406904642198763,
+    "coverage": 0.8353125709743358,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.7569095977698129,
+        "fpr": 0.023009049773755657,
+        "coverage": 0.8353125709743358
+      },
+      {
+        "seed": 43,
+        "recall": 0.7459776981282359,
+        "fpr": 0.013137254901960785,
+        "coverage": 0.8353125709743358
+      },
+      {
+        "seed": 44,
+        "recall": 0.6964257268020709,
+        "fpr": 0.01307440925087984,
+        "coverage": 0.8353125709743358
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "bce_gru",
+    "policy": "ever_alert",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.7600391610248242,
+    "fpr": 0.010959443606502431,
+    "coverage": 0.6219238509679686,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.7932795698924732,
+        "fpr": 0.016601307189542485,
+        "coverage": 0.6219238509679686
+      },
+      {
+        "seed": 43,
+        "recall": 0.7740143369175628,
+        "fpr": 0.006535947712418301,
+        "coverage": 0.6219238509679686
+      },
+      {
+        "seed": 44,
+        "recall": 0.7128235762644365,
+        "fpr": 0.009741075917546506,
+        "coverage": 0.6219238509679686
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "bce_gru",
+    "policy": "ever_alert",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.775925925925926,
+    "fpr": 0.009891067538126363,
+    "coverage": 0.41819887518416926,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.7988351254480287,
+        "fpr": 0.016601307189542485,
+        "coverage": 0.41819887518416926
+      },
+      {
+        "seed": 43,
+        "recall": 0.7851254480286739,
+        "fpr": 0.006535947712418301,
+        "coverage": 0.41819887518416926
+      },
+      {
+        "seed": 44,
+        "recall": 0.7438172043010752,
+        "fpr": 0.006535947712418301,
+        "coverage": 0.41819887518416926
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "bce_gru",
+    "policy": "ever_alert",
+    "budget": 128,
+    "wrappers": 6,
+    "recall": 0.7786439665471924,
+    "fpr": 0.012113289760348584,
+    "coverage": 0.16622624968213207,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.7988351254480287,
+        "fpr": 0.023267973856209153,
+        "coverage": 0.16622624968213207
+      },
+      {
+        "seed": 43,
+        "recall": 0.7851254480286739,
+        "fpr": 0.006535947712418301,
+        "coverage": 0.16622624968213207
+      },
+      {
+        "seed": 44,
+        "recall": 0.7519713261648745,
+        "fpr": 0.006535947712418301,
+        "coverage": 0.16622624968213207
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "bce_gru",
+    "policy": "ever_alert",
+    "budget": 256,
+    "wrappers": 6,
+    "recall": 0.7804360812425327,
+    "fpr": 0.012113289760348584,
+    "coverage": 0.04133366964249317,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.8015232974910393,
+        "fpr": 0.023267973856209153,
+        "coverage": 0.04133366964249317
+      },
+      {
+        "seed": 43,
+        "recall": 0.7878136200716845,
+        "fpr": 0.006535947712418301,
+        "coverage": 0.04133366964249317
+      },
+      {
+        "seed": 44,
+        "recall": 0.7519713261648745,
+        "fpr": 0.006535947712418301,
+        "coverage": 0.04133366964249317
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "bce_gru",
+    "policy": "prefix",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.7099860613301473,
+    "fpr": 0.015316742081447962,
+    "coverage": 0.8353125709743358,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.7374651533253683,
+        "fpr": 0.016470588235294115,
+        "coverage": 0.8353125709743358
+      },
+      {
+        "seed": 43,
+        "recall": 0.7155117483074473,
+        "fpr": 0.013137254901960785,
+        "coverage": 0.8353125709743358
+      },
+      {
+        "seed": 44,
+        "recall": 0.6769812823576263,
+        "fpr": 0.01634238310708899,
+        "coverage": 0.8353125709743358
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "bce_gru",
+    "policy": "prefix",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.6278176025487853,
+    "fpr": 0.008714596949891068,
+    "coverage": 0.6219238509679686,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.6797092791716447,
+        "fpr": 0.00980392156862745,
+        "coverage": 0.6219238509679686
+      },
+      {
+        "seed": 43,
+        "recall": 0.6480087614496217,
+        "fpr": 0.006535947712418301,
+        "coverage": 0.6219238509679686
+      },
+      {
+        "seed": 44,
+        "recall": 0.5557347670250896,
+        "fpr": 0.00980392156862745,
+        "coverage": 0.6219238509679686
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "bce_gru",
+    "policy": "prefix",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.4714788264967476,
+    "fpr": 0.04416540975364505,
+    "coverage": 0.41819887518416926,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.41015531660692955,
+        "fpr": 0.04294620412267472,
+        "coverage": 0.41819887518416926
+      },
+      {
+        "seed": 43,
+        "recall": 0.49193548387096775,
+        "fpr": 0.046344896933132235,
+        "coverage": 0.41819887518416926
+      },
+      {
+        "seed": 44,
+        "recall": 0.5123456790123456,
+        "fpr": 0.04320512820512821,
+        "coverage": 0.41819887518416926
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "causal_statistics_lr",
+    "policy": "ever_alert",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.0054659498207885295,
+    "fpr": 0.0032051282051282055,
+    "coverage": 0.8353125709743358,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.0054659498207885295,
+        "fpr": 0.0032051282051282055,
+        "coverage": 0.8353125709743358
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "causal_statistics_lr",
+    "policy": "ever_alert",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.0054659498207885295,
+    "fpr": 0.0032051282051282055,
+    "coverage": 0.6219238509679686,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.0054659498207885295,
+        "fpr": 0.0032051282051282055,
+        "coverage": 0.6219238509679686
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "causal_statistics_lr",
+    "policy": "ever_alert",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.0054659498207885295,
+    "fpr": 0.0032051282051282055,
+    "coverage": 0.41819887518416926,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.0054659498207885295,
+        "fpr": 0.0032051282051282055,
+        "coverage": 0.41819887518416926
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "causal_statistics_lr",
+    "policy": "ever_alert",
+    "budget": 128,
+    "wrappers": 6,
+    "recall": 0.0054659498207885295,
+    "fpr": 0.0032051282051282055,
+    "coverage": 0.16622624968213207,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.0054659498207885295,
+        "fpr": 0.0032051282051282055,
+        "coverage": 0.16622624968213207
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "causal_statistics_lr",
+    "policy": "ever_alert",
+    "budget": 256,
+    "wrappers": 6,
+    "recall": 0.0054659498207885295,
+    "fpr": 0.0032051282051282055,
+    "coverage": 0.04133366964249317,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.0054659498207885295,
+        "fpr": 0.0032051282051282055,
+        "coverage": 0.04133366964249317
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "causal_statistics_lr",
+    "policy": "prefix",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.7471624850657109,
+    "fpr": 0.013139768728004023,
+    "coverage": 0.8353125709743358,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.7471624850657109,
+        "fpr": 0.013139768728004023,
+        "coverage": 0.8353125709743358
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "causal_statistics_lr",
+    "policy": "prefix",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.7208880923934687,
+    "fpr": 0.0,
+    "coverage": 0.6219238509679686,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.7208880923934687,
+        "fpr": 0.0,
+        "coverage": 0.6219238509679686
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "causal_statistics_lr",
+    "policy": "prefix",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.4911389884508164,
+    "fpr": 0.029610356963298144,
+    "coverage": 0.41819887518416926,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.4911389884508164,
+        "fpr": 0.029610356963298144,
+        "coverage": 0.41819887518416926
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "generative_gru",
+    "policy": "ever_alert",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.7573941324837382,
+    "fpr": 0.018649237472766884,
+    "coverage": 0.8353125709743358,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.7707088809239346,
+        "fpr": 0.023006535947712417,
+        "coverage": 0.8353125709743358
+      },
+      {
+        "seed": 43,
+        "recall": 0.7514436479490243,
+        "fpr": 0.019738562091503268,
+        "coverage": 0.8353125709743358
+      },
+      {
+        "seed": 44,
+        "recall": 0.7500298685782556,
+        "fpr": 0.013202614379084968,
+        "coverage": 0.8353125709743358
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "generative_gru",
+    "policy": "ever_alert",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.5147285278109651,
+    "fpr": 0.009978213507625273,
+    "coverage": 0.6219238509679686,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.02168458781362007,
+        "fpr": 0.006666666666666667,
+        "coverage": 0.6219238509679686
+      },
+      {
+        "seed": 43,
+        "recall": 0.7932795698924732,
+        "fpr": 0.01326797385620915,
+        "coverage": 0.6219238509679686
+      },
+      {
+        "seed": 44,
+        "recall": 0.729221425726802,
+        "fpr": 0.01,
+        "coverage": 0.6219238509679686
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "generative_gru",
+    "policy": "ever_alert",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.6233705031196071,
+    "fpr": 0.009978213507625273,
+    "coverage": 0.41819887518416926,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.2890183193946635,
+        "fpr": 0.006666666666666667,
+        "coverage": 0.41819887518416926
+      },
+      {
+        "seed": 43,
+        "recall": 0.7988351254480287,
+        "fpr": 0.01326797385620915,
+        "coverage": 0.41819887518416926
+      },
+      {
+        "seed": 44,
+        "recall": 0.782258064516129,
+        "fpr": 0.01,
+        "coverage": 0.41819887518416926
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "generative_gru",
+    "policy": "ever_alert",
+    "budget": 128,
+    "wrappers": 6,
+    "recall": 0.6864496216646754,
+    "fpr": 0.009978213507625273,
+    "coverage": 0.16622624968213207,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.47825567502986854,
+        "fpr": 0.006666666666666667,
+        "coverage": 0.16622624968213207
+      },
+      {
+        "seed": 43,
+        "recall": 0.7988351254480287,
+        "fpr": 0.01326797385620915,
+        "coverage": 0.16622624968213207
+      },
+      {
+        "seed": 44,
+        "recall": 0.782258064516129,
+        "fpr": 0.01,
+        "coverage": 0.16622624968213207
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "generative_gru",
+    "policy": "ever_alert",
+    "budget": 256,
+    "wrappers": 6,
+    "recall": 0.6903590866852515,
+    "fpr": 0.009978213507625273,
+    "coverage": 0.04133366964249317,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.48998407009159695,
+        "fpr": 0.006666666666666667,
+        "coverage": 0.04133366964249317
+      },
+      {
+        "seed": 43,
+        "recall": 0.7988351254480287,
+        "fpr": 0.01326797385620915,
+        "coverage": 0.04133366964249317
+      },
+      {
+        "seed": 44,
+        "recall": 0.782258064516129,
+        "fpr": 0.01,
+        "coverage": 0.04133366964249317
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "generative_gru",
+    "policy": "prefix",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.7427552104075402,
+    "fpr": 0.018649237472766884,
+    "coverage": 0.8353125709743358,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.7395360414177619,
+        "fpr": 0.016405228758169934,
+        "coverage": 0.8353125709743358
+      },
+      {
+        "seed": 43,
+        "recall": 0.7312923138191957,
+        "fpr": 0.016470588235294115,
+        "coverage": 0.8353125709743358
+      },
+      {
+        "seed": 44,
+        "recall": 0.7574372759856631,
+        "fpr": 0.023071895424836602,
+        "coverage": 0.8353125709743358
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "generative_gru",
+    "policy": "prefix",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.4703172706756937,
+    "fpr": 0.0033333333333333335,
+    "coverage": 0.6219238509679686,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.02168458781362007,
+        "fpr": 0.0033333333333333335,
+        "coverage": 0.6219238509679686
+      },
+      {
+        "seed": 43,
+        "recall": 0.7153325368379132,
+        "fpr": 0.0,
+        "coverage": 0.6219238509679686
+      },
+      {
+        "seed": 44,
+        "recall": 0.6739346873755476,
+        "fpr": 0.006666666666666667,
+        "coverage": 0.6219238509679686
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "generative_gru",
+    "policy": "prefix",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.5068498606133014,
+    "fpr": 0.031111111111111114,
+    "coverage": 0.41819887518416926,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.5014137793707686,
+        "fpr": 0.03333333333333333,
+        "coverage": 0.41819887518416926
+      },
+      {
+        "seed": 43,
+        "recall": 0.5095679012345679,
+        "fpr": 0.05333333333333334,
+        "coverage": 0.41819887518416926
+      },
+      {
+        "seed": 44,
+        "recall": 0.5095679012345679,
+        "fpr": 0.006666666666666667,
+        "coverage": 0.41819887518416926
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "linear_conditional_llr",
+    "policy": "ever_alert",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.7409498207885306,
+    "fpr": 0.18300904977375565,
+    "coverage": 0.8353125709743358,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.7409498207885306,
+        "fpr": 0.18300904977375565,
+        "coverage": 0.8353125709743358
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "linear_conditional_llr",
+    "policy": "ever_alert",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.7655913978494624,
+    "fpr": 0.17660130718954248,
+    "coverage": 0.6219238509679686,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.7655913978494624,
+        "fpr": 0.17660130718954248,
+        "coverage": 0.6219238509679686
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "linear_conditional_llr",
+    "policy": "ever_alert",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.7048387096774195,
+    "fpr": 0.20666666666666667,
+    "coverage": 0.41819887518416926,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.7048387096774195,
+        "fpr": 0.20666666666666667,
+        "coverage": 0.41819887518416926
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "linear_conditional_llr",
+    "policy": "ever_alert",
+    "budget": 128,
+    "wrappers": 6,
+    "recall": 0.5580645161290322,
+    "fpr": 0.24262192056309703,
+    "coverage": 0.16622624968213207,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.5580645161290322,
+        "fpr": 0.24262192056309703,
+        "coverage": 0.16622624968213207
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "linear_conditional_llr",
+    "policy": "ever_alert",
+    "budget": 256,
+    "wrappers": 6,
+    "recall": 0.5580645161290322,
+    "fpr": 0.24262192056309703,
+    "coverage": 0.04133366964249317,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.5580645161290322,
+        "fpr": 0.24262192056309703,
+        "coverage": 0.04133366964249317
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "linear_conditional_llr",
+    "policy": "prefix",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.7298387096774194,
+    "fpr": 0.18300904977375565,
+    "coverage": 0.8353125709743358,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.7298387096774194,
+        "fpr": 0.18300904977375565,
+        "coverage": 0.8353125709743358
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "linear_conditional_llr",
+    "policy": "prefix",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.7236658701712465,
+    "fpr": 0.1366013071895425,
+    "coverage": 0.6219238509679686,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.7236658701712465,
+        "fpr": 0.1366013071895425,
+        "coverage": 0.6219238509679686
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "linear_conditional_llr",
+    "policy": "prefix",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.5123456790123456,
+    "fpr": 0.13,
+    "coverage": 0.41819887518416926,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.5123456790123456,
+        "fpr": 0.13,
+        "coverage": 0.41819887518416926
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "marginal_llr",
+    "policy": "ever_alert",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.4251792114695341,
+    "fpr": 0.006538461538461539,
+    "coverage": 0.8353125709743358,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.4251792114695341,
+        "fpr": 0.006538461538461539,
+        "coverage": 0.8353125709743358
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "marginal_llr",
+    "policy": "ever_alert",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.6340302668259657,
+    "fpr": 0.11333333333333334,
+    "coverage": 0.6219238509679686,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.6340302668259657,
+        "fpr": 0.11333333333333334,
+        "coverage": 0.6219238509679686
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "marginal_llr",
+    "policy": "ever_alert",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.5485463958582238,
+    "fpr": 0.09999999999999999,
+    "coverage": 0.41819887518416926,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.5485463958582238,
+        "fpr": 0.09999999999999999,
+        "coverage": 0.41819887518416926
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "marginal_llr",
+    "policy": "ever_alert",
+    "budget": 128,
+    "wrappers": 6,
+    "recall": 0.35953803265631223,
+    "fpr": 0.0797410759175465,
+    "coverage": 0.16622624968213207,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.35953803265631223,
+        "fpr": 0.0797410759175465,
+        "coverage": 0.16622624968213207
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "marginal_llr",
+    "policy": "ever_alert",
+    "budget": 256,
+    "wrappers": 6,
+    "recall": 0.35953803265631223,
+    "fpr": 0.10262192056309705,
+    "coverage": 0.04133366964249317,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.35953803265631223,
+        "fpr": 0.10262192056309705,
+        "coverage": 0.04133366964249317
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "marginal_llr",
+    "policy": "prefix",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.41962365591397854,
+    "fpr": 0.006538461538461539,
+    "coverage": 0.8353125709743358,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.41962365591397854,
+        "fpr": 0.006538461538461539,
+        "coverage": 0.8353125709743358
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "marginal_llr",
+    "policy": "prefix",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.6146754281162883,
+    "fpr": 0.11333333333333334,
+    "coverage": 0.6219238509679686,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.6146754281162883,
+        "fpr": 0.11333333333333334,
+        "coverage": 0.6219238509679686
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "marginal_llr",
+    "policy": "prefix",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.4988152130625249,
+    "fpr": 0.08666666666666667,
+    "coverage": 0.41819887518416926,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.4988152130625249,
+        "fpr": 0.08666666666666667,
+        "coverage": 0.41819887518416926
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "tandem_order1_gru",
+    "policy": "ever_alert",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.7430240276118414,
+    "fpr": 0.013202614379084968,
+    "coverage": 0.8353125709743358,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.743289526085225,
+        "fpr": 0.013202614379084968,
+        "coverage": 0.8353125709743358
+      },
+      {
+        "seed": 43,
+        "recall": 0.739804858622063,
+        "fpr": 0.013202614379084968,
+        "coverage": 0.8353125709743358
+      },
+      {
+        "seed": 44,
+        "recall": 0.7459776981282359,
+        "fpr": 0.013202614379084968,
+        "coverage": 0.8353125709743358
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "tandem_order1_gru",
+    "policy": "ever_alert",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.794205495818399,
+    "fpr": 0.013202614379084968,
+    "coverage": 0.6219238509679686,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.7932795698924732,
+        "fpr": 0.013202614379084968,
+        "coverage": 0.6219238509679686
+      },
+      {
+        "seed": 43,
+        "recall": 0.7960573476702509,
+        "fpr": 0.013202614379084968,
+        "coverage": 0.6219238509679686
+      },
+      {
+        "seed": 44,
+        "recall": 0.7932795698924732,
+        "fpr": 0.013202614379084968,
+        "coverage": 0.6219238509679686
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "tandem_order1_gru",
+    "policy": "ever_alert",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.7997610513739546,
+    "fpr": 0.013202614379084968,
+    "coverage": 0.41819887518416926,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.7988351254480287,
+        "fpr": 0.013202614379084968,
+        "coverage": 0.41819887518416926
+      },
+      {
+        "seed": 43,
+        "recall": 0.8016129032258065,
+        "fpr": 0.013202614379084968,
+        "coverage": 0.41819887518416926
+      },
+      {
+        "seed": 44,
+        "recall": 0.7988351254480287,
+        "fpr": 0.013202614379084968,
+        "coverage": 0.41819887518416926
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "tandem_order1_gru",
+    "policy": "ever_alert",
+    "budget": 128,
+    "wrappers": 6,
+    "recall": 0.7997610513739546,
+    "fpr": 0.013202614379084968,
+    "coverage": 0.16622624968213207,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.7988351254480287,
+        "fpr": 0.013202614379084968,
+        "coverage": 0.16622624968213207
+      },
+      {
+        "seed": 43,
+        "recall": 0.8016129032258065,
+        "fpr": 0.013202614379084968,
+        "coverage": 0.16622624968213207
+      },
+      {
+        "seed": 44,
+        "recall": 0.7988351254480287,
+        "fpr": 0.013202614379084968,
+        "coverage": 0.16622624968213207
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "tandem_order1_gru",
+    "policy": "ever_alert",
+    "budget": 256,
+    "wrappers": 6,
+    "recall": 0.7997610513739546,
+    "fpr": 0.013202614379084968,
+    "coverage": 0.04133366964249317,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.7988351254480287,
+        "fpr": 0.013202614379084968,
+        "coverage": 0.04133366964249317
+      },
+      {
+        "seed": 43,
+        "recall": 0.8016129032258065,
+        "fpr": 0.013202614379084968,
+        "coverage": 0.04133366964249317
+      },
+      {
+        "seed": 44,
+        "recall": 0.7988351254480287,
+        "fpr": 0.013202614379084968,
+        "coverage": 0.04133366964249317
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "tandem_order1_gru",
+    "policy": "prefix",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.7271638125580777,
+    "fpr": 0.015381263616557733,
+    "coverage": 0.8353125709743358,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.7346873755475906,
+        "fpr": 0.016470588235294115,
+        "coverage": 0.8353125709743358
+      },
+      {
+        "seed": 43,
+        "recall": 0.7257367582636399,
+        "fpr": 0.013202614379084968,
+        "coverage": 0.8353125709743358
+      },
+      {
+        "seed": 44,
+        "recall": 0.7210673038630029,
+        "fpr": 0.016470588235294115,
+        "coverage": 0.8353125709743358
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "tandem_order1_gru",
+    "policy": "prefix",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.7181401831939467,
+    "fpr": 0.007625272331154685,
+    "coverage": 0.6219238509679686,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.718110314615691,
+        "fpr": 0.00980392156862745,
+        "coverage": 0.6219238509679686
+      },
+      {
+        "seed": 43,
+        "recall": 0.7236658701712465,
+        "fpr": 0.0032679738562091504,
+        "coverage": 0.6219238509679686
+      },
+      {
+        "seed": 44,
+        "recall": 0.7126443647949025,
+        "fpr": 0.00980392156862745,
+        "coverage": 0.6219238509679686
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "down",
+    "method": "tandem_order1_gru",
+    "policy": "prefix",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.5051772202309835,
+    "fpr": 0.03316155522037876,
+    "coverage": 0.41819887518416926,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.5042811628833134,
+        "fpr": 0.033139768728004025,
+        "coverage": 0.41819887518416926
+      },
+      {
+        "seed": 43,
+        "recall": 0.5069693349263241,
+        "fpr": 0.039871794871794874,
+        "coverage": 0.41819887518416926
+      },
+      {
+        "seed": 44,
+        "recall": 0.5042811628833134,
+        "fpr": 0.02647310206133736,
+        "coverage": 0.41819887518416926
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "bce_gru",
+    "policy": "ever_alert",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.7410095579450419,
+    "fpr": 0.0588235294117647,
+    "coverage": 0.8374238208797032,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.7438172043010755,
+        "fpr": 0.0032679738562091504,
+        "coverage": 0.8374238208797032
+      },
+      {
+        "seed": 43,
+        "recall": 0.7410394265232977,
+        "fpr": 0.0032679738562091504,
+        "coverage": 0.8374238208797032
+      },
+      {
+        "seed": 44,
+        "recall": 0.7381720430107528,
+        "fpr": 0.1699346405228758,
+        "coverage": 0.8374238208797032
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "bce_gru",
+    "policy": "ever_alert",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.7824074074074073,
+    "fpr": 0.06549019607843137,
+    "coverage": 0.5685485420779538,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.7989247311827956,
+        "fpr": 0.016601307189542485,
+        "coverage": 0.5685485420779538
+      },
+      {
+        "seed": 43,
+        "recall": 0.7933691756272401,
+        "fpr": 0.023267973856209146,
+        "coverage": 0.5685485420779538
+      },
+      {
+        "seed": 44,
+        "recall": 0.7549283154121863,
+        "fpr": 0.1566013071895425,
+        "coverage": 0.5685485420779538
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "bce_gru",
+    "policy": "ever_alert",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.7824671445639186,
+    "fpr": 0.052156862745098044,
+    "coverage": 0.31141281876575994,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.7989247311827956,
+        "fpr": 0.016601307189542485,
+        "coverage": 0.31141281876575994
+      },
+      {
+        "seed": 43,
+        "recall": 0.7961469534050178,
+        "fpr": 0.036601307189542485,
+        "coverage": 0.31141281876575994
+      },
+      {
+        "seed": 44,
+        "recall": 0.7523297491039426,
+        "fpr": 0.10326797385620916,
+        "coverage": 0.31141281876575994
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "bce_gru",
+    "policy": "ever_alert",
+    "budget": 128,
+    "wrappers": 6,
+    "recall": 0.7824671445639186,
+    "fpr": 0.052156862745098044,
+    "coverage": 0.07429629856100445,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.7989247311827956,
+        "fpr": 0.016601307189542485,
+        "coverage": 0.07429629856100445
+      },
+      {
+        "seed": 43,
+        "recall": 0.7961469534050178,
+        "fpr": 0.036601307189542485,
+        "coverage": 0.07429629856100445
+      },
+      {
+        "seed": 44,
+        "recall": 0.7523297491039426,
+        "fpr": 0.10326797385620916,
+        "coverage": 0.07429629856100445
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "bce_gru",
+    "policy": "ever_alert",
+    "budget": 256,
+    "wrappers": 6,
+    "recall": 0.7824671445639186,
+    "fpr": 0.052156862745098044,
+    "coverage": 0.00766941391941392,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.7989247311827956,
+        "fpr": 0.016601307189542485,
+        "coverage": 0.00766941391941392
+      },
+      {
+        "seed": 43,
+        "recall": 0.7961469534050178,
+        "fpr": 0.036601307189542485,
+        "coverage": 0.00766941391941392
+      },
+      {
+        "seed": 44,
+        "recall": 0.7523297491039426,
+        "fpr": 0.10326797385620916,
+        "coverage": 0.00766941391941392
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "bce_gru",
+    "policy": "prefix",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.7227001194743131,
+    "fpr": 0.06753812636165578,
+    "coverage": 0.8374238208797032,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.7190860215053764,
+        "fpr": 0.00980392156862745,
+        "coverage": 0.8374238208797032
+      },
+      {
+        "seed": 43,
+        "recall": 0.7245519713261649,
+        "fpr": 0.013071895424836602,
+        "coverage": 0.8374238208797032
+      },
+      {
+        "seed": 44,
+        "recall": 0.7244623655913979,
+        "fpr": 0.17973856209150327,
+        "coverage": 0.8374238208797032
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "bce_gru",
+    "policy": "prefix",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.6345513075799812,
+    "fpr": 0.05877995642701526,
+    "coverage": 0.5685485420779538,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.6464257268020708,
+        "fpr": 0.04666666666666667,
+        "coverage": 0.5685485420779538
+      },
+      {
+        "seed": 43,
+        "recall": 0.6464257268020708,
+        "fpr": 0.06326797385620915,
+        "coverage": 0.5685485420779538
+      },
+      {
+        "seed": 44,
+        "recall": 0.6108024691358024,
+        "fpr": 0.06640522875816994,
+        "coverage": 0.5685485420779538
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "bce_gru",
+    "policy": "prefix",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.3743594849329616,
+    "fpr": 0.08,
+    "coverage": 0.31141281876575994,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.344115890083632,
+        "fpr": 0.08,
+        "coverage": 0.31141281876575994
+      },
+      {
+        "seed": 43,
+        "recall": 0.3839705296694544,
+        "fpr": 0.08,
+        "coverage": 0.31141281876575994
+      },
+      {
+        "seed": 44,
+        "recall": 0.3949920350457985,
+        "fpr": 0.08,
+        "coverage": 0.31141281876575994
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "causal_statistics_lr",
+    "policy": "ever_alert",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.4781362007168459,
+    "fpr": 0.16666666666666666,
+    "coverage": 0.8374238208797032,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.4781362007168459,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.8374238208797032
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "causal_statistics_lr",
+    "policy": "ever_alert",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.4781362007168459,
+    "fpr": 0.16666666666666666,
+    "coverage": 0.5685485420779538,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.4781362007168459,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.5685485420779538
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "causal_statistics_lr",
+    "policy": "ever_alert",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.4781362007168459,
+    "fpr": 0.16666666666666666,
+    "coverage": 0.31141281876575994,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.4781362007168459,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.31141281876575994
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "causal_statistics_lr",
+    "policy": "ever_alert",
+    "budget": 128,
+    "wrappers": 6,
+    "recall": 0.4781362007168459,
+    "fpr": 0.16666666666666666,
+    "coverage": 0.07429629856100445,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.4781362007168459,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.07429629856100445
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "causal_statistics_lr",
+    "policy": "ever_alert",
+    "budget": 256,
+    "wrappers": 6,
+    "recall": 0.4781362007168459,
+    "fpr": 0.16666666666666666,
+    "coverage": 0.00766941391941392,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.4781362007168459,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.00766941391941392
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "causal_statistics_lr",
+    "policy": "prefix",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.7271505376344086,
+    "fpr": 0.16653594771241828,
+    "coverage": 0.8374238208797032,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.7271505376344086,
+        "fpr": 0.16653594771241828,
+        "coverage": 0.8374238208797032
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "causal_statistics_lr",
+    "policy": "prefix",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.6491138988450815,
+    "fpr": 0.12980392156862744,
+    "coverage": 0.5685485420779538,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.6491138988450815,
+        "fpr": 0.12980392156862744,
+        "coverage": 0.5685485420779538
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "causal_statistics_lr",
+    "policy": "prefix",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.38943647949024296,
+    "fpr": 0.06954248366013073,
+    "coverage": 0.31141281876575994,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.38943647949024296,
+        "fpr": 0.06954248366013073,
+        "coverage": 0.31141281876575994
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "generative_gru",
+    "policy": "ever_alert",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.7290488517191026,
+    "fpr": 0.006535947712418301,
+    "coverage": 0.8374238208797032,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.708193946634807,
+        "fpr": 0.0032679738562091504,
+        "coverage": 0.8374238208797032
+      },
+      {
+        "seed": 43,
+        "recall": 0.6992035045798485,
+        "fpr": 0.00980392156862745,
+        "coverage": 0.8374238208797032
+      },
+      {
+        "seed": 44,
+        "recall": 0.7797491039426524,
+        "fpr": 0.006535947712418301,
+        "coverage": 0.8374238208797032
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "generative_gru",
+    "policy": "ever_alert",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.7822281959378734,
+    "fpr": 0.03882352941176471,
+    "coverage": 0.5685485420779538,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.7794802867383512,
+        "fpr": 0.04326797385620915,
+        "coverage": 0.5685485420779538
+      },
+      {
+        "seed": 43,
+        "recall": 0.7767025089605735,
+        "fpr": 0.013202614379084968,
+        "coverage": 0.5685485420779538
+      },
+      {
+        "seed": 44,
+        "recall": 0.7905017921146954,
+        "fpr": 0.06,
+        "coverage": 0.5685485420779538
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "generative_gru",
+    "policy": "ever_alert",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.7822281959378734,
+    "fpr": 0.04104575163398693,
+    "coverage": 0.31141281876575994,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.7794802867383512,
+        "fpr": 0.04326797385620915,
+        "coverage": 0.31141281876575994
+      },
+      {
+        "seed": 43,
+        "recall": 0.7793906810035843,
+        "fpr": 0.013202614379084968,
+        "coverage": 0.31141281876575994
+      },
+      {
+        "seed": 44,
+        "recall": 0.7878136200716845,
+        "fpr": 0.06666666666666667,
+        "coverage": 0.31141281876575994
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "generative_gru",
+    "policy": "ever_alert",
+    "budget": 128,
+    "wrappers": 6,
+    "recall": 0.7822281959378734,
+    "fpr": 0.04104575163398693,
+    "coverage": 0.07429629856100445,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.7794802867383512,
+        "fpr": 0.04326797385620915,
+        "coverage": 0.07429629856100445
+      },
+      {
+        "seed": 43,
+        "recall": 0.7793906810035843,
+        "fpr": 0.013202614379084968,
+        "coverage": 0.07429629856100445
+      },
+      {
+        "seed": 44,
+        "recall": 0.7878136200716845,
+        "fpr": 0.06666666666666667,
+        "coverage": 0.07429629856100445
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "generative_gru",
+    "policy": "ever_alert",
+    "budget": 256,
+    "wrappers": 6,
+    "recall": 0.7822281959378734,
+    "fpr": 0.04104575163398693,
+    "coverage": 0.00766941391941392,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.7794802867383512,
+        "fpr": 0.04326797385620915,
+        "coverage": 0.00766941391941392
+      },
+      {
+        "seed": 43,
+        "recall": 0.7793906810035843,
+        "fpr": 0.013202614379084968,
+        "coverage": 0.00766941391941392
+      },
+      {
+        "seed": 44,
+        "recall": 0.7878136200716845,
+        "fpr": 0.06666666666666667,
+        "coverage": 0.00766941391941392
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "generative_gru",
+    "policy": "prefix",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.6928547723350591,
+    "fpr": 0.006535947712418301,
+    "coverage": 0.8374238208797032,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.6626941457586619,
+        "fpr": 0.006535947712418301,
+        "coverage": 0.8374238208797032
+      },
+      {
+        "seed": 43,
+        "recall": 0.682805655117483,
+        "fpr": 0.006535947712418301,
+        "coverage": 0.8374238208797032
+      },
+      {
+        "seed": 44,
+        "recall": 0.7330645161290322,
+        "fpr": 0.006535947712418301,
+        "coverage": 0.8374238208797032
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "generative_gru",
+    "policy": "prefix",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.6454400637196335,
+    "fpr": 0.09555555555555555,
+    "coverage": 0.5685485420779538,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.6463361210673038,
+        "fpr": 0.12,
+        "coverage": 0.5685485420779538
+      },
+      {
+        "seed": 43,
+        "recall": 0.6491138988450815,
+        "fpr": 0.06666666666666667,
+        "coverage": 0.5685485420779538
+      },
+      {
+        "seed": 44,
+        "recall": 0.6408701712465152,
+        "fpr": 0.09999999999999999,
+        "coverage": 0.5685485420779538
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "generative_gru",
+    "policy": "prefix",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.3967542811628833,
+    "fpr": 0.12666666666666668,
+    "coverage": 0.31141281876575994,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.39768020708880925,
+        "fpr": 0.12666666666666668,
+        "coverage": 0.31141281876575994
+      },
+      {
+        "seed": 43,
+        "recall": 0.39768020708880925,
+        "fpr": 0.12666666666666668,
+        "coverage": 0.31141281876575994
+      },
+      {
+        "seed": 44,
+        "recall": 0.3949024293110315,
+        "fpr": 0.12666666666666668,
+        "coverage": 0.31141281876575994
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "linear_conditional_llr",
+    "policy": "ever_alert",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.7189964157706094,
+    "fpr": 0.1699346405228758,
+    "coverage": 0.8374238208797032,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.7189964157706094,
+        "fpr": 0.1699346405228758,
+        "coverage": 0.8374238208797032
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "linear_conditional_llr",
+    "policy": "ever_alert",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.7269713261648745,
+    "fpr": 0.2333333333333333,
+    "coverage": 0.5685485420779538,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.7269713261648745,
+        "fpr": 0.2333333333333333,
+        "coverage": 0.5685485420779538
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "linear_conditional_llr",
+    "policy": "ever_alert",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.5668458781362008,
+    "fpr": 0.26666666666666666,
+    "coverage": 0.31141281876575994,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.5668458781362008,
+        "fpr": 0.26666666666666666,
+        "coverage": 0.31141281876575994
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "linear_conditional_llr",
+    "policy": "ever_alert",
+    "budget": 128,
+    "wrappers": 6,
+    "recall": 0.4895161290322581,
+    "fpr": 0.24595525389643033,
+    "coverage": 0.07429629856100445,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.4895161290322581,
+        "fpr": 0.24595525389643033,
+        "coverage": 0.07429629856100445
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "linear_conditional_llr",
+    "policy": "ever_alert",
+    "budget": 256,
+    "wrappers": 6,
+    "recall": 0.4895161290322581,
+    "fpr": 0.24595525389643033,
+    "coverage": 0.00766941391941392,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.4895161290322581,
+        "fpr": 0.24595525389643033,
+        "coverage": 0.00766941391941392
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "linear_conditional_llr",
+    "policy": "prefix",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.7163082437275986,
+    "fpr": 0.1699346405228758,
+    "coverage": 0.8374238208797032,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.7163082437275986,
+        "fpr": 0.1699346405228758,
+        "coverage": 0.8374238208797032
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "linear_conditional_llr",
+    "policy": "prefix",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.6518916766228593,
+    "fpr": 0.18666666666666668,
+    "coverage": 0.5685485420779538,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.6518916766228593,
+        "fpr": 0.18666666666666668,
+        "coverage": 0.5685485420779538
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "linear_conditional_llr",
+    "policy": "prefix",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.39768020708880925,
+    "fpr": 0.12666666666666668,
+    "coverage": 0.31141281876575994,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.39768020708880925,
+        "fpr": 0.12666666666666668,
+        "coverage": 0.31141281876575994
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "marginal_llr",
+    "policy": "ever_alert",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.7077956989247313,
+    "fpr": 0.16666666666666666,
+    "coverage": 0.8374238208797032,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.7077956989247313,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.8374238208797032
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "marginal_llr",
+    "policy": "ever_alert",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.5918458781362007,
+    "fpr": 0.12,
+    "coverage": 0.5685485420779538,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.5918458781362007,
+        "fpr": 0.12,
+        "coverage": 0.5685485420779538
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "marginal_llr",
+    "policy": "ever_alert",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.49432497013142185,
+    "fpr": 0.12,
+    "coverage": 0.31141281876575994,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.49432497013142185,
+        "fpr": 0.12,
+        "coverage": 0.31141281876575994
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "marginal_llr",
+    "policy": "ever_alert",
+    "budget": 128,
+    "wrappers": 6,
+    "recall": 0.4104639585822382,
+    "fpr": 0.11595525389643037,
+    "coverage": 0.07429629856100445,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.4104639585822382,
+        "fpr": 0.11595525389643037,
+        "coverage": 0.07429629856100445
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "marginal_llr",
+    "policy": "ever_alert",
+    "budget": 256,
+    "wrappers": 6,
+    "recall": 0.4104639585822382,
+    "fpr": 0.11595525389643037,
+    "coverage": 0.00766941391941392,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.4104639585822382,
+        "fpr": 0.11595525389643037,
+        "coverage": 0.00766941391941392
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "marginal_llr",
+    "policy": "prefix",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.7023297491039426,
+    "fpr": 0.16666666666666666,
+    "coverage": 0.8374238208797032,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.7023297491039426,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.8374238208797032
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "marginal_llr",
+    "policy": "prefix",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.5581640780565512,
+    "fpr": 0.12,
+    "coverage": 0.5685485420779538,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.5581640780565512,
+        "fpr": 0.12,
+        "coverage": 0.5685485420779538
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "marginal_llr",
+    "policy": "prefix",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.3922142572680207,
+    "fpr": 0.12666666666666668,
+    "coverage": 0.31141281876575994,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.3922142572680207,
+        "fpr": 0.12666666666666668,
+        "coverage": 0.31141281876575994
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "tandem_order1_gru",
+    "policy": "ever_alert",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.7410394265232977,
+    "fpr": 0.16108932461873637,
+    "coverage": 0.8374238208797032,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.7410394265232977,
+        "fpr": 0.14993464052287583,
+        "coverage": 0.8374238208797032
+      },
+      {
+        "seed": 43,
+        "recall": 0.7438172043010755,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.8374238208797032
+      },
+      {
+        "seed": 44,
+        "recall": 0.7382616487455197,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.8374238208797032
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "tandem_order1_gru",
+    "policy": "ever_alert",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.7924731182795699,
+    "fpr": 0.1433115468409586,
+    "coverage": 0.5685485420779538,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.7906810035842294,
+        "fpr": 0.0966013071895425,
+        "coverage": 0.5685485420779538
+      },
+      {
+        "seed": 43,
+        "recall": 0.7961469534050178,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.5685485420779538
+      },
+      {
+        "seed": 44,
+        "recall": 0.7905913978494623,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.5685485420779538
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "tandem_order1_gru",
+    "policy": "ever_alert",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.795221027479092,
+    "fpr": 0.1433115468409586,
+    "coverage": 0.31141281876575994,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.7961469534050178,
+        "fpr": 0.0966013071895425,
+        "coverage": 0.31141281876575994
+      },
+      {
+        "seed": 43,
+        "recall": 0.7961469534050178,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.31141281876575994
+      },
+      {
+        "seed": 44,
+        "recall": 0.7933691756272401,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.31141281876575994
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "tandem_order1_gru",
+    "policy": "ever_alert",
+    "budget": 128,
+    "wrappers": 6,
+    "recall": 0.795221027479092,
+    "fpr": 0.1433115468409586,
+    "coverage": 0.07429629856100445,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.7961469534050178,
+        "fpr": 0.0966013071895425,
+        "coverage": 0.07429629856100445
+      },
+      {
+        "seed": 43,
+        "recall": 0.7961469534050178,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.07429629856100445
+      },
+      {
+        "seed": 44,
+        "recall": 0.7933691756272401,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.07429629856100445
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "tandem_order1_gru",
+    "policy": "ever_alert",
+    "budget": 256,
+    "wrappers": 6,
+    "recall": 0.795221027479092,
+    "fpr": 0.1433115468409586,
+    "coverage": 0.00766941391941392,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.7961469534050178,
+        "fpr": 0.0966013071895425,
+        "coverage": 0.00766941391941392
+      },
+      {
+        "seed": 43,
+        "recall": 0.7961469534050178,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.00766941391941392
+      },
+      {
+        "seed": 44,
+        "recall": 0.7933691756272401,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.00766941391941392
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "tandem_order1_gru",
+    "policy": "prefix",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.7227299880525687,
+    "fpr": 0.010980392156862745,
+    "coverage": 0.8374238208797032,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.7190860215053764,
+        "fpr": 0.006535947712418301,
+        "coverage": 0.8374238208797032
+      },
+      {
+        "seed": 43,
+        "recall": 0.7245519713261649,
+        "fpr": 0.013202614379084968,
+        "coverage": 0.8374238208797032
+      },
+      {
+        "seed": 44,
+        "recall": 0.7245519713261649,
+        "fpr": 0.013202614379084968,
+        "coverage": 0.8374238208797032
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "tandem_order1_gru",
+    "policy": "prefix",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.6464257268020708,
+    "fpr": 0.11555555555555556,
+    "coverage": 0.5685485420779538,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.6464257268020708,
+        "fpr": 0.10666666666666667,
+        "coverage": 0.5685485420779538
+      },
+      {
+        "seed": 43,
+        "recall": 0.6464257268020708,
+        "fpr": 0.12,
+        "coverage": 0.5685485420779538
+      },
+      {
+        "seed": 44,
+        "recall": 0.6464257268020708,
+        "fpr": 0.12,
+        "coverage": 0.5685485420779538
+      }
+    ]
+  },
+  {
+    "view": "request",
+    "direction": "up",
+    "method": "tandem_order1_gru",
+    "policy": "prefix",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.39768020708880925,
+    "fpr": 0.11333333333333334,
+    "coverage": 0.31141281876575994,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.39768020708880925,
+        "fpr": 0.11333333333333334,
+        "coverage": 0.31141281876575994
+      },
+      {
+        "seed": 43,
+        "recall": 0.39768020708880925,
+        "fpr": 0.11333333333333334,
+        "coverage": 0.31141281876575994
+      },
+      {
+        "seed": 44,
+        "recall": 0.39768020708880925,
+        "fpr": 0.11333333333333334,
+        "coverage": 0.31141281876575994
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "bce_gru",
+    "policy": "ever_alert",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.6008827824240011,
+    "fpr": 0.02888888888888889,
+    "coverage": 0.5094023524170583,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.6059538032656312,
+        "fpr": 0.02666666666666667,
+        "coverage": 0.5094023524170583
+      },
+      {
+        "seed": 43,
+        "recall": 0.5970031859816806,
+        "fpr": 0.02666666666666667,
+        "coverage": 0.5094023524170583
+      },
+      {
+        "seed": 44,
+        "recall": 0.5996913580246913,
+        "fpr": 0.03333333333333333,
+        "coverage": 0.5094023524170583
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "bce_gru",
+    "policy": "ever_alert",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.6068498606133015,
+    "fpr": 0.02888888888888889,
+    "coverage": 0.41819887518416926,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.608731581043409,
+        "fpr": 0.02666666666666667,
+        "coverage": 0.41819887518416926
+      },
+      {
+        "seed": 43,
+        "recall": 0.6059538032656312,
+        "fpr": 0.02666666666666667,
+        "coverage": 0.41819887518416926
+      },
+      {
+        "seed": 44,
+        "recall": 0.6058641975308642,
+        "fpr": 0.03333333333333333,
+        "coverage": 0.41819887518416926
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "bce_gru",
+    "policy": "ever_alert",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.6096276383910793,
+    "fpr": 0.02888888888888889,
+    "coverage": 0.2512648111912818,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.6115093588211867,
+        "fpr": 0.02666666666666667,
+        "coverage": 0.2512648111912818
+      },
+      {
+        "seed": 43,
+        "recall": 0.608731581043409,
+        "fpr": 0.02666666666666667,
+        "coverage": 0.2512648111912818
+      },
+      {
+        "seed": 44,
+        "recall": 0.608641975308642,
+        "fpr": 0.03333333333333333,
+        "coverage": 0.2512648111912818
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "bce_gru",
+    "policy": "ever_alert",
+    "budget": 128,
+    "wrappers": 6,
+    "recall": 0.612405416168857,
+    "fpr": 0.02888888888888889,
+    "coverage": 0.11039402767343943,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.6142871365989647,
+        "fpr": 0.02666666666666667,
+        "coverage": 0.11039402767343943
+      },
+      {
+        "seed": 43,
+        "recall": 0.6115093588211867,
+        "fpr": 0.02666666666666667,
+        "coverage": 0.11039402767343943
+      },
+      {
+        "seed": 44,
+        "recall": 0.6114197530864197,
+        "fpr": 0.03333333333333333,
+        "coverage": 0.11039402767343943
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "bce_gru",
+    "policy": "ever_alert",
+    "budget": 256,
+    "wrappers": 6,
+    "recall": 0.6150935882118679,
+    "fpr": 0.02888888888888889,
+    "coverage": 0.020316021418962594,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.6169753086419755,
+        "fpr": 0.02666666666666667,
+        "coverage": 0.020316021418962594
+      },
+      {
+        "seed": 43,
+        "recall": 0.6141975308641975,
+        "fpr": 0.02666666666666667,
+        "coverage": 0.020316021418962594
+      },
+      {
+        "seed": 44,
+        "recall": 0.6141079251294305,
+        "fpr": 0.03333333333333333,
+        "coverage": 0.020316021418962594
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "bce_gru",
+    "policy": "prefix",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.5303464755077658,
+    "fpr": 0.03215686274509804,
+    "coverage": 0.5094023524170583,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.5303464755077658,
+        "fpr": 0.036601307189542485,
+        "coverage": 0.5094023524170583
+      },
+      {
+        "seed": 43,
+        "recall": 0.5303464755077658,
+        "fpr": 0.02993464052287582,
+        "coverage": 0.5094023524170583
+      },
+      {
+        "seed": 44,
+        "recall": 0.5303464755077658,
+        "fpr": 0.02993464052287582,
+        "coverage": 0.5094023524170583
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "bce_gru",
+    "policy": "prefix",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.4163746183459445,
+    "fpr": 0.04,
+    "coverage": 0.41819887518416926,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.4061031461569096,
+        "fpr": 0.04,
+        "coverage": 0.41819887518416926
+      },
+      {
+        "seed": 43,
+        "recall": 0.41156909597769814,
+        "fpr": 0.04,
+        "coverage": 0.41819887518416926
+      },
+      {
+        "seed": 44,
+        "recall": 0.4314516129032258,
+        "fpr": 0.04,
+        "coverage": 0.41819887518416926
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "bce_gru",
+    "policy": "prefix",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.26850192486393204,
+    "fpr": 0.024120160884866765,
+    "coverage": 0.2512648111912818,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.2625049780963759,
+        "fpr": 0.019675716440422323,
+        "coverage": 0.2512648111912818
+      },
+      {
+        "seed": 43,
+        "recall": 0.262594583831143,
+        "fpr": 0.019675716440422323,
+        "coverage": 0.2512648111912818
+      },
+      {
+        "seed": 44,
+        "recall": 0.2804062126642772,
+        "fpr": 0.033009049773755655,
+        "coverage": 0.2512648111912818
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "causal_statistics_lr",
+    "policy": "ever_alert",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.5022899243329351,
+    "fpr": 0.04,
+    "coverage": 0.5094023524170583,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.5022899243329351,
+        "fpr": 0.04,
+        "coverage": 0.5094023524170583
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "causal_statistics_lr",
+    "policy": "ever_alert",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.5578454798884906,
+    "fpr": 0.04,
+    "coverage": 0.41819887518416926,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.5578454798884906,
+        "fpr": 0.04,
+        "coverage": 0.41819887518416926
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "causal_statistics_lr",
+    "policy": "ever_alert",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.5701911589008363,
+    "fpr": 0.04,
+    "coverage": 0.2512648111912818,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.5701911589008363,
+        "fpr": 0.04,
+        "coverage": 0.2512648111912818
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "causal_statistics_lr",
+    "policy": "ever_alert",
+    "budget": 128,
+    "wrappers": 6,
+    "recall": 0.5701911589008363,
+    "fpr": 0.04,
+    "coverage": 0.11039402767343943,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.5701911589008363,
+        "fpr": 0.04,
+        "coverage": 0.11039402767343943
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "causal_statistics_lr",
+    "policy": "ever_alert",
+    "budget": 256,
+    "wrappers": 6,
+    "recall": 0.572879330943847,
+    "fpr": 0.04,
+    "coverage": 0.020316021418962594,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.572879330943847,
+        "fpr": 0.04,
+        "coverage": 0.020316021418962594
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "causal_statistics_lr",
+    "policy": "prefix",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.46019514137793704,
+    "fpr": 0.02666666666666667,
+    "coverage": 0.5094023524170583,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.46019514137793704,
+        "fpr": 0.02666666666666667,
+        "coverage": 0.5094023524170583
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "causal_statistics_lr",
+    "policy": "prefix",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.4419454400637197,
+    "fpr": 0.02,
+    "coverage": 0.41819887518416926,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.4419454400637197,
+        "fpr": 0.02,
+        "coverage": 0.41819887518416926
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "causal_statistics_lr",
+    "policy": "prefix",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.3581740342493031,
+    "fpr": 0.0662770236299648,
+    "coverage": 0.2512648111912818,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.3581740342493031,
+        "fpr": 0.0662770236299648,
+        "coverage": 0.2512648111912818
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "generative_gru",
+    "policy": "ever_alert",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.2840534979423868,
+    "fpr": 0.02666666666666667,
+    "coverage": 0.5094023524170583,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.2217741935483871,
+        "fpr": 0.02666666666666667,
+        "coverage": 0.5094023524170583
+      },
+      {
+        "seed": 43,
+        "recall": 0.4142572680207089,
+        "fpr": 0.02666666666666667,
+        "coverage": 0.5094023524170583
+      },
+      {
+        "seed": 44,
+        "recall": 0.21612903225806449,
+        "fpr": 0.02666666666666667,
+        "coverage": 0.5094023524170583
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "generative_gru",
+    "policy": "ever_alert",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.4665737422009824,
+    "fpr": 0.02888888888888889,
+    "coverage": 0.41819887518416926,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.43241736360015937,
+        "fpr": 0.02666666666666667,
+        "coverage": 0.41819887518416926
+      },
+      {
+        "seed": 43,
+        "recall": 0.5328554360812426,
+        "fpr": 0.03333333333333333,
+        "coverage": 0.41819887518416926
+      },
+      {
+        "seed": 44,
+        "recall": 0.4344484269215452,
+        "fpr": 0.02666666666666667,
+        "coverage": 0.41819887518416926
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "generative_gru",
+    "policy": "ever_alert",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.5121764237355636,
+    "fpr": 0.02888888888888889,
+    "coverage": 0.2512648111912818,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.5149542015133414,
+        "fpr": 0.02666666666666667,
+        "coverage": 0.2512648111912818
+      },
+      {
+        "seed": 43,
+        "recall": 0.5466547192353645,
+        "fpr": 0.03333333333333333,
+        "coverage": 0.2512648111912818
+      },
+      {
+        "seed": 44,
+        "recall": 0.4749203504579849,
+        "fpr": 0.02666666666666667,
+        "coverage": 0.2512648111912818
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "generative_gru",
+    "policy": "ever_alert",
+    "budget": 128,
+    "wrappers": 6,
+    "recall": 0.51698194610381,
+    "fpr": 0.02888888888888889,
+    "coverage": 0.11039402767343943,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.5204201513341299,
+        "fpr": 0.02666666666666667,
+        "coverage": 0.11039402767343943
+      },
+      {
+        "seed": 43,
+        "recall": 0.5494324970131422,
+        "fpr": 0.03333333333333333,
+        "coverage": 0.11039402767343943
+      },
+      {
+        "seed": 44,
+        "recall": 0.48109318996415773,
+        "fpr": 0.02666666666666667,
+        "coverage": 0.11039402767343943
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "generative_gru",
+    "policy": "ever_alert",
+    "budget": 256,
+    "wrappers": 6,
+    "recall": 0.51698194610381,
+    "fpr": 0.02888888888888889,
+    "coverage": 0.020316021418962594,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.5204201513341299,
+        "fpr": 0.02666666666666667,
+        "coverage": 0.020316021418962594
+      },
+      {
+        "seed": 43,
+        "recall": 0.5494324970131422,
+        "fpr": 0.03333333333333333,
+        "coverage": 0.020316021418962594
+      },
+      {
+        "seed": 44,
+        "recall": 0.48109318996415773,
+        "fpr": 0.02666666666666667,
+        "coverage": 0.020316021418962594
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "generative_gru",
+    "policy": "prefix",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.3785344484269215,
+    "fpr": 0.017777777777777778,
+    "coverage": 0.5094023524170583,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.3010454002389486,
+        "fpr": 0.013333333333333334,
+        "coverage": 0.5094023524170583
+      },
+      {
+        "seed": 43,
+        "recall": 0.465621266427718,
+        "fpr": 0.02,
+        "coverage": 0.5094023524170583
+      },
+      {
+        "seed": 44,
+        "recall": 0.36893667861409796,
+        "fpr": 0.02,
+        "coverage": 0.5094023524170583
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "generative_gru",
+    "policy": "prefix",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.47205296694544013,
+    "fpr": 0.015555555555555557,
+    "coverage": 0.41819887518416926,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.46834926324173637,
+        "fpr": 0.013333333333333334,
+        "coverage": 0.41819887518416926
+      },
+      {
+        "seed": 43,
+        "recall": 0.47121664675428127,
+        "fpr": 0.02,
+        "coverage": 0.41819887518416926
+      },
+      {
+        "seed": 44,
+        "recall": 0.47659299084030277,
+        "fpr": 0.013333333333333334,
+        "coverage": 0.41819887518416926
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "generative_gru",
+    "policy": "prefix",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.3581740342493031,
+    "fpr": 0.062048768225238804,
+    "coverage": 0.2512648111912818,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.3581740342493031,
+        "fpr": 0.05660130718954248,
+        "coverage": 0.2512648111912818
+      },
+      {
+        "seed": 43,
+        "recall": 0.3581740342493031,
+        "fpr": 0.06973856209150327,
+        "coverage": 0.2512648111912818
+      },
+      {
+        "seed": 44,
+        "recall": 0.3581740342493031,
+        "fpr": 0.05980643539467068,
+        "coverage": 0.2512648111912818
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "linear_conditional_llr",
+    "policy": "ever_alert",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.6054261250497809,
+    "fpr": 0.02666666666666667,
+    "coverage": 0.5094023524170583,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.6054261250497809,
+        "fpr": 0.02666666666666667,
+        "coverage": 0.5094023524170583
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "linear_conditional_llr",
+    "policy": "ever_alert",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.6280864197530863,
+    "fpr": 0.02666666666666667,
+    "coverage": 0.41819887518416926,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.6280864197530863,
+        "fpr": 0.02666666666666667,
+        "coverage": 0.41819887518416926
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "linear_conditional_llr",
+    "policy": "ever_alert",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.6418857029072083,
+    "fpr": 0.02666666666666667,
+    "coverage": 0.2512648111912818,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.6418857029072083,
+        "fpr": 0.02666666666666667,
+        "coverage": 0.2512648111912818
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "linear_conditional_llr",
+    "policy": "ever_alert",
+    "budget": 128,
+    "wrappers": 6,
+    "recall": 0.6472620469932298,
+    "fpr": 0.02666666666666667,
+    "coverage": 0.11039402767343943,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.6472620469932298,
+        "fpr": 0.02666666666666667,
+        "coverage": 0.11039402767343943
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "linear_conditional_llr",
+    "policy": "ever_alert",
+    "budget": 256,
+    "wrappers": 6,
+    "recall": 0.6499502190362405,
+    "fpr": 0.04,
+    "coverage": 0.020316021418962594,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.6499502190362405,
+        "fpr": 0.04,
+        "coverage": 0.020316021418962594
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "linear_conditional_llr",
+    "policy": "prefix",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.5452011150935882,
+    "fpr": 0.02,
+    "coverage": 0.5094023524170583,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.5452011150935882,
+        "fpr": 0.02,
+        "coverage": 0.5094023524170583
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "linear_conditional_llr",
+    "policy": "prefix",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.473904818797292,
+    "fpr": 0.013333333333333334,
+    "coverage": 0.41819887518416926,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.473904818797292,
+        "fpr": 0.013333333333333334,
+        "coverage": 0.41819887518416926
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "linear_conditional_llr",
+    "policy": "prefix",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.3581740342493031,
+    "fpr": 0.09294369029663146,
+    "coverage": 0.2512648111912818,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.3581740342493031,
+        "fpr": 0.09294369029663146,
+        "coverage": 0.2512648111912818
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "marginal_llr",
+    "policy": "ever_alert",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.5929908403026684,
+    "fpr": 0.03333333333333333,
+    "coverage": 0.5094023524170583,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.5929908403026684,
+        "fpr": 0.03333333333333333,
+        "coverage": 0.5094023524170583
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "marginal_llr",
+    "policy": "ever_alert",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.6163580246913579,
+    "fpr": 0.04,
+    "coverage": 0.41819887518416926,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.6163580246913579,
+        "fpr": 0.04,
+        "coverage": 0.41819887518416926
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "marginal_llr",
+    "policy": "ever_alert",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.6191358024691357,
+    "fpr": 0.04,
+    "coverage": 0.2512648111912818,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.6191358024691357,
+        "fpr": 0.04,
+        "coverage": 0.2512648111912818
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "marginal_llr",
+    "policy": "ever_alert",
+    "budget": 128,
+    "wrappers": 6,
+    "recall": 0.6299780963759457,
+    "fpr": 0.04,
+    "coverage": 0.11039402767343943,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.6299780963759457,
+        "fpr": 0.04,
+        "coverage": 0.11039402767343943
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "marginal_llr",
+    "policy": "ever_alert",
+    "budget": 256,
+    "wrappers": 6,
+    "recall": 0.6326662684189565,
+    "fpr": 0.04,
+    "coverage": 0.020316021418962594,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.6326662684189565,
+        "fpr": 0.04,
+        "coverage": 0.020316021418962594
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "marginal_llr",
+    "policy": "prefix",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.5300776583034648,
+    "fpr": 0.02666666666666667,
+    "coverage": 0.5094023524170583,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.5300776583034648,
+        "fpr": 0.02666666666666667,
+        "coverage": 0.5094023524170583
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "marginal_llr",
+    "policy": "prefix",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.47121664675428127,
+    "fpr": 0.02666666666666667,
+    "coverage": 0.41819887518416926,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.47121664675428127,
+        "fpr": 0.02666666666666667,
+        "coverage": 0.41819887518416926
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "marginal_llr",
+    "policy": "prefix",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.3581740342493031,
+    "fpr": 0.08640774258421317,
+    "coverage": 0.2512648111912818,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.3581740342493031,
+        "fpr": 0.08640774258421317,
+        "coverage": 0.2512648111912818
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "tandem_order1_gru",
+    "policy": "ever_alert",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.6175627240143369,
+    "fpr": 0.03333333333333333,
+    "coverage": 0.5094023524170583,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.6202807646356033,
+        "fpr": 0.03333333333333333,
+        "coverage": 0.5094023524170583
+      },
+      {
+        "seed": 43,
+        "recall": 0.6175925925925926,
+        "fpr": 0.03333333333333333,
+        "coverage": 0.5094023524170583
+      },
+      {
+        "seed": 44,
+        "recall": 0.6148148148148148,
+        "fpr": 0.03333333333333333,
+        "coverage": 0.5094023524170583
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "tandem_order1_gru",
+    "policy": "ever_alert",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.6203405017921146,
+    "fpr": 0.03333333333333333,
+    "coverage": 0.41819887518416926,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.6230585424133811,
+        "fpr": 0.03333333333333333,
+        "coverage": 0.41819887518416926
+      },
+      {
+        "seed": 43,
+        "recall": 0.6203703703703703,
+        "fpr": 0.03333333333333333,
+        "coverage": 0.41819887518416926
+      },
+      {
+        "seed": 44,
+        "recall": 0.6175925925925926,
+        "fpr": 0.03333333333333333,
+        "coverage": 0.41819887518416926
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "tandem_order1_gru",
+    "policy": "ever_alert",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.6203405017921146,
+    "fpr": 0.03333333333333333,
+    "coverage": 0.2512648111912818,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.6230585424133811,
+        "fpr": 0.03333333333333333,
+        "coverage": 0.2512648111912818
+      },
+      {
+        "seed": 43,
+        "recall": 0.6203703703703703,
+        "fpr": 0.03333333333333333,
+        "coverage": 0.2512648111912818
+      },
+      {
+        "seed": 44,
+        "recall": 0.6175925925925926,
+        "fpr": 0.03333333333333333,
+        "coverage": 0.2512648111912818
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "tandem_order1_gru",
+    "policy": "ever_alert",
+    "budget": 128,
+    "wrappers": 6,
+    "recall": 0.6203405017921146,
+    "fpr": 0.03333333333333333,
+    "coverage": 0.11039402767343943,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.6230585424133811,
+        "fpr": 0.03333333333333333,
+        "coverage": 0.11039402767343943
+      },
+      {
+        "seed": 43,
+        "recall": 0.6203703703703703,
+        "fpr": 0.03333333333333333,
+        "coverage": 0.11039402767343943
+      },
+      {
+        "seed": 44,
+        "recall": 0.6175925925925926,
+        "fpr": 0.03333333333333333,
+        "coverage": 0.11039402767343943
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "tandem_order1_gru",
+    "policy": "ever_alert",
+    "budget": 256,
+    "wrappers": 6,
+    "recall": 0.6230286738351255,
+    "fpr": 0.03333333333333333,
+    "coverage": 0.020316021418962594,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.6257467144563919,
+        "fpr": 0.03333333333333333,
+        "coverage": 0.020316021418962594
+      },
+      {
+        "seed": 43,
+        "recall": 0.6230585424133811,
+        "fpr": 0.03333333333333333,
+        "coverage": 0.020316021418962594
+      },
+      {
+        "seed": 44,
+        "recall": 0.6202807646356033,
+        "fpr": 0.03333333333333333,
+        "coverage": 0.020316021418962594
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "tandem_order1_gru",
+    "policy": "prefix",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.5461270410195141,
+    "fpr": 0.02888888888888889,
+    "coverage": 0.5094023524170583,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.5479788928713659,
+        "fpr": 0.02666666666666667,
+        "coverage": 0.5094023524170583
+      },
+      {
+        "seed": 43,
+        "recall": 0.5424233373158104,
+        "fpr": 0.02666666666666667,
+        "coverage": 0.5094023524170583
+      },
+      {
+        "seed": 44,
+        "recall": 0.5479788928713659,
+        "fpr": 0.03333333333333333,
+        "coverage": 0.5094023524170583
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "tandem_order1_gru",
+    "policy": "prefix",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.4731581043409001,
+    "fpr": 0.04,
+    "coverage": 0.41819887518416926,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.47408403026682605,
+        "fpr": 0.04,
+        "coverage": 0.41819887518416926
+      },
+      {
+        "seed": 43,
+        "recall": 0.47408403026682605,
+        "fpr": 0.04,
+        "coverage": 0.41819887518416926
+      },
+      {
+        "seed": 44,
+        "recall": 0.4713062524890483,
+        "fpr": 0.04,
+        "coverage": 0.41819887518416926
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "down",
+    "method": "tandem_order1_gru",
+    "policy": "prefix",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.35548586220629236,
+    "fpr": 0.07072146807440925,
+    "coverage": 0.2512648111912818,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.35548586220629236,
+        "fpr": 0.0662770236299648,
+        "coverage": 0.2512648111912818
+      },
+      {
+        "seed": 43,
+        "recall": 0.35548586220629236,
+        "fpr": 0.07294369029663147,
+        "coverage": 0.2512648111912818
+      },
+      {
+        "seed": 44,
+        "recall": 0.35548586220629236,
+        "fpr": 0.07294369029663147,
+        "coverage": 0.2512648111912818
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "bce_gru",
+    "policy": "ever_alert",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.39847670250896056,
+    "fpr": 0.09333333333333334,
+    "coverage": 0.4399329638300227,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.4021804062126642,
+        "fpr": 0.09333333333333334,
+        "coverage": 0.4399329638300227
+      },
+      {
+        "seed": 43,
+        "recall": 0.3966248506571087,
+        "fpr": 0.09333333333333334,
+        "coverage": 0.4399329638300227
+      },
+      {
+        "seed": 44,
+        "recall": 0.3966248506571087,
+        "fpr": 0.09333333333333334,
+        "coverage": 0.4399329638300227
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "bce_gru",
+    "policy": "ever_alert",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.40761648745519713,
+    "fpr": 0.09333333333333334,
+    "coverage": 0.31141281876575994,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.41311230585424136,
+        "fpr": 0.09333333333333334,
+        "coverage": 0.31141281876575994
+      },
+      {
+        "seed": 43,
+        "recall": 0.40486857825567507,
+        "fpr": 0.09333333333333334,
+        "coverage": 0.31141281876575994
+      },
+      {
+        "seed": 44,
+        "recall": 0.40486857825567507,
+        "fpr": 0.09333333333333334,
+        "coverage": 0.31141281876575994
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "bce_gru",
+    "policy": "ever_alert",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.41215651135005976,
+    "fpr": 0.09333333333333334,
+    "coverage": 0.15045654089771734,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.4158004778972521,
+        "fpr": 0.09333333333333334,
+        "coverage": 0.15045654089771734
+      },
+      {
+        "seed": 43,
+        "recall": 0.4103345280764636,
+        "fpr": 0.09333333333333334,
+        "coverage": 0.15045654089771734
+      },
+      {
+        "seed": 44,
+        "recall": 0.4103345280764636,
+        "fpr": 0.09333333333333334,
+        "coverage": 0.15045654089771734
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "bce_gru",
+    "policy": "ever_alert",
+    "budget": 128,
+    "wrappers": 6,
+    "recall": 0.4148446833930705,
+    "fpr": 0.09333333333333334,
+    "coverage": 0.046026893085716614,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.41848864994026286,
+        "fpr": 0.09333333333333334,
+        "coverage": 0.046026893085716614
+      },
+      {
+        "seed": 43,
+        "recall": 0.41302270011947434,
+        "fpr": 0.09333333333333334,
+        "coverage": 0.046026893085716614
+      },
+      {
+        "seed": 44,
+        "recall": 0.41302270011947434,
+        "fpr": 0.09333333333333334,
+        "coverage": 0.046026893085716614
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "bce_gru",
+    "policy": "ever_alert",
+    "budget": 256,
+    "wrappers": 6,
+    "recall": 0.41762246117084834,
+    "fpr": 0.09333333333333334,
+    "coverage": 0.00766941391941392,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.4212664277180407,
+        "fpr": 0.09333333333333334,
+        "coverage": 0.00766941391941392
+      },
+      {
+        "seed": 43,
+        "recall": 0.41580047789725216,
+        "fpr": 0.09333333333333334,
+        "coverage": 0.00766941391941392
+      },
+      {
+        "seed": 44,
+        "recall": 0.4158004778972521,
+        "fpr": 0.09333333333333334,
+        "coverage": 0.00766941391941392
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "bce_gru",
+    "policy": "prefix",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.2894165671047391,
+    "fpr": 0.07333333333333333,
+    "coverage": 0.4399329638300227,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.28212863401035443,
+        "fpr": 0.07333333333333333,
+        "coverage": 0.4399329638300227
+      },
+      {
+        "seed": 43,
+        "recall": 0.30130426125049786,
+        "fpr": 0.07333333333333333,
+        "coverage": 0.4399329638300227
+      },
+      {
+        "seed": 44,
+        "recall": 0.2848168060533652,
+        "fpr": 0.07333333333333333,
+        "coverage": 0.4399329638300227
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "bce_gru",
+    "policy": "prefix",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.3314018319394663,
+    "fpr": 0.0742483660130719,
+    "coverage": 0.31141281876575994,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.34517124651533254,
+        "fpr": 0.07647058823529412,
+        "coverage": 0.31141281876575994
+      },
+      {
+        "seed": 43,
+        "recall": 0.32035045798486655,
+        "fpr": 0.06980392156862746,
+        "coverage": 0.31141281876575994
+      },
+      {
+        "seed": 44,
+        "recall": 0.3286837913181999,
+        "fpr": 0.07647058823529412,
+        "coverage": 0.31141281876575994
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "bce_gru",
+    "policy": "prefix",
+    "budget": 64,
+    "wrappers": 5,
+    "recall": 0.20222222222222222,
+    "fpr": 0.08714630467571645,
+    "coverage": 0.15376213479154655,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.20222222222222222,
+        "fpr": 0.08714630467571645,
+        "coverage": 0.15376213479154655
+      },
+      {
+        "seed": 43,
+        "recall": 0.20222222222222222,
+        "fpr": 0.08714630467571645,
+        "coverage": 0.15376213479154655
+      },
+      {
+        "seed": 44,
+        "recall": 0.20222222222222222,
+        "fpr": 0.08714630467571645,
+        "coverage": 0.15376213479154655
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "causal_statistics_lr",
+    "policy": "ever_alert",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.4566706491437675,
+    "fpr": 0.06,
+    "coverage": 0.4399329638300227,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.4566706491437675,
+        "fpr": 0.06,
+        "coverage": 0.4399329638300227
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "causal_statistics_lr",
+    "policy": "ever_alert",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.45935882118677823,
+    "fpr": 0.06,
+    "coverage": 0.31141281876575994,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.45935882118677823,
+        "fpr": 0.06,
+        "coverage": 0.31141281876575994
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "causal_statistics_lr",
+    "policy": "ever_alert",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.45935882118677823,
+    "fpr": 0.06,
+    "coverage": 0.15045654089771734,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.45935882118677823,
+        "fpr": 0.06,
+        "coverage": 0.15045654089771734
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "causal_statistics_lr",
+    "policy": "ever_alert",
+    "budget": 128,
+    "wrappers": 6,
+    "recall": 0.45935882118677823,
+    "fpr": 0.06,
+    "coverage": 0.046026893085716614,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.45935882118677823,
+        "fpr": 0.06,
+        "coverage": 0.046026893085716614
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "causal_statistics_lr",
+    "policy": "ever_alert",
+    "budget": 256,
+    "wrappers": 6,
+    "recall": 0.462046993229789,
+    "fpr": 0.06,
+    "coverage": 0.00766941391941392,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.462046993229789,
+        "fpr": 0.06,
+        "coverage": 0.00766941391941392
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "causal_statistics_lr",
+    "policy": "prefix",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.47183393070489843,
+    "fpr": 0.07333333333333333,
+    "coverage": 0.4399329638300227,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.47183393070489843,
+        "fpr": 0.07333333333333333,
+        "coverage": 0.4399329638300227
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "causal_statistics_lr",
+    "policy": "prefix",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.40036837913182,
+    "fpr": 0.05333333333333334,
+    "coverage": 0.31141281876575994,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.40036837913182,
+        "fpr": 0.05333333333333334,
+        "coverage": 0.31141281876575994
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "causal_statistics_lr",
+    "policy": "prefix",
+    "budget": 64,
+    "wrappers": 5,
+    "recall": 0.20555555555555555,
+    "fpr": 0.07538159879336351,
+    "coverage": 0.15376213479154655,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.20555555555555555,
+        "fpr": 0.07538159879336351,
+        "coverage": 0.15376213479154655
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "generative_gru",
+    "policy": "ever_alert",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.4323543077127307,
+    "fpr": 0.031111111111111114,
+    "coverage": 0.4399329638300227,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.3559139784946237,
+        "fpr": 0.006666666666666667,
+        "coverage": 0.4399329638300227
+      },
+      {
+        "seed": 43,
+        "recall": 0.5537037037037037,
+        "fpr": 0.06,
+        "coverage": 0.4399329638300227
+      },
+      {
+        "seed": 44,
+        "recall": 0.3874452409398646,
+        "fpr": 0.02666666666666667,
+        "coverage": 0.4399329638300227
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "generative_gru",
+    "policy": "ever_alert",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.516636798088411,
+    "fpr": 0.03777777777777778,
+    "coverage": 0.31141281876575994,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.4405217045001992,
+        "fpr": 0.006666666666666667,
+        "coverage": 0.31141281876575994
+      },
+      {
+        "seed": 43,
+        "recall": 0.5839904420549582,
+        "fpr": 0.08,
+        "coverage": 0.31141281876575994
+      },
+      {
+        "seed": 44,
+        "recall": 0.5253982477100757,
+        "fpr": 0.02666666666666667,
+        "coverage": 0.31141281876575994
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "generative_gru",
+    "policy": "ever_alert",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.552379530067702,
+    "fpr": 0.04666666666666667,
+    "coverage": 0.15045654089771734,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.528395061728395,
+        "fpr": 0.006666666666666667,
+        "coverage": 0.15045654089771734
+      },
+      {
+        "seed": 43,
+        "recall": 0.5895459976105137,
+        "fpr": 0.08,
+        "coverage": 0.15045654089771734
+      },
+      {
+        "seed": 44,
+        "recall": 0.5391975308641975,
+        "fpr": 0.05333333333333334,
+        "coverage": 0.15045654089771734
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "generative_gru",
+    "policy": "ever_alert",
+    "budget": 128,
+    "wrappers": 6,
+    "recall": 0.5551274392672242,
+    "fpr": 0.05333333333333334,
+    "coverage": 0.046026893085716614,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.5310832337714058,
+        "fpr": 0.02666666666666667,
+        "coverage": 0.046026893085716614
+      },
+      {
+        "seed": 43,
+        "recall": 0.5923237753882915,
+        "fpr": 0.08,
+        "coverage": 0.046026893085716614
+      },
+      {
+        "seed": 44,
+        "recall": 0.5419753086419754,
+        "fpr": 0.05333333333333334,
+        "coverage": 0.046026893085716614
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "generative_gru",
+    "policy": "ever_alert",
+    "budget": 256,
+    "wrappers": 6,
+    "recall": 0.5551274392672242,
+    "fpr": 0.05333333333333334,
+    "coverage": 0.00766941391941392,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.5310832337714058,
+        "fpr": 0.02666666666666667,
+        "coverage": 0.00766941391941392
+      },
+      {
+        "seed": 43,
+        "recall": 0.5923237753882915,
+        "fpr": 0.08,
+        "coverage": 0.00766941391941392
+      },
+      {
+        "seed": 44,
+        "recall": 0.5419753086419754,
+        "fpr": 0.05333333333333334,
+        "coverage": 0.00766941391941392
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "generative_gru",
+    "policy": "prefix",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.4393269613699722,
+    "fpr": 0.07111111111111111,
+    "coverage": 0.4399329638300227,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.4338311429709279,
+        "fpr": 0.05333333333333334,
+        "coverage": 0.4399329638300227
+      },
+      {
+        "seed": 43,
+        "recall": 0.44763042612504983,
+        "fpr": 0.08,
+        "coverage": 0.4399329638300227
+      },
+      {
+        "seed": 44,
+        "recall": 0.43651931501393876,
+        "fpr": 0.08,
+        "coverage": 0.4399329638300227
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "generative_gru",
+    "policy": "prefix",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.3966646754281163,
+    "fpr": 0.06222222222222223,
+    "coverage": 0.31141281876575994,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.39481282357626446,
+        "fpr": 0.060000000000000005,
+        "coverage": 0.31141281876575994
+      },
+      {
+        "seed": 43,
+        "recall": 0.40036837913182,
+        "fpr": 0.06666666666666667,
+        "coverage": 0.31141281876575994
+      },
+      {
+        "seed": 44,
+        "recall": 0.39481282357626446,
+        "fpr": 0.060000000000000005,
+        "coverage": 0.31141281876575994
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "generative_gru",
+    "policy": "prefix",
+    "budget": 64,
+    "wrappers": 5,
+    "recall": 0.20555555555555557,
+    "fpr": 0.06761186525892408,
+    "coverage": 0.15376213479154655,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.20555555555555555,
+        "fpr": 0.032,
+        "coverage": 0.15376213479154655
+      },
+      {
+        "seed": 43,
+        "recall": 0.20555555555555555,
+        "fpr": 0.09514630467571644,
+        "coverage": 0.15376213479154655
+      },
+      {
+        "seed": 44,
+        "recall": 0.20555555555555555,
+        "fpr": 0.07568929110105581,
+        "coverage": 0.15376213479154655
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "linear_conditional_llr",
+    "policy": "ever_alert",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.5840800477897252,
+    "fpr": 0.11333333333333334,
+    "coverage": 0.4399329638300227,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.5840800477897252,
+        "fpr": 0.11333333333333334,
+        "coverage": 0.4399329638300227
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "linear_conditional_llr",
+    "policy": "ever_alert",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.6200119474313023,
+    "fpr": 0.11333333333333334,
+    "coverage": 0.31141281876575994,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.6200119474313023,
+        "fpr": 0.11333333333333334,
+        "coverage": 0.31141281876575994
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "linear_conditional_llr",
+    "policy": "ever_alert",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.62278972520908,
+    "fpr": 0.11333333333333334,
+    "coverage": 0.15045654089771734,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.62278972520908,
+        "fpr": 0.11333333333333334,
+        "coverage": 0.15045654089771734
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "linear_conditional_llr",
+    "policy": "ever_alert",
+    "budget": 128,
+    "wrappers": 6,
+    "recall": 0.62278972520908,
+    "fpr": 0.11333333333333334,
+    "coverage": 0.046026893085716614,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.62278972520908,
+        "fpr": 0.11333333333333334,
+        "coverage": 0.046026893085716614
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "linear_conditional_llr",
+    "policy": "ever_alert",
+    "budget": 256,
+    "wrappers": 6,
+    "recall": 0.62278972520908,
+    "fpr": 0.11333333333333334,
+    "coverage": 0.00766941391941392,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.62278972520908,
+        "fpr": 0.11333333333333334,
+        "coverage": 0.00766941391941392
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "linear_conditional_llr",
+    "policy": "prefix",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.4833831142970928,
+    "fpr": 0.08666666666666667,
+    "coverage": 0.4399329638300227,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.4833831142970928,
+        "fpr": 0.08666666666666667,
+        "coverage": 0.4399329638300227
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "linear_conditional_llr",
+    "policy": "prefix",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.40036837913182,
+    "fpr": 0.07333333333333335,
+    "coverage": 0.31141281876575994,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.40036837913182,
+        "fpr": 0.07333333333333335,
+        "coverage": 0.31141281876575994
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "linear_conditional_llr",
+    "policy": "prefix",
+    "budget": 64,
+    "wrappers": 5,
+    "recall": 0.20555555555555555,
+    "fpr": 0.04776772247360482,
+    "coverage": 0.15376213479154655,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.20555555555555555,
+        "fpr": 0.04776772247360482,
+        "coverage": 0.15376213479154655
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "marginal_llr",
+    "policy": "ever_alert",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.41311230585424136,
+    "fpr": 0.11333333333333334,
+    "coverage": 0.4399329638300227,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.41311230585424136,
+        "fpr": 0.11333333333333334,
+        "coverage": 0.4399329638300227
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "marginal_llr",
+    "policy": "ever_alert",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.5287037037037037,
+    "fpr": 0.10000000000000002,
+    "coverage": 0.31141281876575994,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.5287037037037037,
+        "fpr": 0.10000000000000002,
+        "coverage": 0.31141281876575994
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "marginal_llr",
+    "policy": "ever_alert",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.5564814814814815,
+    "fpr": 0.10000000000000002,
+    "coverage": 0.15045654089771734,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.5564814814814815,
+        "fpr": 0.10000000000000002,
+        "coverage": 0.15045654089771734
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "marginal_llr",
+    "policy": "ever_alert",
+    "budget": 128,
+    "wrappers": 6,
+    "recall": 0.5564814814814815,
+    "fpr": 0.14627702362996484,
+    "coverage": 0.046026893085716614,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.5564814814814815,
+        "fpr": 0.14627702362996484,
+        "coverage": 0.046026893085716614
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "marginal_llr",
+    "policy": "ever_alert",
+    "budget": 256,
+    "wrappers": 6,
+    "recall": 0.5564814814814815,
+    "fpr": 0.14627702362996484,
+    "coverage": 0.00766941391941392,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.5564814814814815,
+        "fpr": 0.14627702362996484,
+        "coverage": 0.00766941391941392
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "marginal_llr",
+    "policy": "prefix",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.3567702110712863,
+    "fpr": 0.08,
+    "coverage": 0.4399329638300227,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.3567702110712863,
+        "fpr": 0.08,
+        "coverage": 0.4399329638300227
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "marginal_llr",
+    "policy": "prefix",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.40036837913182,
+    "fpr": 0.06666666666666667,
+    "coverage": 0.31141281876575994,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.40036837913182,
+        "fpr": 0.06666666666666667,
+        "coverage": 0.31141281876575994
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "marginal_llr",
+    "policy": "prefix",
+    "budget": 64,
+    "wrappers": 5,
+    "recall": 0.20555555555555555,
+    "fpr": 0.051689291101055815,
+    "coverage": 0.15376213479154655,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.20555555555555555,
+        "fpr": 0.051689291101055815,
+        "coverage": 0.15376213479154655
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "tandem_order1_gru",
+    "policy": "ever_alert",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.3738019381388557,
+    "fpr": 0.11333333333333334,
+    "coverage": 0.4399329638300227,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.3662485065710872,
+        "fpr": 0.11333333333333334,
+        "coverage": 0.4399329638300227
+      },
+      {
+        "seed": 43,
+        "recall": 0.3717144563918757,
+        "fpr": 0.11333333333333334,
+        "coverage": 0.4399329638300227
+      },
+      {
+        "seed": 44,
+        "recall": 0.3834428514536041,
+        "fpr": 0.11333333333333334,
+        "coverage": 0.4399329638300227
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "tandem_order1_gru",
+    "policy": "ever_alert",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.382135271472189,
+    "fpr": 0.10666666666666667,
+    "coverage": 0.31141281876575994,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.3718040621266428,
+        "fpr": 0.10666666666666667,
+        "coverage": 0.31141281876575994
+      },
+      {
+        "seed": 43,
+        "recall": 0.38560334528076456,
+        "fpr": 0.10666666666666667,
+        "coverage": 0.31141281876575994
+      },
+      {
+        "seed": 44,
+        "recall": 0.38899840700915966,
+        "fpr": 0.10666666666666667,
+        "coverage": 0.31141281876575994
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "tandem_order1_gru",
+    "policy": "ever_alert",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.4004447099429178,
+    "fpr": 0.10666666666666667,
+    "coverage": 0.15045654089771734,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.38560334528076456,
+        "fpr": 0.10666666666666667,
+        "coverage": 0.15045654089771734
+      },
+      {
+        "seed": 43,
+        "recall": 0.41024492234169657,
+        "fpr": 0.10666666666666667,
+        "coverage": 0.15045654089771734
+      },
+      {
+        "seed": 44,
+        "recall": 0.4054858622062923,
+        "fpr": 0.10666666666666667,
+        "coverage": 0.15045654089771734
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "tandem_order1_gru",
+    "policy": "ever_alert",
+    "budget": 128,
+    "wrappers": 6,
+    "recall": 0.40134076729058804,
+    "fpr": 0.10666666666666667,
+    "coverage": 0.046026893085716614,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.38560334528076456,
+        "fpr": 0.10666666666666667,
+        "coverage": 0.046026893085716614
+      },
+      {
+        "seed": 43,
+        "recall": 0.41024492234169657,
+        "fpr": 0.10666666666666667,
+        "coverage": 0.046026893085716614
+      },
+      {
+        "seed": 44,
+        "recall": 0.40817403424930304,
+        "fpr": 0.10666666666666667,
+        "coverage": 0.046026893085716614
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "tandem_order1_gru",
+    "policy": "ever_alert",
+    "budget": 256,
+    "wrappers": 6,
+    "recall": 0.4031627505641842,
+    "fpr": 0.10666666666666667,
+    "coverage": 0.00766941391941392,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.38829151732377537,
+        "fpr": 0.10666666666666667,
+        "coverage": 0.00766941391941392
+      },
+      {
+        "seed": 43,
+        "recall": 0.41302270011947434,
+        "fpr": 0.10666666666666667,
+        "coverage": 0.00766941391941392
+      },
+      {
+        "seed": 44,
+        "recall": 0.40817403424930304,
+        "fpr": 0.10666666666666667,
+        "coverage": 0.00766941391941392
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "tandem_order1_gru",
+    "policy": "prefix",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.3162385503783353,
+    "fpr": 0.07333333333333333,
+    "coverage": 0.4399329638300227,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.31259458383114297,
+        "fpr": 0.07333333333333333,
+        "coverage": 0.4399329638300227
+      },
+      {
+        "seed": 43,
+        "recall": 0.3152827558741537,
+        "fpr": 0.07333333333333333,
+        "coverage": 0.4399329638300227
+      },
+      {
+        "seed": 44,
+        "recall": 0.32083831142970926,
+        "fpr": 0.07333333333333333,
+        "coverage": 0.4399329638300227
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "tandem_order1_gru",
+    "policy": "prefix",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.39110911987256075,
+    "fpr": 0.06222222222222223,
+    "coverage": 0.31141281876575994,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.3920350457984867,
+        "fpr": 0.06666666666666667,
+        "coverage": 0.31141281876575994
+      },
+      {
+        "seed": 43,
+        "recall": 0.3920350457984867,
+        "fpr": 0.060000000000000005,
+        "coverage": 0.31141281876575994
+      },
+      {
+        "seed": 44,
+        "recall": 0.3892572680207089,
+        "fpr": 0.060000000000000005,
+        "coverage": 0.31141281876575994
+      }
+    ]
+  },
+  {
+    "view": "request_offset32",
+    "direction": "up",
+    "method": "tandem_order1_gru",
+    "policy": "prefix",
+    "budget": 64,
+    "wrappers": 5,
+    "recall": 0.20555555555555557,
+    "fpr": 0.09514630467571644,
+    "coverage": 0.15376213479154655,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.20555555555555555,
+        "fpr": 0.09514630467571644,
+        "coverage": 0.15376213479154655
+      },
+      {
+        "seed": 43,
+        "recall": 0.20555555555555555,
+        "fpr": 0.09514630467571644,
+        "coverage": 0.15376213479154655
+      },
+      {
+        "seed": 44,
+        "recall": 0.20555555555555555,
+        "fpr": 0.09514630467571644,
+        "coverage": 0.15376213479154655
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "bce_gru",
+    "policy": "ever_alert",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.14483273596176824,
+    "fpr": 0.015359477124183006,
+    "coverage": 0.8714533335856864,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.15770609318996417,
+        "fpr": 0.013137254901960785,
+        "coverage": 0.8714533335856864
+      },
+      {
+        "seed": 43,
+        "recall": 0.16881720430107525,
+        "fpr": 0.016470588235294115,
+        "coverage": 0.8714533335856864
+      },
+      {
+        "seed": 44,
+        "recall": 0.10797491039426525,
+        "fpr": 0.016470588235294115,
+        "coverage": 0.8714533335856864
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "bce_gru",
+    "policy": "ever_alert",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.5723682463825833,
+    "fpr": 0.014206468912351266,
+    "coverage": 0.6657340274987334,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.5883412982875349,
+        "fpr": 0.013202614379084968,
+        "coverage": 0.6657340274987334
+      },
+      {
+        "seed": 43,
+        "recall": 0.6376344086021505,
+        "fpr": 0.013202614379084968,
+        "coverage": 0.6657340274987334
+      },
+      {
+        "seed": 44,
+        "recall": 0.49112903225806454,
+        "fpr": 0.016214177978883863,
+        "coverage": 0.6657340274987334
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "bce_gru",
+    "policy": "ever_alert",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.7989645559538033,
+    "fpr": 0.013138092843975198,
+    "coverage": 0.5357243798420268,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.8210971724412585,
+        "fpr": 0.013202614379084968,
+        "coverage": 0.5357243798420268
+      },
+      {
+        "seed": 43,
+        "recall": 0.823257666268419,
+        "fpr": 0.013202614379084968,
+        "coverage": 0.5357243798420268
+      },
+      {
+        "seed": 44,
+        "recall": 0.7525388291517324,
+        "fpr": 0.013009049773755657,
+        "coverage": 0.5357243798420268
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "bce_gru",
+    "policy": "ever_alert",
+    "budget": 128,
+    "wrappers": 6,
+    "recall": 0.8421744324970132,
+    "fpr": 0.013138092843975198,
+    "coverage": 0.2546720645985352,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.8457885304659497,
+        "fpr": 0.013202614379084968,
+        "coverage": 0.2546720645985352
+      },
+      {
+        "seed": 43,
+        "recall": 0.8541218637992832,
+        "fpr": 0.013202614379084968,
+        "coverage": 0.2546720645985352
+      },
+      {
+        "seed": 44,
+        "recall": 0.8266129032258065,
+        "fpr": 0.013009049773755657,
+        "coverage": 0.2546720645985352
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "bce_gru",
+    "policy": "ever_alert",
+    "budget": 256,
+    "wrappers": 6,
+    "recall": 0.8430704898446834,
+    "fpr": 0.013138092843975198,
+    "coverage": 0.05713037293919646,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.8457885304659497,
+        "fpr": 0.013202614379084968,
+        "coverage": 0.05713037293919646
+      },
+      {
+        "seed": 43,
+        "recall": 0.8541218637992832,
+        "fpr": 0.013202614379084968,
+        "coverage": 0.05713037293919646
+      },
+      {
+        "seed": 44,
+        "recall": 0.8293010752688171,
+        "fpr": 0.013009049773755657,
+        "coverage": 0.05713037293919646
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "bce_gru",
+    "policy": "prefix",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.27096774193548384,
+    "fpr": 0.014292776939835763,
+    "coverage": 0.8714533335856864,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.34964157706093185,
+        "fpr": 0.013139768728004023,
+        "coverage": 0.8714533335856864
+      },
+      {
+        "seed": 43,
+        "recall": 0.32204301075268815,
+        "fpr": 0.01326797385620915,
+        "coverage": 0.8714533335856864
+      },
+      {
+        "seed": 44,
+        "recall": 0.14121863799283155,
+        "fpr": 0.016470588235294115,
+        "coverage": 0.8714533335856864
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "bce_gru",
+    "policy": "prefix",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.584435151997876,
+    "fpr": 0.008845315904139435,
+    "coverage": 0.6657340274987334,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.6383412982875348,
+        "fpr": 0.013333333333333334,
+        "coverage": 0.6657340274987334
+      },
+      {
+        "seed": 43,
+        "recall": 0.632168458781362,
+        "fpr": 0.006666666666666667,
+        "coverage": 0.6657340274987334
+      },
+      {
+        "seed": 44,
+        "recall": 0.4827956989247311,
+        "fpr": 0.006535947712418301,
+        "coverage": 0.6657340274987334
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "bce_gru",
+    "policy": "prefix",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.7140382317801673,
+    "fpr": 0.034444444444444444,
+    "coverage": 0.5357243798420268,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.710394265232975,
+        "fpr": 0.03333333333333333,
+        "coverage": 0.5357243798420268
+      },
+      {
+        "seed": 43,
+        "recall": 0.7158602150537635,
+        "fpr": 0.03333333333333333,
+        "coverage": 0.5357243798420268
+      },
+      {
+        "seed": 44,
+        "recall": 0.7158602150537635,
+        "fpr": 0.03666666666666667,
+        "coverage": 0.5357243798420268
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "causal_statistics_lr",
+    "policy": "ever_alert",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.013709677419354839,
+    "fpr": 0.006410256410256411,
+    "coverage": 0.8714533335856864,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.013709677419354839,
+        "fpr": 0.006410256410256411,
+        "coverage": 0.8714533335856864
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "causal_statistics_lr",
+    "policy": "ever_alert",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.013709677419354839,
+    "fpr": 0.006410256410256411,
+    "coverage": 0.6657340274987334,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.013709677419354839,
+        "fpr": 0.006410256410256411,
+        "coverage": 0.6657340274987334
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "causal_statistics_lr",
+    "policy": "ever_alert",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.013709677419354839,
+    "fpr": 0.006410256410256411,
+    "coverage": 0.5357243798420268,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.013709677419354839,
+        "fpr": 0.006410256410256411,
+        "coverage": 0.5357243798420268
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "causal_statistics_lr",
+    "policy": "ever_alert",
+    "budget": 128,
+    "wrappers": 6,
+    "recall": 0.013709677419354839,
+    "fpr": 0.006410256410256411,
+    "coverage": 0.2546720645985352,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.013709677419354839,
+        "fpr": 0.006410256410256411,
+        "coverage": 0.2546720645985352
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "causal_statistics_lr",
+    "policy": "ever_alert",
+    "budget": 256,
+    "wrappers": 6,
+    "recall": 0.013709677419354839,
+    "fpr": 0.006410256410256411,
+    "coverage": 0.05713037293919646,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.013709677419354839,
+        "fpr": 0.006410256410256411,
+        "coverage": 0.05713037293919646
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "causal_statistics_lr",
+    "policy": "prefix",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.38924731182795697,
+    "fpr": 0.0,
+    "coverage": 0.8714533335856864,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.38924731182795697,
+        "fpr": 0.0,
+        "coverage": 0.8714533335856864
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "causal_statistics_lr",
+    "policy": "prefix",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.7062425328554361,
+    "fpr": 0.0,
+    "coverage": 0.6657340274987334,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.7062425328554361,
+        "fpr": 0.0,
+        "coverage": 0.6657340274987334
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "causal_statistics_lr",
+    "policy": "prefix",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.7158602150537635,
+    "fpr": 0.006666666666666667,
+    "coverage": 0.5357243798420268,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.7158602150537635,
+        "fpr": 0.006666666666666667,
+        "coverage": 0.5357243798420268
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "generative_gru",
+    "policy": "ever_alert",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.19011350059737156,
+    "fpr": 0.01429193899782135,
+    "coverage": 0.8714533335856864,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.289247311827957,
+        "fpr": 0.013202614379084968,
+        "coverage": 0.8714533335856864
+      },
+      {
+        "seed": 43,
+        "recall": 0.15994623655913978,
+        "fpr": 0.016470588235294115,
+        "coverage": 0.8714533335856864
+      },
+      {
+        "seed": 44,
+        "recall": 0.12114695340501791,
+        "fpr": 0.013202614379084968,
+        "coverage": 0.8714533335856864
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "generative_gru",
+    "policy": "ever_alert",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.5793973184654189,
+    "fpr": 0.014293614881850178,
+    "coverage": 0.6657340274987334,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.6597670250896058,
+        "fpr": 0.022946204122674712,
+        "coverage": 0.6657340274987334
+      },
+      {
+        "seed": 43,
+        "recall": 0.6667363600159298,
+        "fpr": 0.01326797385620915,
+        "coverage": 0.6657340274987334
+      },
+      {
+        "seed": 44,
+        "recall": 0.41168857029072087,
+        "fpr": 0.006666666666666667,
+        "coverage": 0.6657340274987334
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "generative_gru",
+    "policy": "ever_alert",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.7665571485463958,
+    "fpr": 0.0033115468409586056,
+    "coverage": 0.5357243798420268,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.7160294703305455,
+        "fpr": 0.0033333333333333335,
+        "coverage": 0.5357243798420268
+      },
+      {
+        "seed": 43,
+        "recall": 0.8540322580645161,
+        "fpr": 0.006601307189542484,
+        "coverage": 0.5357243798420268
+      },
+      {
+        "seed": 44,
+        "recall": 0.7296097172441258,
+        "fpr": 0.0,
+        "coverage": 0.5357243798420268
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "generative_gru",
+    "policy": "ever_alert",
+    "budget": 128,
+    "wrappers": 6,
+    "recall": 0.8179974777645028,
+    "fpr": 0.0033115468409586056,
+    "coverage": 0.2546720645985352,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.7901035444046197,
+        "fpr": 0.0033333333333333335,
+        "coverage": 0.2546720645985352
+      },
+      {
+        "seed": 43,
+        "recall": 0.8540322580645161,
+        "fpr": 0.006601307189542484,
+        "coverage": 0.2546720645985352
+      },
+      {
+        "seed": 44,
+        "recall": 0.8098566308243728,
+        "fpr": 0.0,
+        "coverage": 0.2546720645985352
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "generative_gru",
+    "policy": "ever_alert",
+    "budget": 256,
+    "wrappers": 6,
+    "recall": 0.820055090933227,
+    "fpr": 0.0033115468409586056,
+    "coverage": 0.05713037293919646,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.7962763839107924,
+        "fpr": 0.0033333333333333335,
+        "coverage": 0.05713037293919646
+      },
+      {
+        "seed": 43,
+        "recall": 0.8540322580645161,
+        "fpr": 0.006601307189542484,
+        "coverage": 0.05713037293919646
+      },
+      {
+        "seed": 44,
+        "recall": 0.8098566308243728,
+        "fpr": 0.0,
+        "coverage": 0.05713037293919646
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "generative_gru",
+    "policy": "prefix",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.2225441391212,
+    "fpr": 0.013160717278364339,
+    "coverage": 0.8714533335856864,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.24775985663082434,
+        "fpr": 0.013202614379084968,
+        "coverage": 0.8714533335856864
+      },
+      {
+        "seed": 43,
+        "recall": 0.1761648745519713,
+        "fpr": 0.013139768728004023,
+        "coverage": 0.8714533335856864
+      },
+      {
+        "seed": 44,
+        "recall": 0.24370768618080443,
+        "fpr": 0.013139768728004023,
+        "coverage": 0.8714533335856864
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "generative_gru",
+    "policy": "prefix",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.6638855701579716,
+    "fpr": 0.00664488017429194,
+    "coverage": 0.6657340274987334,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.6238351254480287,
+        "fpr": 0.006601307189542484,
+        "coverage": 0.6657340274987334
+      },
+      {
+        "seed": 43,
+        "recall": 0.7074771007566706,
+        "fpr": 0.006666666666666667,
+        "coverage": 0.6657340274987334
+      },
+      {
+        "seed": 44,
+        "recall": 0.6603444842692155,
+        "fpr": 0.006666666666666667,
+        "coverage": 0.6657340274987334
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "generative_gru",
+    "policy": "prefix",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.7158602150537635,
+    "fpr": 0.011111111111111112,
+    "coverage": 0.5357243798420268,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.7158602150537635,
+        "fpr": 0.013333333333333334,
+        "coverage": 0.5357243798420268
+      },
+      {
+        "seed": 43,
+        "recall": 0.7158602150537635,
+        "fpr": 0.006666666666666667,
+        "coverage": 0.5357243798420268
+      },
+      {
+        "seed": 44,
+        "recall": 0.7158602150537635,
+        "fpr": 0.013333333333333334,
+        "coverage": 0.5357243798420268
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "linear_conditional_llr",
+    "policy": "ever_alert",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.267921146953405,
+    "fpr": 0.016279537456008044,
+    "coverage": 0.8714533335856864,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.267921146953405,
+        "fpr": 0.016279537456008044,
+        "coverage": 0.8714533335856864
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "linear_conditional_llr",
+    "policy": "ever_alert",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.7715850258861011,
+    "fpr": 0.08326797385620914,
+    "coverage": 0.6657340274987334,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.7715850258861011,
+        "fpr": 0.08326797385620914,
+        "coverage": 0.6657340274987334
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "linear_conditional_llr",
+    "policy": "ever_alert",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.7904121863799283,
+    "fpr": 0.05333333333333334,
+    "coverage": 0.5357243798420268,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.7904121863799283,
+        "fpr": 0.05333333333333334,
+        "coverage": 0.5357243798420268
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "linear_conditional_llr",
+    "policy": "ever_alert",
+    "budget": 128,
+    "wrappers": 6,
+    "recall": 0.764794902429311,
+    "fpr": 0.09653594771241832,
+    "coverage": 0.2546720645985352,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.764794902429311,
+        "fpr": 0.09653594771241832,
+        "coverage": 0.2546720645985352
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "linear_conditional_llr",
+    "policy": "ever_alert",
+    "budget": 256,
+    "wrappers": 6,
+    "recall": 0.764794902429311,
+    "fpr": 0.12262192056309702,
+    "coverage": 0.05713037293919646,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.764794902429311,
+        "fpr": 0.12262192056309702,
+        "coverage": 0.05713037293919646
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "linear_conditional_llr",
+    "policy": "prefix",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.26514336917562725,
+    "fpr": 0.016279537456008044,
+    "coverage": 0.8714533335856864,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.26514336917562725,
+        "fpr": 0.016279537456008044,
+        "coverage": 0.8714533335856864
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "linear_conditional_llr",
+    "policy": "prefix",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.749362803663879,
+    "fpr": 0.08326797385620914,
+    "coverage": 0.6657340274987334,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.749362803663879,
+        "fpr": 0.08326797385620914,
+        "coverage": 0.6657340274987334
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "linear_conditional_llr",
+    "policy": "prefix",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.7158602150537635,
+    "fpr": 0.05333333333333334,
+    "coverage": 0.5357243798420268,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.7158602150537635,
+        "fpr": 0.05333333333333334,
+        "coverage": 0.5357243798420268
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "marginal_llr",
+    "policy": "ever_alert",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.4091397849462366,
+    "fpr": 0.0033333333333333335,
+    "coverage": 0.8714533335856864,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.4091397849462366,
+        "fpr": 0.0033333333333333335,
+        "coverage": 0.8714533335856864
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "marginal_llr",
+    "policy": "ever_alert",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.6543906810035843,
+    "fpr": 0.12,
+    "coverage": 0.6657340274987334,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.6543906810035843,
+        "fpr": 0.12,
+        "coverage": 0.6657340274987334
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "marginal_llr",
+    "policy": "ever_alert",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.7904121863799283,
+    "fpr": 0.09333333333333334,
+    "coverage": 0.5357243798420268,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.7904121863799283,
+        "fpr": 0.09333333333333334,
+        "coverage": 0.5357243798420268
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "marginal_llr",
+    "policy": "ever_alert",
+    "budget": 128,
+    "wrappers": 6,
+    "recall": 0.7163381123058542,
+    "fpr": 0.06,
+    "coverage": 0.2546720645985352,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.7163381123058542,
+        "fpr": 0.06,
+        "coverage": 0.2546720645985352
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "marginal_llr",
+    "policy": "ever_alert",
+    "budget": 256,
+    "wrappers": 6,
+    "recall": 0.7163381123058542,
+    "fpr": 0.1092885872297637,
+    "coverage": 0.05713037293919646,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.7163381123058542,
+        "fpr": 0.1092885872297637,
+        "coverage": 0.05713037293919646
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "marginal_llr",
+    "policy": "prefix",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.4037634408602151,
+    "fpr": 0.0033333333333333335,
+    "coverage": 0.8714533335856864,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.4037634408602151,
+        "fpr": 0.0033333333333333335,
+        "coverage": 0.8714533335856864
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "marginal_llr",
+    "policy": "prefix",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.632168458781362,
+    "fpr": 0.12,
+    "coverage": 0.6657340274987334,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.632168458781362,
+        "fpr": 0.12,
+        "coverage": 0.6657340274987334
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "marginal_llr",
+    "policy": "prefix",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.7158602150537635,
+    "fpr": 0.08,
+    "coverage": 0.5357243798420268,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.7158602150537635,
+        "fpr": 0.08,
+        "coverage": 0.5357243798420268
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "tandem_order1_gru",
+    "policy": "ever_alert",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.16860812425328556,
+    "fpr": 0.007647058823529412,
+    "coverage": 0.8714533335856864,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.17419354838709677,
+        "fpr": 0.006535947712418301,
+        "coverage": 0.8714533335856864
+      },
+      {
+        "seed": 43,
+        "recall": 0.16845878136200718,
+        "fpr": 0.006535947712418301,
+        "coverage": 0.8714533335856864
+      },
+      {
+        "seed": 44,
+        "recall": 0.1631720430107527,
+        "fpr": 0.009869281045751634,
+        "coverage": 0.8714533335856864
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "tandem_order1_gru",
+    "policy": "ever_alert",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.6738019381388557,
+    "fpr": 0.009869281045751634,
+    "coverage": 0.6657340274987334,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.6624551971326165,
+        "fpr": 0.009869281045751634,
+        "coverage": 0.6657340274987334
+      },
+      {
+        "seed": 43,
+        "recall": 0.6936280366387892,
+        "fpr": 0.009869281045751634,
+        "coverage": 0.6657340274987334
+      },
+      {
+        "seed": 44,
+        "recall": 0.6653225806451614,
+        "fpr": 0.009869281045751634,
+        "coverage": 0.6657340274987334
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "tandem_order1_gru",
+    "policy": "ever_alert",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.8017556086552502,
+    "fpr": 0.009869281045751634,
+    "coverage": 0.5357243798420268,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.8019613699721226,
+        "fpr": 0.009869281045751634,
+        "coverage": 0.5357243798420268
+      },
+      {
+        "seed": 43,
+        "recall": 0.8294305057745919,
+        "fpr": 0.009869281045751634,
+        "coverage": 0.5357243798420268
+      },
+      {
+        "seed": 44,
+        "recall": 0.7738749502190362,
+        "fpr": 0.009869281045751634,
+        "coverage": 0.5357243798420268
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "tandem_order1_gru",
+    "policy": "ever_alert",
+    "budget": 128,
+    "wrappers": 6,
+    "recall": 0.8531959378733572,
+    "fpr": 0.009869281045751634,
+    "coverage": 0.2546720645985352,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.8513440860215055,
+        "fpr": 0.009869281045751634,
+        "coverage": 0.2546720645985352
+      },
+      {
+        "seed": 43,
+        "recall": 0.8541218637992832,
+        "fpr": 0.009869281045751634,
+        "coverage": 0.2546720645985352
+      },
+      {
+        "seed": 44,
+        "recall": 0.8541218637992832,
+        "fpr": 0.009869281045751634,
+        "coverage": 0.2546720645985352
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "tandem_order1_gru",
+    "policy": "ever_alert",
+    "budget": 256,
+    "wrappers": 6,
+    "recall": 0.8531959378733572,
+    "fpr": 0.009869281045751634,
+    "coverage": 0.05713037293919646,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.8513440860215055,
+        "fpr": 0.009869281045751634,
+        "coverage": 0.05713037293919646
+      },
+      {
+        "seed": 43,
+        "recall": 0.8541218637992832,
+        "fpr": 0.009869281045751634,
+        "coverage": 0.05713037293919646
+      },
+      {
+        "seed": 44,
+        "recall": 0.8541218637992832,
+        "fpr": 0.009869281045751634,
+        "coverage": 0.05713037293919646
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "tandem_order1_gru",
+    "policy": "prefix",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.33796296296296297,
+    "fpr": 0.0109175465057818,
+    "coverage": 0.8714533335856864,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.3526881720430108,
+        "fpr": 0.009806435394670689,
+        "coverage": 0.8714533335856864
+      },
+      {
+        "seed": 43,
+        "recall": 0.338978494623656,
+        "fpr": 0.009806435394670689,
+        "coverage": 0.8714533335856864
+      },
+      {
+        "seed": 44,
+        "recall": 0.3222222222222222,
+        "fpr": 0.013139768728004023,
+        "coverage": 0.8714533335856864
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "tandem_order1_gru",
+    "policy": "prefix",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.7347836187441922,
+    "fpr": 0.031111111111111114,
+    "coverage": 0.6657340274987334,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.739794902429311,
+        "fpr": 0.02666666666666667,
+        "coverage": 0.6657340274987334
+      },
+      {
+        "seed": 43,
+        "recall": 0.7371067303863003,
+        "fpr": 0.04,
+        "coverage": 0.6657340274987334
+      },
+      {
+        "seed": 44,
+        "recall": 0.7274492234169654,
+        "fpr": 0.02666666666666667,
+        "coverage": 0.6657340274987334
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "down",
+    "method": "tandem_order1_gru",
+    "policy": "prefix",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.7158602150537635,
+    "fpr": 0.06666666666666667,
+    "coverage": 0.5357243798420268,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.7158602150537635,
+        "fpr": 0.06666666666666667,
+        "coverage": 0.5357243798420268
+      },
+      {
+        "seed": 43,
+        "recall": 0.7158602150537635,
+        "fpr": 0.06666666666666667,
+        "coverage": 0.5357243798420268
+      },
+      {
+        "seed": 44,
+        "recall": 0.7158602150537635,
+        "fpr": 0.06666666666666667,
+        "coverage": 0.5357243798420268
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "bce_gru",
+    "policy": "ever_alert",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.1611243860347803,
+    "fpr": 0.1633115468409586,
+    "coverage": 0.8972340512781689,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.1693548387096774,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.8972340512781689
+      },
+      {
+        "seed": 43,
+        "recall": 0.14466348068498605,
+        "fpr": 0.15333333333333335,
+        "coverage": 0.8972340512781689
+      },
+      {
+        "seed": 44,
+        "recall": 0.1693548387096774,
+        "fpr": 0.1699346405228758,
+        "coverage": 0.8972340512781689
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "bce_gru",
+    "policy": "ever_alert",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.6929808841099164,
+    "fpr": 0.16666666666666666,
+    "coverage": 0.6599851791028262,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.7077060931899642,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.6599851791028262
+      },
+      {
+        "seed": 43,
+        "recall": 0.674731182795699,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.6599851791028262
+      },
+      {
+        "seed": 44,
+        "recall": 0.6965053763440862,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.6599851791028262
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "bce_gru",
+    "policy": "ever_alert",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.8218936678614098,
+    "fpr": 0.16666666666666666,
+    "coverage": 0.4490338512397336,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.8209677419354838,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.4490338512397336
+      },
+      {
+        "seed": 43,
+        "recall": 0.8209677419354838,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.4490338512397336
+      },
+      {
+        "seed": 44,
+        "recall": 0.8237455197132616,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.4490338512397336
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "bce_gru",
+    "policy": "ever_alert",
+    "budget": 128,
+    "wrappers": 6,
+    "recall": 0.8218936678614098,
+    "fpr": 0.16666666666666666,
+    "coverage": 0.14123059306882838,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.8209677419354838,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.14123059306882838
+      },
+      {
+        "seed": 43,
+        "recall": 0.8209677419354838,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.14123059306882838
+      },
+      {
+        "seed": 44,
+        "recall": 0.8237455197132616,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.14123059306882838
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "bce_gru",
+    "policy": "ever_alert",
+    "budget": 256,
+    "wrappers": 6,
+    "recall": 0.8218936678614098,
+    "fpr": 0.16666666666666666,
+    "coverage": 0.025022651125592304,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.8209677419354838,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.025022651125592304
+      },
+      {
+        "seed": 43,
+        "recall": 0.8209677419354838,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.025022651125592304
+      },
+      {
+        "seed": 44,
+        "recall": 0.8237455197132616,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.025022651125592304
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "bce_gru",
+    "policy": "prefix",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.172029735829019,
+    "fpr": 0.16435729847494554,
+    "coverage": 0.8972340512781689,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.1860215053763441,
+        "fpr": 0.1699346405228758,
+        "coverage": 0.8972340512781689
+      },
+      {
+        "seed": 43,
+        "recall": 0.14682397451214654,
+        "fpr": 0.14993464052287583,
+        "coverage": 0.8972340512781689
+      },
+      {
+        "seed": 44,
+        "recall": 0.1832437275985663,
+        "fpr": 0.173202614379085,
+        "coverage": 0.8972340512781689
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "bce_gru",
+    "policy": "prefix",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.788590203106332,
+    "fpr": 0.11777777777777777,
+    "coverage": 0.6599851791028262,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.7987455197132616,
+        "fpr": 0.12666666666666668,
+        "coverage": 0.6599851791028262
+      },
+      {
+        "seed": 43,
+        "recall": 0.7959677419354838,
+        "fpr": 0.12666666666666668,
+        "coverage": 0.6599851791028262
+      },
+      {
+        "seed": 44,
+        "recall": 0.7710573476702508,
+        "fpr": 0.09999999999999999,
+        "coverage": 0.6599851791028262
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "bce_gru",
+    "policy": "prefix",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.6330645161290323,
+    "fpr": 0.0854047259929613,
+    "coverage": 0.4490338512397336,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.6302867383512544,
+        "fpr": 0.09313976872800404,
+        "coverage": 0.4490338512397336
+      },
+      {
+        "seed": 43,
+        "recall": 0.6330645161290323,
+        "fpr": 0.08647310206133736,
+        "coverage": 0.4490338512397336
+      },
+      {
+        "seed": 44,
+        "recall": 0.63584229390681,
+        "fpr": 0.07660130718954249,
+        "coverage": 0.4490338512397336
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "causal_statistics_lr",
+    "policy": "ever_alert",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.20259856630824372,
+    "fpr": 0.1699346405228758,
+    "coverage": 0.8972340512781689,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.20259856630824372,
+        "fpr": 0.1699346405228758,
+        "coverage": 0.8972340512781689
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "causal_statistics_lr",
+    "policy": "ever_alert",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.3218637992831541,
+    "fpr": 0.1699346405228758,
+    "coverage": 0.6599851791028262,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.3218637992831541,
+        "fpr": 0.1699346405228758,
+        "coverage": 0.6599851791028262
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "causal_statistics_lr",
+    "policy": "ever_alert",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.6046594982078853,
+    "fpr": 0.1699346405228758,
+    "coverage": 0.4490338512397336,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.6046594982078853,
+        "fpr": 0.1699346405228758,
+        "coverage": 0.4490338512397336
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "causal_statistics_lr",
+    "policy": "ever_alert",
+    "budget": 128,
+    "wrappers": 6,
+    "recall": 0.632347670250896,
+    "fpr": 0.1699346405228758,
+    "coverage": 0.14123059306882838,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.632347670250896,
+        "fpr": 0.1699346405228758,
+        "coverage": 0.14123059306882838
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "causal_statistics_lr",
+    "policy": "ever_alert",
+    "budget": 256,
+    "wrappers": 6,
+    "recall": 0.632347670250896,
+    "fpr": 0.1699346405228758,
+    "coverage": 0.025022651125592304,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.632347670250896,
+        "fpr": 0.1699346405228758,
+        "coverage": 0.025022651125592304
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "causal_statistics_lr",
+    "policy": "prefix",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.24982078853046596,
+    "fpr": 0.173202614379085,
+    "coverage": 0.8972340512781689,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.24982078853046596,
+        "fpr": 0.173202614379085,
+        "coverage": 0.8972340512781689
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "causal_statistics_lr",
+    "policy": "prefix",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.8043010752688171,
+    "fpr": 0.13999999999999999,
+    "coverage": 0.6599851791028262,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.8043010752688171,
+        "fpr": 0.13999999999999999,
+        "coverage": 0.6599851791028262
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "causal_statistics_lr",
+    "policy": "prefix",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.63584229390681,
+    "fpr": 0.13333333333333333,
+    "coverage": 0.4490338512397336,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.63584229390681,
+        "fpr": 0.13333333333333333,
+        "coverage": 0.4490338512397336
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "generative_gru",
+    "policy": "ever_alert",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.2888888888888889,
+    "fpr": 0.0032679738562091504,
+    "coverage": 0.8972340512781689,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.325,
+        "fpr": 0.0032679738562091504,
+        "coverage": 0.8972340512781689
+      },
+      {
+        "seed": 43,
+        "recall": 0.18888888888888888,
+        "fpr": 0.0032679738562091504,
+        "coverage": 0.8972340512781689
+      },
+      {
+        "seed": 44,
+        "recall": 0.3527777777777778,
+        "fpr": 0.0032679738562091504,
+        "coverage": 0.8972340512781689
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "generative_gru",
+    "policy": "ever_alert",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.7801672640382318,
+    "fpr": 0.061089324618736375,
+    "coverage": 0.6599851791028262,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.8156312226204699,
+        "fpr": 0.08326797385620914,
+        "coverage": 0.6599851791028262
+      },
+      {
+        "seed": 43,
+        "recall": 0.8293010752688171,
+        "fpr": 0.03333333333333333,
+        "coverage": 0.6599851791028262
+      },
+      {
+        "seed": 44,
+        "recall": 0.6955694942254081,
+        "fpr": 0.06666666666666667,
+        "coverage": 0.6599851791028262
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "generative_gru",
+    "policy": "ever_alert",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.8357228195937875,
+    "fpr": 0.06997821350762527,
+    "coverage": 0.4490338512397336,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.8403225806451614,
+        "fpr": 0.0966013071895425,
+        "coverage": 0.4490338512397336
+      },
+      {
+        "seed": 43,
+        "recall": 0.8293010752688171,
+        "fpr": 0.04666666666666666,
+        "coverage": 0.4490338512397336
+      },
+      {
+        "seed": 44,
+        "recall": 0.8375448028673835,
+        "fpr": 0.06666666666666667,
+        "coverage": 0.4490338512397336
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "generative_gru",
+    "policy": "ever_alert",
+    "budget": 128,
+    "wrappers": 6,
+    "recall": 0.8357228195937875,
+    "fpr": 0.06997821350762527,
+    "coverage": 0.14123059306882838,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.8403225806451614,
+        "fpr": 0.0966013071895425,
+        "coverage": 0.14123059306882838
+      },
+      {
+        "seed": 43,
+        "recall": 0.8293010752688171,
+        "fpr": 0.04666666666666666,
+        "coverage": 0.14123059306882838
+      },
+      {
+        "seed": 44,
+        "recall": 0.8375448028673835,
+        "fpr": 0.06666666666666667,
+        "coverage": 0.14123059306882838
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "generative_gru",
+    "policy": "ever_alert",
+    "budget": 256,
+    "wrappers": 6,
+    "recall": 0.8357228195937875,
+    "fpr": 0.06997821350762527,
+    "coverage": 0.025022651125592304,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.8403225806451614,
+        "fpr": 0.0966013071895425,
+        "coverage": 0.025022651125592304
+      },
+      {
+        "seed": 43,
+        "recall": 0.8293010752688171,
+        "fpr": 0.04666666666666666,
+        "coverage": 0.025022651125592304
+      },
+      {
+        "seed": 44,
+        "recall": 0.8375448028673835,
+        "fpr": 0.06666666666666667,
+        "coverage": 0.025022651125592304
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "generative_gru",
+    "policy": "prefix",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.27037037037037037,
+    "fpr": 0.0054466230936819175,
+    "coverage": 0.8972340512781689,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.3027777777777778,
+        "fpr": 0.0032679738562091504,
+        "coverage": 0.8972340512781689
+      },
+      {
+        "seed": 43,
+        "recall": 0.17777777777777778,
+        "fpr": 0.006535947712418301,
+        "coverage": 0.8972340512781689
+      },
+      {
+        "seed": 44,
+        "recall": 0.33055555555555555,
+        "fpr": 0.006535947712418301,
+        "coverage": 0.8972340512781689
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "generative_gru",
+    "policy": "prefix",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.7569759723881587,
+    "fpr": 0.10444444444444445,
+    "coverage": 0.6599851791028262,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.7981282357626442,
+        "fpr": 0.13333333333333333,
+        "coverage": 0.6599851791028262
+      },
+      {
+        "seed": 43,
+        "recall": 0.8043010752688171,
+        "fpr": 0.09333333333333332,
+        "coverage": 0.6599851791028262
+      },
+      {
+        "seed": 44,
+        "recall": 0.6684986061330148,
+        "fpr": 0.08666666666666667,
+        "coverage": 0.6599851791028262
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "generative_gru",
+    "policy": "prefix",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.63584229390681,
+    "fpr": 0.13333333333333333,
+    "coverage": 0.4490338512397336,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.63584229390681,
+        "fpr": 0.13333333333333333,
+        "coverage": 0.4490338512397336
+      },
+      {
+        "seed": 43,
+        "recall": 0.63584229390681,
+        "fpr": 0.13333333333333333,
+        "coverage": 0.4490338512397336
+      },
+      {
+        "seed": 44,
+        "recall": 0.63584229390681,
+        "fpr": 0.13333333333333333,
+        "coverage": 0.4490338512397336
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "linear_conditional_llr",
+    "policy": "ever_alert",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.0,
+    "fpr": 0.006535947712418301,
+    "coverage": 0.8972340512781689,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.0,
+        "fpr": 0.006535947712418301,
+        "coverage": 0.8972340512781689
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "linear_conditional_llr",
+    "policy": "ever_alert",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.008333333333333333,
+    "fpr": 0.0033333333333333335,
+    "coverage": 0.6599851791028262,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.008333333333333333,
+        "fpr": 0.0033333333333333335,
+        "coverage": 0.6599851791028262
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "linear_conditional_llr",
+    "policy": "ever_alert",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.6439964157706093,
+    "fpr": 0.03,
+    "coverage": 0.4490338512397336,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.6439964157706093,
+        "fpr": 0.03,
+        "coverage": 0.4490338512397336
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "linear_conditional_llr",
+    "policy": "ever_alert",
+    "budget": 128,
+    "wrappers": 6,
+    "recall": 0.738440860215054,
+    "fpr": 0.07301156359979889,
+    "coverage": 0.14123059306882838,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.738440860215054,
+        "fpr": 0.07301156359979889,
+        "coverage": 0.14123059306882838
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "linear_conditional_llr",
+    "policy": "ever_alert",
+    "budget": 256,
+    "wrappers": 6,
+    "recall": 0.738440860215054,
+    "fpr": 0.08621417797888385,
+    "coverage": 0.025022651125592304,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.738440860215054,
+        "fpr": 0.08621417797888385,
+        "coverage": 0.025022651125592304
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "linear_conditional_llr",
+    "policy": "prefix",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.10259856630824372,
+    "fpr": 0.006535947712418301,
+    "coverage": 0.8972340512781689,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.10259856630824372,
+        "fpr": 0.006535947712418301,
+        "coverage": 0.8972340512781689
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "linear_conditional_llr",
+    "policy": "prefix",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.8043010752688171,
+    "fpr": 0.09999999999999999,
+    "coverage": 0.6599851791028262,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.8043010752688171,
+        "fpr": 0.09999999999999999,
+        "coverage": 0.6599851791028262
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "linear_conditional_llr",
+    "policy": "prefix",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.63584229390681,
+    "fpr": 0.13333333333333333,
+    "coverage": 0.4490338512397336,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.63584229390681,
+        "fpr": 0.13333333333333333,
+        "coverage": 0.4490338512397336
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "marginal_llr",
+    "policy": "ever_alert",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.16666666666666666,
+    "fpr": 0.16666666666666666,
+    "coverage": 0.8972340512781689,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.16666666666666666,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.8972340512781689
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "marginal_llr",
+    "policy": "ever_alert",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.471505376344086,
+    "fpr": 0.16,
+    "coverage": 0.6599851791028262,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.471505376344086,
+        "fpr": 0.16,
+        "coverage": 0.6599851791028262
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "marginal_llr",
+    "policy": "ever_alert",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.782258064516129,
+    "fpr": 0.13333333333333333,
+    "coverage": 0.4490338512397336,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.782258064516129,
+        "fpr": 0.13333333333333333,
+        "coverage": 0.4490338512397336
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "marginal_llr",
+    "policy": "ever_alert",
+    "budget": 128,
+    "wrappers": 6,
+    "recall": 0.7849462365591399,
+    "fpr": 0.13333333333333333,
+    "coverage": 0.14123059306882838,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.7849462365591399,
+        "fpr": 0.13333333333333333,
+        "coverage": 0.14123059306882838
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "marginal_llr",
+    "policy": "ever_alert",
+    "budget": 256,
+    "wrappers": 6,
+    "recall": 0.7849462365591399,
+    "fpr": 0.13333333333333333,
+    "coverage": 0.025022651125592304,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.7849462365591399,
+        "fpr": 0.13333333333333333,
+        "coverage": 0.025022651125592304
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "marginal_llr",
+    "policy": "prefix",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.16666666666666666,
+    "fpr": 0.16666666666666666,
+    "coverage": 0.8972340512781689,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.16666666666666666,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.8972340512781689
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "marginal_llr",
+    "policy": "prefix",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.4576164874551971,
+    "fpr": 0.12,
+    "coverage": 0.6599851791028262,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.4576164874551971,
+        "fpr": 0.12,
+        "coverage": 0.6599851791028262
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "marginal_llr",
+    "policy": "prefix",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.6330645161290323,
+    "fpr": 0.12666666666666668,
+    "coverage": 0.4490338512397336,
+    "seed_values": [
+      {
+        "seed": 0,
+        "recall": 0.6330645161290323,
+        "fpr": 0.12666666666666668,
+        "coverage": 0.4490338512397336
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "tandem_order1_gru",
+    "policy": "ever_alert",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.1693548387096774,
+    "fpr": 0.16666666666666666,
+    "coverage": 0.8972340512781689,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.1693548387096774,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.8972340512781689
+      },
+      {
+        "seed": 43,
+        "recall": 0.1693548387096774,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.8972340512781689
+      },
+      {
+        "seed": 44,
+        "recall": 0.1693548387096774,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.8972340512781689
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "tandem_order1_gru",
+    "policy": "ever_alert",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.4603942652329749,
+    "fpr": 0.16666666666666666,
+    "coverage": 0.6599851791028262,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.4520609318996415,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.6599851791028262
+      },
+      {
+        "seed": 43,
+        "recall": 0.44928315412186376,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.6599851791028262
+      },
+      {
+        "seed": 44,
+        "recall": 0.47983870967741943,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.6599851791028262
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "tandem_order1_gru",
+    "policy": "ever_alert",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.8007765830346475,
+    "fpr": 0.16666666666666666,
+    "coverage": 0.4490338512397336,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.8017025089605735,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.4490338512397336
+      },
+      {
+        "seed": 43,
+        "recall": 0.7989247311827956,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.4490338512397336
+      },
+      {
+        "seed": 44,
+        "recall": 0.8017025089605735,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.4490338512397336
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "tandem_order1_gru",
+    "policy": "ever_alert",
+    "budget": 128,
+    "wrappers": 6,
+    "recall": 0.8007765830346475,
+    "fpr": 0.16666666666666666,
+    "coverage": 0.14123059306882838,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.8017025089605735,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.14123059306882838
+      },
+      {
+        "seed": 43,
+        "recall": 0.7989247311827956,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.14123059306882838
+      },
+      {
+        "seed": 44,
+        "recall": 0.8017025089605735,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.14123059306882838
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "tandem_order1_gru",
+    "policy": "ever_alert",
+    "budget": 256,
+    "wrappers": 6,
+    "recall": 0.8007765830346475,
+    "fpr": 0.16666666666666666,
+    "coverage": 0.025022651125592304,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.8017025089605735,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.025022651125592304
+      },
+      {
+        "seed": 43,
+        "recall": 0.7989247311827956,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.025022651125592304
+      },
+      {
+        "seed": 44,
+        "recall": 0.8017025089605735,
+        "fpr": 0.16666666666666666,
+        "coverage": 0.025022651125592304
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "tandem_order1_gru",
+    "policy": "prefix",
+    "budget": 16,
+    "wrappers": 6,
+    "recall": 0.1487787070224346,
+    "fpr": 0.15551198257080612,
+    "coverage": 0.8972340512781689,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.14466348068498605,
+        "fpr": 0.1566013071895425,
+        "coverage": 0.8972340512781689
+      },
+      {
+        "seed": 43,
+        "recall": 0.1508363201911589,
+        "fpr": 0.15333333333333335,
+        "coverage": 0.8972340512781689
+      },
+      {
+        "seed": 44,
+        "recall": 0.1508363201911589,
+        "fpr": 0.1566013071895425,
+        "coverage": 0.8972340512781689
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "tandem_order1_gru",
+    "policy": "prefix",
+    "budget": 32,
+    "wrappers": 6,
+    "recall": 0.6253285543608124,
+    "fpr": 0.12,
+    "coverage": 0.6599851791028262,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.6115591397849462,
+        "fpr": 0.12,
+        "coverage": 0.6599851791028262
+      },
+      {
+        "seed": 43,
+        "recall": 0.6198028673835125,
+        "fpr": 0.12,
+        "coverage": 0.6599851791028262
+      },
+      {
+        "seed": 44,
+        "recall": 0.6446236559139784,
+        "fpr": 0.12,
+        "coverage": 0.6599851791028262
+      }
+    ]
+  },
+  {
+    "view": "start",
+    "direction": "up",
+    "method": "tandem_order1_gru",
+    "policy": "prefix",
+    "budget": 64,
+    "wrappers": 6,
+    "recall": 0.63584229390681,
+    "fpr": 0.13333333333333333,
+    "coverage": 0.4490338512397336,
+    "seed_values": [
+      {
+        "seed": 42,
+        "recall": 0.63584229390681,
+        "fpr": 0.13333333333333333,
+        "coverage": 0.4490338512397336
+      },
+      {
+        "seed": 43,
+        "recall": 0.63584229390681,
+        "fpr": 0.13333333333333333,
+        "coverage": 0.4490338512397336
+      },
+      {
+        "seed": 44,
+        "recall": 0.63584229390681,
+        "fpr": 0.13333333333333333,
+        "coverage": 0.4490338512397336
+      }
+    ]
+  }
+]

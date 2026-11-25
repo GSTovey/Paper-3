@@ -1,0 +1,69 @@
+{
+  "status": "frozen",
+  "amendment_id": "G2-A4",
+  "frozen_at": "2026-11-24T08:35:20.358181+00:00",
+  "run_id": "paper3-g2-a4-20261124T083506Z",
+  "base_run": "paper3-m0-prime-20261120T083542Z",
+  "snapshot_sha256": "ae47e79a7b90b56d58f2af28eba7e67a8c817688d09e052ece696de13da9904d",
+  "split_plan_sha256": "e4cfa2e1916a0e14a090639e3df5ec4b0811711d8dde393207c4478e43bb213d",
+  "source_sha256": {
+    "/mnt/data/zcx/paper3/code/evaluation/g2-a4/paper3_g2_a4_calibration.py": "411867d68b936e5857477dd21af79b228663a0e420a4ae92c8e2ec0a02679efd",
+    "/mnt/data/zcx/paper3/code/evaluation/g2-a4/paper3_g2_a4_development.py": "787a5b41b5376e91c533d9b26c2b5ac8ee19afb41cc36eb5a0c25b6d5ede9550",
+    "/mnt/data/zcx/paper3/code/evaluation/g2-a4/test_paper3_g2_a4.py": "03416ebadf605a31d96ade7d183ed9ec35e697d42441a3aa9d28943916dd2e78"
+  },
+  "primary": {
+    "grouping": "carrier",
+    "rule": "naive",
+    "n_min": 100,
+    "beta": 0.01,
+    "source_threshold": "w1_common",
+    "unsupported": "explicit frozen source-threshold policy"
+  },
+  "source_reference": "independent expanded_calibration only; never fitted samples",
+  "target_reference": "all non-evaluation target folds, excluding fitted task identities",
+  "fixed_target": "seed42 paired-task halves, evaluation half 1",
+  "mixtures": [
+    0.05,
+    0.2,
+    0.5
+  ],
+  "prevalences": [
+    0.001,
+    0.005,
+    0.01,
+    0.05
+  ],
+  "minimums": [
+    100,
+    200
+  ],
+  "sensitivity_groupings": [
+    "global",
+    "carrier",
+    "shape",
+    "oracle",
+    "endpoint"
+  ],
+  "rules": [
+    "naive",
+    "robust_actual",
+    "robust_double",
+    "robust_5pct"
+  ],
+  "repetitions": 200,
+  "seed": 42,
+  "bootstrap_repetitions": 300,
+  "bootstrap_seed": 42,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "workers": 8,
+  "inference_threads": 2,
+  "training": false,
+  "gpu": false,
+  "success_rule": "pi<=0.005, each target fraction 0.05/0.2/0.5: target FPR<=0.02 and recall>=seen source recall-0.05",
+  "diagnostic_subsets": "Site contexts use independent non-fit reference; target migration uses fixed pair halves or target site fold 0.",
+  "sealed_inputs_used": false
+}

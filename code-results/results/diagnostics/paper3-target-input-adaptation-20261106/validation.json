@@ -1,0 +1,11 @@
+{
+  "baseline_decisions_reproduced_models": 216,
+  "folds": 5,
+  "development_sites": 125,
+  "no_duplicate_OOF_candidate_within_model": true,
+  "confirmation_evaluated": false,
+  "training": false,
+  "tests_passed": 5,
+  "conditional_training_gate_passed": false,
+  "scalar_oracle_scope": "Site-isolated labeled reference; not feature-adaptation upper bound."
+}

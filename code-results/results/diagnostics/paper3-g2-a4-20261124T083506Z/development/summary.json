@@ -1,0 +1,72 @@
+{
+  "status": "complete",
+  "completed_at": "2026-11-24T15:33:53.827756+00:00",
+  "run_id": "paper3-g2-a4-20261124T083506Z",
+  "contexts": 144,
+  "metric_rows": 427788,
+  "decomposition_rows": 4044,
+  "primary_active_rows": 39384,
+  "primary_rows": 57972,
+  "deployment_effective": false,
+  "decisions": [
+    {
+      "target_fraction": 0.05,
+      "prevalence": 0.001,
+      "registered": 96,
+      "active_with_seen_reference": 72,
+      "macro_fpr": 0.13262616923592535,
+      "recall_delta": -0.05581864022283936,
+      "passes": false
+    },
+    {
+      "target_fraction": 0.05,
+      "prevalence": 0.005,
+      "registered": 96,
+      "active_with_seen_reference": 72,
+      "macro_fpr": 0.10569370481164876,
+      "recall_delta": -0.0820462419145462,
+      "passes": false
+    },
+    {
+      "target_fraction": 0.2,
+      "prevalence": 0.001,
+      "registered": 96,
+      "active_with_seen_reference": 72,
+      "macro_fpr": 0.03810864865148354,
+      "recall_delta": -0.11115506064647589,
+      "passes": false
+    },
+    {
+      "target_fraction": 0.2,
+      "prevalence": 0.005,
+      "registered": 96,
+      "active_with_seen_reference": 72,
+      "macro_fpr": 0.03161605995714694,
+      "recall_delta": -0.1339791367486,
+      "passes": false
+    },
+    {
+      "target_fraction": 0.5,
+      "prevalence": 0.001,
+      "registered": 96,
+      "active_with_seen_reference": 90,
+      "macro_fpr": 0.01995484496167283,
+      "recall_delta": -0.20739269954522885,
+      "passes": false
+    },
+    {
+      "target_fraction": 0.5,
+      "prevalence": 0.005,
+      "registered": 96,
+      "active_with_seen_reference": 90,
+      "macro_fpr": 0.018297548906825774,
+      "recall_delta": -0.22461472338727437,
+      "passes": false
+    }
+  ],
+  "protocol_sha256": "8ded8c8576bcbc2c3806fdb97542f2030eed16ca546096338b2c22ccd9223493",
+  "snapshot_sha256": "ae47e79a7b90b56d58f2af28eba7e67a8c817688d09e052ece696de13da9904d",
+  "split_plan_sha256": "e4cfa2e1916a0e14a090639e3df5ec4b0811711d8dde393207c4478e43bb213d",
+  "sealed_inputs_used": false,
+  "interpretation": "Active grouped calibration and explicit source-threshold fallback are reported separately."
+}

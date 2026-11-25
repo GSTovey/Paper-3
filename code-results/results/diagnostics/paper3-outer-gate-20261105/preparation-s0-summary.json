@@ -1,0 +1,28 @@
+{
+  "created_utc": "2026-11-05T08:11:19.974710+00:00",
+  "source_manifest": "/mnt/data/zcx/Tor_crawl/data/recapture-v2/d1-formal-20261104/metadata/pcap_retained_20261105T025122Z.jsonl",
+  "success_tasks": 1633,
+  "excluded_tasks": 0,
+  "arrival_snapshot_tasks": 2161,
+  "frozen_confirmation_tasks": 304,
+  "pilot_tasks": 360,
+  "pilot_flows": 677,
+  "pilot_mapping_status": {
+    "unresolved": 345,
+    "resolved": 329,
+    "ambiguous": 3
+  },
+  "events": {
+    "up": 44003,
+    "down": 54495
+  },
+  "nonmonotonic_timestamps": 0,
+  "selection": "30 complete ToP/Pure task pairs per wrapper, uniformly spaced sorted pair IDs, development sites only",
+  "split_seed": 42,
+  "direction": "client to VPS is up",
+  "result_status": "development_diagnostic",
+  "old_inputs_invalid": [
+    "pilot-001 directions reversed; task grouping separated paired conditions",
+    "flow-mapping-001/002/003 temporal-only associations not validated connection mappings"
+  ]
+}

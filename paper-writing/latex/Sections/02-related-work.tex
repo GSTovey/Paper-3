@@ -1,0 +1,181 @@
+\begin{zhheading}{section-related-title-01}{相关工作}
+% @zh-begin:section-related-title-01
+相关工作
+% @zh-end:section-related-title-01
+\end{zhheading}
+% @en-begin:section-related-title-01 source_hash=sha256:c7dd8fd77869d3f9a9a5e570fa09f143797432c657a806f7dbd63a58356a6c75
+\section{Related Work}
+\label{sec:related}
+% @en-end:section-related-title-01
+
+\begin{zhblock}{related-overview-01}
+% @zh-begin:related-overview-01
+本文涉及五类工作：代理与规避流量检测、Tor 及嵌套 Tor 流量识别、加密流量分类在分布变化下的鲁棒性与评估、早期与在线识别，以及部署阶段的漂移适应与误报控制。
+% @zh-end:related-overview-01
+\end{zhblock}
+
+\begin{enblock}{related-overview-01}{sha256:pending}
+% @en-begin:related-overview-01 source_hash=sha256:pending
+English translation pending.
+% @en-end:related-overview-01
+\end{enblock}
+
+\begin{zhheading}{subsection-related-proxy-title-01}{代理与规避流量检测}
+% @zh-begin:subsection-related-proxy-title-01
+代理与规避流量检测
+% @zh-end:subsection-related-proxy-title-01
+\end{zhheading}
+% @en-begin:subsection-related-proxy-title-01 source_hash=sha256:c557e5c6a08c866807e3c270c28c9807c8f8bbbfd9ed4439558d637f1235af1d
+\subsection{Proxy and Circumvention Traffic Detection}
+% @en-end:subsection-related-proxy-title-01
+
+\begin{zhblock}{related-proxy-01}
+% @zh-begin:related-proxy-01
+审查与规避测量研究表明，代理协议可以从主动和被动两个方向识别。防火长城先依据首包长度和熵等被动特征筛选 Shadowsocks 连接，再用重放探测和随机探测确认服务器\cite{report2020how}；Frolov 等人发现，obfs4、Shadowsocks 等抗探测协议在面对精心构造的探测时仍会表现出独特的 TCP 行为\cite{frolov2020detecting}。在被动方向上，防火长城对全加密流量的检测依赖一组豁免启发式规则\cite{wu2023how}；OpenVPN 可以通过协议字段、报文长度和服务器响应等指纹识别，其中包括多数“混淆”配置\cite{xue2022openvpn}。封装在代理内部的 TLS 握手\cite{xue2024fingerprinting}，以及传输层与应用层会话终止于不同端点造成的跨层 RTT 差异\cite{xue2025discriminative}，提供了与具体协议无关的代理指纹。更早的统计方法已用于识别跨越网络边界的加密隧道\cite{dusi2008detection}。住宅代理检测研究则提醒，基于时序的指纹可能被简单的流量调度削弱\cite{ali2026beyond}。
+% @zh-end:related-proxy-01
+\end{zhblock}
+
+\begin{enblock}{related-proxy-01}{sha256:pending}
+% @en-begin:related-proxy-01 source_hash=sha256:pending
+English translation pending.
+% @en-end:related-proxy-01
+\end{enblock}
+
+\begin{zhblock}{related-proxy-02}
+% @zh-begin:related-proxy-02
+这些工作的检测目标是“存在代理或隧道”。在 ToP 任务中，同一承载上的 Pure Proxy 也满足这一条件，因此是最困难的负类；本文要求检测器在外层代理已经存在的前提下，进一步判断其内层是否为 Tor。另一方面，Wails 等人证明在真实基率下，单流分类器的告警会被误报淹没，并通过在目标主机上随时间累积多条流的证据实现了精确检测\cite{wails2024precisely}。本文与之互补：我们不跨流累积证据，而是利用同一代理端点上的无标签流估计目标环境的负类分数分布，从而控制单流告警的误报率。
+% @zh-end:related-proxy-02
+\end{zhblock}
+
+\begin{enblock}{related-proxy-02}{sha256:pending}
+% @en-begin:related-proxy-02 source_hash=sha256:pending
+English translation pending.
+% @en-end:related-proxy-02
+\end{enblock}
+
+\begin{zhheading}{subsection-related-tor-title-01}{Tor 与嵌套 Tor 流量识别}
+% @zh-begin:subsection-related-tor-title-01
+Tor 与嵌套 Tor 流量识别
+% @zh-end:subsection-related-tor-title-01
+\end{zhheading}
+% @en-begin:subsection-related-tor-title-01 source_hash=sha256:d1fea1c1a693173f413c1a1a04290843c4344cfac22eaa2917aee4212ca0c723
+\subsection{Tor and Nested Tor Traffic Identification}
+% @en-end:subsection-related-tor-title-01
+
+\begin{zhblock}{related-tor-01}
+% @zh-begin:related-tor-01
+Tor 流量识别的研究包括骨干网采样流量中的 obfs4 网桥检测\cite{wu2021detecting}、面向无关报文噪声和网络环境波动的匿名流量分类\cite{deng2024net}、类别不均衡条件下的 Tor 混淆流量识别\cite{unknown2026gan}，以及面向低基率真实网络的两阶段匿名流量分类\cite{xie2025high}。网站指纹攻击在无防御的 Tor 流量上已取得很高的闭世界准确率\cite{sirinam2018deep}；基于真实 Tor 流量的评估则对其实际威胁给出了不同的结论，并揭示了合成数据集的系统性偏差\cite{cherubin2022online,shadbeh2026reality,jansen2026measurement}。代理同样会改变网站指纹的可观测形态：针对 Shadowsocks、V2Ray 等逐连接转发代理的攻击需要利用流上下文\cite{ma2024website}，不同代理协议插入的额外字节也会造成指纹漂移\cite{yu2026mitigating}。
+% @zh-end:related-tor-01
+\end{zhblock}
+
+\begin{enblock}{related-tor-01}{sha256:pending}
+% @en-begin:related-tor-01 source_hash=sha256:pending
+English translation pending.
+% @en-end:related-tor-01
+\end{enblock}
+
+% claim-source: NestTor Table IV（留一代理目标 Pure 校准，Trojan 由 97.24% 降至 93.60%）、Table V（后来采集 88.50%）、Fig. 8（512 B 重分段 71.45%）-> Traffic_Papers/12-research-fronts/tor-over-proxy-low-fpr-detection.md
+% TODO(cite): TorVerse（开放世界中排序与告警可靠性的分离）尚未收录到 Traffic_Papers；收录后在本段补充与本文的区别：TorVerse 诊断，本文在更弱观察者下给出无标签恢复方法与边界。
+\begin{zhblock}{related-tor-02}
+% @zh-begin:related-tor-02
+NestTor 在统一的评估协议下区分 ToP、Pure Proxy、直连 Tor 和普通流量，将任务分解为代理门控和以代理为条件的 Tor 检测，在完整双向流上取得了较高的二类 macro-F1，同时报告了重分段、后来采集数据和异质背景下的性能变化\cite{zhou2026nesttor}。NestTor 还在留一代理设定下尝试用目标代理上已标注的 Pure 流校准内层阈值，收益随代理而变\cite{zhou2026nesttor}。本文在三个方面放宽了 NestTor 的观测假设：只观察单个方向；只使用因果前缀；目标环境不提供任何标签，包括 Pure 标签。
+% @zh-end:related-tor-02
+\end{zhblock}
+
+\begin{enblock}{related-tor-02}{sha256:pending}
+% @en-begin:related-tor-02 source_hash=sha256:pending
+English translation pending.
+% @en-end:related-tor-02
+\end{enblock}
+
+\begin{zhheading}{subsection-related-robust-title-01}{加密流量分类的鲁棒性与评估}
+% @zh-begin:subsection-related-robust-title-01
+加密流量分类的鲁棒性与评估
+% @zh-end:subsection-related-robust-title-01
+\end{zhheading}
+% @en-begin:subsection-related-robust-title-01 source_hash=sha256:c3b17b2dc0fe3904c741dabd19ec359fd2627afdcd4fc2eb2ec371ad93dd1b66
+\subsection{Robustness and Evaluation of Encrypted Traffic Classification}
+% @en-end:subsection-related-robust-title-01
+
+\begin{zhblock}{related-robust-01}
+% @zh-begin:related-robust-01
+深度加密流量分类从端到端序列模型\cite{liu2019net}发展到在大规模无标签流量上预训练的模型\cite{lin2022bert,zhao2023yet,wang2024netmamba}。随后的系统化研究指出，这类模型报告的高准确率在很大程度上来自数据划分缺陷和捷径特征\cite{zhao2025sweet,wickramasinghe2025sok,wang2026bias}，基准数据集的标签来源也常常缺少可审计的记录\cite{huang2026sok}。另一条研究线关注网络条件与环境变化下的鲁棒性：MetaTraffic 通过元学习缩小不同网络条件下的表示差异\cite{qing2025training}，FG-SAT 选择在环境偏移下保持稳定的流图特征\cite{cui2025sat}，少包分类方法在丢包和乱序下利用多视图一致性\cite{li2026few}，Odysseus 借助多流上下文预训练提升分布外分类性能\cite{dong2026odysseus}。
+% @zh-end:related-robust-01
+\end{zhblock}
+
+\begin{enblock}{related-robust-01}{sha256:pending}
+% @en-begin:related-robust-01 source_hash=sha256:pending
+English translation pending.
+% @en-end:related-robust-01
+\end{enblock}
+
+\begin{zhblock}{related-robust-02}
+% @zh-begin:related-robust-02
+这些工作通常把性能退化归因于表示，并以准确率或 F1 衡量改进。本文的测量显示，在 ToP 任务中排序在新环境下基本保持，退化集中在阈值上；只报告 AUROC 或 F1 会掩盖部署时最关键的误报变化。我们沿用上述工作对捷径和划分泄漏的警示，按站点和负载划分数据，并把连接形态作为显式的对照变量。
+% @zh-end:related-robust-02
+\end{zhblock}
+
+\begin{enblock}{related-robust-02}{sha256:pending}
+% @en-begin:related-robust-02 source_hash=sha256:pending
+English translation pending.
+% @en-end:related-robust-02
+\end{enblock}
+
+\begin{zhheading}{subsection-related-early-title-01}{早期与在线识别}
+% @zh-begin:subsection-related-early-title-01
+早期与在线识别
+% @zh-end:subsection-related-early-title-01
+\end{zhheading}
+% @en-begin:subsection-related-early-title-01 source_hash=sha256:25153442e7f1974158945063e6274379a96c414d055d505a26cc094a9a8d9715
+\subsection{Early and Online Identification}
+% @en-end:subsection-related-early-title-01
+
+% TODO(G3): 观察起点与观察预算对流级误报的影响以 G3 结果为准，结果出来后在此补充一句指向实验节。
+\begin{zhblock}{related-early-01}
+% @zh-begin:related-early-01
+在线检测要求在连接结束前给出判断。ECHO 将多个带置信门限的分类器按对数时间级联，实现早期分类\cite{daum2025non}；Holmes 在页面加载约 21.71\% 时即可识别 Tor 用户访问的网站\cite{deng2024robust}；跨层 RTT 指纹结合序贯假设检验，一半检测在前 60 个报文内完成\cite{xue2025discriminative}。这些方法关注检测时延与准确率之间的权衡。本文进一步关注误报：当决策可以在每个前缀上触发时，流级误报率随观察预算累积，阈值需要按观察起点和观察预算分别校准；源环境阈值迁移到新负载时，这一问题尤为突出。
+% @zh-end:related-early-01
+\end{zhblock}
+
+\begin{enblock}{related-early-01}{sha256:pending}
+% @en-begin:related-early-01 source_hash=sha256:pending
+English translation pending.
+% @en-end:related-early-01
+\end{enblock}
+
+\begin{zhheading}{subsection-related-drift-title-01}{漂移适应、误报控制与校准}
+% @zh-begin:subsection-related-drift-title-01
+漂移适应、误报控制与校准
+% @zh-end:subsection-related-drift-title-01
+\end{zhheading}
+% @en-begin:subsection-related-drift-title-01 source_hash=sha256:38e3b8871374aef9e24c93308e75c4dc322cbd046629008b9e31fc7d3c8144c8
+\subsection{Drift Adaptation, False-Alarm Control, and Calibration}
+% @en-end:subsection-related-drift-title-01
+
+\begin{zhblock}{related-drift-01}
+% @zh-begin:related-drift-01
+部署阶段的漂移处理通常需要更新模型。Proteus 在攻击阶段利用无标签漂移流量对齐特征分布、增强预测置信度并生成伪标签，持续微调网站指纹模型\cite{deng2026enhancing}；Aion 将无监督自训练与少量目标域标注结合，应对不同网站漂移程度不一的情况\cite{yi2026drift}。NetTTT 在推理时以测试时训练适配编码器\cite{liu2026netttt}；AdaDoHTool 在未知解析器上借助特征—标签记忆库和近邻投票进行测试时自适应\cite{yi2026adadohtool}。在恶意流量检测中，Argus 依据类别条件的重建损失分布检测漂移，并在无人工标注的情况下判定和适应漂移流量\cite{han2026robust}；DualGuard 同时处理恶意类和正常类的漂移\cite{kang2026dualguard}。另一类工作直接处理告警：pVoxel 用点云密度特征无监督地识别误报告警\cite{fu2023point}。共形预测近来也被用于 Tor 网站指纹的开放世界识别\cite{cherubin2026conformal}。
+% @zh-end:related-drift-01
+\end{zhblock}
+
+\begin{enblock}{related-drift-01}{sha256:pending}
+% @en-begin:related-drift-01 source_hash=sha256:pending
+English translation pending.
+% @en-end:related-drift-01
+\end{enblock}
+
+% TODO(cite): 以下文献尚未收录到 Traffic_Papers，入库后在本节补引并说明区别：
+%   领域泛化与最差组优化（GroupDRO、DomainBed）；共形异常检测与污染参考集校准（Bates et al.; Bashari et al., arXiv 2502.04807）；
+%   Transcend（USENIX Security 2017，拒绝漂移样本但不控制工作点）；Self-Poisoning in Adaptive OOD Detection（arXiv 2607.21673，最接近的无标签认证校准）；
+%   Tor 原始设计论文（Dingledine et al., USENIX Security 2004）。
+\begin{zhblock}{related-drift-02}
+% @zh-begin:related-drift-02
+与这些工作不同，本文不更新评分器，也不对单条告警做事后筛选，而是把目标环境中的阈值作为待估计量，用无标签流在可观测分层内直接控制误报率。这一做法依赖两个前提：目标负类在端点流量中占绝对多数；决定 Pure 分数分布的因素能够用可观测的连接形态近似刻画。实验分别检验这两个前提不成立时方法的表现。
+% @zh-end:related-drift-02
+\end{zhblock}
+
+\begin{enblock}{related-drift-02}{sha256:pending}
+% @en-begin:related-drift-02 source_hash=sha256:pending
+English translation pending.
+% @en-end:related-drift-02
+\end{enblock}

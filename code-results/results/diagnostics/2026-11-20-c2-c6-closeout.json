@@ -1,0 +1,208 @@
+{
+  "checked_at": "2026-11-20T12:58:57+08:00",
+  "accepted_at": "2026-11-20T12:56:30+08:00",
+  "manifests": {
+    "c2-w2-site-coverage": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/c2-w2-site-coverage/metadata/accepted_w2_cohort.json",
+    "c6-heldout-workload": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/c6-heldout-workload/registry/sealed_manifest.json"
+  },
+  "closure_registry": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/registry/c2_c6_accepted_completion.json",
+  "closed_batches": {
+    "c2-w2-site-coverage": {
+      "planned_tasks": 720,
+      "accepted_tasks": 710,
+      "reused_tasks": 96,
+      "new_tasks": 614,
+      "missing_tasks": 10,
+      "complete_pairs": 355,
+      "planned_pairs": 360,
+      "regions": {
+        "chicago": {
+          "planned_tasks": 240,
+          "accepted_tasks": 240,
+          "reused_tasks": 36,
+          "new_tasks": 204,
+          "missing_tasks": 0,
+          "complete_pairs": 120,
+          "planned_pairs": 120,
+          "planned_reuse": 36
+        },
+        "tokyo": {
+          "planned_tasks": 240,
+          "accepted_tasks": 230,
+          "reused_tasks": 26,
+          "new_tasks": 204,
+          "missing_tasks": 10,
+          "complete_pairs": 115,
+          "planned_pairs": 120,
+          "planned_reuse": 26
+        },
+        "singapore": {
+          "planned_tasks": 240,
+          "accepted_tasks": 240,
+          "reused_tasks": 34,
+          "new_tasks": 206,
+          "missing_tasks": 0,
+          "complete_pairs": 120,
+          "planned_pairs": 120,
+          "planned_reuse": 34
+        }
+      },
+      "by_workload": {
+        "W2": {
+          "planned_tasks": 720,
+          "accepted_tasks": 710,
+          "reused_tasks": 96,
+          "new_tasks": 614,
+          "missing_tasks": 10,
+          "complete_pairs": 355,
+          "planned_pairs": 360
+        }
+      },
+      "failure_status_counts": {
+        "http_unsuccessful": 35,
+        "capture_or_transport_failed": 4
+      }
+    },
+    "c6-heldout-workload": {
+      "planned_tasks": 2400,
+      "accepted_tasks": 2353,
+      "reused_tasks": 0,
+      "new_tasks": 2353,
+      "missing_tasks": 47,
+      "complete_pairs": 1168,
+      "planned_pairs": 1200,
+      "regions": {
+        "chicago": {
+          "planned_tasks": 800,
+          "accepted_tasks": 800,
+          "reused_tasks": 0,
+          "new_tasks": 800,
+          "missing_tasks": 0,
+          "complete_pairs": 400,
+          "planned_pairs": 400,
+          "planned_reuse": 0
+        },
+        "tokyo": {
+          "planned_tasks": 800,
+          "accepted_tasks": 760,
+          "reused_tasks": 0,
+          "new_tasks": 760,
+          "missing_tasks": 40,
+          "complete_pairs": 375,
+          "planned_pairs": 400,
+          "planned_reuse": 0
+        },
+        "singapore": {
+          "planned_tasks": 800,
+          "accepted_tasks": 793,
+          "reused_tasks": 0,
+          "new_tasks": 793,
+          "missing_tasks": 7,
+          "complete_pairs": 393,
+          "planned_pairs": 400,
+          "planned_reuse": 0
+        }
+      },
+      "by_workload": {
+        "W6": {
+          "planned_tasks": 1200,
+          "accepted_tasks": 1185,
+          "reused_tasks": 0,
+          "new_tasks": 1185,
+          "missing_tasks": 15,
+          "complete_pairs": 591,
+          "planned_pairs": 600
+        },
+        "W7": {
+          "planned_tasks": 1200,
+          "accepted_tasks": 1168,
+          "reused_tasks": 0,
+          "new_tasks": 1168,
+          "missing_tasks": 32,
+          "complete_pairs": 577,
+          "planned_pairs": 600
+        }
+      },
+      "failure_status_counts": {
+        "capture_or_transport_failed": 5,
+        "http_unsuccessful": 48
+      }
+    }
+  },
+  "post_cutoff_attempts": {
+    "c2-w2-site-coverage": 0,
+    "c6-heldout-workload": 0
+  },
+  "c5": {
+    "planned": 2480,
+    "done": 2401,
+    "invalid_files": 0,
+    "accepted_since_close": 0,
+    "by_workload": {
+      "W4": {
+        "done": 1935,
+        "planned": 2000
+      },
+      "W2": {
+        "done": 466,
+        "planned": 480
+      }
+    },
+    "by_region": {
+      "chicago": {
+        "done": 823,
+        "planned": 828,
+        "queue": {
+          "unattempted_tasks": 0,
+          "due_retry_tasks": 0,
+          "deferred_tasks": 5,
+          "retry_exhausted_tasks": 0,
+          "next_retry_epoch": 1795150900.0108335
+        }
+      },
+      "tokyo": {
+        "done": 758,
+        "planned": 826,
+        "queue": {
+          "unattempted_tasks": 34,
+          "due_retry_tasks": 34,
+          "deferred_tasks": 0,
+          "retry_exhausted_tasks": 0,
+          "next_retry_epoch": null
+        }
+      },
+      "singapore": {
+        "done": 820,
+        "planned": 826,
+        "queue": {
+          "unattempted_tasks": 0,
+          "due_retry_tasks": 4,
+          "deferred_tasks": 2,
+          "retry_exhausted_tasks": 0,
+          "next_retry_epoch": 1795151578.1481009
+        }
+      }
+    },
+    "phase": "formal_interleaved",
+    "latest": "2026-11-20T12:54:32+08:00"
+  },
+  "c6_still_sealed": true,
+  "anchors": {
+    "before": {
+      "successful_tasks": 240,
+      "goal": 240
+    },
+    "after": {
+      "successful_tasks": 0,
+      "goal": 240
+    }
+  },
+  "service": {
+    "MainPID": "2275047",
+    "NRestarts": "0",
+    "ActiveState": "active",
+    "SubState": "running"
+  },
+  "regression_tests_passed": 70,
+  "stage": "/mnt/data/zcx/Tor_crawl/reports/scheduler-regression/c2-c6-closeout-20261120T045431930447Z"
+}

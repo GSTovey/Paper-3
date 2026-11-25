@@ -1,0 +1,22 @@
+{
+  "status": "COMPLETE_DATA_AUDIT_BLOCKED_FLOW_LEVEL_VALIDATION",
+  "remote_host": "das@192.168.34.15",
+  "remote_project": "/mnt/data/zcx/Vast_World_Traffic_Dataset/Experiments/openworld_tor_flow_v1",
+  "remote_validation_root": "/mnt/data/zcx/Vast_World_Traffic_Dataset/Experiments/paper3_min_validation_001",
+  "remote_run_directory": "results/data_audit_ss_run003/out",
+  "metadata": "cache/torsift_fair_comparison_v2_001/common_flow/metadata_confirmation.parquet",
+  "raw_pcap_root": "/mnt/data/zcx/Vast_World_Traffic_Dataset/Raw_Pcap",
+  "wrapper": "ss",
+  "pair_count": 240,
+  "row_count": 480,
+  "labels": {
+    "tor_positive": 240,
+    "tor_like": 240
+  },
+  "code_path": "code-results/code/evaluation/paper3-min-validation-001/data_audit.py",
+  "remote_python": "/mnt/data/zcx/Vast_World_Traffic_Dataset/Experiments/openworld_tor_flow_v1/.conda_v2/bin/python",
+  "parser": "tshark 4.0.17",
+  "result_role": "diagnostic_only",
+  "flow_level_validation_started": false,
+  "blocker": "TorVerse metadata labels and pair IDs are bag/window-level, while audited windows contain multiple TCP tuples and no auditable bag-to-target-flow mapping."
+}

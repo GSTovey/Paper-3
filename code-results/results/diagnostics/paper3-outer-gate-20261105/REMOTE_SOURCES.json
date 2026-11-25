@@ -1,0 +1,94 @@
+{
+  "preparation-s0-summary.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-gate-s0-20261105/preparation_summary.json",
+    "bytes": 957
+  },
+  "s0-success-manifest.jsonl": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-gate-s0-20261105/s0_success_manifest.jsonl",
+    "bytes": 385096
+  },
+  "site-partition.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-gate-s0-20261105/site_partition.json",
+    "bytes": 4332
+  },
+  "pilot-tasks.jsonl": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-gate-s0-20261105/pilot_tasks.jsonl",
+    "bytes": 84324
+  },
+  "mapping-summary.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-gate-log-sni-s0-20261105/preparation_summary.json",
+    "bytes": 1984
+  },
+  "pilot-manifest.jsonl": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-gate-log-sni-s0-20261105/pilot_manifest.jsonl",
+    "bytes": 330493
+  },
+  "metrics.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-gate-parallel-s0-20261105/metrics.csv",
+    "bytes": 868931
+  },
+  "macro-metrics.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-gate-parallel-s0-20261105/macro_metrics.csv",
+    "bytes": 89911
+  },
+  "macro-metrics.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-gate-parallel-s0-20261105/macro_metrics.json",
+    "bytes": 167020
+  },
+  "paired-site-bootstrap.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-gate-parallel-s0-20261105/paired_site_bootstrap.json",
+    "bytes": 7034
+  },
+  "run-summary.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-gate-parallel-s0-20261105/summary.json",
+    "bytes": 24294
+  },
+  "run-manifest.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-gate-parallel-s0-20261105/run_manifest.json",
+    "bytes": 3402
+  },
+  "protocol.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-gate-parallel-s0-20261105/protocol.json",
+    "bytes": 1742
+  },
+  "environment.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-gate-parallel-s0-20261105/environment.json",
+    "bytes": 207
+  },
+  "decision.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-gate-parallel-s0-20261105/decision.json",
+    "bytes": 1439
+  },
+  "synthetic-results.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-unseen-transform-synthetic-20261105/results.json",
+    "bytes": 17495
+  },
+  "structure-length-probe.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-structure-probe-s0-20261105/length_probe.json",
+    "bytes": 5395
+  },
+  "structure-periodicity-probe.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-structure-probe-s0-20261105/byte_grid_periodicity.json",
+    "bytes": 7558
+  },
+  "structure-probe-summary.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-structure-probe-s0-20261105/summary.json",
+    "bytes": 850
+  },
+  "arrival-s1-summary.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-arrival-s1-20261105/snapshot_summary.json",
+    "bytes": 921
+  },
+  "arrival-s1-manifest.jsonl": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-arrival-s1-20261105/arrival_manifest.jsonl",
+    "bytes": 137302
+  },
+  "frozen-confirmation-manifest.jsonl": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-arrival-s1-20261105/frozen_confirmation.jsonl",
+    "bytes": 78099
+  },
+  "arrival-confirmation-manifest.jsonl": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-arrival-s1-20261105/arrival_confirmation.jsonl",
+    "bytes": 18287
+  }
+}

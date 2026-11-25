@@ -1,0 +1,18 @@
+{
+  "manifest": "data/results/diagnostics/paper3-final-eligible-manifest-20261106/final_eligible_manifest.jsonl",
+  "selected_attempts": 3000,
+  "selected_by_combination": {
+    "trojan|top": 228,
+    "trojan|pure": 274,
+    "ss|pure": 272,
+    "ss|top": 225,
+    "hysteria2|pure": 280,
+    "hysteria2|top": 222,
+    "vmess|top": 216,
+    "vmess|pure": 281,
+    "vless|pure": 273,
+    "vless|top": 225,
+    "anytls|top": 226,
+    "anytls|pure": 278
+  }
+}

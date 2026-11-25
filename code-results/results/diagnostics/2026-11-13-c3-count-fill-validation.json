@@ -1,0 +1,32 @@
+{
+  "checked_epoch": 1794541653.6117399,
+  "policy": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/registry/c3_success_fill_amendment.json",
+  "policy_sha256": "b44600e48cea72833e8fcd71f2b4882b7977384cb95e4ad4c016502577870448",
+  "goal": 12768,
+  "base_successes": 11978,
+  "additional_slot_goal": 790,
+  "regions": {
+    "chicago": {
+      "original_successes": 4068,
+      "count_fill_goal": 188,
+      "carrier_condition_totals_verified": true,
+      "confirmation_relabelled": false,
+      "original_confirmation_gaps": 24
+    },
+    "tokyo": {
+      "original_successes": 3952,
+      "count_fill_goal": 304,
+      "carrier_condition_totals_verified": true,
+      "confirmation_relabelled": false,
+      "original_confirmation_gaps": 59
+    },
+    "singapore": {
+      "original_successes": 3958,
+      "count_fill_goal": 298,
+      "carrier_condition_totals_verified": true,
+      "confirmation_relabelled": false,
+      "original_confirmation_gaps": 53
+    }
+  },
+  "prescreen_revision": 2
+}

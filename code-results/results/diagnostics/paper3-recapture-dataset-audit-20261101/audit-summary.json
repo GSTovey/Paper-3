@@ -1,0 +1,55 @@
+{
+  "type": "paper3_recapture_dataset_audit",
+  "status": "formal_experiment_dataset_ready_with_derived_flow_preprocessing",
+  "audit_date": "2026-11-01",
+  "remote_source": "das@192.168.34.15:/mnt/data/zcx/dataset_2610",
+  "independent_checks": {
+    "pcap_files": 78899,
+    "total_bytes": 19923317763,
+    "parsed_pcap_files": 78899,
+    "parse_errors": 0,
+    "truncated_files": 0,
+    "linktypes": {"ethernet_1": 78899},
+    "parsed_tcp_udp_packets": 18483837,
+    "payloadless_files": 0,
+    "pair_missing_pre": 0,
+    "pair_missing_post": 0,
+    "manifest_rows": 78899,
+    "manifest_missing_files": 0,
+    "manifest_byte_mismatches": 0,
+    "capture_index_rows": 78899,
+    "capture_index_missing_pcap_ref": 0,
+    "capture_index_validator_valid": 78899,
+    "meta_main_records": 57908,
+    "meta_failure_records": 41862,
+    "meta_json_parse_errors": 0,
+    "config_hashes_ok": 209
+  },
+  "dataset_units_from_files": {
+    "pure_proxy": 30505,
+    "tor_over_proxy": 1340,
+    "traffic_pairs": 21027,
+    "nontor": 5000,
+    "total": 57872
+  },
+  "provenance_available_in_audited_directory": {
+    "data_composition_md": true,
+    "pcap_protocol_map_md": true,
+    "manifest_csv": false,
+    "counts_json": false,
+    "final_report_md": false,
+    "meta_directory": false,
+    "preflight_directory": true,
+    "capture_index_csv": true,
+    "node_map_csv": true,
+    "config_sha256sums": true
+  },
+  "formal_readiness": {
+    "rq1_formal_wrapper_leave_out": "ready_after_derived_flow_preprocessing_with_protocol_stratification",
+    "rq2_capture_order_mechanism": "ready",
+    "rq2_arrival_order": "not_reported_without_arrival_timestamps",
+    "rq3_task_or_window_sequential_diagnostics": "ready",
+    "rq3_flow_level_fpr": "ready_after_derived_flow_preprocessing_and_grouped_interval_estimation"
+  },
+  "remote_data_modified": false
+}

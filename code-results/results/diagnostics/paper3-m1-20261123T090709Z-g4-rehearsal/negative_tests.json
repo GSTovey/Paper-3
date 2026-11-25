@@ -1,0 +1,25 @@
+{
+  "status": "pass",
+  "tests": [
+    {
+      "test": "missing_method_freeze",
+      "status": "pass",
+      "rejected_at_stage": 1
+    },
+    {
+      "test": "changed_source",
+      "status": "pass",
+      "rejected_at_stage": 1
+    },
+    {
+      "test": "pcap_hash_mismatch",
+      "status": "pass",
+      "rejected_at_stage": 2
+    },
+    {
+      "test": "receipt_prevents_second_opening",
+      "status": "pass",
+      "rejected_at_stage": 1
+    }
+  ]
+}

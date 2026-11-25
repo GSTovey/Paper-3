@@ -1,0 +1,41 @@
+{
+  "status": "complete",
+  "completed_at": "2026-11-24T03:17:56.488118+00:00",
+  "tasks": 6752,
+  "regression": {
+    "status": "pass",
+    "cells": 336,
+    "exact_fields": [
+      "fp",
+      "negative",
+      "tp",
+      "positive",
+      "scored_negative",
+      "scored_positive"
+    ]
+  },
+  "negative_tests": [
+    {
+      "test": "missing_method_freeze",
+      "status": "pass",
+      "rejected_at_stage": 1
+    },
+    {
+      "test": "changed_source",
+      "status": "pass",
+      "rejected_at_stage": 1
+    },
+    {
+      "test": "pcap_hash_mismatch",
+      "status": "pass",
+      "rejected_at_stage": 2
+    },
+    {
+      "test": "receipt_prevents_second_opening",
+      "status": "pass",
+      "rejected_at_stage": 1
+    }
+  ],
+  "sealed_inputs_used": false,
+  "receipt_sha256": "6c60d837c2d354b58c5591d7f08be284c6881dcdc6c50bd65ed9c48a1cf93828"
+}

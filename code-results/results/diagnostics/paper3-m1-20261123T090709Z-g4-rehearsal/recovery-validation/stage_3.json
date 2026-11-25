@@ -1,0 +1,10 @@
+{
+  "stage": 3,
+  "completed_at": "2026-11-24T03:17:46.815678+00:00",
+  "outputs_sha256": {
+    "extracted/task_manifest.jsonl": "bb622265433f1909dd699c5cb9bed1083201388cb0ec92384c0677da319de4f8",
+    "extracted/flow_manifest.jsonl": "581f98917a3efad51141be51e65d448c244b8875a044badebdcbce5c5f181421",
+    "extracted/features.npy": "10cfa5c160b35ec18f96615a32284274d777a075e796b183e20200f9c9a84e63",
+    "extracted/lengths.npy": "5d4839ceba4569bdfa5b03542982d3b4896de16bab08cc53cb5fb92edaf5019e"
+  }
+}

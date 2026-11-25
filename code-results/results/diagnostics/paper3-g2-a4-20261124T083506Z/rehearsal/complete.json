@@ -1,0 +1,12 @@
+{
+  "status": "complete",
+  "completed_at": "2026-11-25T03:09:13.522539+00:00",
+  "outputs_sha256": {
+    "method_freeze.json": "e7db20c195252989c74c951d11ff65e68532058283645be290b3423aadaf457d",
+    "manifest.jsonl": "01516e5ba7e8ddd15ce98394a35e8a186cb51cea35d11e121bf02eae5dc9c299",
+    "validation.json": "df99409f4ecb6e554fce2775c652e369c50e75f0ad2cff7c132133b7c95e75e5",
+    "output/opening_receipt.json": "dd056813d99b141690201ed1f56f2e800bba14c5d27b17e51e0f53917ac87ee9"
+  },
+  "calibration_validated": true,
+  "sealed_inputs_used": false
+}

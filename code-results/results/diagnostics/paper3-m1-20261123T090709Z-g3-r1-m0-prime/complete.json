@@ -1,0 +1,32 @@
+{
+  "status": "complete",
+  "contexts": [
+    "site-up-f0",
+    "site-down-f0",
+    "site-up-f1",
+    "site-down-f1",
+    "site-up-f2",
+    "site-down-f2",
+    "site-up-f3",
+    "site-down-f3",
+    "site-up-f4",
+    "site-down-f4"
+  ],
+  "skipped": [],
+  "metrics": 14580,
+  "main": {
+    "up": {
+      "fpr": 0.015503875968992253,
+      "recall": 1.0,
+      "coverage": 0.9952830188679246,
+      "false_alerts_per_hour": 0.5689224093824107
+    },
+    "down": {
+      "fpr": 0.07855297157622741,
+      "recall": 0.9100401606425703,
+      "coverage": 1.0,
+      "false_alerts_per_hour": 2.882540207537546
+    }
+  },
+  "sealed_inputs_used": false
+}

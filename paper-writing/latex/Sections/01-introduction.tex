@@ -1,0 +1,120 @@
+\begin{zhheading}{section-introduction-title-01}{引言}
+% @zh-begin:section-introduction-title-01
+引言
+% @zh-end:section-introduction-title-01
+\end{zhheading}
+% @en-begin:section-introduction-title-01 source_hash=sha256:830fbf015bab80d4553b259fc98fdf2349e27d6ab2cb9a5a26d006c075f4c379
+\section{Introduction}
+% @en-end:section-introduction-title-01
+
+\begin{zhblock}{intro-motivation-01}
+% @zh-begin:intro-motivation-01
+Tor 用户可以在客户端与 Tor 网络之间加入一层加密代理，使本地观察者看到的不再是 Tor 入口连接，而是一条客户端到代理的外层流\cite{zhou2026nesttor}。在这种 Tor-over-Proxy（ToP）配置中，外层代理或混淆协议隐藏“正在使用 Tor”这一事实，内层 Tor 隐藏通信对象。针对外层，已有工作通过主动探测\cite{frolov2020detecting,report2020how}、全加密流量启发式\cite{wu2023how}、封装 TLS 握手\cite{xue2024fingerprinting}和跨层 RTT 差异\cite{xue2025discriminative}识别代理流量；针对内层，已有工作研究 Tor 网桥\cite{wu2021detecting}和匿名流量\cite{deng2024net,xie2025high}的识别。但识别出代理并不能说明代理内承载的是 Tor，识别出 Tor 行为也不能排除直连 Tor。我们的前期工作 NestTor 将 ToP 检测分解为“存在外层代理”和“代理内存在 Tor”两个条件，并在完整双向流上验证了跨代理仍然保留的阶段交互特征\cite{zhou2026nesttor}。
+% @zh-end:intro-motivation-01
+\end{zhblock}
+
+\begin{enblock}{intro-motivation-01}{sha256:pending}
+% @en-begin:intro-motivation-01 source_hash=sha256:pending
+English translation pending.
+% @en-end:intro-motivation-01
+\end{enblock}
+
+\begin{zhblock}{intro-observer-01}
+% @zh-begin:intro-observer-01
+完整双向流是一个偏乐观的观测假设。实际观察点常常只能看到一个方向的报文，例如在非对称路由或单向镜像下；它通常只能看到单条外层连接，无法关联同一用户的其他流；它还需要在连接结束前给出判断。更关键的是，ToP 在真实网络中的基率很低。Wails 等人指出，现有 Tor 规避流量检测方法即使在 \(10^{-3}\) 这一保守偏高的基率下，告警中仍有超过 94\% 是误报\cite{wails2024precisely}；HPETC 同样把基率谬误视为匿名流量分类进入真实网络的主要障碍\cite{xie2025high}。网站指纹研究在真实 Tor 流量上的评估也表明，受控实验中的结论不能直接外推到部署环境\cite{cherubin2022online,jansen2026measurement}。NestTor 在异质背景流量和后来采集的数据上同样观察到误报与性能的明显变化\cite{zhou2026nesttor}。因此，决定 ToP 检测器能否使用的，不是某个测试集上的 AUROC，而是预先设定的低误报工作点在新的承载协议和应用负载下能否继续成立。
+% @zh-end:intro-observer-01
+\end{zhblock}
+
+\begin{enblock}{intro-observer-01}{sha256:pending}
+% @en-begin:intro-observer-01 source_hash=sha256:pending
+English translation pending.
+% @en-end:intro-observer-01
+\end{enblock}
+
+\begin{zhblock}{intro-problem-01}
+% @zh-begin:intro-problem-01
+本文研究受限观察者下的低误报 ToP 检测。观察者位于客户端与代理之间，只看到单条外层流的一个方向，按到达顺序读取报文长度与时间等元数据；它在任一时刻只能使用已经到达的前缀，只要某个前缀的分数越过阈值，就对整条流告警（ever-alert）。检测器训练时只见过部分承载协议和应用负载，部署时会遇到新的承载、新的负载和新的目标站点，目标环境中也没有 ToP 标签。我们要回答三个问题：按源环境 1\% 误报率设定的阈值，在目标环境中还能保留多少可信度？如果失效，失效发生在排序还是工作点上，与哪些可观测因素有关？在不获得目标标签的前提下，失效的工作点能否恢复？
+% @zh-end:intro-problem-01
+\end{zhblock}
+
+\begin{enblock}{intro-problem-01}{sha256:pending}
+% @en-begin:intro-problem-01 source_hash=sha256:pending
+English translation pending.
+% @en-end:intro-problem-01
+\end{enblock}
+
+% claim-source: 86.43/62.18, 0.891/0.956, 41/84 -> docs/summaries/2026-11-23-paper3-m0-prime-results-handoff.md (run paper3-m0-prime-20261120T083542Z)
+% claim-source: 99.75 (BCE), 96.48 (TANDEM), 99.89 (duration-only), W1-only source threshold -> docs/summaries/2026-11-12-paper3-workload-shortcut-handoff.md
+% claim-source: AnyTLS padding intervention -> docs/summaries/2026-11-12-paper3-ws1-handoff.md; region -> docs/summaries/2026-11-12-paper3-ws3-handoff.md
+% TODO(cite): TANDEM 原文尚未收录到 Traffic_Papers，入库后在此补引。
+% TODO(def): 分层的定义（方向/承载/留出负载的组合方式）写入问题设定或实验节后在此引用。
+% note: 84 个分层的筛查只用于选择开发方向，不是独立确认结果；正文图表需按此口径说明。
+\begin{zhblock}{intro-finding-01}
+% @zh-begin:intro-finding-01
+我们在受控采集的数据上回答前两个问题。数据覆盖 10 种承载协议、3 个代理地区，以及网页浏览、页面资源加载、文件传输和交互式请求—响应等多类负载；每次 ToP 访问都配有同一承载上的 Pure Proxy 访问作为困难负类。结果呈现出一致的模式：排序能够迁移，工作点不能。以完全留出交互式负载 W4 为例，因果前缀 GRU 检测器在多站点 W4 上的访问级误报率上行为 86.43\%、下行为 62.18\%，而同一批访问上的 AUROC 仍为 0.891 和 0.956。在具备最低样本支持的 84 个留一负载分层比较中，有 41 个满足预先设定的“排序保持、误报偏高”筛查条件，其余 43 个待复核，没有一个分层表现为控制形态后排序仍然偏弱。这一现象并非某个模型独有：在只用 W1 训练的早期设定中，BCE GRU 和 TANDEM 适配基线在 W4 上行的误报率分别为 99.75\% 和 96.48\%，而只使用已观察时长的单变量评分就能复现 99.89\% 的上行误报率。增加训练负载只能修复被纳入训练的环境，对留出负载没有改善；针对 AnyTLS 填充的干预未达到预先登记的判定标准，代理地区的影响也很小。
+% @zh-end:intro-finding-01
+\end{zhblock}
+
+\begin{enblock}{intro-finding-01}{sha256:pending}
+% @en-begin:intro-finding-01 source_hash=sha256:pending
+English translation pending.
+% @en-end:intro-finding-01
+\end{enblock}
+
+\begin{zhblock}{intro-insight-01}
+% @zh-begin:intro-insight-01
+这些结果把问题从“如何学到更鲁棒的表示”转向“如何在环境变化时控制工作点”。检测器在新环境中仍能把 ToP 排在 Pure 之前，失效的是阈值：Pure 流的分数分布随连接形态（已观察时长、事件数）和观察预算整体平移，源环境上的分位数在目标环境中不再对应同样的误报率。另一方面，造成精确率困境的低基率在这里提供了一个可用条件：同一代理端点上的绝大多数流是 Pure，观察者在部署时可以直接获得大量无标签流，它们的分数分布近似目标环境的负类分布。这一条件也有明确的边界。若端点上 ToP 流的占比为 \(\pi\)，以总告警比例 \(\alpha_{\mathrm{mix}}\) 设定的阈值满足 \((1-\pi)\,\mathrm{FPR}+\pi\,\mathrm{TPR}\le\alpha_{\mathrm{mix}}\)，召回率因此不会超过 \(\alpha_{\mathrm{mix}}/\pi\)。
+% @zh-end:intro-insight-01
+\end{zhblock}
+
+\begin{enblock}{intro-insight-01}{sha256:pending}
+% @en-begin:intro-insight-01 source_hash=sha256:pending
+English translation pending.
+% @en-end:intro-insight-01
+\end{enblock}
+
+% TODO(G2): 分组方式（仅按承载端点 G1，或承载 x 形态分档 G2）、n_min 与阈值规则以 G2 的预登记判定为准；若只有不可部署的 G3 有效，本段改写为边界结论。
+% TODO(G3): “按观察起点和观察预算分别设定阈值”以 G3 结果为准。
+% TODO(G1): 训练侧对照的结论（M1 最差环境尾部惩罚、C1 环境重加权）待 G1 判定后补充。
+\begin{zhblock}{intro-method-01}
+% @zh-begin:intro-method-01
+基于这一观察，本文提出一种部署侧的工作点控制方法。评分器在源环境训练后冻结。部署时，观察者按代理端点收集无标签外层流，按可直接观测的连接形态对流分层，在每个分层内用每流最高前缀分数的分位数重新设定阈值，并对参考池中可能混入的 ToP 流采用污染稳健的分位规则。由于 ever-alert 决策在每个前缀上都可能触发，阈值还按观察起点和观察预算分别设定，使误报控制针对整条流，而不是单个前缀。该方法不更新模型参数，也不需要目标标签。我们把它与两类训练侧方案比较：一类在训练时惩罚最差环境中 Pure 的高分尾部，另一类按环境对训练样本重加权。
+% @zh-end:intro-method-01
+\end{zhblock}
+
+\begin{enblock}{intro-method-01}{sha256:pending}
+% @en-begin:intro-method-01 source_hash=sha256:pending
+English translation pending.
+% @en-end:intro-method-01
+\end{enblock}
+
+% TODO(G2/G4): 方法与评估两条贡献的措辞在 G2 判定和 G4 开封后定稿；封存评估结果出来前不写数字。
+\begin{zhblock}{intro-contrib-01}
+% @zh-begin:intro-contrib-01
+本文的主要贡献如下：
+\begin{itemize}
+\item \textbf{问题与数据。}我们形式化单向、单流、因果前缀和 ever-alert 约束下的 ToP 检测，并构建覆盖 10 种承载协议、3 个代理地区和多类负载的配对数据集；两类未见负载和一组未见站点在方法冻结前全程封存。
+\item \textbf{测量。}我们把跨环境性能退化分解为排序与工作点两部分，表明在本数据上退化主要来自工作点，且与可观测的连接形态相关；我们同时检验并排除了承载填充和代理地区等解释。
+\item \textbf{方法。}我们提出无标签、按可观测形态和观察状态条件化的部署侧工作点控制方法，并分析其适用边界：端点污染率较高时召回率受限，决定负类分数分布的因素不可观测时工作点无法恢复。
+\item \textbf{评估。}我们在封存的负载和站点上一次性评估冻结后的方法，报告各环境的误报率、召回率和覆盖率。
+\end{itemize}
+% @zh-end:intro-contrib-01
+\end{zhblock}
+
+\begin{enblock}{intro-contrib-01}{sha256:pending}
+% @en-begin:intro-contrib-01 source_hash=sha256:pending
+English translation pending.
+% @en-end:intro-contrib-01
+\end{enblock}
+
+\begin{zhblock}{intro-roadmap-01}
+% @zh-begin:intro-roadmap-01
+本文其余部分安排如下：第~\ref{sec:related}~节回顾相关工作；随后依次介绍背景与问题设定、工作点控制方法、实验评估和讨论，最后总结全文。
+% @zh-end:intro-roadmap-01
+\end{zhblock}
+
+\begin{enblock}{intro-roadmap-01}{sha256:pending}
+% @en-begin:intro-roadmap-01 source_hash=sha256:pending
+English translation pending.
+% @en-end:intro-roadmap-01
+\end{enblock}

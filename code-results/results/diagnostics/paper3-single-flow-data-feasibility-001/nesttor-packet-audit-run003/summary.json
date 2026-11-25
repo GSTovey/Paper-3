@@ -1,0 +1,10 @@
+{
+  "manifest_rows": 617,
+  "unique_pcaps": 333,
+  "audited_rows": 617,
+  "pcap_failures": [],
+  "flow_recovered_rows": 617,
+  "payload_rows": 586,
+  "reverse_only_rows": 0,
+  "empty_exact_rows": 0
+}

@@ -1,0 +1,20 @@
+{
+  "pairs": 751,
+  "candidate_flows": 11781,
+  "condition_counts": {
+    "top": 10522,
+    "pure": 1259
+  },
+  "wrapper_counts": {
+    "anytls": 611,
+    "hysteria2": 533,
+    "mieru": 650,
+    "ss": 4,
+    "trojan": 9443,
+    "vless": 540
+  },
+  "failures": [],
+  "flow_labels_unknown": true,
+  "arrival_order_available": false,
+  "manifest_sha256": "c307aee7e6ce808ed3a6ebec1783a5959980d2060f165743bb6952287411b637"
+}

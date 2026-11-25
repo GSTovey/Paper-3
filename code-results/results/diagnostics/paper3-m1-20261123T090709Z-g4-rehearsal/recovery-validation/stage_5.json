@@ -1,0 +1,8 @@
+{
+  "stage": 5,
+  "completed_at": "2026-11-24T04:11:06.603938+00:00",
+  "outputs_sha256": {
+    "summary.json": "e899731d53750ad4fbeed9993825e6795e2db113cd126836a1e10f89b2465bb7",
+    "macro_worst_metrics.csv": "61370c79e38d902dc1edb0290d453fa7e8fe4d5e49c4e46f1e0c009528ac98cd"
+  }
+}

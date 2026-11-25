@@ -1,0 +1,109 @@
+{
+  "status": "pass",
+  "verified_at": "2026-11-24T06:33:21.663073+00:00",
+  "run_id": "paper3-m1-20261123T090709Z",
+  "source_sha256": "ffe0159bfd93a262c4ef121b3789703e193442e6fc8e5ffb78f0bee121d23189",
+  "results": {
+    "G2_M0": {
+      "status": "pass",
+      "context_count": 130,
+      "missing_eligible_contexts": 0,
+      "metric_rows": 206592,
+      "row_statuses": {
+        "evaluated": 206592
+      },
+      "disjoint_reference_evaluation_cases": 344,
+      "fallback_groups_mean": {
+        "G0/500": 0.0,
+        "G1/200": 12.675,
+        "G1/500": 12.681818181818182,
+        "G1/1000": 12.681818181818182,
+        "G2/200": 72.19375,
+        "G2/500": 72.19375,
+        "G2/1000": 72.19375,
+        "G3/200": 12.681818181818182,
+        "G3/500": 12.681818181818182,
+        "G3/1000": 12.681818181818182
+      },
+      "deployment_effective": false,
+      "result_sha256": "5c90d640ad00a524bdc56a74d2515023634d20d27018e8d9ee08cb0e00c1a87f",
+      "source_sha256": {
+        "run_target_recalibration.py": "475afb3e3834b31e133733dfa46e01b825eb320ae77b6a985f6a64dc8423154b",
+        "unlabeled_mixture_calibrator.py": "0f6a1166cb607a90f2ea14ec74f900883049edb58d9c858eaed43d4676fe26c1"
+      },
+      "sealed_inputs_used": false
+    },
+    "G2_M1": {
+      "status": "pass",
+      "context_count": 65,
+      "missing_eligible_contexts": 65,
+      "metric_rows": 105360,
+      "row_statuses": {
+        "evaluated": 105360
+      },
+      "disjoint_reference_evaluation_cases": 179,
+      "fallback_groups_mean": {
+        "G0/500": 0.0,
+        "G1/200": 10.334821428571429,
+        "G1/500": 10.34375,
+        "G1/1000": 10.34375,
+        "G2/200": 50.018973214285715,
+        "G2/500": 50.018973214285715,
+        "G2/1000": 50.018973214285715,
+        "G3/200": 10.34375,
+        "G3/500": 10.34375,
+        "G3/1000": 10.34375
+      },
+      "deployment_effective": false,
+      "result_sha256": "1ec89e8fc446aa31d2d345b9c3e478d71a337ca3266a83d7ddd2a0351e794c7d",
+      "source_sha256": {
+        "run_target_recalibration.py": "475afb3e3834b31e133733dfa46e01b825eb320ae77b6a985f6a64dc8423154b",
+        "unlabeled_mixture_calibrator.py": "0f6a1166cb607a90f2ea14ec74f900883049edb58d9c858eaed43d4676fe26c1"
+      },
+      "sealed_inputs_used": false
+    },
+    "G3_M0": {
+      "status": "pass",
+      "context_count": 10,
+      "skipped": 0,
+      "metric_rows": 14580,
+      "monotone_limit_curves": 7200,
+      "curve_rows": 36000,
+      "delay_rows": 254400,
+      "independent_sessions": 212,
+      "session_class_support": {
+        "pure": 129,
+        "top": 83
+      },
+      "equivalent_policy_pairs": 7200,
+      "result_sha256": "6cc6c51c0d9fafc2ff5fbf27fc5d3526dcbd44ecce68af563e4e1086dbe80fe5",
+      "source_sha256": {
+        "run_rq2_observer_r1.py": "ffda198a3fce21f5691d2f3f9277c9fbf59129a185eee5a75f9808c169499691",
+        "paper3_frozen_checkpoint.py": "236be2d87c04b7e453c8360989b6ad29f7c2aad80dbd609de1234c0454ad26df"
+      },
+      "sealed_inputs_used": false
+    },
+    "G3_M1": {
+      "status": "pass",
+      "context_count": 4,
+      "skipped": 6,
+      "metric_rows": 5835,
+      "monotone_limit_curves": 2880,
+      "curve_rows": 14400,
+      "delay_rows": 101760,
+      "independent_sessions": 212,
+      "session_class_support": {
+        "pure": 129,
+        "top": 83
+      },
+      "equivalent_policy_pairs": 2880,
+      "result_sha256": "8b34c5966e584e119cd050cf97ee367a282f19e87d4fdbb6c1678e5124cc0559",
+      "source_sha256": {
+        "run_rq2_observer_r1.py": "ffda198a3fce21f5691d2f3f9277c9fbf59129a185eee5a75f9808c169499691",
+        "paper3_frozen_checkpoint.py": "236be2d87c04b7e453c8360989b6ad29f7c2aad80dbd609de1234c0454ad26df"
+      },
+      "sealed_inputs_used": false
+    }
+  },
+  "sealed_inputs_used": false
+}

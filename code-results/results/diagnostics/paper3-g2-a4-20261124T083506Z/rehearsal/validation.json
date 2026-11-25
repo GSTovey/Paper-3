@@ -1,0 +1,65 @@
+{
+  "status": "pass",
+  "completed_at": "2026-11-25T03:09:13.522107+00:00",
+  "regression": {
+    "status": "pass",
+    "integer_cells": 336,
+    "fields": [
+      "fp",
+      "tp",
+      "negative",
+      "positive",
+      "scored_negative",
+      "scored_positive"
+    ]
+  },
+  "negative_tests": [
+    {
+      "test": "missing_freeze",
+      "status": "pass"
+    },
+    {
+      "test": "source_hash_mismatch",
+      "status": "pass",
+      "returncode": 1,
+      "output_tail": "Traceback (most recent call last):\n  File \"/mnt/data/zcx/paper3/code/evaluation/g2-a4/open_sealed.py\", line 300, in <module>\n    main()\n  File \"/mnt/data/zcx/paper3/code/evaluation/g2-a4/open_sealed.py\", line 267, in main\n    open_once(args.freeze, args.resume_reason)\n  File \"/mnt/data/zcx/paper3/code/evaluation/g2-a4/paper3_g2_a4_sealed.py\", line 889, in open_once\n    freeze, output, tasks = preflight(path)\n                            ^^^^^^^^^^^^^^^\n  File \"/mnt/data/zcx/paper3/code/evaluation/g2-a4/paper3_g2_a4_sealed.py\", line 868, in preflight\n    raise ValueError(\"Frozen source hash mismatch: \" + name)\nValueError: Frozen source hash mismatch: /mnt/data/zcx/paper3/code/evaluation/g2-a4/open_sealed.py\n"
+    },
+    {
+      "test": "pcap_hash_mismatch_before_extraction",
+      "status": "pass",
+      "returncode": 1,
+      "output_tail": "0, in <module>\n    main()\n  File \"/mnt/data/zcx/paper3/code/evaluation/g2-a4/open_sealed.py\", line 267, in main\n    open_once(args.freeze, args.resume_reason)\n  File \"/mnt/data/zcx/paper3/code/evaluation/g2-a4/paper3_g2_a4_sealed.py\", line 911, in open_once\n    execute_pipeline_stage(output, stage, inputs, action)\n  File \"/mnt/data/zcx/paper3/code/evaluation/g2-a4/paper3_g2_a4_sealed.py\", line 330, in execute_pipeline_stage\n    action(workspace)\n  File \"/mnt/data/zcx/paper3/code/evaluation/g2-a4/paper3_g2_a4_sealed.py\", line 904, in <lambda>\n    stages = [(2, (), lambda d: hash_inputs(freeze, tasks, d)),\n                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/mnt/data/zcx/paper3/code/evaluation/g2-a4/paper3_g2_a4_sealed.py\", line 264, in hash_inputs\n    raise ValueError(\"Sealed PCAP hash mismatch: \" + task[\"attempt_uid\"] + \"/\" + name)\nValueError: Sealed PCAP hash mismatch: rehearsal/chicago/c5-workload-train/chicago-c5-workload-train-W4-ss-u012-top-a01/client_outer.pcap\n"
+    },
+    {
+      "test": "successful_receipt_refuses_repeat",
+      "status": "pass",
+      "returncode": 1,
+      "output_tail": "Traceback (most recent call last):\n  File \"/mnt/data/zcx/paper3/code/evaluation/g2-a4/open_sealed.py\", line 300, in <module>\n    main()\n  File \"/mnt/data/zcx/paper3/code/evaluation/g2-a4/open_sealed.py\", line 267, in main\n    open_once(args.freeze, args.resume_reason)\n  File \"/mnt/data/zcx/paper3/code/evaluation/g2-a4/paper3_g2_a4_sealed.py\", line 889, in open_once\n    freeze, output, tasks = preflight(path)\n                            ^^^^^^^^^^^^^^^\n  File \"/mnt/data/zcx/paper3/code/evaluation/g2-a4/paper3_g2_a4_sealed.py\", line 879, in preflight\n    raise ValueError(\"Successful opening receipt exists; repeat opening refused\")\nValueError: Successful opening receipt exists; repeat opening refused\n"
+    }
+  ],
+  "calibration_stage_active_rows": 3516,
+  "unchanged_crash_runtime_sha256": "02faf3531f17689366935b8591491c92237ccd5deeb0970299dc3b9f3f9a6708",
+  "previous_crash_recovery_validation_sha256": "5a057226aa3aabf7c041f42d152778cd25ba9b1ea4870cccc67928d0dbe25369",
+  "opening_receipt_sha256": "dd056813d99b141690201ed1f56f2e800bba14c5d27b17e51e0f53917ac87ee9",
+  "frozen_source_sha256": {
+    "/mnt/data/zcx/paper3/code/evaluation/g2-a4/open_sealed.py": "bc8df727be8413cab0424f5938742c4072a4d5d019d76502cd7f36f8396392fe",
+    "/mnt/data/zcx/paper3/code/evaluation/g2-a4/paper3_g2_a4_calibration.py": "411867d68b936e5857477dd21af79b228663a0e420a4ae92c8e2ec0a02679efd",
+    "/mnt/data/zcx/paper3/code/evaluation/g2-a4/paper3_g2_a4_development.py": "787a5b41b5376e91c533d9b26c2b5ac8ee19afb41cc36eb5a0c25b6d5ede9550",
+    "/mnt/data/zcx/paper3/code/evaluation/g2-a4/paper3_g2_a4_sealed.py": "f980145b6b45080438d9483a8501755c22f6c020e517547ebec359cc4886c994",
+    "/mnt/data/zcx/paper3/code/evaluation/g2-a4/sealed_output_tables.py": "90778557a416016624e23410a9b55f75a5ff4943a8f18164fa6157e8e92ff635",
+    "/mnt/data/zcx/paper3/code/evaluation/g2-a4/sealed_stage_runtime.py": "02faf3531f17689366935b8591491c92237ccd5deeb0970299dc3b9f3f9a6708",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m0-20261112/source/prepare_m0_development.py": "1b1fbcd4adfafb1de8d2e41ea0a91d00daa1e305a608a0e964ffe81fcdd42566",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/source/evaluation/paper3_frozen_checkpoint.py": "236be2d87c04b7e453c8360989b6ad29f7c2aad80dbd609de1234c0454ad26df",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/source/evaluation/paper3_m0_prime_data.py": "4daa13c4b5d4846122621b95079b6e9aebfbc21d20a43fb8091bfc122a7e04a2",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/source/evaluation/paper3_m0_prime_preflight.py": "f2a89ede121991961eb8a173264171c896ba9af69fe576104c229df18b1516b3",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/source/evaluation/paper3_m0_prime_protocol.py": "edf8cbe6969d7695c8de62d0cc9cf459528e08158cef75b042bd471381a49217",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/source/evaluation/paper3_m1_threshold_audit.py": "aca17ffd8e929c9fd4d6562942794574f578293295f782c371f6e39491e5b109",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/source/evaluation/paper3_supplement_sites.py": "c8de2a367c2a16ae622acd0ba7d74ad71d56c16a6c1a0b43b5885ee1a5350a97",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/source/evaluation/run_m0_baselines.py": "d8b609ca674f7462917589b07d69cf62110e376697398f91a92d1d4b9143e57c",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/source/evaluation/run_m0_prime.py": "e2f3edb1ee7d83cca1c1065096082d58f9d2a19411cb44edcd32a69dfbc7fb6a",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/source/evaluation/summarize_m0_prime.py": "4f2630f273e418583ef39f8442619cdaa62ecbc599ac2e0c11cce5b694820c86",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/source/evaluation/ws0_physical_data.py": "b6acdc4066d6baa5a4b33a0498a81ee6a8e4eb0c62a304c7cb14cb5c21f31612",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/source/models/outer_gate_models.py": "28bdbee6e40a797c6a6d450fb1b941e3c640db4404303ff8254c800b020a56ee"
+  },
+  "sealed_inputs_used": false
+}

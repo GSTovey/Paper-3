@@ -1,0 +1,16 @@
+{
+  "status": "frozen",
+  "frozen_at": "2026-11-24T02:58:45.500747+00:00",
+  "trigger": "g1_primary_gate.json",
+  "trigger_sha256": "61b047901dc8675d9d74ad224e97fbdd740adcae2b574b19c5a7d749775d054d",
+  "method": "M1-rel",
+  "source_sha256": {
+    "m1_supported_tail.py": "35828e4347e9ff695886cc2e99b6f244ae446e4874a755978a3ff276b212936d",
+    "run_m1_recovery.py": "da13be9c2e937597a2a4553c4e501379d0f74f1e4d4cc664c0cd18bb1e94098b",
+    "test_m1_supported_tail.py": "8aebba9b06e10e9fd2b5f871a381b866ed050eec25f65cd9e76a9421b6933b36"
+  },
+  "base_protocol_sha256": "49b6ee6d1046daad51c1705d6debe7785952966e37226b456f5cceeabd58b7c3",
+  "same_grid_selection_and_epochs": true,
+  "number_of_executions": 1,
+  "sealed_inputs_used": false
+}

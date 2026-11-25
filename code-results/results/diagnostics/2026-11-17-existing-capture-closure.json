@@ -1,0 +1,1151 @@
+{
+  "closure": {
+    "checked_epoch": 1794885524.361754,
+    "completion_policy": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/registry/existing_capture_completion.json",
+    "totals": {
+      "c1-intervention": {
+        "accepted": 4317,
+        "original_goal": 4320,
+        "uncollected": 3,
+        "pcaps": 17268
+      },
+      "c4-steady-session": {
+        "accepted": 473,
+        "original_goal": 600,
+        "uncollected": 127,
+        "pcaps": 1892
+      },
+      "c2-pure-w1": {
+        "accepted": 19511,
+        "original_goal": 19848,
+        "uncollected": 337,
+        "pcaps": 78044
+      },
+      "c2-workload-stress": {
+        "accepted": 4750,
+        "original_goal": 5400,
+        "uncollected": 650,
+        "pcaps": 19000
+      }
+    },
+    "C2_workload_totals": {
+      "W3": 1060,
+      "W1": 19511,
+      "W5": 1063,
+      "W4": 1596,
+      "W2": 1031
+    },
+    "C2_class_totals": {
+      "W1|pure": 17989,
+      "W1|top": 1522,
+      "W5|pure": 1063,
+      "W3|pure": 1060,
+      "W4|pure": 1073,
+      "W4|top": 523,
+      "W2|pure": 781,
+      "W2|top": 250
+    },
+    "C2_site_counts": {
+      "W1|pure": 500,
+      "W1|top": 300,
+      "W5|pure": 1,
+      "W3|pure": 1,
+      "W4|pure": 1,
+      "W4|top": 1,
+      "W2|pure": 44,
+      "W2|top": 18
+    },
+    "normal_scheduler_skips_closed_groups": true,
+    "closed_group_count": 12,
+    "validation": {
+      "checked_epoch": 1794885428.2157817,
+      "status": "passed",
+      "tests": 63,
+      "errors": 0,
+      "failures": 0
+    },
+    "active_round_state": "formal_interleaved",
+    "collection_service": "MainPID=317043\nActiveState=active\nSubState=running\n",
+    "C2_scientific_status": "W2_targeted_capture_required",
+    "C2_reassessment": "/mnt/data/zcx/Tor_crawl/reports/c2-research-sufficiency-assessment.json"
+  },
+  "C2_coverage": {
+    "created_epoch": 1794885511,
+    "source": "existing accepted C2 cohort; four nonempty capture views verified",
+    "success_by_workload_carrier_condition_region": [
+      {
+        "workload": "W1",
+        "carrier": "anytls",
+        "condition": "pure",
+        "region": "chicago",
+        "tasks": 1000
+      },
+      {
+        "workload": "W1",
+        "carrier": "anytls",
+        "condition": "pure",
+        "region": "singapore",
+        "tasks": 998
+      },
+      {
+        "workload": "W1",
+        "carrier": "anytls",
+        "condition": "pure",
+        "region": "tokyo",
+        "tasks": 1000
+      },
+      {
+        "workload": "W1",
+        "carrier": "anytls",
+        "condition": "top",
+        "region": "chicago",
+        "tasks": 71
+      },
+      {
+        "workload": "W1",
+        "carrier": "anytls",
+        "condition": "top",
+        "region": "singapore",
+        "tasks": 73
+      },
+      {
+        "workload": "W1",
+        "carrier": "anytls",
+        "condition": "top",
+        "region": "tokyo",
+        "tasks": 73
+      },
+      {
+        "workload": "W1",
+        "carrier": "hysteria2",
+        "condition": "pure",
+        "region": "chicago",
+        "tasks": 1000
+      },
+      {
+        "workload": "W1",
+        "carrier": "hysteria2",
+        "condition": "pure",
+        "region": "singapore",
+        "tasks": 998
+      },
+      {
+        "workload": "W1",
+        "carrier": "hysteria2",
+        "condition": "pure",
+        "region": "tokyo",
+        "tasks": 1000
+      },
+      {
+        "workload": "W1",
+        "carrier": "hysteria2",
+        "condition": "top",
+        "region": "chicago",
+        "tasks": 80
+      },
+      {
+        "workload": "W1",
+        "carrier": "hysteria2",
+        "condition": "top",
+        "region": "singapore",
+        "tasks": 80
+      },
+      {
+        "workload": "W1",
+        "carrier": "hysteria2",
+        "condition": "top",
+        "region": "tokyo",
+        "tasks": 80
+      },
+      {
+        "workload": "W1",
+        "carrier": "ss",
+        "condition": "pure",
+        "region": "chicago",
+        "tasks": 1000
+      },
+      {
+        "workload": "W1",
+        "carrier": "ss",
+        "condition": "pure",
+        "region": "singapore",
+        "tasks": 999
+      },
+      {
+        "workload": "W1",
+        "carrier": "ss",
+        "condition": "pure",
+        "region": "tokyo",
+        "tasks": 1000
+      },
+      {
+        "workload": "W1",
+        "carrier": "ss",
+        "condition": "top",
+        "region": "chicago",
+        "tasks": 91
+      },
+      {
+        "workload": "W1",
+        "carrier": "ss",
+        "condition": "top",
+        "region": "singapore",
+        "tasks": 93
+      },
+      {
+        "workload": "W1",
+        "carrier": "ss",
+        "condition": "top",
+        "region": "tokyo",
+        "tasks": 93
+      },
+      {
+        "workload": "W1",
+        "carrier": "trojan",
+        "condition": "pure",
+        "region": "chicago",
+        "tasks": 1000
+      },
+      {
+        "workload": "W1",
+        "carrier": "trojan",
+        "condition": "pure",
+        "region": "singapore",
+        "tasks": 998
+      },
+      {
+        "workload": "W1",
+        "carrier": "trojan",
+        "condition": "pure",
+        "region": "tokyo",
+        "tasks": 1000
+      },
+      {
+        "workload": "W1",
+        "carrier": "trojan",
+        "condition": "top",
+        "region": "chicago",
+        "tasks": 90
+      },
+      {
+        "workload": "W1",
+        "carrier": "trojan",
+        "condition": "top",
+        "region": "singapore",
+        "tasks": 90
+      },
+      {
+        "workload": "W1",
+        "carrier": "trojan",
+        "condition": "top",
+        "region": "tokyo",
+        "tasks": 89
+      },
+      {
+        "workload": "W1",
+        "carrier": "vless",
+        "condition": "pure",
+        "region": "chicago",
+        "tasks": 1000
+      },
+      {
+        "workload": "W1",
+        "carrier": "vless",
+        "condition": "pure",
+        "region": "singapore",
+        "tasks": 998
+      },
+      {
+        "workload": "W1",
+        "carrier": "vless",
+        "condition": "pure",
+        "region": "tokyo",
+        "tasks": 1000
+      },
+      {
+        "workload": "W1",
+        "carrier": "vless",
+        "condition": "top",
+        "region": "chicago",
+        "tasks": 93
+      },
+      {
+        "workload": "W1",
+        "carrier": "vless",
+        "condition": "top",
+        "region": "singapore",
+        "tasks": 92
+      },
+      {
+        "workload": "W1",
+        "carrier": "vless",
+        "condition": "top",
+        "region": "tokyo",
+        "tasks": 93
+      },
+      {
+        "workload": "W1",
+        "carrier": "vmess",
+        "condition": "pure",
+        "region": "chicago",
+        "tasks": 1000
+      },
+      {
+        "workload": "W1",
+        "carrier": "vmess",
+        "condition": "pure",
+        "region": "singapore",
+        "tasks": 998
+      },
+      {
+        "workload": "W1",
+        "carrier": "vmess",
+        "condition": "pure",
+        "region": "tokyo",
+        "tasks": 1000
+      },
+      {
+        "workload": "W1",
+        "carrier": "vmess",
+        "condition": "top",
+        "region": "chicago",
+        "tasks": 80
+      },
+      {
+        "workload": "W1",
+        "carrier": "vmess",
+        "condition": "top",
+        "region": "singapore",
+        "tasks": 80
+      },
+      {
+        "workload": "W1",
+        "carrier": "vmess",
+        "condition": "top",
+        "region": "tokyo",
+        "tasks": 81
+      },
+      {
+        "workload": "W2",
+        "carrier": "anytls",
+        "condition": "pure",
+        "region": "chicago",
+        "tasks": 43
+      },
+      {
+        "workload": "W2",
+        "carrier": "anytls",
+        "condition": "pure",
+        "region": "singapore",
+        "tasks": 43
+      },
+      {
+        "workload": "W2",
+        "carrier": "anytls",
+        "condition": "pure",
+        "region": "tokyo",
+        "tasks": 44
+      },
+      {
+        "workload": "W2",
+        "carrier": "anytls",
+        "condition": "top",
+        "region": "chicago",
+        "tasks": 15
+      },
+      {
+        "workload": "W2",
+        "carrier": "anytls",
+        "condition": "top",
+        "region": "singapore",
+        "tasks": 15
+      },
+      {
+        "workload": "W2",
+        "carrier": "anytls",
+        "condition": "top",
+        "region": "tokyo",
+        "tasks": 13
+      },
+      {
+        "workload": "W2",
+        "carrier": "hysteria2",
+        "condition": "pure",
+        "region": "chicago",
+        "tasks": 43
+      },
+      {
+        "workload": "W2",
+        "carrier": "hysteria2",
+        "condition": "pure",
+        "region": "singapore",
+        "tasks": 44
+      },
+      {
+        "workload": "W2",
+        "carrier": "hysteria2",
+        "condition": "pure",
+        "region": "tokyo",
+        "tasks": 44
+      },
+      {
+        "workload": "W2",
+        "carrier": "hysteria2",
+        "condition": "top",
+        "region": "chicago",
+        "tasks": 13
+      },
+      {
+        "workload": "W2",
+        "carrier": "hysteria2",
+        "condition": "top",
+        "region": "singapore",
+        "tasks": 14
+      },
+      {
+        "workload": "W2",
+        "carrier": "hysteria2",
+        "condition": "top",
+        "region": "tokyo",
+        "tasks": 14
+      },
+      {
+        "workload": "W2",
+        "carrier": "ss",
+        "condition": "pure",
+        "region": "chicago",
+        "tasks": 43
+      },
+      {
+        "workload": "W2",
+        "carrier": "ss",
+        "condition": "pure",
+        "region": "singapore",
+        "tasks": 43
+      },
+      {
+        "workload": "W2",
+        "carrier": "ss",
+        "condition": "pure",
+        "region": "tokyo",
+        "tasks": 44
+      },
+      {
+        "workload": "W2",
+        "carrier": "ss",
+        "condition": "top",
+        "region": "chicago",
+        "tasks": 14
+      },
+      {
+        "workload": "W2",
+        "carrier": "ss",
+        "condition": "top",
+        "region": "singapore",
+        "tasks": 14
+      },
+      {
+        "workload": "W2",
+        "carrier": "ss",
+        "condition": "top",
+        "region": "tokyo",
+        "tasks": 15
+      },
+      {
+        "workload": "W2",
+        "carrier": "trojan",
+        "condition": "pure",
+        "region": "chicago",
+        "tasks": 42
+      },
+      {
+        "workload": "W2",
+        "carrier": "trojan",
+        "condition": "pure",
+        "region": "singapore",
+        "tasks": 44
+      },
+      {
+        "workload": "W2",
+        "carrier": "trojan",
+        "condition": "pure",
+        "region": "tokyo",
+        "tasks": 44
+      },
+      {
+        "workload": "W2",
+        "carrier": "trojan",
+        "condition": "top",
+        "region": "chicago",
+        "tasks": 15
+      },
+      {
+        "workload": "W2",
+        "carrier": "trojan",
+        "condition": "top",
+        "region": "singapore",
+        "tasks": 12
+      },
+      {
+        "workload": "W2",
+        "carrier": "trojan",
+        "condition": "top",
+        "region": "tokyo",
+        "tasks": 13
+      },
+      {
+        "workload": "W2",
+        "carrier": "vless",
+        "condition": "pure",
+        "region": "chicago",
+        "tasks": 43
+      },
+      {
+        "workload": "W2",
+        "carrier": "vless",
+        "condition": "pure",
+        "region": "singapore",
+        "tasks": 43
+      },
+      {
+        "workload": "W2",
+        "carrier": "vless",
+        "condition": "pure",
+        "region": "tokyo",
+        "tasks": 44
+      },
+      {
+        "workload": "W2",
+        "carrier": "vless",
+        "condition": "top",
+        "region": "chicago",
+        "tasks": 12
+      },
+      {
+        "workload": "W2",
+        "carrier": "vless",
+        "condition": "top",
+        "region": "singapore",
+        "tasks": 14
+      },
+      {
+        "workload": "W2",
+        "carrier": "vless",
+        "condition": "top",
+        "region": "tokyo",
+        "tasks": 13
+      },
+      {
+        "workload": "W2",
+        "carrier": "vmess",
+        "condition": "pure",
+        "region": "chicago",
+        "tasks": 43
+      },
+      {
+        "workload": "W2",
+        "carrier": "vmess",
+        "condition": "pure",
+        "region": "singapore",
+        "tasks": 44
+      },
+      {
+        "workload": "W2",
+        "carrier": "vmess",
+        "condition": "pure",
+        "region": "tokyo",
+        "tasks": 43
+      },
+      {
+        "workload": "W2",
+        "carrier": "vmess",
+        "condition": "top",
+        "region": "chicago",
+        "tasks": 15
+      },
+      {
+        "workload": "W2",
+        "carrier": "vmess",
+        "condition": "top",
+        "region": "singapore",
+        "tasks": 14
+      },
+      {
+        "workload": "W2",
+        "carrier": "vmess",
+        "condition": "top",
+        "region": "tokyo",
+        "tasks": 15
+      },
+      {
+        "workload": "W3",
+        "carrier": "anytls",
+        "condition": "pure",
+        "region": "chicago",
+        "tasks": 59
+      },
+      {
+        "workload": "W3",
+        "carrier": "anytls",
+        "condition": "pure",
+        "region": "singapore",
+        "tasks": 59
+      },
+      {
+        "workload": "W3",
+        "carrier": "anytls",
+        "condition": "pure",
+        "region": "tokyo",
+        "tasks": 60
+      },
+      {
+        "workload": "W3",
+        "carrier": "hysteria2",
+        "condition": "pure",
+        "region": "chicago",
+        "tasks": 58
+      },
+      {
+        "workload": "W3",
+        "carrier": "hysteria2",
+        "condition": "pure",
+        "region": "singapore",
+        "tasks": 60
+      },
+      {
+        "workload": "W3",
+        "carrier": "hysteria2",
+        "condition": "pure",
+        "region": "tokyo",
+        "tasks": 58
+      },
+      {
+        "workload": "W3",
+        "carrier": "ss",
+        "condition": "pure",
+        "region": "chicago",
+        "tasks": 60
+      },
+      {
+        "workload": "W3",
+        "carrier": "ss",
+        "condition": "pure",
+        "region": "singapore",
+        "tasks": 58
+      },
+      {
+        "workload": "W3",
+        "carrier": "ss",
+        "condition": "pure",
+        "region": "tokyo",
+        "tasks": 59
+      },
+      {
+        "workload": "W3",
+        "carrier": "trojan",
+        "condition": "pure",
+        "region": "chicago",
+        "tasks": 59
+      },
+      {
+        "workload": "W3",
+        "carrier": "trojan",
+        "condition": "pure",
+        "region": "singapore",
+        "tasks": 58
+      },
+      {
+        "workload": "W3",
+        "carrier": "trojan",
+        "condition": "pure",
+        "region": "tokyo",
+        "tasks": 59
+      },
+      {
+        "workload": "W3",
+        "carrier": "vless",
+        "condition": "pure",
+        "region": "chicago",
+        "tasks": 59
+      },
+      {
+        "workload": "W3",
+        "carrier": "vless",
+        "condition": "pure",
+        "region": "singapore",
+        "tasks": 58
+      },
+      {
+        "workload": "W3",
+        "carrier": "vless",
+        "condition": "pure",
+        "region": "tokyo",
+        "tasks": 58
+      },
+      {
+        "workload": "W3",
+        "carrier": "vmess",
+        "condition": "pure",
+        "region": "chicago",
+        "tasks": 59
+      },
+      {
+        "workload": "W3",
+        "carrier": "vmess",
+        "condition": "pure",
+        "region": "singapore",
+        "tasks": 60
+      },
+      {
+        "workload": "W3",
+        "carrier": "vmess",
+        "condition": "pure",
+        "region": "tokyo",
+        "tasks": 59
+      },
+      {
+        "workload": "W4",
+        "carrier": "anytls",
+        "condition": "pure",
+        "region": "chicago",
+        "tasks": 59
+      },
+      {
+        "workload": "W4",
+        "carrier": "anytls",
+        "condition": "pure",
+        "region": "singapore",
+        "tasks": 60
+      },
+      {
+        "workload": "W4",
+        "carrier": "anytls",
+        "condition": "pure",
+        "region": "tokyo",
+        "tasks": 60
+      },
+      {
+        "workload": "W4",
+        "carrier": "anytls",
+        "condition": "top",
+        "region": "chicago",
+        "tasks": 28
+      },
+      {
+        "workload": "W4",
+        "carrier": "anytls",
+        "condition": "top",
+        "region": "singapore",
+        "tasks": 27
+      },
+      {
+        "workload": "W4",
+        "carrier": "anytls",
+        "condition": "top",
+        "region": "tokyo",
+        "tasks": 30
+      },
+      {
+        "workload": "W4",
+        "carrier": "hysteria2",
+        "condition": "pure",
+        "region": "chicago",
+        "tasks": 59
+      },
+      {
+        "workload": "W4",
+        "carrier": "hysteria2",
+        "condition": "pure",
+        "region": "singapore",
+        "tasks": 60
+      },
+      {
+        "workload": "W4",
+        "carrier": "hysteria2",
+        "condition": "pure",
+        "region": "tokyo",
+        "tasks": 60
+      },
+      {
+        "workload": "W4",
+        "carrier": "hysteria2",
+        "condition": "top",
+        "region": "chicago",
+        "tasks": 29
+      },
+      {
+        "workload": "W4",
+        "carrier": "hysteria2",
+        "condition": "top",
+        "region": "singapore",
+        "tasks": 29
+      },
+      {
+        "workload": "W4",
+        "carrier": "hysteria2",
+        "condition": "top",
+        "region": "tokyo",
+        "tasks": 29
+      },
+      {
+        "workload": "W4",
+        "carrier": "ss",
+        "condition": "pure",
+        "region": "chicago",
+        "tasks": 59
+      },
+      {
+        "workload": "W4",
+        "carrier": "ss",
+        "condition": "pure",
+        "region": "singapore",
+        "tasks": 59
+      },
+      {
+        "workload": "W4",
+        "carrier": "ss",
+        "condition": "pure",
+        "region": "tokyo",
+        "tasks": 60
+      },
+      {
+        "workload": "W4",
+        "carrier": "ss",
+        "condition": "top",
+        "region": "chicago",
+        "tasks": 27
+      },
+      {
+        "workload": "W4",
+        "carrier": "ss",
+        "condition": "top",
+        "region": "singapore",
+        "tasks": 29
+      },
+      {
+        "workload": "W4",
+        "carrier": "ss",
+        "condition": "top",
+        "region": "tokyo",
+        "tasks": 29
+      },
+      {
+        "workload": "W4",
+        "carrier": "trojan",
+        "condition": "pure",
+        "region": "chicago",
+        "tasks": 59
+      },
+      {
+        "workload": "W4",
+        "carrier": "trojan",
+        "condition": "pure",
+        "region": "singapore",
+        "tasks": 60
+      },
+      {
+        "workload": "W4",
+        "carrier": "trojan",
+        "condition": "pure",
+        "region": "tokyo",
+        "tasks": 60
+      },
+      {
+        "workload": "W4",
+        "carrier": "trojan",
+        "condition": "top",
+        "region": "chicago",
+        "tasks": 30
+      },
+      {
+        "workload": "W4",
+        "carrier": "trojan",
+        "condition": "top",
+        "region": "singapore",
+        "tasks": 30
+      },
+      {
+        "workload": "W4",
+        "carrier": "trojan",
+        "condition": "top",
+        "region": "tokyo",
+        "tasks": 30
+      },
+      {
+        "workload": "W4",
+        "carrier": "vless",
+        "condition": "pure",
+        "region": "chicago",
+        "tasks": 60
+      },
+      {
+        "workload": "W4",
+        "carrier": "vless",
+        "condition": "pure",
+        "region": "singapore",
+        "tasks": 60
+      },
+      {
+        "workload": "W4",
+        "carrier": "vless",
+        "condition": "pure",
+        "region": "tokyo",
+        "tasks": 60
+      },
+      {
+        "workload": "W4",
+        "carrier": "vless",
+        "condition": "top",
+        "region": "chicago",
+        "tasks": 29
+      },
+      {
+        "workload": "W4",
+        "carrier": "vless",
+        "condition": "top",
+        "region": "singapore",
+        "tasks": 30
+      },
+      {
+        "workload": "W4",
+        "carrier": "vless",
+        "condition": "top",
+        "region": "tokyo",
+        "tasks": 29
+      },
+      {
+        "workload": "W4",
+        "carrier": "vmess",
+        "condition": "pure",
+        "region": "chicago",
+        "tasks": 59
+      },
+      {
+        "workload": "W4",
+        "carrier": "vmess",
+        "condition": "pure",
+        "region": "singapore",
+        "tasks": 59
+      },
+      {
+        "workload": "W4",
+        "carrier": "vmess",
+        "condition": "pure",
+        "region": "tokyo",
+        "tasks": 60
+      },
+      {
+        "workload": "W4",
+        "carrier": "vmess",
+        "condition": "top",
+        "region": "chicago",
+        "tasks": 30
+      },
+      {
+        "workload": "W4",
+        "carrier": "vmess",
+        "condition": "top",
+        "region": "singapore",
+        "tasks": 29
+      },
+      {
+        "workload": "W4",
+        "carrier": "vmess",
+        "condition": "top",
+        "region": "tokyo",
+        "tasks": 29
+      },
+      {
+        "workload": "W5",
+        "carrier": "anytls",
+        "condition": "pure",
+        "region": "chicago",
+        "tasks": 58
+      },
+      {
+        "workload": "W5",
+        "carrier": "anytls",
+        "condition": "pure",
+        "region": "singapore",
+        "tasks": 59
+      },
+      {
+        "workload": "W5",
+        "carrier": "anytls",
+        "condition": "pure",
+        "region": "tokyo",
+        "tasks": 59
+      },
+      {
+        "workload": "W5",
+        "carrier": "hysteria2",
+        "condition": "pure",
+        "region": "chicago",
+        "tasks": 59
+      },
+      {
+        "workload": "W5",
+        "carrier": "hysteria2",
+        "condition": "pure",
+        "region": "singapore",
+        "tasks": 59
+      },
+      {
+        "workload": "W5",
+        "carrier": "hysteria2",
+        "condition": "pure",
+        "region": "tokyo",
+        "tasks": 60
+      },
+      {
+        "workload": "W5",
+        "carrier": "ss",
+        "condition": "pure",
+        "region": "chicago",
+        "tasks": 58
+      },
+      {
+        "workload": "W5",
+        "carrier": "ss",
+        "condition": "pure",
+        "region": "singapore",
+        "tasks": 60
+      },
+      {
+        "workload": "W5",
+        "carrier": "ss",
+        "condition": "pure",
+        "region": "tokyo",
+        "tasks": 58
+      },
+      {
+        "workload": "W5",
+        "carrier": "trojan",
+        "condition": "pure",
+        "region": "chicago",
+        "tasks": 59
+      },
+      {
+        "workload": "W5",
+        "carrier": "trojan",
+        "condition": "pure",
+        "region": "singapore",
+        "tasks": 60
+      },
+      {
+        "workload": "W5",
+        "carrier": "trojan",
+        "condition": "pure",
+        "region": "tokyo",
+        "tasks": 60
+      },
+      {
+        "workload": "W5",
+        "carrier": "vless",
+        "condition": "pure",
+        "region": "chicago",
+        "tasks": 59
+      },
+      {
+        "workload": "W5",
+        "carrier": "vless",
+        "condition": "pure",
+        "region": "singapore",
+        "tasks": 58
+      },
+      {
+        "workload": "W5",
+        "carrier": "vless",
+        "condition": "pure",
+        "region": "tokyo",
+        "tasks": 60
+      },
+      {
+        "workload": "W5",
+        "carrier": "vmess",
+        "condition": "pure",
+        "region": "chicago",
+        "tasks": 59
+      },
+      {
+        "workload": "W5",
+        "carrier": "vmess",
+        "condition": "pure",
+        "region": "singapore",
+        "tasks": 59
+      },
+      {
+        "workload": "W5",
+        "carrier": "vmess",
+        "condition": "pure",
+        "region": "tokyo",
+        "tasks": 59
+      }
+    ],
+    "workload_totals": {
+      "W3": 1060,
+      "W1": 19511,
+      "W5": 1063,
+      "W4": 1596,
+      "W2": 1031
+    },
+    "class_totals": {
+      "W1|pure": 17989,
+      "W1|top": 1522,
+      "W5|pure": 1063,
+      "W3|pure": 1060,
+      "W4|pure": 1073,
+      "W4|top": 523,
+      "W2|pure": 781,
+      "W2|top": 250
+    },
+    "site_counts": {
+      "W1|pure": 500,
+      "W1|top": 300,
+      "W5|pure": 1,
+      "W3|pure": 1,
+      "W4|pure": 1,
+      "W4|top": 1,
+      "W2|pure": 44,
+      "W2|top": 18
+    },
+    "complete_pairs_by_workload": {
+      "W1": 1521,
+      "W4": 522,
+      "W2": 247
+    },
+    "uncollected_by_workload_condition": {
+      "W1|top": 326,
+      "W1|pure": 11,
+      "W2|top": 290,
+      "W5|pure": 17,
+      "W2|pure": 299,
+      "W4|top": 17,
+      "W3|pure": 20,
+      "W4|pure": 7
+    },
+    "uncollected_latest_http_status": {
+      "W1|403": 253,
+      "W1|None": 69,
+      "W1|405": 12,
+      "W1|502": 1,
+      "W1|503": 2,
+      "W2|200": 462,
+      "W5|None": 17,
+      "W2|None": 49,
+      "W2|403": 77,
+      "W4|None": 24,
+      "W3|200": 3,
+      "W3|None": 17,
+      "W2|429": 1
+    },
+    "analysis_use": {
+      "W1": "use actual Pure cohort and available ToP anchors with frozen site partitions; use independent-site counts for reporting",
+      "W2_W4": "development use under A1; use site/carrier/workload/class stratification or weighting; paired analyses use actual complete pair IDs",
+      "W3_W5": "stress evaluation with actual per-cell denominators"
+    },
+    "model_features_or_scores_accessed": false,
+    "research_status": "W2_targeted_capture_required",
+    "research_assessment": "/mnt/data/zcx/Tor_crawl/reports/c2-research-sufficiency-assessment.json"
+  }
+}

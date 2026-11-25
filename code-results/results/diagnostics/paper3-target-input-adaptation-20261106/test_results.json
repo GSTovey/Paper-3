@@ -1,0 +1,8 @@
+{
+  "tests_passed": 5,
+  "normal_entrypoints_compile": true,
+  "label_free_moment_fit": true,
+  "weights_unchanged": true,
+  "test_suffix_causality": true,
+  "rare_prevalence_not_fabricated": true
+}

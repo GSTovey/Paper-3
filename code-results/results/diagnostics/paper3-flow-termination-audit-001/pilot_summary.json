@@ -1,0 +1,23 @@
+{
+  "manifest": "/mnt/data/zcx/Vast_World_Traffic_Dataset/Experiments/paper3_min_validation_001/results/vast_full_tcp_endpoint_audit_002/target_flow_candidates_full_001/target_flow_candidates.csv",
+  "requested_pcaps": 1000,
+  "audited_rows": 2248,
+  "failures": [],
+  "termination_counts": {
+    "fin_seen": 1564,
+    "rst_seen": 597,
+    "termination_unknown": 72,
+    "fin_and_rst": 15
+  },
+  "wrapper_termination_counts": {
+    "anytls": {
+      "fin_seen": 1564,
+      "rst_seen": 597,
+      "termination_unknown": 72,
+      "fin_and_rst": 15
+    }
+  },
+  "payload_free_rows": 594,
+  "arrival_order_available": false,
+  "label_scope": "user_confirmed_operational_scope_conditional"
+}

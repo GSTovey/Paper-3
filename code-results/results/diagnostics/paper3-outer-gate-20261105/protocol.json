@@ -1,0 +1,55 @@
+{
+  "code_revision": "outer-gate-20261105-log-sni-streaming-shards",
+  "code_root": "/mnt/data/zcx/paper3/code",
+  "sources": [
+    "evaluation/prepare_outer_gate.py",
+    "evaluation/resolve_outer_log_sni.py",
+    "evaluation/run_outer_gate.py",
+    "models/outer_gate_models.py",
+    "evaluation/probe_outer_structure.py",
+    "evaluation/run_outer_unseen_synthetic.py",
+    "evaluation/freeze_outer_arrivals.py",
+    "evaluation/summarize_outer_gate.py"
+  ],
+  "data_root": "/mnt/data/zcx/Tor_crawl/data/recapture-v2/d1-formal-20261104",
+  "snapshot": "pcap_retained_20261105T025122Z.jsonl",
+  "split_seed": 42,
+  "training_seeds": [
+    42,
+    43,
+    44
+  ],
+  "epochs": 12,
+  "hidden": 32,
+  "optimizer": "AdamW",
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "clip": 5,
+  "batch": 64,
+  "device": "cpu",
+  "input": [
+    "log1p_frame_length",
+    "log1p_payload_length",
+    "log1p_IAT_ms",
+    "FIN",
+    "RST"
+  ],
+  "max_events": 256,
+  "metadata_not_model_input": true,
+  "source_wrapper_only_normalization": true,
+  "confirmation_used": false,
+  "model_parameters": {
+    "bce_gru": 3777,
+    "tandem_order1_gru": 3777,
+    "generative_gru": 4272
+  },
+  "nll": "three diagonal normal continuous features and two Bernoulli flags; shared causal GRU plus two class heads",
+  "tandem": "order 1 overlapping pair posterior log-odds minus singleton posterior log-odds; multiplet BCE plus absolute sigmoid LLR loss",
+  "known_invalid_or_incomplete_results": [
+    "paper3-minimal-outer-gate-20261105-s0-pilot-001",
+    "paper3-minimal-outer-gate-20261105-s0-flow-mapping-002",
+    "paper3-minimal-outer-gate-20261105-s0-flow-mapping-003",
+    "paper3-outer-gate-models-s0-20261105",
+    "paper3-outer-gate-models-log-sni-s0-20261105"
+  ]
+}

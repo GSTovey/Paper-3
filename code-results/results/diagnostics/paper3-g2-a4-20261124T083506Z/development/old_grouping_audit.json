@@ -1,0 +1,6 @@
+{
+  "compared_grouped_rows": 148608,
+  "different_fp_tp": 0,
+  "grouped_rows_without_global_counterpart": 41472,
+  "interpretation": "Grouping mechanism was not evaluated separately from global fallback; not a negative grouped-calibration finding."
+}

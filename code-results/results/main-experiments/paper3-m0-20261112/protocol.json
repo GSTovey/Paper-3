@@ -1,0 +1,64 @@
+{
+  "run_id": "paper3-m0-20261112",
+  "created": "2026-11-12T03:49:11.220885+00:00",
+  "stage": "M0",
+  "view": "request_offset32",
+  "budget": 256,
+  "policy": "ever_alert",
+  "beta": 0.01,
+  "base_wrappers": [
+    "anytls",
+    "hysteria1",
+    "hysteria2",
+    "shadowtls3",
+    "ss",
+    "trojan",
+    "tuic",
+    "vless",
+    "vless-reality",
+    "vmess"
+  ],
+  "fold_count": 5,
+  "hidden_grid": [
+    32,
+    64,
+    128
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "neural_methods": [
+    "bce_gru",
+    "generative_gru",
+    "tandem_order1_gru"
+  ],
+  "classical_method": "causal_statistics_lr",
+  "epochs": 12,
+  "batch_size": 256,
+  "device": "cuda:0",
+  "calibration_fold": "(test_fold+1)%5",
+  "train_folds": "other three folds",
+  "selection": "mean calibration proper loss over seeds; smaller hidden breaks ties",
+  "early_checkpoint": "minimum calibration loss within 12 epochs",
+  "wrapper_exclusion": "all carrier_id arms of heldout base wrapper",
+  "weighting": "equal task total weight and balanced class totals",
+  "normalization": "training events only; first three dimensions",
+  "tandem_identity": "existing TANDEM order-1 GRU adaptation",
+  "eval_cohorts": [
+    "unseen_wrapper_unseen_site",
+    "seen_wrapper_unseen_site",
+    "unseen_wrapper_seen_site"
+  ],
+  "confirmation_used": false,
+  "training_sources": [
+    "core",
+    "C1",
+    "C2_dev_v3",
+    "C3_development"
+  ],
+  "test_selection_used": false,
+  "planned_neural_fits": 2700,
+  "planned_lr_fits": 100
+}

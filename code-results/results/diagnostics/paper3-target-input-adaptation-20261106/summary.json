@@ -1,0 +1,27 @@
+{
+  "status": "complete_zero_training_probes",
+  "checkpoints": 216,
+  "training": false,
+  "confirmation_evaluated": false,
+  "metric_rows": 1728,
+  "fold_rows": 5184,
+  "paired_rows": 1440,
+  "pi_grid_rows": 1296,
+  "trigger_events": 164,
+  "schemes": [
+    "fixed_sites",
+    "five_site_folds_OOF"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "source_thresholds_frozen": true,
+  "theoretical_mixture_recall_ceilings": {
+    "pi_0.001": 1.0,
+    "pi_0.01": 0.99,
+    "pi_0.05": 0.19
+  },
+  "scarcity": "pi=0.001 may have no positive task representable without duplicating traffic; flagged per fold"
+}

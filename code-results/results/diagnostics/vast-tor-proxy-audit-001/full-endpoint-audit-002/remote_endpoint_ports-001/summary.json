@@ -1,0 +1,254 @@
+{
+  "input_rows": 4760,
+  "group_wrapper_counts": {
+    "Pure_Proxy/anytls": 2,
+    "Pure_Proxy/ss": 70,
+    "Pure_Proxy/vmess": 7,
+    "Tor_over_Proxy/anytls": 2,
+    "Tor_over_Proxy/hysteria2": 31,
+    "Tor_over_Proxy/mieru": 2,
+    "Tor_over_Proxy/ss": 4617,
+    "Tor_over_Proxy/trojan": 14,
+    "Tor_over_Proxy/vless": 3,
+    "Tor_over_Proxy/vmess": 12
+  },
+  "endpoint_count_distribution": {
+    "2": 4698,
+    "3": 8,
+    "6": 6,
+    "18": 2,
+    "9": 4,
+    "7": 4,
+    "8": 7,
+    "12": 6,
+    "5": 11,
+    "4": 4,
+    "13": 3,
+    "11": 3,
+    "10": 2,
+    "14": 1,
+    "16": 1
+  },
+  "examples": {
+    "Pure_Proxy/ss": [
+      {
+        "site": "4shared.com",
+        "filename": "005.pcap",
+        "endpoint_set": "209.248.38.162:10710;209.248.38.163:10710"
+      },
+      {
+        "site": "about.com",
+        "filename": "002.pcap",
+        "endpoint_set": "209.248.42.197:10710;209.248.42.198:10710"
+      },
+      {
+        "site": "acm.org",
+        "filename": "009.pcap",
+        "endpoint_set": "209.248.38.162:10710;209.248.38.163:10710"
+      },
+      {
+        "site": "airbnb.com",
+        "filename": "005.pcap",
+        "endpoint_set": "209.248.38.162:10710;209.248.38.163:10710"
+      },
+      {
+        "site": "autodesk.com",
+        "filename": "007.pcap",
+        "endpoint_set": "209.248.38.162:10710;209.248.38.163:10710"
+      },
+      {
+        "site": "blackberry.com",
+        "filename": "005.pcap",
+        "endpoint_set": "209.248.38.162:10710;209.248.38.163:10710"
+      },
+      {
+        "site": "blogspot.com",
+        "filename": "009.pcap",
+        "endpoint_set": "209.248.42.197:10710;209.248.42.198:10710"
+      },
+      {
+        "site": "britannica.com",
+        "filename": "008.pcap",
+        "endpoint_set": "209.248.42.197:10710;209.248.42.198:10710"
+      },
+      {
+        "site": "craigslist.org",
+        "filename": "009.pcap",
+        "endpoint_set": "209.248.38.162:10710;209.248.38.163:10710"
+      },
+      {
+        "site": "dhs.gov",
+        "filename": "003.pcap",
+        "endpoint_set": "209.248.38.162:10710;209.248.38.163:10710"
+      }
+    ],
+    "Tor_over_Proxy/ss": [
+      {
+        "site": "000webhost.com",
+        "filename": "002.pcap",
+        "endpoint_set": "209.248.42.194:10710;209.248.42.195:10710"
+      },
+      {
+        "site": "000webhost.com",
+        "filename": "003.pcap",
+        "endpoint_set": "209.248.42.194:10710;209.248.42.195:10710"
+      },
+      {
+        "site": "000webhost.com",
+        "filename": "004.pcap",
+        "endpoint_set": "209.248.42.194:10710;209.248.42.195:10710"
+      },
+      {
+        "site": "000webhost.com",
+        "filename": "005.pcap",
+        "endpoint_set": "209.248.42.194:10710;209.248.42.195:10710"
+      },
+      {
+        "site": "000webhost.com",
+        "filename": "007.pcap",
+        "endpoint_set": "209.248.42.194:10710;209.248.42.195:10710"
+      },
+      {
+        "site": "000webhost.com",
+        "filename": "008.pcap",
+        "endpoint_set": "209.248.42.194:10710;209.248.42.195:10710"
+      },
+      {
+        "site": "000webhost.com",
+        "filename": "010.pcap",
+        "endpoint_set": "209.248.42.194:10710;209.248.42.195:10710"
+      },
+      {
+        "site": "000webhostapp.com",
+        "filename": "001.pcap",
+        "endpoint_set": "209.248.42.194:10710;209.248.42.195:10710"
+      },
+      {
+        "site": "000webhostapp.com",
+        "filename": "002.pcap",
+        "endpoint_set": "209.248.42.194:10710;209.248.42.195:10710"
+      },
+      {
+        "site": "000webhostapp.com",
+        "filename": "003.pcap",
+        "endpoint_set": "209.248.42.194:10710;209.248.42.195:10710"
+      }
+    ],
+    "Tor_over_Proxy/trojan": [
+      {
+        "site": "apple.com",
+        "filename": "002.pcap",
+        "endpoint_set": "23.249.16.35:443;45.76.51.23:443"
+      },
+      {
+        "site": "apple.com",
+        "filename": "003.pcap",
+        "endpoint_set": "23.249.16.35:443;45.76.51.23:443"
+      },
+      {
+        "site": "apple.com",
+        "filename": "004.pcap",
+        "endpoint_set": "23.249.16.35:443;45.76.51.23:443"
+      },
+      {
+        "site": "apple.com",
+        "filename": "005.pcap",
+        "endpoint_set": "23.249.16.35:443;45.76.51.23:443"
+      },
+      {
+        "site": "apple.com",
+        "filename": "008.pcap",
+        "endpoint_set": "23.249.16.35:443;45.76.51.23:443"
+      },
+      {
+        "site": "cnn.com",
+        "filename": "002.pcap",
+        "endpoint_set": "37.32.20.78:8132;45.76.51.23:443"
+      },
+      {
+        "site": "colorado.edu",
+        "filename": "005.pcap",
+        "endpoint_set": "192.168.65.254:7897;45.76.51.23:443"
+      },
+      {
+        "site": "dropbox.com",
+        "filename": "001.pcap",
+        "endpoint_set": "172.67.79.117:443;45.76.51.23:443"
+      },
+      {
+        "site": "dropbox.com",
+        "filename": "002.pcap",
+        "endpoint_set": "172.67.79.117:443;38.207.163.191:34045;45.76.51.23:443"
+      },
+      {
+        "site": "vimeo.com",
+        "filename": "006.pcap",
+        "endpoint_set": "45.76.51.23:443;81.31.210.92:443"
+      }
+    ],
+    "Tor_over_Proxy/vmess": [
+      {
+        "site": "amazonaws.com",
+        "filename": "008.pcap",
+        "endpoint_set": "192.168.65.254:7897;218.103.236.225:63139"
+      },
+      {
+        "site": "amazonaws.com",
+        "filename": "009.pcap",
+        "endpoint_set": "192.168.65.254:7897;218.103.236.225:63139"
+      },
+      {
+        "site": "instagram.com",
+        "filename": "001.pcap",
+        "endpoint_set": "185.220.100.244:9000;193.31.117.236:443;217.196.147.77:443;217.23.8.2:9001;64.65.62.160:443"
+      },
+      {
+        "site": "instagram.com",
+        "filename": "002.pcap",
+        "endpoint_set": "128.31.0.39:9201;131.188.40.189:443;142.132.157.35:8443;193.23.244.244:443;67.215.234.141:7430;82.153.138.57:9007;85.215.67.230:8443"
+      },
+      {
+        "site": "instagram.com",
+        "filename": "003.pcap",
+        "endpoint_set": "178.254.18.25:9001;204.13.164.118:443;45.66.35.11:443;64.65.1.147:443"
+      },
+      {
+        "site": "instagram.com",
+        "filename": "004.pcap",
+        "endpoint_set": "109.70.100.246:9010;131.188.40.189:443;135.125.103.47:9001;141.105.130.119:9001;15.204.141.95:8080;171.25.193.131:9030;198.46.168.17:9001;199.58.81.140:443;45.66.35.11:443;45.84.107.84:8443;64.65.62.119:443;64.65.62.160:443;64.65.63.77:443;89.47.51.90:443;92.60.37.247:443;96.9.98.156:443"
+      },
+      {
+        "site": "instagram.com",
+        "filename": "005.pcap",
+        "endpoint_set": "141.105.130.119:9001;15.204.141.95:8080;171.25.193.131:9030;198.46.168.17:9001;45.84.107.84:8443"
+      },
+      {
+        "site": "instagram.com",
+        "filename": "006.pcap",
+        "endpoint_set": "162.216.18.62:443;217.196.147.77:443;64.65.1.6:443;64.65.63.66:443;87.106.44.40:9001"
+      },
+      {
+        "site": "instagram.com",
+        "filename": "007.pcap",
+        "endpoint_set": "107.189.10.86:9001;128.31.0.39:9201;142.132.157.35:8443;178.239.17.187:9001;193.23.244.244:443;213.144.142.24:9001;45.66.35.11:443;5.104.84.183:7430;66.78.40.91:8500;80.67.167.86:9001"
+      },
+      {
+        "site": "instagram.com",
+        "filename": "008.pcap",
+        "endpoint_set": "193.108.117.103:9001;193.23.244.244:443;204.13.164.118:443;5.104.84.183:7430;5.255.101.10:443;80.67.167.86:9001;92.60.37.247:443;95.217.112.245:53"
+      }
+    ],
+    "Pure_Proxy/anytls": [
+      {
+        "site": "fcc.gov",
+        "filename": "005.pcap",
+        "endpoint_set": "192.168.65.254:7897;61.224.120.129:80"
+      },
+      {
+        "site": "fcc.gov",
+        "filename": "006.pcap",
+        "endpoint_set": "192.168.65.254:7897;61.224.120.129:80"
+      }
+    ]
+  }
+}

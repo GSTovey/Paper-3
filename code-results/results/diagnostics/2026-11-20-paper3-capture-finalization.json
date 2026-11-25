@@ -1,0 +1,404 @@
+{
+  "finalization": {
+    "state": "complete",
+    "worker_count": 0,
+    "finalization": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/registry/collection_finalization.json",
+    "guards": {
+      "paper3_multiregion_campaign.py": {
+        "state": "complete",
+        "reason": "collection accepted and closed"
+      },
+      "paper3_interactive_worker.py": {
+        "state": "complete",
+        "reason": "collection accepted and closed"
+      },
+      "paper3_region_worker.py": {
+        "state": "complete",
+        "reason": "collection accepted and closed"
+      }
+    },
+    "outputs_checked": {
+      "darkflow": {
+        "path": "/mnt/data/zcx/Vast_World_Traffic_Dataset/Tools/darkflow",
+        "exists": true
+      },
+      "core_manifest": {
+        "path": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-final-eligible-manifest-20261106/final_eligible_manifest.jsonl",
+        "exists": true
+      },
+      "ws0_task_input": {
+        "path": "/mnt/data/zcx/paper3/code/evaluation/ws0_physical_data.py",
+        "exists": true
+      },
+      "formal_extractor": {
+        "path": "/mnt/data/zcx/paper3/code/evaluation/parallel_formal_flow_extractor.py",
+        "exists": true
+      },
+      "outer_mapping": {
+        "path": "/mnt/data/zcx/paper3/code/evaluation/parallel_final_outer_mapping.py",
+        "exists": true
+      },
+      "historical_index": {
+        "path": "/mnt/data/zcx/dataset_2610/metadata/capture_index.csv",
+        "exists": true
+      },
+      "direction_input": {
+        "path": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-final-model-input-full-20261106/site_partition.json",
+        "exists": true
+      }
+    },
+    "snapshot": "/mnt/data/zcx/Tor_crawl/reports/capture-finalization-20261120T074724672495Z/as_captured.json",
+    "service": {
+      "MainPID": "0",
+      "ActiveState": "inactive"
+    }
+  },
+  "actuals": {
+    "state": "complete",
+    "generated_at": "2026-11-20T15:52:56+08:00",
+    "collection_stopped_at": "2026-11-20T15:47:50+08:00",
+    "source": "/mnt/data/zcx/Tor_crawl/reports/capture-finalization-20261120T074724672495Z/as_captured.json",
+    "manifests": {
+      "c2_w2": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/c2-w2-site-coverage/metadata/accepted_w2_cohort.json",
+      "c5": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/c5-workload-train/metadata/accepted_capture_manifest.json",
+      "c6_sealed": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/c6-heldout-workload/registry/sealed_manifest.json",
+      "shared_w2": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/c2-w2-site-coverage/metadata/eligible_cohort.json",
+      "c5c6_anchors": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/c5-workload-train/metadata/accepted_anchor_manifest.json"
+    },
+    "archives": [
+      {
+        "path": "/mnt/data/zcx/Vast_World_Traffic_Dataset/Raw_Pcap/Tor-over-Proxy",
+        "exists": true,
+        "pcap_paths": 9022,
+        "physical_unique_pcaps": 9022,
+        "physical_unique_bytes": 45010625273,
+        "by_category": {
+          "normal": 4248,
+          "tor": 1333,
+          "tor_shadowsocks": 1560,
+          "tor_trojan": 761,
+          "tor_vmess": 1120
+        },
+        "category_bytes": {
+          "normal": 22133981354,
+          "tor": 6572287929,
+          "tor_shadowsocks": 8018546189,
+          "tor_trojan": 4210135709,
+          "tor_vmess": 4075674092
+        },
+        "by_category_wrapper": {
+          "normal": 4248,
+          "tor": 1333,
+          "tor_shadowsocks": 1560,
+          "tor_trojan": 761,
+          "tor_vmess": 1120
+        },
+        "observation_pairs": {
+          "complete": 0,
+          "pre_only": 0,
+          "post_only": 0
+        }
+      },
+      {
+        "path": "/mnt/data/zcx/Vast_World_Traffic_Dataset/Raw_Pcap/Tor_proxy_family",
+        "exists": true,
+        "pcap_paths": 278173,
+        "physical_unique_pcaps": 278173,
+        "physical_unique_bytes": 56773537885,
+        "by_category": {
+          "Pure_Proxy": 70000,
+          "Tor_over_Proxy": 69950,
+          "Traffic_Pairs": 138223
+        },
+        "category_bytes": {
+          "Pure_Proxy": 11504499215,
+          "Tor_over_Proxy": 18165040385,
+          "Traffic_Pairs": 27103998285
+        },
+        "by_category_wrapper": {
+          "Pure_Proxy/anytls": 10000,
+          "Pure_Proxy/hysteria2": 10000,
+          "Pure_Proxy/mieru": 10000,
+          "Pure_Proxy/ss": 10000,
+          "Pure_Proxy/trojan": 10000,
+          "Pure_Proxy/vless": 10000,
+          "Pure_Proxy/vmess": 10000,
+          "Tor_over_Proxy/anytls": 10000,
+          "Tor_over_Proxy/hysteria2": 9991,
+          "Tor_over_Proxy/mieru": 10000,
+          "Tor_over_Proxy/ss": 9990,
+          "Tor_over_Proxy/trojan": 9971,
+          "Tor_over_Proxy/vless": 10000,
+          "Tor_over_Proxy/vmess": 9998,
+          "Traffic_Pairs/anytls": 19964,
+          "Traffic_Pairs/hysteria2": 20000,
+          "Traffic_Pairs/mieru": 20000,
+          "Traffic_Pairs/ss": 20000,
+          "Traffic_Pairs/trojan": 18834,
+          "Traffic_Pairs/vless": 20000,
+          "Traffic_Pairs/vmess": 19425
+        },
+        "observation_pairs": {
+          "complete": 68978,
+          "pre_only": 14,
+          "post_only": 253
+        }
+      },
+      {
+        "path": "/mnt/data/zcx/dataset_2610/pcap",
+        "exists": true,
+        "pcap_paths": 78899,
+        "physical_unique_pcaps": 78899,
+        "physical_unique_bytes": 19923317763,
+        "by_category": {
+          "Pure_Proxy": 30505,
+          "Tor_Direct": 5000,
+          "Tor_over_Proxy": 1340,
+          "Traffic_Pairs": 42054
+        },
+        "category_bytes": {
+          "Pure_Proxy": 9708959899,
+          "Tor_Direct": 1342998980,
+          "Tor_over_Proxy": 710966886,
+          "Traffic_Pairs": 8160391998
+        },
+        "by_category_wrapper": {
+          "Pure_Proxy/anytls": 5000,
+          "Pure_Proxy/hysteria2": 5000,
+          "Pure_Proxy/ss": 5216,
+          "Pure_Proxy/trojan": 5289,
+          "Pure_Proxy/vless": 5000,
+          "Pure_Proxy/vmess": 5000,
+          "Tor_Direct/NonTor": 5000,
+          "Tor_over_Proxy/anytls": 439,
+          "Tor_over_Proxy/hysteria2": 214,
+          "Tor_over_Proxy/ss": 183,
+          "Tor_over_Proxy/trojan": 156,
+          "Tor_over_Proxy/vless": 211,
+          "Tor_over_Proxy/vmess": 137,
+          "Traffic_Pairs/anytls": 1098,
+          "Traffic_Pairs/hysteria2": 516,
+          "Traffic_Pairs/ss": 10120,
+          "Traffic_Pairs/trojan": 10080,
+          "Traffic_Pairs/vless": 10160,
+          "Traffic_Pairs/vmess": 10080
+        },
+        "observation_pairs": {
+          "complete": 21027,
+          "pre_only": 0,
+          "post_only": 0
+        }
+      }
+    ],
+    "aggregate": {
+      "journal_valid": {
+        "pcaps": 212172,
+        "bytes": 89876096441
+      },
+      "core": {
+        "pcaps": 12000,
+        "bytes": 1982435422
+      },
+      "v3_all_valid": {
+        "pcaps": 200092,
+        "bytes": 87857254762
+      },
+      "v3_formal": {
+        "pcaps": 197412,
+        "bytes": 86083621292
+      },
+      "v3_additional_valid": {
+        "pcaps": 2680,
+        "bytes": 1773633470
+      },
+      "controlled_formal": {
+        "pcaps": 209412,
+        "bytes": 88066056714
+      }
+    },
+    "totals": {
+      "c1-intervention": {
+        "successful_tasks": 4317
+      },
+      "c2-pure-w1": {
+        "successful_tasks": 19511
+      },
+      "c3-carrier-family": {
+        "successful_tasks": 11978
+      },
+      "c2-workload-stress": {
+        "successful_tasks": 4750
+      },
+      "c4-steady-session": {
+        "successful_tasks": 473
+      },
+      "cross-region-reference": {
+        "successful_tasks": 1440
+      },
+      "anchor-before": {
+        "successful_tasks": 174
+      },
+      "anchor-after": {
+        "successful_tasks": 240
+      },
+      "c5-workload-train": {
+        "successful_tasks": 2473
+      },
+      "c6-heldout-workload": {
+        "successful_tasks": 2353
+      },
+      "c5c6-anchor-before": {
+        "successful_tasks": 228
+      },
+      "c3-success-fill": {
+        "successful_tasks": 790
+      },
+      "c5c6-anchor-target-before": {
+        "successful_tasks": 12
+      },
+      "c2-w2-site-coverage": {
+        "successful_tasks": 614
+      }
+    },
+    "c2_w2": {
+      "W2": {
+        "visits": 710,
+        "new_visits": 614,
+        "reused": 96,
+        "complete_pairs": 355,
+        "regions": {
+          "chicago": 240,
+          "tokyo": 230,
+          "singapore": 240
+        },
+        "conditions": {
+          "top": 355,
+          "pure": 355
+        },
+        "carriers": {
+          "trojan": 118,
+          "ss": 118,
+          "hysteria2": 118,
+          "vless": 120,
+          "vmess": 116,
+          "anytls": 120
+        }
+      }
+    },
+    "c5": {
+      "W2": {
+        "visits": 480,
+        "new_visits": 480,
+        "reused": 0,
+        "complete_pairs": 240,
+        "regions": {
+          "chicago": 160,
+          "tokyo": 160,
+          "singapore": 160
+        },
+        "conditions": {
+          "top": 240,
+          "pure": 240
+        },
+        "carriers": {
+          "shadowtls3": 120,
+          "tuic": 120,
+          "vless-reality": 120,
+          "hysteria1": 120
+        }
+      },
+      "W4": {
+        "visits": 1993,
+        "new_visits": 1993,
+        "reused": 0,
+        "complete_pairs": 994,
+        "regions": {
+          "chicago": 668,
+          "tokyo": 664,
+          "singapore": 661
+        },
+        "conditions": {
+          "pure": 996,
+          "top": 997
+        },
+        "carriers": {
+          "hysteria1": 200,
+          "vless-reality": 200,
+          "vless": 197,
+          "ss": 200,
+          "trojan": 200,
+          "shadowtls3": 198,
+          "tuic": 200,
+          "vmess": 199,
+          "anytls": 200,
+          "hysteria2": 199
+        }
+      }
+    },
+    "c6": {
+      "W6": {
+        "visits": 1185,
+        "new_visits": 1185,
+        "reused": 0,
+        "complete_pairs": 591,
+        "regions": {
+          "chicago": 400,
+          "tokyo": 385,
+          "singapore": 400
+        },
+        "conditions": {
+          "pure": 593,
+          "top": 592
+        },
+        "carriers": {
+          "shadowtls3": 117,
+          "vless": 116,
+          "trojan": 119,
+          "hysteria1": 117,
+          "ss": 120,
+          "vless-reality": 120,
+          "vmess": 116,
+          "hysteria2": 120,
+          "anytls": 120,
+          "tuic": 120
+        }
+      },
+      "W7": {
+        "visits": 1168,
+        "new_visits": 1168,
+        "reused": 0,
+        "complete_pairs": 577,
+        "regions": {
+          "chicago": 400,
+          "tokyo": 375,
+          "singapore": 393
+        },
+        "conditions": {
+          "top": 585,
+          "pure": 583
+        },
+        "carriers": {
+          "anytls": 117,
+          "hysteria2": 119,
+          "shadowtls3": 119,
+          "ss": 114,
+          "trojan": 118,
+          "hysteria1": 119,
+          "vless": 116,
+          "vless-reality": 112,
+          "vmess": 118,
+          "tuic": 116
+        }
+      }
+    },
+    "regional_anchors": {
+      "before": 240
+    },
+    "service": {
+      "MainPID": "0",
+      "ActiveState": "inactive"
+    },
+    "auxiliary_qualification_visits": 45,
+    "original_source_anchor_visits": 6
+  }
+}

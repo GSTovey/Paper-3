@@ -1,0 +1,10 @@
+{
+  "tests_passed": 10,
+  "finite_sample_rank": true,
+  "pi_monotonicity": true,
+  "label_free_api": true,
+  "fallback": true,
+  "window_causality": true,
+  "state_isolation": true,
+  "first_window_IAT_reset": true
+}

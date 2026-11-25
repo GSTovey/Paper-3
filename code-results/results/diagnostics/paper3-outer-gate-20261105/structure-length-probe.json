@@ -1,0 +1,218 @@
+[
+  {
+    "wrapper": "anytls",
+    "direction": "up",
+    "condition": "top",
+    "training_fitted_offset": 43,
+    "training_payload_events": 1084,
+    "calibration_pairs": 4,
+    "length_residue_rate": 0.7930557887079626
+  },
+  {
+    "wrapper": "anytls",
+    "direction": "up",
+    "condition": "pure",
+    "training_fitted_offset": 43,
+    "training_payload_events": 1084,
+    "calibration_pairs": 4,
+    "length_residue_rate": 0.06623931623931624
+  },
+  {
+    "wrapper": "anytls",
+    "direction": "down",
+    "condition": "top",
+    "training_fitted_offset": 43,
+    "training_payload_events": 2905,
+    "calibration_pairs": 4,
+    "length_residue_rate": 0.3642722084942945
+  },
+  {
+    "wrapper": "anytls",
+    "direction": "down",
+    "condition": "pure",
+    "training_fitted_offset": 43,
+    "training_payload_events": 2905,
+    "calibration_pairs": 4,
+    "length_residue_rate": 0.002717391304347826
+  },
+  {
+    "wrapper": "hysteria2",
+    "direction": "up",
+    "condition": "top",
+    "training_fitted_offset": 56,
+    "training_payload_events": 900,
+    "calibration_pairs": 4,
+    "length_residue_rate": 0.9047902288037728
+  },
+  {
+    "wrapper": "hysteria2",
+    "direction": "up",
+    "condition": "pure",
+    "training_fitted_offset": 56,
+    "training_payload_events": 900,
+    "calibration_pairs": 4,
+    "length_residue_rate": 0.022727272727272728
+  },
+  {
+    "wrapper": "hysteria2",
+    "direction": "down",
+    "condition": "top",
+    "training_fitted_offset": 51,
+    "training_payload_events": 797,
+    "calibration_pairs": 4,
+    "length_residue_rate": 0.7437742248062016
+  },
+  {
+    "wrapper": "hysteria2",
+    "direction": "down",
+    "condition": "pure",
+    "training_fitted_offset": 51,
+    "training_payload_events": 797,
+    "calibration_pairs": 4,
+    "length_residue_rate": 0.0
+  },
+  {
+    "wrapper": "ss",
+    "direction": "up",
+    "condition": "top",
+    "training_fitted_offset": 48,
+    "training_payload_events": 1008,
+    "calibration_pairs": 6,
+    "length_residue_rate": 0.8067065812679847
+  },
+  {
+    "wrapper": "ss",
+    "direction": "up",
+    "condition": "pure",
+    "training_fitted_offset": 48,
+    "training_payload_events": 1008,
+    "calibration_pairs": 6,
+    "length_residue_rate": 0.0
+  },
+  {
+    "wrapper": "ss",
+    "direction": "down",
+    "condition": "top",
+    "training_fitted_offset": 50,
+    "training_payload_events": 2933,
+    "calibration_pairs": 6,
+    "length_residue_rate": 0.35912331929354346
+  },
+  {
+    "wrapper": "ss",
+    "direction": "down",
+    "condition": "pure",
+    "training_fitted_offset": 50,
+    "training_payload_events": 2933,
+    "calibration_pairs": 6,
+    "length_residue_rate": 0.011904761904761904
+  },
+  {
+    "wrapper": "trojan",
+    "direction": "up",
+    "condition": "top",
+    "training_fitted_offset": 36,
+    "training_payload_events": 805,
+    "calibration_pairs": 9,
+    "length_residue_rate": 0.8205710566983
+  },
+  {
+    "wrapper": "trojan",
+    "direction": "up",
+    "condition": "pure",
+    "training_fitted_offset": 36,
+    "training_payload_events": 805,
+    "calibration_pairs": 9,
+    "length_residue_rate": 0.07407407407407407
+  },
+  {
+    "wrapper": "trojan",
+    "direction": "down",
+    "condition": "top",
+    "training_fitted_offset": 36,
+    "training_payload_events": 2319,
+    "calibration_pairs": 9,
+    "length_residue_rate": 0.4626576392509618
+  },
+  {
+    "wrapper": "trojan",
+    "direction": "down",
+    "condition": "pure",
+    "training_fitted_offset": 36,
+    "training_payload_events": 2319,
+    "calibration_pairs": 9,
+    "length_residue_rate": 0.0
+  },
+  {
+    "wrapper": "vless",
+    "direction": "up",
+    "condition": "top",
+    "training_fitted_offset": 36,
+    "training_payload_events": 817,
+    "calibration_pairs": 7,
+    "length_residue_rate": 0.8406559692857333
+  },
+  {
+    "wrapper": "vless",
+    "direction": "up",
+    "condition": "pure",
+    "training_fitted_offset": 36,
+    "training_payload_events": 817,
+    "calibration_pairs": 7,
+    "length_residue_rate": 0.047619047619047616
+  },
+  {
+    "wrapper": "vless",
+    "direction": "down",
+    "condition": "top",
+    "training_fitted_offset": 36,
+    "training_payload_events": 2154,
+    "calibration_pairs": 7,
+    "length_residue_rate": 0.4071387445079324
+  },
+  {
+    "wrapper": "vless",
+    "direction": "down",
+    "condition": "pure",
+    "training_fitted_offset": 36,
+    "training_payload_events": 2154,
+    "calibration_pairs": 7,
+    "length_residue_rate": 0.0
+  },
+  {
+    "wrapper": "vmess",
+    "direction": "up",
+    "condition": "top",
+    "training_fitted_offset": 36,
+    "training_payload_events": 1246,
+    "calibration_pairs": 8,
+    "length_residue_rate": 0.8600558624499699
+  },
+  {
+    "wrapper": "vmess",
+    "direction": "up",
+    "condition": "pure",
+    "training_fitted_offset": 36,
+    "training_payload_events": 1246,
+    "calibration_pairs": 8,
+    "length_residue_rate": 0.08333333333333333
+  },
+  {
+    "wrapper": "vmess",
+    "direction": "down",
+    "condition": "top",
+    "training_fitted_offset": 42,
+    "training_payload_events": 3543,
+    "calibration_pairs": 8,
+    "length_residue_rate": 0.33186319524835534
+  },
+  {
+    "wrapper": "vmess",
+    "direction": "down",
+    "condition": "pure",
+    "training_fitted_offset": 42,
+    "training_payload_events": 3543,
+    "calibration_pairs": 8,
+    "length_residue_rate": 0.023854362837413684
+  }
+]

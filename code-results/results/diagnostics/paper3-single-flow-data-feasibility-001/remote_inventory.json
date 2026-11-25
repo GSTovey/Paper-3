@@ -1,0 +1,76 @@
+{
+  "status": "REMOTE_DATA_MUCH_LARGER_THAN_FORMAL_617_MANIFEST",
+  "vast_server": "das@192.168.34.15",
+  "vast_root": "/mnt/data/zcx/Vast_World_Traffic_Dataset/Raw_Pcap",
+  "vast_all_pcap_like_files": 874590,
+  "vast_all_pcap_like_bytes": 408830744401,
+  "vast_top_level": {
+    "Tor_proxy_family": {"files": 278173, "bytes": 56773537885},
+    "Tor-over-Proxy": {"files": 9022, "bytes": 45010625273},
+    "continual_flowcrawl_dataset-pcaponly": {"files": 19767, "bytes": 952061435},
+    "Dataset__SJTUAN21": {"files": 31, "bytes": 8101998851},
+    "Dataset__ISCXVPN2016": {"files": 157, "bytes": 27322182631},
+    "SUMo": {"files": 517839, "bytes": 157508279452},
+    "Snowflake": {"files": 21043, "bytes": 48348861406},
+    "ECH": {"files": 8900, "bytes": 22504025388},
+    "STAR": {"files": 4152, "bytes": 22237803526},
+    "VisQUIC": {"files": 15489, "bytes": 11381628976},
+    "WebTunnel": {"files": 9, "bytes": 2860772894}
+  },
+  "vast_tor_proxy_family": {
+    "Pure_Proxy": 70000,
+    "Tor_over_Proxy": 69950,
+    "Traffic_Pairs": 138223,
+    "wrappers": ["anytls", "hysteria2", "mieru", "ss", "trojan", "vless", "vmess"]
+  },
+  "vast_tor_over_proxy_breakdown": {
+    "tor": 1333,
+    "tor_shadowsocks": 1560,
+    "tor_trojan": 761,
+    "tor_vmess": 1120,
+    "normal": 4248
+  },
+  "vast_continual_flowcrawl": {
+    "ss": 4959,
+    "trojan": 4959,
+    "vless": 4959,
+    "vmess": 4890
+  },
+  "vast_tor_proxy_path_level_pairing": {
+    "wrapper_count": 7,
+    "top_pure_intersection": 69950,
+    "by_wrapper": {
+      "anytls": {"top": 10000, "pure": 10000, "intersection": 10000},
+      "hysteria2": {"top": 9991, "pure": 10000, "intersection": 9991},
+      "mieru": {"top": 10000, "pure": 10000, "intersection": 10000},
+      "ss": {"top": 9990, "pure": 10000, "intersection": 9990},
+      "trojan": {"top": 9971, "pure": 10000, "intersection": 9971},
+      "vless": {"top": 10000, "pure": 10000, "intersection": 10000},
+      "vmess": {"top": 9998, "pure": 10000, "intersection": 9998}
+    }
+  },
+  "vast_feature_set_flow_counts": {
+    "tor": 21378,
+    "tor_shadowsocks": 5975,
+    "tor_trojan": 5305,
+    "tor_vmess": 6224,
+    "normal": 193474
+  },
+  "ja4tor_server": "server@192.168.32.189",
+  "ja4tor_root": "/data1/zcx/ja4tor/data",
+  "ja4tor_selected_pcap_roots": {
+    "ja4tor_tor": 2666,
+    "ja4tor_tor_ss": 3120,
+    "ja4tor_tor_trojan": 1522,
+    "ja4tor_tor_vmess": 2240,
+    "ja4tor_normal": 8496,
+    "ISCXTor2016_Tor": 51,
+    "ISCXTor2016_NonTor": 44,
+    "SJTUAN21_Tor": 42,
+    "continual_ss": 4959,
+    "continual_trojan": 4959,
+    "continual_vless": 4959,
+    "continual_vmess": 4890
+  },
+  "interpretation": "These are raw or derived PCAP asset counts. They are not all automatically usable as independently labeled single-flow ToP/Pure Proxy samples. A separate manifest and flow-to-PCAP mapping audit is required before using them for flow-level FPR claims."
+}

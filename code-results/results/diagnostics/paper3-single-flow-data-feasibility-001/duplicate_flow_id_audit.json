@@ -1,0 +1,2670 @@
+{
+  "10.200.2.2:53186-3.112.209.104:14004-tcp": [
+    {
+      "sample_id": "3a98c786a5f226260bdc90e2",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:idnes.cz",
+      "domain_group": "idnes.cz",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/idnes.cz/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "5e82eadec65784b4d0009789",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:dreamstime.com",
+      "domain_group": "dreamstime.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/dreamstime.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "cee65d298e821a14bfe4e5f5",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:novinky.cz",
+      "domain_group": "novinky.cz",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/novinky.cz/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "6439d0b020a890cdcbaa1231",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:stamplive.com",
+      "domain_group": "stamplive.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/stamplive.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "8097ce8636121d7c8c867c5a",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:liveleak.com",
+      "domain_group": "liveleak.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/liveleak.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "59232c90fb1384de882d3666",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:bodybuilding.com",
+      "domain_group": "bodybuilding.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/bodybuilding.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "2594212550f3ef0031576cec",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:adp.com",
+      "domain_group": "adp.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/adp.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "e2baa73611a9a60aea0f44e2",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:mit.edu",
+      "domain_group": "mit.edu",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/mit.edu/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "edad6d80b7ed34c4fdb7b489",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:india-mmm.net",
+      "domain_group": "india-mmm.net",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/india-mmm.net/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "50828e82c3055f76f722bbbd",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:rapidgator.net",
+      "domain_group": "rapidgator.net",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/rapidgator.net/stage3_clash.pcap"
+    }
+  ],
+  "10.200.2.2:36654-13.192.213.66:14004-tcp": [
+    {
+      "sample_id": "a75df5e725dc44c492e44be7",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:baike.com",
+      "domain_group": "baike.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/baike.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "623e7da30d7aae5d94f1fc48",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:adp.com",
+      "domain_group": "adp.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/adp.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "42b4af6f3f5f238f2b3b8783",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:mit.edu",
+      "domain_group": "mit.edu",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/mit.edu/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "d9449e975c3c45e89d726e05",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:rapidgator.net",
+      "domain_group": "rapidgator.net",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/rapidgator.net/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "a893c51d1f0c6a77863b103b",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:interia.pl",
+      "domain_group": "interia.pl",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/interia.pl/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "cd195ad6189f97a050879892",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:stamplive.com",
+      "domain_group": "stamplive.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/stamplive.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "6748cf7ff80799e235c03627",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:liveleak.com",
+      "domain_group": "liveleak.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/liveleak.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "aecc4c856d4abb4a4efa5b6c",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:intuit.com",
+      "domain_group": "intuit.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/intuit.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "e0b8e257e608ed56d0e8f7a3",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:instructables.com",
+      "domain_group": "instructables.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/instructables.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "d8611fe9562bf8691bc3d6f9",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:voc.com.cn",
+      "domain_group": "voc.com.cn",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/voc.com.cn/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "741246e48c93a7d8b9300e1b",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:admtpmp127.com",
+      "domain_group": "admtpmp127.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/admtpmp127.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "6ee19d34b73445252938d951",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:ero-advertising.com",
+      "domain_group": "ero-advertising.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/ero-advertising.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "7114cd013f9dcd6e1d96481b",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:ign.com",
+      "domain_group": "ign.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/ign.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "da3861bb87613251fa86de17",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:mega.nz",
+      "domain_group": "mega.nz",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/mega.nz/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "511b490e4d8238201649ab3c",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:bodybuilding.com",
+      "domain_group": "bodybuilding.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/bodybuilding.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "99bcf956ac168f823257ab5a",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:india-mmm.net",
+      "domain_group": "india-mmm.net",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/india-mmm.net/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "7c5681bb88ef4a0a70efcad4",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:media.tumblr.com",
+      "domain_group": "media.tumblr.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/media.tumblr.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "44e88956338a34503af077be",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:idnes.cz",
+      "domain_group": "idnes.cz",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/idnes.cz/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "c5092e5150e40df14abcf841",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:hm.com",
+      "domain_group": "hm.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/hm.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "acf38c889da0c5fd6e4c43d0",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:yts.to",
+      "domain_group": "yts.to",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/yts.to/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "9019d203913c203efa523047",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:kohls.com",
+      "domain_group": "kohls.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/kohls.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "e52e610851be190da47669f7",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:nike.com",
+      "domain_group": "nike.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/nike.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "1778f2e2ef4d20279067ff37",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:novinky.cz",
+      "domain_group": "novinky.cz",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/novinky.cz/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "6d47f38444d1ee60394d227a",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:dreamstime.com",
+      "domain_group": "dreamstime.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/dreamstime.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "d4330eccc13b4da8c1fb0826",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:ask.fm",
+      "domain_group": "ask.fm",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/ask.fm/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "e5bf3134fa3c3f2e46573f39",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:eksisozluk.com",
+      "domain_group": "eksisozluk.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/eksisozluk.com/stage3_clash.pcap"
+    }
+  ],
+  "10.200.2.3:59686-38.76.141.130:11696-tcp": [
+    {
+      "sample_id": "db0f48342204d9059905be4c",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vmess",
+      "capture_id": "vmess:pcap:rapidgator.net",
+      "domain_group": "rapidgator.net",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vmess/pcap/rapidgator.net/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "753fe5b899d2818ec548bc61",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vmess",
+      "capture_id": "vmess:pcap:mit.edu",
+      "domain_group": "mit.edu",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vmess/pcap/mit.edu/stage3_clash.pcap"
+    }
+  ],
+  "10.200.2.2:27890-10.200.2.4:34552-tcp": [
+    {
+      "sample_id": "2b9fabf4e7333410596a1339",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:mit.edu",
+      "domain_group": "mit.edu",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/mit.edu/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "3a6c677fe82dc16fb96177e9",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:voc.com.cn",
+      "domain_group": "voc.com.cn",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/voc.com.cn/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "53255bd4e4de79a0659b2bd6",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:ign.com",
+      "domain_group": "ign.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/ign.com/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "23b010bf8de609f05ef89298",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:trulia.com",
+      "domain_group": "trulia.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/trulia.com/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "22d7b288fd310134df5399af",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:baike.com",
+      "domain_group": "baike.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/baike.com/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "1c55f814be7172eed1febecd",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:dailymotion.com",
+      "domain_group": "dailymotion.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/dailymotion.com/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "249d0804d022bc9f5c950fce",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:ask.fm",
+      "domain_group": "ask.fm",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/ask.fm/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "9ae4614e0ccbfd9d06858902",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:adnetworkperformance.com",
+      "domain_group": "adnetworkperformance.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/adnetworkperformance.com/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "73161203d23608991f3d06af",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:kohls.com",
+      "domain_group": "kohls.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/kohls.com/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "7bc2f4a99c76caabb3199ecd",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:eksisozluk.com",
+      "domain_group": "eksisozluk.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/eksisozluk.com/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "c892987f19ad9347bb28c642",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:novinky.cz",
+      "domain_group": "novinky.cz",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/novinky.cz/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "3525cb42dc183637f598a13d",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:rapidgator.net",
+      "domain_group": "rapidgator.net",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/rapidgator.net/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "c30c21b7a760d8f2c36d1c4f",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:businessinsider.com",
+      "domain_group": "businessinsider.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/businessinsider.com/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "cbf28d8cca4138a017550bc4",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:stamplive.com",
+      "domain_group": "stamplive.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/stamplive.com/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "8de39707546103c3ebbd9741",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:media.tumblr.com",
+      "domain_group": "media.tumblr.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/media.tumblr.com/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "ef117ce5ade45628a4d1f153",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:admtpmp127.com",
+      "domain_group": "admtpmp127.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/admtpmp127.com/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "25029cfa64d499a990ae4e63",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:liveleak.com",
+      "domain_group": "liveleak.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/liveleak.com/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "a3fb2dd82eff3f2eb8860108",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:interia.pl",
+      "domain_group": "interia.pl",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/interia.pl/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "1abc9095f8a54f2fd6cfd246",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:avg.com",
+      "domain_group": "avg.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/avg.com/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "23b667f66e13963ee512d3c0",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:india-mmm.net",
+      "domain_group": "india-mmm.net",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/india-mmm.net/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "2f95ee249425c0670014919c",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:dreamstime.com",
+      "domain_group": "dreamstime.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/dreamstime.com/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "70493c7b0d5f64e36d481cc7",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:instructables.com",
+      "domain_group": "instructables.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/instructables.com/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "b121a1126792e2d1d8c45150",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:ero-advertising.com",
+      "domain_group": "ero-advertising.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/ero-advertising.com/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "25f00ae9ee4bc7792532d4c2",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:intuit.com",
+      "domain_group": "intuit.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/intuit.com/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "de93ceeed8bfe3738a83647c",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:adp.com",
+      "domain_group": "adp.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/adp.com/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "6af7d9828023d05cdf2d7f7b",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:bodybuilding.com",
+      "domain_group": "bodybuilding.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/bodybuilding.com/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "2a546b3dbe732cb13d0c584d",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:bestbuy.com",
+      "domain_group": "bestbuy.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/bestbuy.com/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "856eb1b98833ec8aaafb3f5f",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:mega.nz",
+      "domain_group": "mega.nz",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/mega.nz/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "75bfa6e886fe25fdb849d8ed",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:nike.com",
+      "domain_group": "nike.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/nike.com/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "2cb0755558bdf1602f59f7de",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:hm.com",
+      "domain_group": "hm.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/hm.com/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "507bf5cc1c87b692271b1e20",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:yts.to",
+      "domain_group": "yts.to",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/yts.to/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "2ba9dc4d6d240de1ae5f5fd4",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:hatena.ne.jp",
+      "domain_group": "hatena.ne.jp",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/hatena.ne.jp/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "536f7283482295ce88089e71",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:idnes.cz",
+      "domain_group": "idnes.cz",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/idnes.cz/stage2_tor.pcap"
+    }
+  ],
+  "10.200.2.3:36718-38.76.141.130:11345-tcp": [
+    {
+      "sample_id": "40c62c626f20c111324b01f8",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vmess",
+      "capture_id": "vmess:pcap:bodybuilding.com",
+      "domain_group": "bodybuilding.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vmess/pcap/bodybuilding.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "2f6401844694fff5a4cf2c48",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vmess",
+      "capture_id": "vmess:pcap:yts.to",
+      "domain_group": "yts.to",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vmess/pcap/yts.to/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "884fc98213baf396b7dc9804",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vmess",
+      "capture_id": "vmess:pcap:ero-advertising.com",
+      "domain_group": "ero-advertising.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vmess/pcap/ero-advertising.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "e4c59813340f3b20cf2f26f0",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vmess",
+      "capture_id": "vmess:pcap:interia.pl",
+      "domain_group": "interia.pl",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vmess/pcap/interia.pl/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "64b723b3a555c6c83df494d7",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vmess",
+      "capture_id": "vmess:pcap:trulia.com",
+      "domain_group": "trulia.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vmess/pcap/trulia.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "581098490d28eb514fcf2c28",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vmess",
+      "capture_id": "vmess:pcap:nike.com",
+      "domain_group": "nike.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vmess/pcap/nike.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "c0e0ffe550c2939ccec88db5",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vmess",
+      "capture_id": "vmess:pcap:hm.com",
+      "domain_group": "hm.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vmess/pcap/hm.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "51990aaa11ad7301971c38eb",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vmess",
+      "capture_id": "vmess:pcap:bestbuy.com",
+      "domain_group": "bestbuy.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vmess/pcap/bestbuy.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "f829036d9d1c011d9094af12",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vmess",
+      "capture_id": "vmess:pcap:mega.nz",
+      "domain_group": "mega.nz",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vmess/pcap/mega.nz/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "328159bafb2138e16c4fe899",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vmess",
+      "capture_id": "vmess:pcap:hatena.ne.jp",
+      "domain_group": "hatena.ne.jp",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vmess/pcap/hatena.ne.jp/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "d03e0e8a20bbb81a7fe4eaee",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vmess",
+      "capture_id": "vmess:pcap:dailymotion.com",
+      "domain_group": "dailymotion.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vmess/pcap/dailymotion.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "851196450e72310896498c4e",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vmess",
+      "capture_id": "vmess:pcap:ask.fm",
+      "domain_group": "ask.fm",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vmess/pcap/ask.fm/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "120313616a9b41428082c252",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vmess",
+      "capture_id": "vmess:pcap:avg.com",
+      "domain_group": "avg.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vmess/pcap/avg.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "2a4e93d906a7d935ed420346",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vmess",
+      "capture_id": "vmess:pcap:voc.com.cn",
+      "domain_group": "voc.com.cn",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vmess/pcap/voc.com.cn/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "1e74af5b03a72ac6c68d2539",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vmess",
+      "capture_id": "vmess:pcap:eksisozluk.com",
+      "domain_group": "eksisozluk.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vmess/pcap/eksisozluk.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "98cf8ff54eca88ba6fa895bf",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vmess",
+      "capture_id": "vmess:pcap:baike.com",
+      "domain_group": "baike.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vmess/pcap/baike.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "d0103137e06026389a1a3b24",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vmess",
+      "capture_id": "vmess:pcap:instructables.com",
+      "domain_group": "instructables.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vmess/pcap/instructables.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "8550f463dbd5879a5c10bd5a",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vmess",
+      "capture_id": "vmess:pcap:businessinsider.com",
+      "domain_group": "businessinsider.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vmess/pcap/businessinsider.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "c29cd71790e2bb29d02d6b80",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vmess",
+      "capture_id": "vmess:pcap:ign.com",
+      "domain_group": "ign.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vmess/pcap/ign.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "2b949c22fbe78e2a38dbc19c",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vmess",
+      "capture_id": "vmess:pcap:intuit.com",
+      "domain_group": "intuit.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vmess/pcap/intuit.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "dab00a7fb9a462b3b4f53548",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vmess",
+      "capture_id": "vmess:pcap:adnetworkperformance.com",
+      "domain_group": "adnetworkperformance.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vmess/pcap/adnetworkperformance.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "97256008d06455354340e42c",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vmess",
+      "capture_id": "vmess:pcap:media.tumblr.com",
+      "domain_group": "media.tumblr.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vmess/pcap/media.tumblr.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "1f26e4fc5589f0c0d1433ad1",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vmess",
+      "capture_id": "vmess:pcap:admtpmp127.com",
+      "domain_group": "admtpmp127.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vmess/pcap/admtpmp127.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "4e1c661cfc0565bf1b9f3b73",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vmess",
+      "capture_id": "vmess:pcap:kohls.com",
+      "domain_group": "kohls.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vmess/pcap/kohls.com/stage3_clash.pcap"
+    }
+  ],
+  "10.200.2.2:54252-18.183.106.246:23005-tcp": [
+    {
+      "sample_id": "e7e3dec273423ddc1a179d5e",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:kohls.com",
+      "domain_group": "kohls.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/kohls.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "11a845140afa6e8dec3f3acd",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:avg.com",
+      "domain_group": "avg.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/avg.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "d84c94af14983b3ad3cab341",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:india-mmm.net",
+      "domain_group": "india-mmm.net",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/india-mmm.net/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "cc8a3b9791b9dffd389f7ccc",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:nike.com",
+      "domain_group": "nike.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/nike.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "18f40554d06ca9171f57bf65",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:liveleak.com",
+      "domain_group": "liveleak.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/liveleak.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "f779ba4e041cc6ce324e9709",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:mit.edu",
+      "domain_group": "mit.edu",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/mit.edu/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "15dc81b46f3c9fa50dc58e14",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:businessinsider.com",
+      "domain_group": "businessinsider.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/businessinsider.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "6d6c8e4d028a200dade6a52e",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:voc.com.cn",
+      "domain_group": "voc.com.cn",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/voc.com.cn/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "ce68ddb78f52fc8ebe282909",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:mega.nz",
+      "domain_group": "mega.nz",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/mega.nz/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "70896ac49a6d1dd537ce4311",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:admtpmp127.com",
+      "domain_group": "admtpmp127.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/admtpmp127.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "efd229cb406b7b943aa7e393",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:novinky.cz",
+      "domain_group": "novinky.cz",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/novinky.cz/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "62acde8af179b003f5c58ba7",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:ask.fm",
+      "domain_group": "ask.fm",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/ask.fm/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "56a42195c4505309ad2aa360",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:intuit.com",
+      "domain_group": "intuit.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/intuit.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "86445d22b0748960dd2de15e",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:rapidgator.net",
+      "domain_group": "rapidgator.net",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/rapidgator.net/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "759c95c51498652275caceb1",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:trulia.com",
+      "domain_group": "trulia.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/trulia.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "201a96ce46b40c76df43f909",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:idnes.cz",
+      "domain_group": "idnes.cz",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/idnes.cz/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "fc245d57521246f09f9ab350",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:adp.com",
+      "domain_group": "adp.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/adp.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "17752695db7fb7d55ea948fa",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:baike.com",
+      "domain_group": "baike.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/baike.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "3f2c389b19e025fab0560345",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:stamplive.com",
+      "domain_group": "stamplive.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/stamplive.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "ca03fa76d525d546d763b875",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:dailymotion.com",
+      "domain_group": "dailymotion.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/dailymotion.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "2f353e00eb9d079c83670196",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:bodybuilding.com",
+      "domain_group": "bodybuilding.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/bodybuilding.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "2635ce6558d82cbc4cef434b",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:ign.com",
+      "domain_group": "ign.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/ign.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "e4d78266754c1628bfc5885c",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:interia.pl",
+      "domain_group": "interia.pl",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/interia.pl/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "076f40c3ffbe5a336374afdf",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:bestbuy.com",
+      "domain_group": "bestbuy.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/bestbuy.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "a122a88fd4ab852f770c2631",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:eksisozluk.com",
+      "domain_group": "eksisozluk.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/eksisozluk.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "68d1a2652898cd241f9423fa",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:dreamstime.com",
+      "domain_group": "dreamstime.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/dreamstime.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "d12781da7e22ceddd1b57469",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:ero-advertising.com",
+      "domain_group": "ero-advertising.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/ero-advertising.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "91b02b110d10677c1782dcce",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:instructables.com",
+      "domain_group": "instructables.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/instructables.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "4eb5f54148621273dabc9c81",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:adnetworkperformance.com",
+      "domain_group": "adnetworkperformance.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/adnetworkperformance.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "3516e4802d87ec863caa78e6",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:hatena.ne.jp",
+      "domain_group": "hatena.ne.jp",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/hatena.ne.jp/stage3_clash.pcap"
+    }
+  ],
+  "10.200.2.2:54818-217.60.248.94:8443-tcp": [
+    {
+      "sample_id": "203eaaa23800f1233c2eebfc",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:bestbuy.com",
+      "domain_group": "bestbuy.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/bestbuy.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "25af61dbd9361e4d82a7c595",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:ign.com",
+      "domain_group": "ign.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/ign.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "0dbf7dd8c1216f4a89db8b6d",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:baike.com",
+      "domain_group": "baike.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/baike.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "a87a71c854456dc4d926a5cb",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:businessinsider.com",
+      "domain_group": "businessinsider.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/businessinsider.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "853801581f780d5c8ab22ef7",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:eksisozluk.com",
+      "domain_group": "eksisozluk.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/eksisozluk.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "edf20e11074b5abe65c251de",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:media.tumblr.com",
+      "domain_group": "media.tumblr.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/media.tumblr.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "8617cc4d7c73814202ce7dc7",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:intuit.com",
+      "domain_group": "intuit.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/intuit.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "e13329d28ef9011921b77c92",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:kohls.com",
+      "domain_group": "kohls.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/kohls.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "0ea905152063865b770f9319",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:ask.fm",
+      "domain_group": "ask.fm",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/ask.fm/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "d648dbe0bc992693f53c6290",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:avg.com",
+      "domain_group": "avg.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/avg.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "352f0911230abb11a339f4ec",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:hm.com",
+      "domain_group": "hm.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/hm.com/stage3_clash.pcap"
+    }
+  ],
+  "10.200.2.2:55214-3.112.209.104:14004-tcp": [
+    {
+      "sample_id": "2080299ee186d53867869553",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:hatena.ne.jp",
+      "domain_group": "hatena.ne.jp",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/hatena.ne.jp/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "3e1c58e788f03ae6b60e339f",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:intuit.com",
+      "domain_group": "intuit.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/intuit.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "1bf43de2ef2ff9163d732a0f",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:rapidgator.net",
+      "domain_group": "rapidgator.net",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/rapidgator.net/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "13eec3ce79826948db154a53",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:liveleak.com",
+      "domain_group": "liveleak.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/liveleak.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "d4b2d273c40b4bd81fe91919",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:avg.com",
+      "domain_group": "avg.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/avg.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "f4575612553773e3342120fb",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:ign.com",
+      "domain_group": "ign.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/ign.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "600aed54200a6e2f66ffbb44",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:instructables.com",
+      "domain_group": "instructables.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/instructables.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "2420d80dbd1164856192d14c",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:admtpmp127.com",
+      "domain_group": "admtpmp127.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/admtpmp127.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "d898b89b3d7f5b5cd8093986",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:mega.nz",
+      "domain_group": "mega.nz",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/mega.nz/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "cb4078be46da7a13c9b6e824",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:mit.edu",
+      "domain_group": "mit.edu",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/mit.edu/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "2cb6ccfb9fb89c4860d69241",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:yts.to",
+      "domain_group": "yts.to",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/yts.to/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "6f4771c5c213414e4137185c",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:trulia.com",
+      "domain_group": "trulia.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/trulia.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "dbfa7a50f8e567f3fe60e918",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:businessinsider.com",
+      "domain_group": "businessinsider.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/businessinsider.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "e75cdfaa22546c123611e5b5",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:eksisozluk.com",
+      "domain_group": "eksisozluk.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/eksisozluk.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "f558fc1e1e8e5771cd16ebc5",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:hm.com",
+      "domain_group": "hm.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/hm.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "3e394bba0c62a178fdae2ac8",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:interia.pl",
+      "domain_group": "interia.pl",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/interia.pl/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "7440c6e2524a8981aca85d10",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:nike.com",
+      "domain_group": "nike.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/nike.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "707b6db7b2db73512ae61b01",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:ask.fm",
+      "domain_group": "ask.fm",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/ask.fm/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "e8253d77ffe681c19070149f",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:baike.com",
+      "domain_group": "baike.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/baike.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "eb8e0b3c380210a79c7ae5c8",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:ero-advertising.com",
+      "domain_group": "ero-advertising.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/ero-advertising.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "80e07280fd29bb2973f006c0",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:media.tumblr.com",
+      "domain_group": "media.tumblr.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/media.tumblr.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "666cd4f8d72948aa11792418",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:voc.com.cn",
+      "domain_group": "voc.com.cn",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/voc.com.cn/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "c903aacecee308a474bcf35d",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:kohls.com",
+      "domain_group": "kohls.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/kohls.com/stage3_clash.pcap"
+    }
+  ],
+  "10.200.2.2:59852-217.60.248.94:8443-tcp": [
+    {
+      "sample_id": "f580651a8ddecb4c80626cc8",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:admtpmp127.com",
+      "domain_group": "admtpmp127.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/admtpmp127.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "278b395e88fdf20bd001b6d2",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:trulia.com",
+      "domain_group": "trulia.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/trulia.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "f9178024f4c6c025736c265f",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:adp.com",
+      "domain_group": "adp.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/adp.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "06b0a7f8dcc9bd40984fabed",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:india-mmm.net",
+      "domain_group": "india-mmm.net",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/india-mmm.net/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "f86e388c0053883caaaabbce",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:dreamstime.com",
+      "domain_group": "dreamstime.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/dreamstime.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "aba04ccdb151b924c75ffc2f",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:idnes.cz",
+      "domain_group": "idnes.cz",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/idnes.cz/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "fb74c733d1090af02e77b250",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:liveleak.com",
+      "domain_group": "liveleak.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/liveleak.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "5e7bb0348e97adff1b8cc61d",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:yts.to",
+      "domain_group": "yts.to",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/yts.to/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "1f83560519294d8437a61ddb",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:voc.com.cn",
+      "domain_group": "voc.com.cn",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/voc.com.cn/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "353827a7958db3ec5cda5127",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:mit.edu",
+      "domain_group": "mit.edu",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/mit.edu/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "2496141ba69bc07573cb8ed5",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:interia.pl",
+      "domain_group": "interia.pl",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/interia.pl/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "b848bee17224d608e3bcadb6",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:ero-advertising.com",
+      "domain_group": "ero-advertising.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/ero-advertising.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "27cbb1559ff31e92d152da03",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:nike.com",
+      "domain_group": "nike.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/nike.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "9c42cc64d35533b9decdc36d",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:instructables.com",
+      "domain_group": "instructables.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/instructables.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "c7169e19ccfad97f1f64b846",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:intuit.com",
+      "domain_group": "intuit.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/intuit.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "bc93237fa4769b2beeb75040",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:bodybuilding.com",
+      "domain_group": "bodybuilding.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/bodybuilding.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "6aab86293fb673180de37e29",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:hatena.ne.jp",
+      "domain_group": "hatena.ne.jp",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/hatena.ne.jp/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "5da5e14fbeebe8748e37f033",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:novinky.cz",
+      "domain_group": "novinky.cz",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/novinky.cz/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "47d8356c14e50fbb49fd1748",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:stamplive.com",
+      "domain_group": "stamplive.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/stamplive.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "ae274a12baf772ace2445140",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:rapidgator.net",
+      "domain_group": "rapidgator.net",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/rapidgator.net/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "778347ca6f59d3f7b36dbc24",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:hm.com",
+      "domain_group": "hm.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/hm.com/stage3_clash.pcap"
+    }
+  ],
+  "10.200.2.2:27890-10.200.2.4:34546-tcp": [
+    {
+      "sample_id": "19a80284d2bebc1cdda3c206",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:ero-advertising.com",
+      "domain_group": "ero-advertising.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/ero-advertising.com/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "7e3352a6428c189ae9bef672",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:ask.fm",
+      "domain_group": "ask.fm",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/ask.fm/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "ba372d829d1f505825cf857e",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:adp.com",
+      "domain_group": "adp.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/adp.com/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "141ba27e5b0e7bc9a0cc2342",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:kohls.com",
+      "domain_group": "kohls.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/kohls.com/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "c52488471b3beae969f41a63",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:hatena.ne.jp",
+      "domain_group": "hatena.ne.jp",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/hatena.ne.jp/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "6233fbcb181b5dd5c30e0c8d",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:ign.com",
+      "domain_group": "ign.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/ign.com/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "78469118c4d413ed8b9a4cbe",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:interia.pl",
+      "domain_group": "interia.pl",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/interia.pl/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "52858339cbd90082195a3a56",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:nike.com",
+      "domain_group": "nike.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/nike.com/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "1075160e256e45771013e01d",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:mega.nz",
+      "domain_group": "mega.nz",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/mega.nz/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "41cca14ee8d382a2f31dcfc0",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:mit.edu",
+      "domain_group": "mit.edu",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/mit.edu/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "e2b3bad2fb3d4250e38e8549",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:india-mmm.net",
+      "domain_group": "india-mmm.net",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/india-mmm.net/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "0bbcd4b70b060b5b8c924303",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:trulia.com",
+      "domain_group": "trulia.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/trulia.com/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "2aae2e536cf983fe65fed0f2",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:adnetworkperformance.com",
+      "domain_group": "adnetworkperformance.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/adnetworkperformance.com/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "c02b1254490c29755b450cd0",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:businessinsider.com",
+      "domain_group": "businessinsider.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/businessinsider.com/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "e7601377f5f5ffa7bac6da9c",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:stamplive.com",
+      "domain_group": "stamplive.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/stamplive.com/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "c86f04875db17f5421e4d157",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:intuit.com",
+      "domain_group": "intuit.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/intuit.com/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "32b6c51d9fe046e0ca18486a",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:rapidgator.net",
+      "domain_group": "rapidgator.net",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/rapidgator.net/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "f94ade4b024e032d24ecac95",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:voc.com.cn",
+      "domain_group": "voc.com.cn",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/voc.com.cn/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "4121c0a0db0c83d2daed60c9",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:dailymotion.com",
+      "domain_group": "dailymotion.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/dailymotion.com/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "6ce4a01aadfe95c8e35511e6",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:liveleak.com",
+      "domain_group": "liveleak.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/liveleak.com/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "d9110cd2c1d0d66668ac513a",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:dreamstime.com",
+      "domain_group": "dreamstime.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/dreamstime.com/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "f5c325df0c2bb70ca7fa195d",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:eksisozluk.com",
+      "domain_group": "eksisozluk.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/eksisozluk.com/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "dc2548d97239d0bcda1aa004",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:idnes.cz",
+      "domain_group": "idnes.cz",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/idnes.cz/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "5a8239096dd7327dbffabcc9",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:bodybuilding.com",
+      "domain_group": "bodybuilding.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/bodybuilding.com/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "04b68c412d1124b5015667b7",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:novinky.cz",
+      "domain_group": "novinky.cz",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/novinky.cz/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "93e3d33ef8f7001aea26b241",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:admtpmp127.com",
+      "domain_group": "admtpmp127.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/admtpmp127.com/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "5433b5240df4dfaa954ca9f9",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:baike.com",
+      "domain_group": "baike.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/baike.com/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "d975db6beed934cb25d08601",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:instructables.com",
+      "domain_group": "instructables.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/instructables.com/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "135deff1d60ab6e3b7f0ae43",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:yts.to",
+      "domain_group": "yts.to",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/yts.to/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "0f13892fdb839bfb406479e6",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:bestbuy.com",
+      "domain_group": "bestbuy.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/bestbuy.com/stage2_tor.pcap"
+    },
+    {
+      "sample_id": "35d4bc53fa9902206964482f",
+      "binary_label": "0",
+      "background_group": "direct_tor",
+      "carrier": "direct",
+      "capture_id": "continual:direct_tor:avg.com",
+      "domain_group": "avg.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/avg.com/stage2_tor.pcap"
+    }
+  ],
+  "10.200.2.3:59642-38.76.141.130:11696-tcp": [
+    {
+      "sample_id": "e0077473c86e2e267c36b5b9",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vmess",
+      "capture_id": "vmess:pcap:stamplive.com",
+      "domain_group": "stamplive.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vmess/pcap/stamplive.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "76851a0deeba18d6c3b0a46d",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vmess",
+      "capture_id": "vmess:pcap:mit.edu",
+      "domain_group": "mit.edu",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vmess/pcap/mit.edu/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "844c2f711fa855ea93fb5a77",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vmess",
+      "capture_id": "vmess:pcap:liveleak.com",
+      "domain_group": "liveleak.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vmess/pcap/liveleak.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "975802194cc7661bdb032b79",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vmess",
+      "capture_id": "vmess:pcap:rapidgator.net",
+      "domain_group": "rapidgator.net",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vmess/pcap/rapidgator.net/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "8a99810fb0e44bc932a4dcb3",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vmess",
+      "capture_id": "vmess:pcap:adp.com",
+      "domain_group": "adp.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vmess/pcap/adp.com/stage3_clash.pcap"
+    }
+  ],
+  "10.200.2.2:54236-18.183.106.246:23005-tcp": [
+    {
+      "sample_id": "3881a601da5c46107f355a02",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:instructables.com",
+      "domain_group": "instructables.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/instructables.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "8a2781e596ec44fb6b43af05",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:dreamstime.com",
+      "domain_group": "dreamstime.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/dreamstime.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "c9d7429a63fd4e1d43652e08",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:kohls.com",
+      "domain_group": "kohls.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/kohls.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "a7dc2db0fb5773b3da8703f8",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:baike.com",
+      "domain_group": "baike.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/baike.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "3dc210835cf706490e4fdeb8",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:idnes.cz",
+      "domain_group": "idnes.cz",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/idnes.cz/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "14a1500433004a6e155c8c18",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:yts.to",
+      "domain_group": "yts.to",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/yts.to/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "ad6eae8a89c294a418b5ae55",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:ask.fm",
+      "domain_group": "ask.fm",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/ask.fm/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "3e7ad6604804359cc732af99",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:intuit.com",
+      "domain_group": "intuit.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/intuit.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "810348b67741af5b28619ee4",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:rapidgator.net",
+      "domain_group": "rapidgator.net",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/rapidgator.net/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "8ac56189e0f2289d90e61475",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:adnetworkperformance.com",
+      "domain_group": "adnetworkperformance.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/adnetworkperformance.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "c67a61e8d39c569c29cf230d",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:dailymotion.com",
+      "domain_group": "dailymotion.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/dailymotion.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "648397a2df187e5e490aa4f3",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:hatena.ne.jp",
+      "domain_group": "hatena.ne.jp",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/hatena.ne.jp/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "b8ca59e23a6a916eb700a2ec",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:ign.com",
+      "domain_group": "ign.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/ign.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "84cf2fad790b120b891a1c81",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:media.tumblr.com",
+      "domain_group": "media.tumblr.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/media.tumblr.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "0e218c5840ec0fedbade32a4",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:bodybuilding.com",
+      "domain_group": "bodybuilding.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/bodybuilding.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "767e137c9ec9901c25cebddb",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:india-mmm.net",
+      "domain_group": "india-mmm.net",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/india-mmm.net/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "3a5b209be62168291cd2f916",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:businessinsider.com",
+      "domain_group": "businessinsider.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/businessinsider.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "60b5a2b101c76fc0ace1920a",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:hm.com",
+      "domain_group": "hm.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/hm.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "fe67910df0131d84381d9974",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:bestbuy.com",
+      "domain_group": "bestbuy.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/bestbuy.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "abc624a68c6f705fc7c06eda",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:admtpmp127.com",
+      "domain_group": "admtpmp127.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/admtpmp127.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "7f7f2245370d00019536ab75",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:interia.pl",
+      "domain_group": "interia.pl",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/interia.pl/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "6c8c53afcbf114942e65a693",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:mega.nz",
+      "domain_group": "mega.nz",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/mega.nz/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "33d37794ad91a366565c8af9",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:novinky.cz",
+      "domain_group": "novinky.cz",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/novinky.cz/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "47b6842252b6556825561277",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:trulia.com",
+      "domain_group": "trulia.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/trulia.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "5a08dcac15bca017f30b89b1",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:nike.com",
+      "domain_group": "nike.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/nike.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "831db6677d514fb5fb3879de",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:liveleak.com",
+      "domain_group": "liveleak.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/liveleak.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "5c904156ac14a4b9c1fe4090",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:ero-advertising.com",
+      "domain_group": "ero-advertising.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/ero-advertising.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "09929b520f3f56643d2cdf34",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:stamplive.com",
+      "domain_group": "stamplive.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/stamplive.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "ddc92a4b087748466b70c7d8",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:voc.com.cn",
+      "domain_group": "voc.com.cn",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/voc.com.cn/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "c77ceed81907ec5c7023e090",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:avg.com",
+      "domain_group": "avg.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/avg.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "8dc821eaedabe85c71f3d5ec",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:mit.edu",
+      "domain_group": "mit.edu",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/mit.edu/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "ac5e76a928e27cac1766ae6a",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "ss",
+      "capture_id": "ss:pcap:adp.com",
+      "domain_group": "adp.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/ss/pcap/adp.com/stage3_clash.pcap"
+    }
+  ],
+  "10.200.2.2:49142-217.60.248.94:8443-tcp": [
+    {
+      "sample_id": "41be386de4f3d2df37fb521c",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:nike.com",
+      "domain_group": "nike.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/nike.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "3c8b6785e92f37ee1c5a340d",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:yts.to",
+      "domain_group": "yts.to",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/yts.to/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "b0354813dfa2020877c87cde",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:trulia.com",
+      "domain_group": "trulia.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/trulia.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "3b47bad550b35aa8f57bd3f5",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:idnes.cz",
+      "domain_group": "idnes.cz",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/idnes.cz/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "d3dde4ed56c4ff1b9f85e4a4",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:novinky.cz",
+      "domain_group": "novinky.cz",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/novinky.cz/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "c22253fc2dda7166e79a1742",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:adp.com",
+      "domain_group": "adp.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/adp.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "98c63193061c1cb9cb9b24d0",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:india-mmm.net",
+      "domain_group": "india-mmm.net",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/india-mmm.net/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "63ee56f84a44a7d85bb00267",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:voc.com.cn",
+      "domain_group": "voc.com.cn",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/voc.com.cn/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "9df1be975a8ef070eaf861d1",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:ero-advertising.com",
+      "domain_group": "ero-advertising.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/ero-advertising.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "932a1373ac82fe3ffde10177",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:stamplive.com",
+      "domain_group": "stamplive.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/stamplive.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "49b784234ee0d6737277fea7",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:liveleak.com",
+      "domain_group": "liveleak.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/liveleak.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "37557919a9608355554d0b71",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:interia.pl",
+      "domain_group": "interia.pl",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/interia.pl/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "468662fe89fa3451b07d32d9",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:dreamstime.com",
+      "domain_group": "dreamstime.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/dreamstime.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "e262fce6a6f9c39f736f35e4",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:instructables.com",
+      "domain_group": "instructables.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/instructables.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "42c6df5a5cb906b051e5c3a4",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:hatena.ne.jp",
+      "domain_group": "hatena.ne.jp",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/hatena.ne.jp/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "e40599ca4fff7a97526876ed",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:mit.edu",
+      "domain_group": "mit.edu",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/mit.edu/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "e6a4bbd647e9f5ca9c967c99",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:bodybuilding.com",
+      "domain_group": "bodybuilding.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/bodybuilding.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "40e1ac71f500a7148d868941",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:admtpmp127.com",
+      "domain_group": "admtpmp127.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/admtpmp127.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "29984c94e15c198c99444e74",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:rapidgator.net",
+      "domain_group": "rapidgator.net",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/rapidgator.net/stage3_clash.pcap"
+    }
+  ],
+  "10.200.2.2:50504-217.60.248.94:8443-tcp": [
+    {
+      "sample_id": "676d8eac987af0dd0cc961ef",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:dailymotion.com",
+      "domain_group": "dailymotion.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/dailymotion.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "a08635a54e07702db206b9d8",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:adnetworkperformance.com",
+      "domain_group": "adnetworkperformance.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/adnetworkperformance.com/stage3_clash.pcap"
+    }
+  ],
+  "10.200.2.2:40360-217.60.248.94:8443-tcp": [
+    {
+      "sample_id": "89738c0bbdf5e59dd7acfe0b",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:bestbuy.com",
+      "domain_group": "bestbuy.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/bestbuy.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "806c37bb609f8c5aa86838aa",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:mega.nz",
+      "domain_group": "mega.nz",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/mega.nz/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "338fff54f905512eaba5af40",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:ask.fm",
+      "domain_group": "ask.fm",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/ask.fm/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "e34fe9bb144ccf51bacb1193",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:kohls.com",
+      "domain_group": "kohls.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/kohls.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "0ba026bcff6eb6c74b67e0db",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:ign.com",
+      "domain_group": "ign.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/ign.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "04919fffb000f4cb35567752",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:dailymotion.com",
+      "domain_group": "dailymotion.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/dailymotion.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "8551828ba04f9cd17693aed0",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:eksisozluk.com",
+      "domain_group": "eksisozluk.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/eksisozluk.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "d6271ffad74a42301e6b5889",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:businessinsider.com",
+      "domain_group": "businessinsider.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/businessinsider.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "45843284c74552a76eefde00",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:adnetworkperformance.com",
+      "domain_group": "adnetworkperformance.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/adnetworkperformance.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "a6dfb6af5f35257eba6b038f",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:avg.com",
+      "domain_group": "avg.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/avg.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "fe29a9dbb516b9b9c7668f8c",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:media.tumblr.com",
+      "domain_group": "media.tumblr.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/media.tumblr.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "096064bd932d9a8978d3924e",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "trojan",
+      "capture_id": "trojan:pcap:baike.com",
+      "domain_group": "baike.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/trojan/pcap/baike.com/stage3_clash.pcap"
+    }
+  ],
+  "10.200.2.2:42278-3.112.209.104:14004-tcp": [
+    {
+      "sample_id": "56204cab4690a4cbb7281543",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:avg.com",
+      "domain_group": "avg.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/avg.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "a4db41e8b335deb4bed4925a",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:media.tumblr.com",
+      "domain_group": "media.tumblr.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/media.tumblr.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "49ad6814c717b0ae385517b9",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:ign.com",
+      "domain_group": "ign.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/ign.com/stage3_clash.pcap"
+    }
+  ],
+  "10.200.2.2:48758-13.192.213.66:14004-tcp": [
+    {
+      "sample_id": "ecc4b5cd6f1cca60929dea37",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:adnetworkperformance.com",
+      "domain_group": "adnetworkperformance.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/adnetworkperformance.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "eecb0e296790521f3ec556dd",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:dailymotion.com",
+      "domain_group": "dailymotion.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/dailymotion.com/stage3_clash.pcap"
+    }
+  ],
+  "10.200.2.2:48766-13.192.213.66:14004-tcp": [
+    {
+      "sample_id": "41573bf734d59c113cb0274d",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:adnetworkperformance.com",
+      "domain_group": "adnetworkperformance.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/adnetworkperformance.com/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "b5e07b527c54794664d3fe99",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vless",
+      "capture_id": "vless:pcap:dailymotion.com",
+      "domain_group": "dailymotion.com",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vless/pcap/dailymotion.com/stage3_clash.pcap"
+    }
+  ],
+  "10.200.2.3:59658-38.76.141.130:11696-tcp": [
+    {
+      "sample_id": "5c927012fe1f3996c2286cfc",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vmess",
+      "capture_id": "vmess:pcap:rapidgator.net",
+      "domain_group": "rapidgator.net",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vmess/pcap/rapidgator.net/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "ba6659440dd61435e22dfa58",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vmess",
+      "capture_id": "vmess:pcap:mit.edu",
+      "domain_group": "mit.edu",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vmess/pcap/mit.edu/stage3_clash.pcap"
+    }
+  ],
+  "10.200.2.3:59674-38.76.141.130:11696-tcp": [
+    {
+      "sample_id": "7bc5bbbb8ac1439e5c7e49c5",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vmess",
+      "capture_id": "vmess:pcap:rapidgator.net",
+      "domain_group": "rapidgator.net",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vmess/pcap/rapidgator.net/stage3_clash.pcap"
+    },
+    {
+      "sample_id": "799667320aa825ae7d6af2d2",
+      "binary_label": "1",
+      "background_group": "positive",
+      "carrier": "vmess",
+      "capture_id": "vmess:pcap:mit.edu",
+      "domain_group": "mit.edu",
+      "pcap_path": "/data1/zcx/ja4tor/data/continual_flowcrawl_dataset-pcaponly/vmess/pcap/mit.edu/stage3_clash.pcap"
+    }
+  ]
+}

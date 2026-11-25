@@ -1,0 +1,153 @@
+{
+  "status": "final_full_data_rerun_comparison",
+  "created_utc": "2026-11-05T20:11:07.069302+00:00",
+  "s0_successful_tasks": 1633,
+  "final_successful_tasks": 3000,
+  "final_mapping_rows": 5484,
+  "final_flow_candidates": 5484,
+  "final_model_input_flows": 4485,
+  "models_trained": 324,
+  "metrics_scope": "all non-confirmation development tasks with request_offset32, 256-event ever-alert, wrapper macro average over three seeds",
+  "rows": [
+    {
+      "snapshot": "S0",
+      "view": "request_offset32",
+      "direction": "down",
+      "method": "bce_gru",
+      "budget": "256",
+      "policy": "ever_alert",
+      "recall": 0.6150935882118679,
+      "fpr": 0.02888888888888889,
+      "coverage": 0.020316021418962594
+    },
+    {
+      "snapshot": "S0",
+      "view": "request_offset32",
+      "direction": "down",
+      "method": "generative_gru",
+      "budget": "256",
+      "policy": "ever_alert",
+      "recall": 0.51698194610381,
+      "fpr": 0.02888888888888889,
+      "coverage": 0.020316021418962594
+    },
+    {
+      "snapshot": "S0",
+      "view": "request_offset32",
+      "direction": "down",
+      "method": "tandem_order1_gru",
+      "budget": "256",
+      "policy": "ever_alert",
+      "recall": 0.6230286738351255,
+      "fpr": 0.03333333333333333,
+      "coverage": 0.020316021418962594
+    },
+    {
+      "snapshot": "S0",
+      "view": "request_offset32",
+      "direction": "up",
+      "method": "bce_gru",
+      "budget": "256",
+      "policy": "ever_alert",
+      "recall": 0.41762246117084834,
+      "fpr": 0.09333333333333334,
+      "coverage": 0.00766941391941392
+    },
+    {
+      "snapshot": "S0",
+      "view": "request_offset32",
+      "direction": "up",
+      "method": "generative_gru",
+      "budget": "256",
+      "policy": "ever_alert",
+      "recall": 0.5551274392672242,
+      "fpr": 0.05333333333333334,
+      "coverage": 0.00766941391941392
+    },
+    {
+      "snapshot": "S0",
+      "view": "request_offset32",
+      "direction": "up",
+      "method": "tandem_order1_gru",
+      "budget": "256",
+      "policy": "ever_alert",
+      "recall": 0.4031627505641842,
+      "fpr": 0.10666666666666667,
+      "coverage": 0.00766941391941392
+    },
+    {
+      "snapshot": "final-3000-full",
+      "view": "request_offset32",
+      "direction": "down",
+      "method": "bce_gru",
+      "budget": "256",
+      "policy": "ever_alert",
+      "recall": 0.47754268021596463,
+      "fpr": 0.06624794745484401,
+      "coverage": 0.0073752095651381175
+    },
+    {
+      "snapshot": "final-3000-full",
+      "view": "request_offset32",
+      "direction": "down",
+      "method": "generative_gru",
+      "budget": "256",
+      "policy": "ever_alert",
+      "recall": 0.568214297738684,
+      "fpr": 0.04840859332238643,
+      "coverage": 0.0073752095651381175
+    },
+    {
+      "snapshot": "final-3000-full",
+      "view": "request_offset32",
+      "direction": "down",
+      "method": "tandem_order1_gru",
+      "budget": "256",
+      "policy": "ever_alert",
+      "recall": 0.4503363638299666,
+      "fpr": 0.0855623973727422,
+      "coverage": 0.0073752095651381175
+    },
+    {
+      "snapshot": "final-3000-full",
+      "view": "request_offset32",
+      "direction": "up",
+      "method": "bce_gru",
+      "budget": "256",
+      "policy": "ever_alert",
+      "recall": 0.5726198089479536,
+      "fpr": 0.015001395868230039,
+      "coverage": 0.021059180172353895
+    },
+    {
+      "snapshot": "final-3000-full",
+      "view": "request_offset32",
+      "direction": "up",
+      "method": "generative_gru",
+      "budget": "256",
+      "policy": "ever_alert",
+      "recall": 0.4179257718184872,
+      "fpr": 0.029205171363915042,
+      "coverage": 0.021059180172353895
+    },
+    {
+      "snapshot": "final-3000-full",
+      "view": "request_offset32",
+      "direction": "up",
+      "method": "tandem_order1_gru",
+      "budget": "256",
+      "policy": "ever_alert",
+      "recall": 0.4822763521996621,
+      "fpr": 0.00844968548269536,
+      "coverage": 0.021059180172353895
+    }
+  ],
+  "interpretation": [
+    "The all-data rerun changes the direction pattern observed in the 720-task pilot.",
+    "On the full development set, generative GRU no longer leads uplink. BCE and the TANDEM adaptation have higher uplink recall at lower empirical FPR.",
+    "Generative GRU leads downlink recall and has lower empirical FPR than BCE, while all FPR estimates remain above the nominal 1 percent target except the uplink TANDEM point.",
+    "Coverage remains low for a 256-event suffix budget, so these are operating-point diagnostics rather than a final 1 percent guarantee.",
+    "The final data do not support a single direction-agnostic winner. The method choice must remain direction-specific and include density-fit and calibration diagnostics.",
+    "S0 confirmation sites remain excluded from train and calibration."
+  ]
+}

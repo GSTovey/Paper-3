@@ -1,0 +1,32 @@
+{
+  "status": "frozen",
+  "frozen_at": "2026-11-24T03:10:33.984653+00:00",
+  "remote_run": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal",
+  "base_run": "paper3-m0-prime-20261120T083542Z",
+  "methods": "M0-prime-full",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "snapshot_sha256": "ae47e79a7b90b56d58f2af28eba7e67a8c817688d09e052ece696de13da9904d",
+  "split_plan_sha256": "e4cfa2e1916a0e14a090639e3df5ec4b0811711d8dde393207c4478e43bb213d",
+  "source_sha256": {
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/recovery-source/open_sealed.py": "eb88f85d8ca71bed43e0f4f691faeb622baade4dfc78f9bb9f2ae8a023ae314d",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/recovery-source/run_sealed_rehearsal.py": "e6007b2f4739435d3d66a6cd5fe21c8a0fd471e4b713dbbe82b827ed7e8ceaa8",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/source/evaluation/paper3_frozen_checkpoint.py": "236be2d87c04b7e453c8360989b6ad29f7c2aad80dbd609de1234c0454ad26df",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/source/evaluation/paper3_m0_prime_data.py": "4daa13c4b5d4846122621b95079b6e9aebfbc21d20a43fb8091bfc122a7e04a2",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/source/evaluation/ws0_physical_data.py": "b6acdc4066d6baa5a4b33a0498a81ee6a8e4eb0c62a304c7cb14cb5c21f31612",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/source/evaluation/run_m0_prime.py": "e2f3edb1ee7d83cca1c1065096082d58f9d2a19411cb44edcd32a69dfbc7fb6a",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/source/evaluation/run_m0_baselines.py": "d8b609ca674f7462917589b07d69cf62110e376697398f91a92d1d4b9143e57c",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/source/models/outer_gate_models.py": "28bdbee6e40a797c6a6d450fb1b941e3c640db4404303ff8254c800b020a56ee",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/source/evaluation/run_m1_protocol.py": "98b3b960007b277a124c0a14f7f97441624e855b90a6ff862b855074f350c07e",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m0-20261112/source/prepare_m0_development.py": "1b1fbcd4adfafb1de8d2e41ea0a91d00daa1e305a608a0e964ffe81fcdd42566"
+  },
+  "tasks": 6752,
+  "by_workload": {
+    "W1": 6352,
+    "W4": 400
+  },
+  "sealed_inputs_used": false
+}

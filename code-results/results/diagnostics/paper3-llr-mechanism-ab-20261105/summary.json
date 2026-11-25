@@ -1,0 +1,142 @@
+{
+  "status": "complete_A_B_mechanism_diagnostics",
+  "completed_utc": "2026-11-05T09:09:50.732832+00:00",
+  "source_run": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-gate-parallel-s0-20261105",
+  "checkpoints_replayed": 324,
+  "observed_end_replays": 324,
+  "training_runs": 0,
+  "confirmation_used": false,
+  "policy_reproduction_mismatches": 0,
+  "original_score_replay_max_error": 0.0001220703125,
+  "decomposition_max_error": 8.720159530639648e-05,
+  "workers": [
+    {
+      "status": "complete_A_B_diagnostics",
+      "worker": 0,
+      "models_replayed": 54,
+      "seconds": 15.612866640090942,
+      "decomposition_max_error": 2.777576446533203e-05,
+      "original_score_replay_max_error": 4.57763671875e-05,
+      "original_policy_mismatches": 0,
+      "validation": {
+        "decomposition_identity_max_error": 1.9073486328125e-06,
+        "variance_residual_identity": true,
+        "future_append_invariance": true
+      },
+      "confirmation_used": false,
+      "training_performed": false,
+      "source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-gate-parallel-s0-20261105",
+      "created_utc": "2026-11-05T09:02:00.789032+00:00"
+    },
+    {
+      "status": "complete_A_B_diagnostics",
+      "worker": 1,
+      "models_replayed": 54,
+      "seconds": 14.700363874435425,
+      "decomposition_max_error": 3.826618194580078e-05,
+      "original_score_replay_max_error": 3.0517578125e-05,
+      "original_policy_mismatches": 0,
+      "validation": {
+        "decomposition_identity_max_error": 1.9073486328125e-06,
+        "variance_residual_identity": true,
+        "future_append_invariance": true
+      },
+      "confirmation_used": false,
+      "training_performed": false,
+      "source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-gate-parallel-s0-20261105",
+      "created_utc": "2026-11-05T09:01:59.798821+00:00"
+    },
+    {
+      "status": "complete_A_B_diagnostics",
+      "worker": 2,
+      "models_replayed": 54,
+      "seconds": 16.22203302383423,
+      "decomposition_max_error": 3.606081008911133e-05,
+      "original_score_replay_max_error": 3.0517578125e-05,
+      "original_policy_mismatches": 0,
+      "validation": {
+        "decomposition_identity_max_error": 1.9073486328125e-06,
+        "variance_residual_identity": true,
+        "future_append_invariance": true
+      },
+      "confirmation_used": false,
+      "training_performed": false,
+      "source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-gate-parallel-s0-20261105",
+      "created_utc": "2026-11-05T09:02:01.301976+00:00"
+    },
+    {
+      "status": "complete_A_B_diagnostics",
+      "worker": 3,
+      "models_replayed": 54,
+      "seconds": 16.1650333404541,
+      "decomposition_max_error": 4.6253204345703125e-05,
+      "original_score_replay_max_error": 4.57763671875e-05,
+      "original_policy_mismatches": 0,
+      "validation": {
+        "decomposition_identity_max_error": 1.9073486328125e-06,
+        "variance_residual_identity": true,
+        "future_append_invariance": true
+      },
+      "confirmation_used": false,
+      "training_performed": false,
+      "source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-gate-parallel-s0-20261105",
+      "created_utc": "2026-11-05T09:02:01.315942+00:00"
+    },
+    {
+      "status": "complete_A_B_diagnostics",
+      "worker": 4,
+      "models_replayed": 54,
+      "seconds": 16.11709451675415,
+      "decomposition_max_error": 2.7447938919067383e-05,
+      "original_score_replay_max_error": 3.0517578125e-05,
+      "original_policy_mismatches": 0,
+      "validation": {
+        "decomposition_identity_max_error": 1.9073486328125e-06,
+        "variance_residual_identity": true,
+        "future_append_invariance": true
+      },
+      "confirmation_used": false,
+      "training_performed": false,
+      "source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-gate-parallel-s0-20261105",
+      "created_utc": "2026-11-05T09:02:01.315153+00:00"
+    },
+    {
+      "status": "complete_A_B_diagnostics",
+      "worker": 5,
+      "models_replayed": 54,
+      "seconds": 15.463364124298096,
+      "decomposition_max_error": 8.720159530639648e-05,
+      "original_score_replay_max_error": 0.0001220703125,
+      "original_policy_mismatches": 0,
+      "validation": {
+        "decomposition_identity_max_error": 1.9073486328125e-06,
+        "variance_residual_identity": true,
+        "future_append_invariance": true
+      },
+      "confirmation_used": false,
+      "training_performed": false,
+      "source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-gate-parallel-s0-20261105",
+      "created_utc": "2026-11-05T09:02:00.912521+00:00"
+    }
+  ],
+  "row_counts": {
+    "A_segments.csv": 4788,
+    "A_residuals.csv": 1728,
+    "A_frozen_state_score_deletions.csv": 972,
+    "B_rank_threshold.csv": 3240,
+    "B_score_distributions.csv": 12960,
+    "B_common_cohort.csv": 3186,
+    "B_full_observed_slice.csv": 1296,
+    "B_same_flow_accumulation.csv": 594,
+    "A_post_cutoff_components.csv": 1392
+  },
+  "interpretation": [
+    "A components sum exactly in the model up to floating-point tolerance. They are log-density contributions, not causal feature effects.",
+    "Score accounting holds the recurrent state fixed and re-calibrates source Pure; not a retrained feature ablation.",
+    "Primary B metrics retain all-flow denominators; no-event slices are undecided. AUROC uses observable samples.",
+    "Target same-set oracle is descriptive only, uses target labels and cannot be deployed or claimed as held-out FPR.",
+    "Model events 33..256 differ from physical connection events in offset32.",
+    "Full observed end is a separate stress diagnostic beyond the 256-event training cap.",
+    "Seed and flow records are not independent evidence counts."
+  ]
+}

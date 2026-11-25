@@ -1,0 +1,115 @@
+{
+  "status": "development_diagnostic_complete",
+  "decisions": [
+    {
+      "method": "bce_gru",
+      "direction": "up",
+      "wrappers_with_all_seed_site_auc_low_above_half": [
+        "anytls",
+        "hysteria2",
+        "ss",
+        "trojan",
+        "vless",
+        "vmess"
+      ],
+      "source_fpr_over_1pct_wrappers": [
+        "anytls",
+        "hysteria2"
+      ],
+      "nontrivial_lower_fpr_fit_records": 6,
+      "calibration_route_has_ranking_support": true
+    },
+    {
+      "method": "bce_gru",
+      "direction": "down",
+      "wrappers_with_all_seed_site_auc_low_above_half": [
+        "anytls",
+        "hysteria2",
+        "ss",
+        "trojan",
+        "vless",
+        "vmess"
+      ],
+      "source_fpr_over_1pct_wrappers": [
+        "anytls"
+      ],
+      "nontrivial_lower_fpr_fit_records": 10,
+      "calibration_route_has_ranking_support": true
+    },
+    {
+      "method": "generative_gru",
+      "direction": "up",
+      "wrappers_with_all_seed_site_auc_low_above_half": [
+        "anytls",
+        "hysteria2",
+        "ss",
+        "trojan",
+        "vless",
+        "vmess"
+      ],
+      "source_fpr_over_1pct_wrappers": [
+        "anytls",
+        "hysteria2"
+      ],
+      "nontrivial_lower_fpr_fit_records": 6,
+      "calibration_route_has_ranking_support": true
+    },
+    {
+      "method": "generative_gru",
+      "direction": "down",
+      "wrappers_with_all_seed_site_auc_low_above_half": [
+        "anytls",
+        "hysteria2",
+        "ss",
+        "trojan",
+        "vless",
+        "vmess"
+      ],
+      "source_fpr_over_1pct_wrappers": [
+        "hysteria2"
+      ],
+      "nontrivial_lower_fpr_fit_records": 22,
+      "calibration_route_has_ranking_support": true
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "up",
+      "wrappers_with_all_seed_site_auc_low_above_half": [
+        "anytls",
+        "hysteria2",
+        "ss",
+        "trojan",
+        "vless",
+        "vmess"
+      ],
+      "source_fpr_over_1pct_wrappers": [
+        "anytls",
+        "hysteria2"
+      ],
+      "nontrivial_lower_fpr_fit_records": 4,
+      "calibration_route_has_ranking_support": true
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "down",
+      "wrappers_with_all_seed_site_auc_low_above_half": [
+        "anytls",
+        "hysteria2",
+        "ss",
+        "trojan",
+        "vless",
+        "vmess"
+      ],
+      "source_fpr_over_1pct_wrappers": [
+        "anytls"
+      ],
+      "nontrivial_lower_fpr_fit_records": 11,
+      "calibration_route_has_ranking_support": true
+    }
+  ],
+  "confirmation_used_for_selection": false,
+  "direction_erratum": "The earlier final-data up/down labels were reversed by the legacy VPS-local extractor. The S0-to-final directional reversal claim is withdrawn.",
+  "uncertainty": "Site bootstrap is conditional on the six observed wrappers. Wrapper bootstrap resamples six fixed carrier outcomes and does not certify arbitrary unseen carriers.",
+  "risk_interpretation": "Population mixture identity and finite-sample marginal rank control require their stated assumptions. Natural collected prevalence exceeds the low-prevalence prior. Controlled prevalence is a label-constructed simulation.",
+  "prototype_decision": "Keep the calibration interface and measured ranking/recall tradeoffs. Representation changes remain contingent on per-carrier failures, rather than declared successful from quantile fitting."
+}

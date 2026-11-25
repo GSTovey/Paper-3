@@ -1,0 +1,209 @@
+{
+  "sample_size": 126,
+  "sampling_design": "7 wrappers x 2 source groups x 3 site positions (first, middle, last) x first 3 pcap names",
+  "strict_time_order_counts": {
+    "True": 126
+  },
+  "all_rows_have_tcp": 126,
+  "single_remote_endpoint_rows": 118,
+  "multi_remote_endpoint_rows": 8,
+  "groups": {
+    "Pure_Proxy/anytls": {
+      "pcaps": 9,
+      "tcp_conversation_count": {
+        "2": 3,
+        "1": 6
+      },
+      "remote_endpoint_count": {
+        "1": 9
+      },
+      "multi_remote_endpoint_examples": []
+    },
+    "Pure_Proxy/hysteria2": {
+      "pcaps": 9,
+      "tcp_conversation_count": {
+        "2": 3,
+        "1": 6
+      },
+      "remote_endpoint_count": {
+        "1": 9
+      },
+      "multi_remote_endpoint_examples": []
+    },
+    "Pure_Proxy/mieru": {
+      "pcaps": 9,
+      "tcp_conversation_count": {
+        "2": 3,
+        "1": 3,
+        "5": 3
+      },
+      "remote_endpoint_count": {
+        "1": 9
+      },
+      "multi_remote_endpoint_examples": []
+    },
+    "Pure_Proxy/ss": {
+      "pcaps": 9,
+      "tcp_conversation_count": {
+        "2": 3,
+        "1": 6
+      },
+      "remote_endpoint_count": {
+        "1": 9
+      },
+      "multi_remote_endpoint_examples": []
+    },
+    "Pure_Proxy/trojan": {
+      "pcaps": 9,
+      "tcp_conversation_count": {
+        "1": 9
+      },
+      "remote_endpoint_count": {
+        "1": 9
+      },
+      "multi_remote_endpoint_examples": []
+    },
+    "Pure_Proxy/vless": {
+      "pcaps": 9,
+      "tcp_conversation_count": {
+        "2": 3,
+        "1": 6
+      },
+      "remote_endpoint_count": {
+        "1": 9
+      },
+      "multi_remote_endpoint_examples": []
+    },
+    "Pure_Proxy/vmess": {
+      "pcaps": 9,
+      "tcp_conversation_count": {
+        "1": 9
+      },
+      "remote_endpoint_count": {
+        "1": 9
+      },
+      "multi_remote_endpoint_examples": []
+    },
+    "Tor_over_Proxy/anytls": {
+      "pcaps": 9,
+      "tcp_conversation_count": {
+        "1": 6,
+        "2": 3
+      },
+      "remote_endpoint_count": {
+        "1": 9
+      },
+      "multi_remote_endpoint_examples": []
+    },
+    "Tor_over_Proxy/hysteria2": {
+      "pcaps": 9,
+      "tcp_conversation_count": {
+        "2": 9
+      },
+      "remote_endpoint_count": {
+        "1": 9
+      },
+      "multi_remote_endpoint_examples": []
+    },
+    "Tor_over_Proxy/mieru": {
+      "pcaps": 9,
+      "tcp_conversation_count": {
+        "2": 8,
+        "1": 1
+      },
+      "remote_endpoint_count": {
+        "1": 9
+      },
+      "multi_remote_endpoint_examples": []
+    },
+    "Tor_over_Proxy/ss": {
+      "pcaps": 9,
+      "tcp_conversation_count": {
+        "2": 3,
+        "3": 6
+      },
+      "remote_endpoint_count": {
+        "1": 1,
+        "2": 8
+      },
+      "multi_remote_endpoint_examples": [
+        {
+          "site": "000webhost.com",
+          "pcap": "002.pcap",
+          "remote_endpoint_set": [
+            "209.248.42.194:10710",
+            "209.248.42.195:10710"
+          ]
+        },
+        {
+          "site": "000webhost.com",
+          "pcap": "003.pcap",
+          "remote_endpoint_set": [
+            "209.248.42.194:10710",
+            "209.248.42.195:10710"
+          ]
+        },
+        {
+          "site": "loc.gov",
+          "pcap": "001.pcap",
+          "remote_endpoint_set": [
+            "209.248.42.194:10710",
+            "209.248.42.195:10710"
+          ]
+        },
+        {
+          "site": "loc.gov",
+          "pcap": "002.pcap",
+          "remote_endpoint_set": [
+            "209.248.42.194:10710",
+            "209.248.42.195:10710"
+          ]
+        },
+        {
+          "site": "loc.gov",
+          "pcap": "003.pcap",
+          "remote_endpoint_set": [
+            "209.248.42.194:10710",
+            "209.248.42.195:10710"
+          ]
+        }
+      ]
+    },
+    "Tor_over_Proxy/trojan": {
+      "pcaps": 9,
+      "tcp_conversation_count": {
+        "87": 1,
+        "56": 1,
+        "50": 1,
+        "2": 3,
+        "25": 1,
+        "51": 1,
+        "20": 1
+      },
+      "remote_endpoint_count": {
+        "1": 9
+      },
+      "multi_remote_endpoint_examples": []
+    },
+    "Tor_over_Proxy/vless": {
+      "pcaps": 9,
+      "tcp_conversation_count": {
+        "2": 9
+      },
+      "remote_endpoint_count": {
+        "1": 9
+      },
+      "multi_remote_endpoint_examples": []
+    },
+    "Tor_over_Proxy/vmess": {
+      "pcaps": 9,
+      "tcp_conversation_count": {
+        "2": 9
+      },
+      "remote_endpoint_count": {
+        "1": 9
+      },
+      "multi_remote_endpoint_examples": []
+    }
+  }
+}

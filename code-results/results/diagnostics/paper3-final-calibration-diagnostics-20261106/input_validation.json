@@ -1,0 +1,18 @@
+{
+  "all_candidates": 5484,
+  "resolved_candidates": 4901,
+  "resolved_by_split": {
+    "train": 2970,
+    "confirmation": 912,
+    "calibration": 1019
+  },
+  "sites_by_split": {
+    "train": 95,
+    "calibration": 30,
+    "confirmation": 30
+  },
+  "length_rows": 49010,
+  "max_direction_events": 1120,
+  "confirmation_absent_from_fitting": true,
+  "calibration_eval_disjoint": true
+}

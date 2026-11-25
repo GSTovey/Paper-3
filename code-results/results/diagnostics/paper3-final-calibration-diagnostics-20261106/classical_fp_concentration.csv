@@ -1,0 +1,13 @@
+direction,trained_direction,wrapper,fp,negative,fpr
+down,up,anytls,1,200,0.005
+up,down,anytls,0,200,0.0
+down,up,hysteria2,0,203,0.0
+up,down,hysteria2,203,203,1.0
+down,up,ss,1,398,0.002512562814070352
+up,down,ss,0,398,0.0
+down,up,trojan,6,398,0.01507537688442211
+up,down,trojan,0,398,0.0
+down,up,vless,3,400,0.0075
+up,down,vless,0,400,0.0
+down,up,vmess,4,410,0.00975609756097561
+up,down,vmess,0,410,0.0

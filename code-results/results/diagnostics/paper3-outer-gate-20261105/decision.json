@@ -1,0 +1,22 @@
+{
+  "status": "current_snapshot_minimal_validation_completed",
+  "created_utc": "2026-11-05T08:27:32.161644+00:00",
+  "full_mapping_counts": {
+    "ambiguous": 222,
+    "resolved": 2662,
+    "unresolved": 129
+  },
+  "pilot_bce_offset32_up_wrappers_with_nonzero_recall_and_empirical_fpr_le_1pct_all_seeds": [
+    "anytls",
+    "ss",
+    "trojan",
+    "vless",
+    "vmess"
+  ],
+  "observability": "Mid-request signal remains in five TCP wrappers on this development pilot; persistent warm-circuit observations remain untested",
+  "structure": "Offset-fitted length residues observed; SENDME identity and fixed 100-cell period not established. Proposal 324 makes increments configurable, including a 31-cell default.",
+  "method": "Generative GRU improves uplink offset fragments but loses downlink recall; calibration transfer remains unstable on held-out wrappers. No global generative advantage established.",
+  "scaling_decision": "Retain structural marginalization as a hypothesis. Do not expand it or promote pilot numbers as formal results before resolving the structure and calibration gates.",
+  "incremental_snapshot": "S1 frozen: 2181 eligible successful tasks, 548 arrivals, 304 frozen S0 confirmation tasks, 72 new confirmation tasks. S1 retraining not executed in this gated pilot.",
+  "future_data": "Only application_ok and capture_transport_ok tasks with all four retained PCAPs. Reuse frozen partitions across increments."
+}

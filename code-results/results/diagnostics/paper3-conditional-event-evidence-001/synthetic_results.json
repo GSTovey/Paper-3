@@ -1,0 +1,18 @@
+{
+  "result_status": "development_synthetic_only",
+  "seed": 42,
+  "train_environments": [
+    0,
+    1
+  ],
+  "test_environment": 2,
+  "conditional_auc": 1.0,
+  "marginal_auc": 0.38421875,
+  "destroyed_auc": 0.52046875,
+  "causal_prefix_max_difference": 0.0,
+  "interpretation": {
+    "conditional_vs_marginal": "conditional event model should use temporal dependence when the class marginals are similar",
+    "destroyed_process": "destroyed process should not retain reliable class evidence",
+    "causality": "prefix evidence must be unchanged when future events are appended"
+  }
+}

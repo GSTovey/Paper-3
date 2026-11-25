@@ -1,0 +1,831 @@
+{
+  "status": "complete_available_evaluation_snapshot",
+  "aggregate": [
+    {
+      "method": "bce_gru",
+      "direction": "down",
+      "workload": "W2",
+      "macro_fpr": 0.10915183716953254,
+      "macro_session_fpr": 0.16281090474638862,
+      "macro_coverage": 0.5663657186247314,
+      "specifications": 90
+    },
+    {
+      "method": "bce_gru",
+      "direction": "down",
+      "workload": "W3",
+      "macro_fpr": 0.0,
+      "macro_session_fpr": 0.0,
+      "macro_coverage": 1.0,
+      "specifications": 90
+    },
+    {
+      "method": "bce_gru",
+      "direction": "down",
+      "workload": "W4",
+      "macro_fpr": 0.8777194422838704,
+      "macro_session_fpr": 0.8777194422838704,
+      "macro_coverage": 0.8477002616308975,
+      "specifications": 90
+    },
+    {
+      "method": "bce_gru",
+      "direction": "down",
+      "workload": "W5",
+      "macro_fpr": 0.015875357198867714,
+      "macro_session_fpr": 0.030404756793726992,
+      "macro_coverage": 1.0,
+      "specifications": 90
+    },
+    {
+      "method": "bce_gru",
+      "direction": "down",
+      "workload": "steady",
+      "macro_fpr": 0.05333333333333334,
+      "macro_session_fpr": 0.05333333333333334,
+      "macro_coverage": 0.347518057971637,
+      "specifications": 75
+    },
+    {
+      "method": "bce_gru",
+      "direction": "up",
+      "workload": "W2",
+      "macro_fpr": 0.19758975897589762,
+      "macro_session_fpr": 0.23294232649071356,
+      "macro_coverage": 0.5207388763946941,
+      "specifications": 90
+    },
+    {
+      "method": "bce_gru",
+      "direction": "up",
+      "workload": "W3",
+      "macro_fpr": 0.0,
+      "macro_session_fpr": 0.0,
+      "macro_coverage": 1.0,
+      "specifications": 90
+    },
+    {
+      "method": "bce_gru",
+      "direction": "up",
+      "workload": "W4",
+      "macro_fpr": 0.9975308641975309,
+      "macro_session_fpr": 0.9975308641975309,
+      "macro_coverage": 0.8070066825702664,
+      "specifications": 90
+    },
+    {
+      "method": "bce_gru",
+      "direction": "up",
+      "workload": "W5",
+      "macro_fpr": 0.004804550689890229,
+      "macro_session_fpr": 0.008278598795840175,
+      "macro_coverage": 1.0,
+      "specifications": 90
+    },
+    {
+      "method": "bce_gru",
+      "direction": "up",
+      "workload": "steady",
+      "macro_fpr": 0.11272727272727273,
+      "macro_session_fpr": 0.11272727272727273,
+      "macro_coverage": 0.3436946154876701,
+      "specifications": 75
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "down",
+      "workload": "W2",
+      "macro_fpr": 0.10398497296538164,
+      "macro_session_fpr": 0.14731182795698924,
+      "macro_coverage": 0.5663657186247314,
+      "specifications": 30
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "down",
+      "workload": "W3",
+      "macro_fpr": 0.0,
+      "macro_session_fpr": 0.0,
+      "macro_coverage": 1.0,
+      "specifications": 30
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "down",
+      "workload": "W4",
+      "macro_fpr": 0.8896991040820441,
+      "macro_session_fpr": 0.8896991040820441,
+      "macro_coverage": 0.8477002616308976,
+      "specifications": 30
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "down",
+      "workload": "W5",
+      "macro_fpr": 0.0,
+      "macro_session_fpr": 0.0,
+      "macro_coverage": 1.0,
+      "specifications": 30
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "down",
+      "workload": "steady",
+      "macro_fpr": 0.0,
+      "macro_session_fpr": 0.0,
+      "macro_coverage": 0.34751805797163693,
+      "specifications": 25
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "up",
+      "workload": "W2",
+      "macro_fpr": 0.09712971297129713,
+      "macro_session_fpr": 0.13408276311502118,
+      "macro_coverage": 0.5207388763946942,
+      "specifications": 30
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "up",
+      "workload": "W3",
+      "macro_fpr": 0.0,
+      "macro_session_fpr": 0.0,
+      "macro_coverage": 1.0,
+      "specifications": 30
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "up",
+      "workload": "W4",
+      "macro_fpr": 0.16666666666666666,
+      "macro_session_fpr": 0.16666666666666666,
+      "macro_coverage": 0.8070066825702665,
+      "specifications": 30
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "up",
+      "workload": "W5",
+      "macro_fpr": 0.0,
+      "macro_session_fpr": 0.0,
+      "macro_coverage": 1.0,
+      "specifications": 30
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "up",
+      "workload": "steady",
+      "macro_fpr": 0.0,
+      "macro_session_fpr": 0.0,
+      "macro_coverage": 0.34369461548767,
+      "specifications": 25
+    },
+    {
+      "method": "generative_gru",
+      "direction": "down",
+      "workload": "W2",
+      "macro_fpr": 0.08799515805563254,
+      "macro_session_fpr": 0.31665376887151075,
+      "macro_coverage": 0.5663657186247314,
+      "specifications": 90
+    },
+    {
+      "method": "generative_gru",
+      "direction": "down",
+      "workload": "W3",
+      "macro_fpr": 0.013690476190476189,
+      "macro_session_fpr": 0.013690476190476189,
+      "macro_coverage": 1.0,
+      "specifications": 90
+    },
+    {
+      "method": "generative_gru",
+      "direction": "down",
+      "workload": "W4",
+      "macro_fpr": 0.04704061398707497,
+      "macro_session_fpr": 0.04704061398707497,
+      "macro_coverage": 0.8477002616308975,
+      "specifications": 90
+    },
+    {
+      "method": "generative_gru",
+      "direction": "down",
+      "workload": "W5",
+      "macro_fpr": 0.018619093003117235,
+      "macro_session_fpr": 0.021476615156727562,
+      "macro_coverage": 1.0,
+      "specifications": 90
+    },
+    {
+      "method": "generative_gru",
+      "direction": "down",
+      "workload": "steady",
+      "macro_fpr": 0.04268830658927108,
+      "macro_session_fpr": 0.4002020202020203,
+      "macro_coverage": 0.347518057971637,
+      "specifications": 75
+    },
+    {
+      "method": "generative_gru",
+      "direction": "up",
+      "workload": "W2",
+      "macro_fpr": 0.23129646297963127,
+      "macro_session_fpr": 0.2804713804713805,
+      "macro_coverage": 0.5207388763946941,
+      "specifications": 90
+    },
+    {
+      "method": "generative_gru",
+      "direction": "up",
+      "workload": "W3",
+      "macro_fpr": 0.0001984126984126984,
+      "macro_session_fpr": 0.0001984126984126984,
+      "macro_coverage": 1.0,
+      "specifications": 90
+    },
+    {
+      "method": "generative_gru",
+      "direction": "up",
+      "workload": "W4",
+      "macro_fpr": 0.21359761152562118,
+      "macro_session_fpr": 0.21359761152562118,
+      "macro_coverage": 0.8070066825702664,
+      "specifications": 90
+    },
+    {
+      "method": "generative_gru",
+      "direction": "up",
+      "workload": "W5",
+      "macro_fpr": 0.43872455351139433,
+      "macro_session_fpr": 0.6298651476670913,
+      "macro_coverage": 1.0,
+      "specifications": 90
+    },
+    {
+      "method": "generative_gru",
+      "direction": "up",
+      "workload": "steady",
+      "macro_fpr": 0.06424242424242424,
+      "macro_session_fpr": 0.06424242424242424,
+      "macro_coverage": 0.3436946154876701,
+      "specifications": 75
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "down",
+      "workload": "W2",
+      "macro_fpr": 0.07812387621740897,
+      "macro_session_fpr": 0.12301509720864559,
+      "macro_coverage": 0.5663657186247314,
+      "specifications": 90
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "down",
+      "workload": "W3",
+      "macro_fpr": 0.06031746031746031,
+      "macro_session_fpr": 0.06031746031746031,
+      "macro_coverage": 1.0,
+      "specifications": 90
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "down",
+      "workload": "W4",
+      "macro_fpr": 0.34199443372159644,
+      "macro_session_fpr": 0.34199443372159644,
+      "macro_coverage": 0.8477002616308975,
+      "specifications": 90
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "down",
+      "workload": "W5",
+      "macro_fpr": 0.048079957142122626,
+      "macro_session_fpr": 0.05146944576866713,
+      "macro_coverage": 1.0,
+      "specifications": 90
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "down",
+      "workload": "steady",
+      "macro_fpr": 0.12656854256854258,
+      "macro_session_fpr": 0.13939393939393938,
+      "macro_coverage": 0.347518057971637,
+      "specifications": 75
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "up",
+      "workload": "W2",
+      "macro_fpr": 0.0366069940327366,
+      "macro_session_fpr": 0.08718366460301943,
+      "macro_coverage": 0.5207388763946941,
+      "specifications": 90
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "up",
+      "workload": "W3",
+      "macro_fpr": 0.0,
+      "macro_session_fpr": 0.0,
+      "macro_coverage": 1.0,
+      "specifications": 90
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "up",
+      "workload": "W4",
+      "macro_fpr": 0.9647965699689838,
+      "macro_session_fpr": 0.9647965699689838,
+      "macro_coverage": 0.8070066825702664,
+      "specifications": 90
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "up",
+      "workload": "W5",
+      "macro_fpr": 0.0017668807783081464,
+      "macro_session_fpr": 0.0047043010752688165,
+      "macro_coverage": 1.0,
+      "specifications": 90
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "up",
+      "workload": "steady",
+      "macro_fpr": 0.07887253487253487,
+      "macro_session_fpr": 0.08101010101010102,
+      "macro_coverage": 0.3436946154876701,
+      "specifications": 75
+    }
+  ],
+  "models": "M0 calibration-selected checkpoints with original M0 thresholds",
+  "prepared": {
+    "status": "complete",
+    "evaluation_snapshot": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-workstreams-20261111/ws0-physical-input",
+    "task_count": 1807,
+    "flow_count": 5088,
+    "by_workload": {
+      "W4": 976,
+      "W2": 1544,
+      "W3": 338,
+      "W5": 959,
+      "steady": 1271
+    },
+    "observer_unresolved_flows": 0,
+    "c4_observer_visit_index": 6,
+    "input_offset": 32,
+    "event_budget": 256,
+    "first_iat": 0,
+    "capture_time_is_not_independent_arrival_time": true,
+    "confirmation_used": false
+  },
+  "repeated_model_folds_and_seeds_are_not_new_sessions": true,
+  "clustered_recall_fpr_aggregates": [
+    {
+      "method": "bce_gru",
+      "direction": "down",
+      "workload": "W2",
+      "macro_observer_exposed_fpr": 0.10915183716953254,
+      "macro_observer_exposed_recall": 0.895198869836551,
+      "macro_fpr": 0.10915183716953254,
+      "macro_recall": 0.895198869836551,
+      "specifications": 90,
+      "macro_coverage": 0.5663657186247314
+    },
+    {
+      "method": "bce_gru",
+      "direction": "down",
+      "workload": "W3",
+      "macro_observer_exposed_fpr": 0.0,
+      "macro_observer_exposed_recall": null,
+      "macro_fpr": 0.0,
+      "macro_recall": null,
+      "specifications": 90,
+      "macro_coverage": 1.0
+    },
+    {
+      "method": "bce_gru",
+      "direction": "down",
+      "workload": "W4",
+      "macro_observer_exposed_fpr": 0.8777194422838704,
+      "macro_observer_exposed_recall": 0.784165086342356,
+      "macro_fpr": 0.8777194422838704,
+      "macro_recall": 0.784165086342356,
+      "specifications": 90,
+      "macro_coverage": 0.8477002616308975
+    },
+    {
+      "method": "bce_gru",
+      "direction": "down",
+      "workload": "W5",
+      "macro_observer_exposed_fpr": 0.015875357198867714,
+      "macro_observer_exposed_recall": null,
+      "macro_fpr": 0.015875357198867714,
+      "macro_recall": null,
+      "specifications": 90,
+      "macro_coverage": 1.0
+    },
+    {
+      "method": "bce_gru",
+      "direction": "down",
+      "workload": "steady",
+      "macro_observer_exposed_fpr": 0.05333333333333334,
+      "macro_observer_exposed_recall": 0.8118463774870447,
+      "macro_fpr": 0.05333333333333334,
+      "macro_recall": 0.8077872377020985,
+      "specifications": 75,
+      "macro_coverage": 0.347518057971637
+    },
+    {
+      "method": "bce_gru",
+      "direction": "up",
+      "workload": "W2",
+      "macro_observer_exposed_fpr": 0.19758975897589762,
+      "macro_observer_exposed_recall": 0.925297188944532,
+      "macro_fpr": 0.19758975897589762,
+      "macro_recall": 0.925297188944532,
+      "specifications": 90,
+      "macro_coverage": 0.5207388763946941
+    },
+    {
+      "method": "bce_gru",
+      "direction": "up",
+      "workload": "W3",
+      "macro_observer_exposed_fpr": 0.0,
+      "macro_observer_exposed_recall": null,
+      "macro_fpr": 0.0,
+      "macro_recall": null,
+      "specifications": 90,
+      "macro_coverage": 1.0
+    },
+    {
+      "method": "bce_gru",
+      "direction": "up",
+      "workload": "W4",
+      "macro_observer_exposed_fpr": 0.9975308641975309,
+      "macro_observer_exposed_recall": 0.6789362323818633,
+      "macro_fpr": 0.9975308641975309,
+      "macro_recall": 0.6789362323818633,
+      "specifications": 90,
+      "macro_coverage": 0.8070066825702664
+    },
+    {
+      "method": "bce_gru",
+      "direction": "up",
+      "workload": "W5",
+      "macro_observer_exposed_fpr": 0.004804550689890229,
+      "macro_observer_exposed_recall": null,
+      "macro_fpr": 0.004804550689890229,
+      "macro_recall": null,
+      "specifications": 90,
+      "macro_coverage": 1.0
+    },
+    {
+      "method": "bce_gru",
+      "direction": "up",
+      "workload": "steady",
+      "macro_observer_exposed_fpr": 0.11272727272727273,
+      "macro_observer_exposed_recall": 0.8614281434135626,
+      "macro_fpr": 0.11272727272727273,
+      "macro_recall": 0.8571942724458205,
+      "specifications": 75,
+      "macro_coverage": 0.3436946154876701
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "down",
+      "workload": "W2",
+      "macro_observer_exposed_fpr": 0.10398497296538164,
+      "macro_observer_exposed_recall": 0.7288564763202445,
+      "macro_fpr": 0.10398497296538164,
+      "macro_recall": 0.7288564763202445,
+      "specifications": 30,
+      "macro_coverage": 0.5663657186247314
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "down",
+      "workload": "W3",
+      "macro_observer_exposed_fpr": 0.0,
+      "macro_observer_exposed_recall": null,
+      "macro_fpr": 0.0,
+      "macro_recall": null,
+      "specifications": 30,
+      "macro_coverage": 1.0
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "down",
+      "workload": "W4",
+      "macro_observer_exposed_fpr": 0.8896991040820441,
+      "macro_observer_exposed_recall": 0.7942554059338539,
+      "macro_fpr": 0.8896991040820441,
+      "macro_recall": 0.7942554059338539,
+      "specifications": 30,
+      "macro_coverage": 0.8477002616308976
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "down",
+      "workload": "W5",
+      "macro_observer_exposed_fpr": 0.0,
+      "macro_observer_exposed_recall": null,
+      "macro_fpr": 0.0,
+      "macro_recall": null,
+      "specifications": 30,
+      "macro_coverage": 1.0
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "down",
+      "workload": "steady",
+      "macro_observer_exposed_fpr": 0.0,
+      "macro_observer_exposed_recall": 0.3651587935683612,
+      "macro_fpr": 0.0,
+      "macro_recall": 0.36217492260061923,
+      "specifications": 25,
+      "macro_coverage": 0.34751805797163693
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "up",
+      "workload": "W2",
+      "macro_observer_exposed_fpr": 0.09712971297129713,
+      "macro_observer_exposed_recall": 0.333078663151127,
+      "macro_fpr": 0.09712971297129713,
+      "macro_recall": 0.333078663151127,
+      "specifications": 30,
+      "macro_coverage": 0.5207388763946942
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "up",
+      "workload": "W3",
+      "macro_observer_exposed_fpr": 0.0,
+      "macro_observer_exposed_recall": null,
+      "macro_fpr": 0.0,
+      "macro_recall": null,
+      "specifications": 30,
+      "macro_coverage": 1.0
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "up",
+      "workload": "W4",
+      "macro_observer_exposed_fpr": 0.16666666666666666,
+      "macro_observer_exposed_recall": 0.25555725658645767,
+      "macro_fpr": 0.16666666666666666,
+      "macro_recall": 0.25555725658645767,
+      "specifications": 30,
+      "macro_coverage": 0.8070066825702665
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "up",
+      "workload": "W5",
+      "macro_observer_exposed_fpr": 0.0,
+      "macro_observer_exposed_recall": null,
+      "macro_fpr": 0.0,
+      "macro_recall": null,
+      "specifications": 30,
+      "macro_coverage": 1.0
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "up",
+      "workload": "steady",
+      "macro_observer_exposed_fpr": 0.0,
+      "macro_observer_exposed_recall": 0.037527214620992705,
+      "macro_fpr": 0.0,
+      "macro_recall": 0.03704334365325077,
+      "specifications": 25,
+      "macro_coverage": 0.34369461548767
+    },
+    {
+      "method": "generative_gru",
+      "direction": "down",
+      "workload": "W2",
+      "macro_observer_exposed_fpr": 0.08799515805563254,
+      "macro_observer_exposed_recall": 0.6584994760115532,
+      "macro_fpr": 0.08799515805563254,
+      "macro_recall": 0.6584994760115532,
+      "specifications": 90,
+      "macro_coverage": 0.5663657186247314
+    },
+    {
+      "method": "generative_gru",
+      "direction": "down",
+      "workload": "W3",
+      "macro_observer_exposed_fpr": 0.013690476190476189,
+      "macro_observer_exposed_recall": null,
+      "macro_fpr": 0.013690476190476189,
+      "macro_recall": null,
+      "specifications": 90,
+      "macro_coverage": 1.0
+    },
+    {
+      "method": "generative_gru",
+      "direction": "down",
+      "workload": "W4",
+      "macro_observer_exposed_fpr": 0.04704061398707497,
+      "macro_observer_exposed_recall": 0.3612328237337934,
+      "macro_fpr": 0.04704061398707497,
+      "macro_recall": 0.3612328237337934,
+      "specifications": 90,
+      "macro_coverage": 0.8477002616308975
+    },
+    {
+      "method": "generative_gru",
+      "direction": "down",
+      "workload": "W5",
+      "macro_observer_exposed_fpr": 0.018619093003117235,
+      "macro_observer_exposed_recall": null,
+      "macro_fpr": 0.018619093003117235,
+      "macro_recall": null,
+      "specifications": 90,
+      "macro_coverage": 1.0
+    },
+    {
+      "method": "generative_gru",
+      "direction": "down",
+      "workload": "steady",
+      "macro_observer_exposed_fpr": 0.0654267954358964,
+      "macro_observer_exposed_recall": 0.5727811511701454,
+      "macro_fpr": 0.04268830658927108,
+      "macro_recall": 0.5692058823529411,
+      "specifications": 75,
+      "macro_coverage": 0.347518057971637
+    },
+    {
+      "method": "generative_gru",
+      "direction": "up",
+      "workload": "W2",
+      "macro_observer_exposed_fpr": 0.23129646297963127,
+      "macro_observer_exposed_recall": 0.8558862679635625,
+      "macro_fpr": 0.23129646297963127,
+      "macro_recall": 0.8558862679635625,
+      "specifications": 90,
+      "macro_coverage": 0.5207388763946941
+    },
+    {
+      "method": "generative_gru",
+      "direction": "up",
+      "workload": "W3",
+      "macro_observer_exposed_fpr": 0.0001984126984126984,
+      "macro_observer_exposed_recall": null,
+      "macro_fpr": 0.0001984126984126984,
+      "macro_recall": null,
+      "specifications": 90,
+      "macro_coverage": 1.0
+    },
+    {
+      "method": "generative_gru",
+      "direction": "up",
+      "workload": "W4",
+      "macro_observer_exposed_fpr": 0.21359761152562118,
+      "macro_observer_exposed_recall": 0.4061390849243395,
+      "macro_fpr": 0.21359761152562118,
+      "macro_recall": 0.4061390849243395,
+      "specifications": 90,
+      "macro_coverage": 0.8070066825702664
+    },
+    {
+      "method": "generative_gru",
+      "direction": "up",
+      "workload": "W5",
+      "macro_observer_exposed_fpr": 0.43872455351139433,
+      "macro_observer_exposed_recall": null,
+      "macro_fpr": 0.43872455351139433,
+      "macro_recall": null,
+      "specifications": 90,
+      "macro_coverage": 1.0
+    },
+    {
+      "method": "generative_gru",
+      "direction": "up",
+      "workload": "steady",
+      "macro_observer_exposed_fpr": 0.06424242424242424,
+      "macro_observer_exposed_recall": 0.8614281434135626,
+      "macro_fpr": 0.06424242424242424,
+      "macro_recall": 0.8571942724458205,
+      "specifications": 75,
+      "macro_coverage": 0.3436946154876701
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "down",
+      "workload": "W2",
+      "macro_observer_exposed_fpr": 0.07812387621740897,
+      "macro_observer_exposed_recall": 0.8305050737417886,
+      "macro_fpr": 0.07812387621740897,
+      "macro_recall": 0.8305050737417886,
+      "specifications": 90,
+      "macro_coverage": 0.5663657186247314
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "down",
+      "workload": "W3",
+      "macro_observer_exposed_fpr": 0.06031746031746031,
+      "macro_observer_exposed_recall": null,
+      "macro_fpr": 0.06031746031746031,
+      "macro_recall": null,
+      "specifications": 90,
+      "macro_coverage": 1.0
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "down",
+      "workload": "W4",
+      "macro_observer_exposed_fpr": 0.34199443372159644,
+      "macro_observer_exposed_recall": 0.6892367522662806,
+      "macro_fpr": 0.34199443372159644,
+      "macro_recall": 0.6892367522662806,
+      "specifications": 90,
+      "macro_coverage": 0.8477002616308975
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "down",
+      "workload": "W5",
+      "macro_observer_exposed_fpr": 0.048079957142122626,
+      "macro_observer_exposed_recall": null,
+      "macro_fpr": 0.048079957142122626,
+      "macro_recall": null,
+      "specifications": 90,
+      "macro_coverage": 1.0
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "down",
+      "workload": "steady",
+      "macro_observer_exposed_fpr": 0.12698546155193555,
+      "macro_observer_exposed_recall": 0.7790882519391458,
+      "macro_fpr": 0.12656854256854258,
+      "macro_recall": 0.7751904024767802,
+      "specifications": 75,
+      "macro_coverage": 0.347518057971637
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "up",
+      "workload": "W2",
+      "macro_observer_exposed_fpr": 0.0366069940327366,
+      "macro_observer_exposed_recall": 0.8460625168354636,
+      "macro_fpr": 0.0366069940327366,
+      "macro_recall": 0.8460625168354636,
+      "specifications": 90,
+      "macro_coverage": 0.5207388763946941
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "up",
+      "workload": "W3",
+      "macro_observer_exposed_fpr": 0.0,
+      "macro_observer_exposed_recall": null,
+      "macro_fpr": 0.0,
+      "macro_recall": null,
+      "specifications": 90,
+      "macro_coverage": 1.0
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "up",
+      "workload": "W4",
+      "macro_observer_exposed_fpr": 0.9647965699689838,
+      "macro_observer_exposed_recall": 0.6507923593510399,
+      "macro_fpr": 0.9647965699689838,
+      "macro_recall": 0.6507923593510399,
+      "specifications": 90,
+      "macro_coverage": 0.8070066825702664
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "up",
+      "workload": "W5",
+      "macro_observer_exposed_fpr": 0.0017668807783081464,
+      "macro_observer_exposed_recall": null,
+      "macro_fpr": 0.0017668807783081464,
+      "macro_recall": null,
+      "specifications": 90,
+      "macro_coverage": 1.0
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "up",
+      "workload": "steady",
+      "macro_observer_exposed_fpr": 0.07894202136976704,
+      "macro_observer_exposed_recall": 0.8614281434135626,
+      "macro_fpr": 0.07887253487253487,
+      "macro_recall": 0.8571942724458205,
+      "specifications": 75,
+      "macro_coverage": 0.3436946154876701
+    }
+  ],
+  "clustered_metrics": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m0-20261112/ws6_stress/metrics_clustered.jsonl",
+  "c4_flow_population": "whole-session inventory and observer-exposed flows reported separately; session-cluster FPR is the primary C4 risk unit"
+}

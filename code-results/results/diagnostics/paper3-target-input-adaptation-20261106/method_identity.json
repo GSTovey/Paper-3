@@ -1,0 +1,17 @@
+{
+  "name": "target input mean/std replacement",
+  "baseline": "fixed existing source normalizer",
+  "adaptation": "replace selected three log-input moments using unlabeled reference sites",
+  "variants": [
+    "source",
+    "target_all",
+    "target_lengths",
+    "target_iat"
+  ],
+  "std_floor": 0.1,
+  "batch_normalization_layers": 0,
+  "gradient_updates": 0,
+  "reference": "https://arxiv.org/abs/1603.04779",
+  "relationship": "borrows the normalization-statistics adaptation idea; input preprocessing is the adapted component",
+  "confirmatory_sets_used": false
+}

@@ -1,0 +1,103 @@
+{
+  "status": "complete",
+  "completed_at": "2026-11-24T06:33:22.867722+00:00",
+  "run_id": "paper3-m1-20261123T090709Z",
+  "remote_root": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z",
+  "source_sha256": "b7098e1de1465742c05db2cadb9c1af8b98246f5de44b0e0936f77e70032b833",
+  "snapshot_sha256": "ae47e79a7b90b56d58f2af28eba7e67a8c817688d09e052ece696de13da9904d",
+  "split_plan_sha256": "e4cfa2e1916a0e14a090639e3df5ec4b0811711d8dde393207c4478e43bb213d",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "bootstrap_seed": 42,
+  "bootstrap_repetitions": 300,
+  "g1_selections": {
+    "M1": {
+      "selected": 71,
+      "no_eligible_weight": 73
+    },
+    "C1": {
+      "selected": 136,
+      "no_eligible_weight": 8
+    },
+    "M1-rel": {
+      "no_eligible_weight": 114,
+      "selected": 30
+    }
+  },
+  "g1_eligible_subset_is_full_matrix": false,
+  "g1_method_success": false,
+  "g1_relative_method_success": false,
+  "G1_artifact_sha256": {
+    "protocol.json": "49b6ee6d1046daad51c1705d6debe7785952966e37226b456f5cceeabd58b7c3",
+    "recovery_protocol.json": "6dc72d2beaf970f90fb6ae1d90a80d8eb0f027a6ad6a7a223cb002ca7911bbc0",
+    "relative_protocol.json": "84e64d2c2d405b24cc194ac47d0fb63a7c2971c6e689d8a2b042330cf489508d",
+    "complete.json": "aa3c1582b23a7defa30ae597030d16345fe77aa14aef9b6a91d4aac0f9122e95",
+    "completion_audit.json": "a452cc2c5a4027526973936448b09899130600a4edc756ed207ca4793b276446",
+    "cpu_results_audit.json": "cee5342ee7dd9048dfd0824533d0d79a50f23dbeb136a1a529fbb5ae3ede35f9",
+    "method_coverage.csv": "8b200692ce32bb357d69f4251007a371ee5b3313c84bea246a23eafcd4313502",
+    "summary.json": "5717a8655bcf3693588881157f68da1cac444b3b3c40975e0ba291a12aabc837"
+  },
+  "workstreams": {
+    "G2_M0": {
+      "remote_root": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g2-m0-prime",
+      "complete_sha256": "816c8011c5325e29c88b737f4c6575a094bc9e56c1e8e089670e23bea4bf82bd",
+      "protocol_sha256": "48738d9bcd39330c1c6b148f448a5f11035bdc17b90c74d3cd0bfb21ee98f509",
+      "status": "complete",
+      "evaluated_contexts": 130,
+      "skipped_no_eligible_checkpoint": 0,
+      "deployment_effective": false,
+      "recalibration_metrics_sha256": "5c90d640ad00a524bdc56a74d2515023634d20d27018e8d9ee08cb0e00c1a87f"
+    },
+    "G2_M1": {
+      "remote_root": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g2-m1",
+      "complete_sha256": "2c6ffdb21786d3d70f60fe366dde8b6897f30ba1e90a36945fa42dae64179649",
+      "protocol_sha256": "180518c12db582cbd0fea0f08231f2addc8e5ebb28f10189f8b9aa05364b59c5",
+      "status": "complete",
+      "evaluated_contexts": 65,
+      "skipped_no_eligible_checkpoint": 65,
+      "deployment_effective": false,
+      "recalibration_metrics_sha256": "1ec89e8fc446aa31d2d345b9c3e478d71a337ca3266a83d7ddd2a0351e794c7d"
+    },
+    "G3_M0": {
+      "remote_root": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g3-r1-m0-prime",
+      "complete_sha256": "3e48f3fd86ed10ca59a0e1ee82038f2b65885759c767a0e4b5fddf97652e3428",
+      "protocol_sha256": "618b7587417245966b09dd5c199d91334917a86f2a4d558939f8570f704d625d",
+      "status": "complete",
+      "evaluated_contexts": 10,
+      "skipped_no_eligible_checkpoint": 0
+    },
+    "G3_M1": {
+      "remote_root": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g3-m1",
+      "complete_sha256": "f451bd26bef0c12ea60c8c0f0ec84c6cd24535a5549fb64bafd7a2768aaea4f7",
+      "protocol_sha256": "f2e205a44e5fc745ccc6377ce92d53ef5f647e317de6cab7e865c607ddc0baf5",
+      "status": "complete",
+      "evaluated_contexts": 4,
+      "skipped_no_eligible_checkpoint": 6
+    },
+    "G4": {
+      "remote_root": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal",
+      "complete_sha256": "bc829e60eeab5195c3ae868469e5a0a749adb8752dc25073cf84c9dff555591b",
+      "protocol_sha256": "c442879a9293c601bc53951f258775a473a2bbeffee56f6e246190e1e427284e",
+      "status": "complete",
+      "output_tables_validation.json_sha256": "f9234628a711630ba87c6a84035d8f15f17cbd4ea506c2b9fff8927016ae82aa",
+      "crash_recovery_validation.json_sha256": "5a057226aa3aabf7c041f42d152778cd25ba9b1ea4870cccc67928d0dbe25369"
+    }
+  },
+  "required_exits": {
+    "train-recovery": 0,
+    "relative": 0,
+    "summary-final": 0,
+    "g2-m1": 0,
+    "g3-m1": 0,
+    "g4": 0,
+    "g4-tables": 0,
+    "g4-recovery": 0,
+    "closeout": 0
+  },
+  "G5": "not executed",
+  "sealed_inputs_used": false,
+  "local_mapping": "Verify mapping_manifest.json and local_mapping.json after download."
+}

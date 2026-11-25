@@ -1,0 +1,102 @@
+{
+  "protocol.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-llr-mechanism-ab-20261105/protocol.json",
+    "bytes": 2360
+  },
+  "run_manifest.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-llr-mechanism-ab-20261105/run_manifest.json",
+    "bytes": 1466
+  },
+  "full_run_manifest.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-llr-mechanism-ab-20261105/full_run_manifest.json",
+    "bytes": 1472
+  },
+  "observed_end_addendum.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-llr-mechanism-ab-20261105/observed_end_addendum.json",
+    "bytes": 366
+  },
+  "summary.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-llr-mechanism-ab-20261105/summary.json",
+    "bytes": 5844
+  },
+  "diagnostic_decision.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-llr-mechanism-ab-20261105/diagnostic_decision.json",
+    "bytes": 2701
+  },
+  "A_segments.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-llr-mechanism-ab-20261105/A_segments.csv",
+    "bytes": 1262416
+  },
+  "A_component_summary.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-llr-mechanism-ab-20261105/A_component_summary.csv",
+    "bytes": 36988
+  },
+  "A_residuals.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-llr-mechanism-ab-20261105/A_residuals.csv",
+    "bytes": 379741
+  },
+  "A_residual_summary.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-llr-mechanism-ab-20261105/A_residual_summary.csv",
+    "bytes": 19292
+  },
+  "A_peak_contributions.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-llr-mechanism-ab-20261105/A_peak_contributions.csv",
+    "bytes": 114346
+  },
+  "A_flag_calibration.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-llr-mechanism-ab-20261105/A_flag_calibration.csv",
+    "bytes": 92196
+  },
+  "A_training_fit_audit.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-llr-mechanism-ab-20261105/A_training_fit_audit.csv",
+    "bytes": 56345
+  },
+  "A_cohort_aligned_score_accounting.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-llr-mechanism-ab-20261105/A_cohort_aligned_score_accounting.csv",
+    "bytes": 212432
+  },
+  "A_score_accounting_summary.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-llr-mechanism-ab-20261105/A_score_accounting_summary.csv",
+    "bytes": 6016
+  },
+  "A_post_cutoff_components.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-llr-mechanism-ab-20261105/A_post_cutoff_components.csv",
+    "bytes": 135894
+  },
+  "B_rank_threshold.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-llr-mechanism-ab-20261105/B_rank_threshold.csv",
+    "bytes": 1008050
+  },
+  "B_macro_summary.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-llr-mechanism-ab-20261105/B_macro_summary.csv",
+    "bytes": 43743
+  },
+  "B_wrapper_summary.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-llr-mechanism-ab-20261105/B_wrapper_summary.csv",
+    "bytes": 270303
+  },
+  "B_pure_tails_primary.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-llr-mechanism-ab-20261105/B_pure_tails_primary.csv",
+    "bytes": 257761
+  },
+  "B_common_cohort.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-llr-mechanism-ab-20261105/B_common_cohort.csv",
+    "bytes": 324540
+  },
+  "B_observed_end_summary.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-llr-mechanism-ab-20261105/B_observed_end_summary.csv",
+    "bytes": 13538
+  },
+  "B_same_flow_accumulation_summary.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-llr-mechanism-ab-20261105/B_same_flow_accumulation_summary.csv",
+    "bytes": 4656
+  },
+  "B_full_observed_slice.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-llr-mechanism-ab-20261105/B_full_observed_slice.csv",
+    "bytes": 214553
+  },
+  "B_same_flow_accumulation.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-llr-mechanism-ab-20261105/B_same_flow_accumulation.csv",
+    "bytes": 58328
+  }
+}

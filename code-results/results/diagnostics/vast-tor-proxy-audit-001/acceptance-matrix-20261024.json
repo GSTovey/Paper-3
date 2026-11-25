@@ -1,0 +1,25 @@
+{
+  "path_pairing": "passed",
+  "pair_split_alignment": "passed",
+  "target_flow_mapping": "paired_common_endpoint_rule_validated_conditionally",
+  "flow_label_provenance": "user_confirmed_operational_scope",
+  "flow_label_purity": "conditional",
+  "one_to_one_flow_pairing": "failed_as_general_assumption",
+  "packet_sequence_replay": "full_capture_order_sidecar_passed",
+  "arrival_order_ground_truth": "missing",
+  "split_leakage": "capture_pair_level_only",
+  "valid_single_flow_manifest": "conditional_operational_scope",
+  "online_mechanism_validation": "not_started",
+  "candidate_flow_count": 637930,
+  "candidate_flow_labels_unknown": true,
+  "required_next_evidence": [
+    "target TCP tuple or tcp.stream connection record",
+    "proxy endpoint/config provenance",
+    "auxiliary-flow exclusion record",
+    "flow-level label confidence"
+  ],
+  "event_count": 27768595,
+  "candidate_ids_with_events": 637930,
+  "connection_log_available": false,
+  "accepted_as_strict_final_dataset": false
+}

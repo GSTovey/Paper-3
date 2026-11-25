@@ -1,0 +1,102 @@
+{
+  "status": "pass",
+  "verified_at": "2026-11-24T05:37:13.667687+00:00",
+  "run_id": "paper3-m1-20261123T090709Z",
+  "source_sha256": "e08863dd8dbfd2857e3d98550e3d1fac235db9533454aced2fce986888e8886d",
+  "snapshot_sha256": "ae47e79a7b90b56d58f2af28eba7e67a8c817688d09e052ece696de13da9904d",
+  "split_plan_sha256": "e4cfa2e1916a0e14a090639e3df5ec4b0811711d8dde393207c4478e43bb213d",
+  "selections": {
+    "M1": {
+      "selected": 71,
+      "no_eligible_weight": 73
+    },
+    "C1": {
+      "selected": 136,
+      "no_eligible_weight": 8
+    },
+    "M1-rel": {
+      "selected": 30,
+      "no_eligible_weight": 114
+    }
+  },
+  "metric_rows": 194484,
+  "by_method": {
+    "C0": 72672,
+    "M1": 36516,
+    "C1": 71424,
+    "M1-rel": 13872
+  },
+  "strict_summary_json": true,
+  "integer_counts_and_rates_consistent": true,
+  "complete_receipt_hashes_match": true,
+  "coverage_sha256": "8b200692ce32bb357d69f4251007a371ee5b3313c84bea246a23eafcd4313502",
+  "unavailable_layers": [
+    {
+      "method": "M1",
+      "phase": "primary",
+      "layer": "side_effect",
+      "direction": "down",
+      "required_contexts": 5,
+      "eligible_contexts": 0,
+      "missing_contexts": 5,
+      "evaluation_status": "no_eligible_model",
+      "missing_context_ids": "[\"site-down-f0\", \"site-down-f1\", \"site-down-f2\", \"site-down-f3\", \"site-down-f4\"]"
+    },
+    {
+      "method": "C1",
+      "phase": "primary",
+      "layer": "target_transfer",
+      "direction": "down",
+      "required_contexts": 2,
+      "eligible_contexts": 0,
+      "missing_contexts": 2,
+      "evaluation_status": "no_eligible_model",
+      "missing_context_ids": "[\"w4_transfer-multi_site-down-f0\", \"w4_transfer-ny_fixed-down-f0\"]"
+    },
+    {
+      "method": "M1-rel",
+      "phase": "relative",
+      "layer": "A",
+      "direction": "down",
+      "required_contexts": 55,
+      "eligible_contexts": 0,
+      "missing_contexts": 55,
+      "evaluation_status": "no_eligible_model",
+      "missing_context_ids": "[\"site-down-f0\", \"site-down-f1\", \"site-down-f2\", \"site-down-f3\", \"site-down-f4\", \"carrier-anytls-down-f0\", \"carrier-anytls-down-f1\", \"carrier-anytls-down-f2\", \"carrier-anytls-down-f3\", \"carrier-anytls-down-f4\", \"carrier-hysteria1-down-f0\", \"carrier-hysteria1-down-f1\", \"carrier-hysteria1-down-f2\", \"carrier-hysteria1-down-f3\", \"carrier-hysteria1-down-f4\", \"carrier-hysteria2-down-f0\", \"carrier-hysteria2-down-f1\", \"carrier-hysteria2-down-f2\", \"carrier-hysteria2-down-f3\", \"carrier-hysteria2-down-f4\", \"carrier-shadowtls3-down-f0\", \"carrier-shadowtls3-down-f1\", \"carrier-shadowtls3-down-f2\", \"carrier-shadowtls3-down-f3\", \"carrier-shadowtls3-down-f4\", \"carrier-ss-down-f0\", \"carrier-ss-down-f1\", \"carrier-ss-down-f2\", \"carrier-ss-down-f3\", \"carrier-ss-down-f4\", \"carrier-trojan-down-f0\", \"carrier-trojan-down-f1\", \"carrier-trojan-down-f2\", \"carrier-trojan-down-f3\", \"carrier-trojan-down-f4\", \"carrier-tuic-down-f0\", \"carrier-tuic-down-f1\", \"carrier-tuic-down-f2\", \"carrier-tuic-down-f3\", \"carrier-tuic-down-f4\", \"carrier-vless-down-f0\", \"carrier-vless-down-f1\", \"carrier-vless-down-f2\", \"carrier-vless-down-f3\", \"carrier-vless-down-f4\", \"carrier-vless-reality-down-f0\", \"carrier-vless-reality-down-f1\", \"carrier-vless-reality-down-f2\", \"carrier-vless-reality-down-f3\", \"carrier-vless-reality-down-f4\", \"carrier-vmess-down-f0\", \"carrier-vmess-down-f1\", \"carrier-vmess-down-f2\", \"carrier-vmess-down-f3\", \"carrier-vmess-down-f4\"]"
+    },
+    {
+      "method": "M1-rel",
+      "phase": "relative",
+      "layer": "side_effect",
+      "direction": "down",
+      "required_contexts": 5,
+      "eligible_contexts": 0,
+      "missing_contexts": 5,
+      "evaluation_status": "no_eligible_model",
+      "missing_context_ids": "[\"site-down-f0\", \"site-down-f1\", \"site-down-f2\", \"site-down-f3\", \"site-down-f4\"]"
+    },
+    {
+      "method": "M1-rel",
+      "phase": "relative",
+      "layer": "additional",
+      "direction": "up",
+      "required_contexts": 11,
+      "eligible_contexts": 0,
+      "missing_contexts": 11,
+      "evaluation_status": "no_eligible_model",
+      "missing_context_ids": "[\"site-up-f0\", \"carrier-anytls-up-f0\", \"carrier-hysteria1-up-f0\", \"carrier-hysteria2-up-f0\", \"carrier-shadowtls3-up-f0\", \"carrier-ss-up-f0\", \"carrier-trojan-up-f0\", \"carrier-tuic-up-f0\", \"carrier-vless-up-f0\", \"carrier-vless-reality-up-f0\", \"carrier-vmess-up-f0\"]"
+    },
+    {
+      "method": "M1-rel",
+      "phase": "relative",
+      "layer": "additional",
+      "direction": "down",
+      "required_contexts": 11,
+      "eligible_contexts": 0,
+      "missing_contexts": 11,
+      "evaluation_status": "no_eligible_model",
+      "missing_context_ids": "[\"site-down-f0\", \"carrier-anytls-down-f0\", \"carrier-hysteria1-down-f0\", \"carrier-hysteria2-down-f0\", \"carrier-shadowtls3-down-f0\", \"carrier-ss-down-f0\", \"carrier-trojan-down-f0\", \"carrier-tuic-down-f0\", \"carrier-vless-down-f0\", \"carrier-vless-reality-down-f0\", \"carrier-vmess-down-f0\"]"
+    }
+  ],
+  "sealed_inputs_used": false
+}

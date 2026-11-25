@@ -1,0 +1,294 @@
+{
+  "new_york_preflight": {
+    "preflight": "two concurrent fixed 10MiB transfers with existing endpoints",
+    "resources": {
+      "epoch": 1794480509.4996257,
+      "cpu_busy_percent": 0.5958291956305859,
+      "steal_percent": 0.0,
+      "load": [
+        0.05029296875,
+        0.052734375,
+        0.07177734375
+      ],
+      "cpus": 1,
+      "network_mbps": {
+        "enp1s0": {
+          "rx": 0.35046743501413735,
+          "tx": 18.63915937164068
+        }
+      },
+      "memory_available_kib": 576404
+    },
+    "downloads": [
+      {
+        "status": 200,
+        "bytes": 10485760
+      },
+      {
+        "status": 200,
+        "bytes": 10485760
+      }
+    ],
+    "deployment": {
+      "script_sha256": "7064cc4b4d7e7ca62cc1121750654bbe043d94e59bd02a9fa85df3d357465db9",
+      "service_active": "active",
+      "existing_certificate_sha256": "022867aa8912f444709c34424ac25215318c1b080ce2444ed785f46c7a6b11b0",
+      "fixed_content_sha256": "8612373bf3d298aab16f56232f9e79e3aae84980e9357e9644517978d23289b5"
+    },
+    "maximum_New_York_tasks": 2,
+    "capture_protocols": [
+      "W3",
+      "W4-ny_fixed",
+      "W5",
+      "W6",
+      "shadowtls3-handshake",
+      "vless-reality-handshake"
+    ]
+  },
+  "websocket_application_check": {
+    "websocket_handshake": true,
+    "acknowledgement": true,
+    "push_hash": true,
+    "application_ping_pong": true
+  },
+  "loader_guard_check": {
+    "source": "/mnt/data/zcx/paper3/code/evaluation/ws0_physical_data.py",
+    "before_sha256": "0f95289b12c46effaf88aa69e5a36da30c3834e19254bcf23a23b603fd3105da",
+    "after_sha256": "6849ae37f91f42a60d52782529612c068e1b958aff9374455a03ae5d4e707982",
+    "baseline": "/mnt/data/zcx/Tor_crawl/reports/scheduler-regression/baseline/0f95289b12c46effaf88aa69e5a36da30c3834e19254bcf23a23b603fd3105da-ws0_physical_data.py",
+    "sealed_raw_access_test": "passed",
+    "A1_effective_use_test": "passed",
+    "model_training_or_scoring_executed": false
+  },
+  "generated_epoch": 1794492084.3708503,
+  "formal_capture_complete": false,
+  "required_capture_tasks": 4880,
+  "additional_anchor_tasks": 480,
+  "protocol_amendments": {
+    "amendment_date": "2026-11-12",
+    "reason": "multi-workload development after WS6/W4 diagnosis",
+    "records": [
+      {
+        "id": "A1",
+        "source": "regions/*/c2-workload-stress",
+        "workloads": [
+          "W2",
+          "W4"
+        ],
+        "previous_use": "evaluation_only",
+        "permitted_use": "dev_train",
+        "scope": "all existing and future successful slots; raw records retain original fields",
+        "existing_W4_variant": "ny_fixed"
+      },
+      {
+        "id": "A2",
+        "source": "regions/*/c5-workload-train",
+        "permitted_use": "dev_train"
+      },
+      {
+        "id": "A3",
+        "source": "regions/*/c6-heldout-workload",
+        "permitted_use": "sealed_heldout_workload"
+      }
+    ],
+    "unmodified_evaluation_workloads": [
+      "W3",
+      "W5",
+      "C4"
+    ],
+    "C5_B_authorized_adjustment": "fill W2 successful sites to 12 per existing fold within frozen development pool",
+    "notification_of_adjustment": "user approved in capture chat on 2026-11-12"
+  },
+  "heldout_seal": {
+    "created_date": "2026-11-12",
+    "permitted_use": "sealed_heldout_workload",
+    "workloads": [
+      "W6",
+      "W7"
+    ],
+    "seed_policy": "SHA256(attempt_id) first 8 bytes XOR 42",
+    "scripts": {
+      "paper3_interactive_workloads.py": "5cf7b2b1841b8167f08e47aeaac50fb115a0fcc23610f39e2f93bced6d7e948b",
+      "paper3_workload_target.py": "7064cc4b4d7e7ca62cc1121750654bbe043d94e59bd02a9fa85df3d357465db9",
+      "paper3_regional_capture.py": "ecd15ea0beb7b57d09fd196b0091e157077b9080b090f1e87fb2cc15ff6ca6ff"
+    },
+    "parameters": {
+      "W6": {
+        "seconds": 90,
+        "client_gap_mean": 4,
+        "client_gap_clip": [
+          0.5,
+          15
+        ],
+        "client_length_clip": [
+          20,
+          300
+        ],
+        "client_lognormal": [
+          4.5,
+          0.7
+        ],
+        "server_gap_mean": 6,
+        "server_length_clip": [
+          50,
+          4000
+        ],
+        "server_lognormal": [
+          6,
+          1
+        ],
+        "ping_interval": 20,
+        "success": "duration>=85, acknowledgements>=10, contiguous pushes>=5, content checks pass"
+      },
+      "W7": {
+        "seconds": 90,
+        "gap_uniform": [
+          6,
+          10
+        ],
+        "max_bytes": 131072,
+        "success": "at least 8 successful 200/304 responses and valid RSS/Atom for 200"
+      }
+    },
+    "pilot": "ss and hysteria2, Pure and ToP, five successful visits per cell; pilot excluded",
+    "quality_outputs": "application success, four-view integrity and failure reasons only",
+    "open_condition": "freeze M1 and all comparisons, capacity and threshold rules; open once with S0/S1",
+    "forbidden_uses": [
+      "hyperparameter_selection",
+      "threshold_selection",
+      "checkpoint_selection",
+      "early_stopping"
+    ],
+    "evaluation": {
+      "source_threshold_flow_FPR_Recall": true,
+      "carrier_macro_and_worst": true,
+      "flow_AUROC": true,
+      "session_bootstrap_seed": 42,
+      "W7_site_strata": true,
+      "W6_limitation": "single known New York target"
+    },
+    "new_york_task_limit": 2
+  },
+  "validated_regression_tests": 38,
+  "prepared_at_epoch": 1794498779.9387321,
+  "carrier_readiness": {
+    "created_epoch": 1794492683.2715652,
+    "checks": [
+      {
+        "carrier_id": "ss",
+        "client_config_check": "passed",
+        "server_config_check": "passed"
+      },
+      {
+        "carrier_id": "trojan",
+        "client_config_check": "passed",
+        "server_config_check": "passed"
+      },
+      {
+        "carrier_id": "vless",
+        "client_config_check": "passed",
+        "server_config_check": "passed"
+      },
+      {
+        "carrier_id": "vmess",
+        "client_config_check": "passed",
+        "server_config_check": "passed"
+      },
+      {
+        "carrier_id": "anytls",
+        "client_config_check": "passed",
+        "server_config_check": "passed"
+      },
+      {
+        "carrier_id": "hysteria2",
+        "client_config_check": "passed",
+        "server_config_check": "passed"
+      },
+      {
+        "carrier_id": "tuic",
+        "client_config_check": "passed",
+        "server_config_check": "passed"
+      },
+      {
+        "carrier_id": "hysteria1",
+        "client_config_check": "passed",
+        "server_config_check": "passed"
+      },
+      {
+        "carrier_id": "shadowtls3",
+        "client_config_check": "passed",
+        "server_config_check": "passed"
+      },
+      {
+        "carrier_id": "vless-reality",
+        "client_config_check": "passed",
+        "server_config_check": "passed"
+      }
+    ],
+    "new_york_handshake_admission": [
+      "shadowtls3",
+      "vless-reality"
+    ],
+    "model_features_extracted": false
+  },
+  "implementation_files": [
+    {
+      "path": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/c6-heldout-workload/registry/implementation-4fdea93c178be1f0.json",
+      "sha256": "c3fdf4440388a709406ed3788645d7cbab9410b9347d92508ec57c9bf76c86ed"
+    },
+    {
+      "path": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/c6-heldout-workload/registry/implementation-d68ffd5801bab540.json",
+      "sha256": "d2e37e91b500aca961f3423791b7829e18d4edc864f2afaecab62b786ad05cab"
+    },
+    {
+      "path": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/c6-heldout-workload/registry/implementation-a7f34a999aebc92d.json",
+      "sha256": "41b0734131645ea14ce80e1f5f3ac5bf971d28286b3ef00c3a5f02ed45c054a2"
+    },
+    {
+      "path": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/c6-heldout-workload/registry/implementation-cc17259fb796f6ee.json",
+      "sha256": "a627fe79648d9086ba61cd9c3f755f5a1358fe87e48dfdfe6537588f73f6e320"
+    },
+    {
+      "path": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/c6-heldout-workload/registry/implementation-09fff2056c2a4fac.json",
+      "sha256": "162bc4175f2503b7d89acd08c6136ba22325c9ef0706e255590763ff76cd5bdb"
+    },
+    {
+      "path": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/c6-heldout-workload/registry/implementation-93058bd1e0d5b0d9.json",
+      "sha256": "8321b1794aab35612eb5f5196216032049fcf2ea20a8576b85ef64c2d92520a6"
+    },
+    {
+      "path": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/c6-heldout-workload/registry/implementation-63d7cda65226854d.json",
+      "sha256": "59d5a6735eba27500090f1be8ee28df39ba1ba21750bf26cbae92cbc9e662128"
+    },
+    {
+      "path": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/c6-heldout-workload/registry/implementation-7c1a812fdb4deefc.json",
+      "sha256": "3d3ef9e3afda97b9503802da9da50cda397aa165c215f68c1ac4f500070a0650"
+    }
+  ],
+  "WebSocket_qualification_successes": [
+    {
+      "attempt_id": "chicago-c6-ws-qualification-ss-pure-a01",
+      "carrier_id": "ss",
+      "condition": "pure",
+      "pcap_count": 4
+    },
+    {
+      "attempt_id": "chicago-c6-ws-paths-ss-top-a01",
+      "carrier_id": "ss",
+      "condition": "top",
+      "pcap_count": 4
+    },
+    {
+      "attempt_id": "chicago-c6-ws-paths-hysteria2-pure-a01",
+      "carrier_id": "hysteria2",
+      "condition": "pure",
+      "pcap_count": 4
+    },
+    {
+      "attempt_id": "chicago-c6-ws-paths-hysteria2-top-a01",
+      "carrier_id": "hysteria2",
+      "condition": "top",
+      "pcap_count": 4
+    }
+  ]
+}

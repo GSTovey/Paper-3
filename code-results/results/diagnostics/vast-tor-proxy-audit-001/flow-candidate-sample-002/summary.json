@@ -1,0 +1,16 @@
+{
+  "sample_pcaps": 126,
+  "candidate_flows": 492,
+  "failures": [],
+  "capture_label_counts": {
+    "tor_over_proxy": 402,
+    "pure_proxy": 90
+  },
+  "mapping_status_counts": {
+    "candidate_observable_endpoint_only": 492
+  },
+  "all_flow_labels_unknown": true,
+  "strict_flow_label_verification": false,
+  "arrival_order_available": false,
+  "manifest_sha256": "051d414c236492d96ee6a8298251201b0b98aa8748c5d5188e9c6c8c68c1647a"
+}

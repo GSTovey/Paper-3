@@ -1,0 +1,16 @@
+{
+  "client_configs": [
+    {
+      "client_config": "anytls.json",
+      "exists": true,
+      "explicit_option_paths": []
+    },
+    {
+      "client_config": "hysteria2.json",
+      "exists": true,
+      "explicit_option_paths": []
+    }
+  ],
+  "protocol_cause_verified": false,
+  "scope": "Only explicit client config keys inspected. Defaults and contemporaneous server padding/mux state not inferred."
+}

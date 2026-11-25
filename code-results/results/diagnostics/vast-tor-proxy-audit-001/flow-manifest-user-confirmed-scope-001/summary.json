@@ -1,0 +1,30 @@
+{
+  "candidate_csv": "/mnt/data/zcx/Vast_World_Traffic_Dataset/Experiments/paper3_min_validation_001/results/vast_full_tcp_endpoint_audit_002/target_flow_candidates_full_001/target_flow_candidates.csv",
+  "candidate_csv_sha256": "23da3c28154cb95ca837d614a1a3da1caf5947a87dbb9afdea249aa86f9976e5",
+  "v5_manifest": "/mnt/data/zcx/Vast_World_Traffic_Dataset/Experiments/openworld_tor_flow_v1/manifests/v5/pcap_protocol_audit_002/candidate_pcap_manifest.parquet",
+  "rows": 637930,
+  "unique_candidate_ids": 637930,
+  "label_counts": {
+    "1": 542554,
+    "0": 95376
+  },
+  "wrapper_counts": {
+    "trojan": 471203,
+    "mieru": 48084,
+    "anytls": 43385,
+    "vless": 37836,
+    "hysteria2": 37418,
+    "ss": 4
+  },
+  "payload_status_counts": {
+    "payload_present": 508621,
+    "no_payload_packets": 129309
+  },
+  "split_group_split_overlap": 0,
+  "pairs": 49855,
+  "both_conditions_per_pair": 49855,
+  "connection_log_available": false,
+  "flow_label_status": "user_confirmed_operational_scope_conditional",
+  "event_order_status": "capture_time_order_only",
+  "accepted_as_final_dataset": false
+}

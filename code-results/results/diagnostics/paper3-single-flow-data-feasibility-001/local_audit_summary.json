@@ -1,0 +1,14 @@
+{
+  "primary_rows": 617,
+  "primary_unique_flow_ids": 345,
+  "primary_unique_pcap_paths": 333,
+  "primary_unique_capture_ids": 333,
+  "primary_unique_domain_groups": 34,
+  "duplicate_flow_id_count": 20,
+  "candidate_rows": 617,
+  "observation_confirmation_rows": 617,
+  "primary_pure_proxy_rows": 256,
+  "primary_positive_rows": 260,
+  "remote_pcap_check_pending": true,
+  "torverse_flow_mapping": "not_recoverable_from_current_bag_window_metadata"
+}

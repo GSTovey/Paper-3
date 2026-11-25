@@ -1,0 +1,32 @@
+{
+  "status": "complete",
+  "opened_at": "2026-11-25T04:15:57.086642+00:00",
+  "mode": "sealed",
+  "sealed_inputs_used": true,
+  "owner": {
+    "method_freeze_sha256": "dca474789579845711e35e25a6da1f161dcbbc122905b0233d8440b7dfbe709a",
+    "task_manifest_sha256": "ada1d741fd767ec1d0bf2d712d22e0bc693c1c3b2312ae25c9f716485bacfddd",
+    "hostname": "debian",
+    "pid": 1379728,
+    "process_start": "1672485325",
+    "resume_reason": null,
+    "generation": 1
+  },
+  "resume_reason": null,
+  "method_freeze_sha256": "dca474789579845711e35e25a6da1f161dcbbc122905b0233d8440b7dfbe709a",
+  "task_manifest_sha256": "ada1d741fd767ec1d0bf2d712d22e0bc693c1c3b2312ae25c9f716485bacfddd",
+  "stages_sha256": {
+    "2": "ec5c97c3fc84a6fb24857a8634dc862496d0fdbc82298419f98198826ceed1bb",
+    "3": "4c812ff84123b182eadbe2d2b8ac3cbcb3b127d3613bc75d0552e1ef50c0d2c5",
+    "4": "8b470b1199b25711b65a51f3ad08b69135343be09e59c3f399cf5789e5726411",
+    "5": "bcbc36a22fa62c526802cfa8f288921a0554827d3e9e1f9a9d4c44690651eafd",
+    "6": "297b63a34b6af7d56594fa520ae029ddad9a83b8c81e9b795bdbffc97ca077f7",
+    "7": "b9e4f2c95a72b38dfc6468f1ae811c5ce36eef464a8eab99f62b0c0201e5173b"
+  },
+  "outputs_sha256": {
+    "pcap_hashes.jsonl": "9de0a00dbd37f70bc2e9cb25deb8b590f8cb0600cbce8990f7d5751ed0da8355",
+    "opening_metrics.csv": "9ab1b49cd7d1c9529cd8da1fe93a551d73dea88929c9bcec44d7d397acd4882d",
+    "opening_group_support.csv": "044de3c2b6acfe795ef04ecefcfccccd26609c726260b8ca655933718f710c00",
+    "opening_summary.json": "439c1e50b35e90ec0fc85f088d4b5ee61caf7e21cc9050ed81f751167c022411"
+  }
+}

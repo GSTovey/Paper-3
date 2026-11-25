@@ -1,0 +1,46 @@
+{
+  "tasks": 27625,
+  "flows": 44590,
+  "unique_sites": 472,
+  "base_wrappers": [
+    "anytls",
+    "hysteria1",
+    "hysteria2",
+    "shadowtls3",
+    "ss",
+    "trojan",
+    "tuic",
+    "vless",
+    "vless-reality",
+    "vmess"
+  ],
+  "by_source": {
+    "recapture-v3/chicago/c1-intervention": 1440,
+    "recapture-v3/chicago/c2-pure-w1": 4503,
+    "recapture-v3/chicago/c3-carrier-family": 3011,
+    "d1-formal-20261104": 2447,
+    "recapture-v3/singapore/c1-intervention": 1439,
+    "recapture-v3/singapore/c2-pure-w1": 4500,
+    "recapture-v3/singapore/c3-carrier-family": 2165,
+    "recapture-v3/tokyo/c1-intervention": 1438,
+    "recapture-v3/tokyo/c2-pure-w1": 4500,
+    "recapture-v3/tokyo/c3-carrier-family": 2182
+  },
+  "by_condition": {
+    "pure": 21359,
+    "top": 6266
+  },
+  "scorable_up": 23344,
+  "scorable_down": 25229,
+  "exclusions": {
+    "not_success_retained": 5113,
+    "sealed_metadata_only": 10035
+  },
+  "view": "request_offset32",
+  "budget": 256,
+  "physical_directions": [
+    "up",
+    "down"
+  ],
+  "confirmation_used": false
+}

@@ -1,0 +1,23 @@
+{
+  "manifest": "/mnt/data/zcx/Vast_World_Traffic_Dataset/Experiments/paper3_min_validation_001/results/vast_full_tcp_endpoint_audit_002/target_flow_candidates_full_001/target_flow_candidates.csv",
+  "events_dir": "/mnt/data/zcx/Vast_World_Traffic_Dataset/Experiments/paper3_min_validation_001/results/vast_full_tcp_endpoint_audit_002/event_sidecar_full_002",
+  "selection": {
+    "all_candidate_rows": 637930,
+    "selected_rows": 99710,
+    "selected_top": 49855,
+    "selected_pure": 49855,
+    "selection_rule": "stable_candidate_hash_first_within_pair_condition"
+  },
+  "oracle_is_diagnostic_only": true,
+  "trajectory_wrapper": "trojan",
+  "metric_rows": 72,
+  "trajectory_rows": 21374,
+  "trajectory_summary_rows": 4,
+  "event_order": "capture_time_order",
+  "arrival_order_available": false,
+  "outputs": [
+    "oracle_transfer_metrics.csv",
+    "trojan_score_trajectories.csv",
+    "trajectory_summary.csv"
+  ]
+}

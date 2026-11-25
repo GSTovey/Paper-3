@@ -1,0 +1,632 @@
+{
+  "execution": {
+    "checked_epoch": 1794908009.5075915,
+    "status": "shared_W2_capture_running",
+    "shared_sites": 60,
+    "sites_per_fold": 12,
+    "base_carrier_cohort_goal": 720,
+    "reused_visits": 118,
+    "reused_complete_pairs": 59,
+    "new_capture_goal": 602,
+    "new_complete_pair_goal": 301,
+    "new_successful_visits": 26,
+    "new_successful_pcaps": 104,
+    "failed_pcap_remnants": 0,
+    "original_estimate": 556,
+    "estimate_correction": "actual registered destination, frozen development membership and current full W2 qualification",
+    "sites": [
+      {
+        "domain": "google.com",
+        "registered_domain": "google.com",
+        "site_fold": 0,
+        "url": "https://www.google.com/",
+        "site_partition": "train"
+      },
+      {
+        "domain": "ubuntu.com",
+        "registered_domain": "ubuntu.com",
+        "site_fold": 0,
+        "url": "https://ubuntu.com/",
+        "site_partition": "dev_v3"
+      },
+      {
+        "domain": "launchdarkly.com",
+        "registered_domain": "launchdarkly.com",
+        "site_fold": 0,
+        "url": "https://launchdarkly.com",
+        "site_partition": "dev_v3"
+      },
+      {
+        "domain": "roblox.com",
+        "registered_domain": "roblox.com",
+        "site_fold": 0,
+        "url": "https://www.roblox.com/",
+        "site_partition": "dev_v3"
+      },
+      {
+        "domain": "itmedia.co.jp",
+        "registered_domain": "itmedia.co.jp",
+        "site_fold": 0,
+        "url": "https://itmedia.co.jp",
+        "site_partition": "dev_v3"
+      },
+      {
+        "domain": "firefox.com",
+        "registered_domain": "firefox.com",
+        "site_fold": 0,
+        "url": "https://firefox.com",
+        "site_partition": "dev_v3"
+      },
+      {
+        "domain": "linktr.ee",
+        "registered_domain": "linktr.ee",
+        "site_fold": 0,
+        "url": "https://linktr.ee",
+        "site_partition": "dev_v3"
+      },
+      {
+        "domain": "vg.no",
+        "registered_domain": "vg.no",
+        "site_fold": 0,
+        "url": "https://vg.no",
+        "site_partition": "dev_v3"
+      },
+      {
+        "domain": "wattpad.com",
+        "registered_domain": "wattpad.com",
+        "site_fold": 0,
+        "url": "https://wattpad.com",
+        "site_partition": "dev_v3"
+      },
+      {
+        "domain": "biblegateway.com",
+        "registered_domain": "biblegateway.com",
+        "site_fold": 0,
+        "url": "https://biblegateway.com",
+        "site_partition": "dev_v3"
+      },
+      {
+        "domain": "ca.gov",
+        "registered_domain": "ca.gov",
+        "site_fold": 0,
+        "url": "https://ca.gov",
+        "site_partition": "train"
+      },
+      {
+        "domain": "cbsnews.com",
+        "registered_domain": "cbsnews.com",
+        "site_fold": 0,
+        "url": "https://cbsnews.com",
+        "site_partition": "train"
+      },
+      {
+        "domain": "mikrotik.com",
+        "registered_domain": "mikrotik.com",
+        "site_fold": 1,
+        "url": "https://mikrotik.com",
+        "site_partition": "dev_v3"
+      },
+      {
+        "domain": "one.com",
+        "registered_domain": "one.com",
+        "site_fold": 1,
+        "url": "https://one.com",
+        "site_partition": "dev_v3"
+      },
+      {
+        "domain": "launchpad.net",
+        "registered_domain": "launchpad.net",
+        "site_fold": 1,
+        "url": "https://launchpad.net",
+        "site_partition": "train"
+      },
+      {
+        "domain": "ui.com",
+        "registered_domain": "ui.com",
+        "site_fold": 1,
+        "url": "https://ui.com/",
+        "site_partition": "dev_v3"
+      },
+      {
+        "domain": "wikipedia.org",
+        "registered_domain": "wikipedia.org",
+        "site_fold": 1,
+        "url": "https://wikipedia.org",
+        "site_partition": "cal"
+      },
+      {
+        "domain": "ntp.org",
+        "registered_domain": "ntp.org",
+        "site_fold": 1,
+        "url": "https://www.ntp.org/",
+        "site_partition": "dev_v3"
+      },
+      {
+        "domain": "mega.co.nz",
+        "registered_domain": "mega.co.nz",
+        "site_fold": 1,
+        "url": "https://mega.co.nz",
+        "site_partition": "dev_v3"
+      },
+      {
+        "domain": "ip-api.com",
+        "registered_domain": "ip-api.com",
+        "site_fold": 1,
+        "url": "https://ip-api.com",
+        "site_partition": "dev_v3"
+      },
+      {
+        "domain": "salesforce.com",
+        "registered_domain": "salesforce.com",
+        "site_fold": 1,
+        "url": "https://salesforce.com",
+        "site_partition": "dev_v3"
+      },
+      {
+        "domain": "deloitte.com",
+        "registered_domain": "deloitte.com",
+        "site_fold": 1,
+        "url": "https://deloitte.com",
+        "site_partition": "dev_v3"
+      },
+      {
+        "domain": "x.com",
+        "registered_domain": "x.com",
+        "site_fold": 1,
+        "url": "https://x.com/",
+        "site_partition": "dev_v3"
+      },
+      {
+        "domain": "cnn.com",
+        "registered_domain": "cnn.com",
+        "site_fold": 1,
+        "url": "https://cnn.com",
+        "site_partition": "train"
+      },
+      {
+        "domain": "stanford.edu",
+        "registered_domain": "stanford.edu",
+        "site_fold": 2,
+        "url": "https://stanford.edu",
+        "site_partition": "train"
+      },
+      {
+        "domain": "tailscale.com",
+        "registered_domain": "tailscale.com",
+        "site_fold": 2,
+        "url": "https://tailscale.com",
+        "site_partition": "dev_v3"
+      },
+      {
+        "domain": "grammarly.com",
+        "registered_domain": "grammarly.com",
+        "site_fold": 2,
+        "url": "https://grammarly.com",
+        "site_partition": "dev_v3"
+      },
+      {
+        "domain": "ea.com",
+        "registered_domain": "ea.com",
+        "site_fold": 2,
+        "url": "https://ea.com",
+        "site_partition": "dev_v3"
+      },
+      {
+        "domain": "ultimate-guitar.com",
+        "registered_domain": "ultimate-guitar.com",
+        "site_fold": 2,
+        "url": "https://ultimate-guitar.com",
+        "site_partition": "dev_v3"
+      },
+      {
+        "domain": "arcgis.com",
+        "registered_domain": "arcgis.com",
+        "site_fold": 2,
+        "url": "https://arcgis.com",
+        "site_partition": "dev_v3"
+      },
+      {
+        "domain": "nist.gov",
+        "registered_domain": "nist.gov",
+        "site_fold": 2,
+        "url": "https://nist.gov",
+        "site_partition": "dev_v3"
+      },
+      {
+        "domain": "example.com",
+        "registered_domain": "example.com",
+        "site_fold": 2,
+        "url": "https://example.com",
+        "site_partition": "dev_v3"
+      },
+      {
+        "domain": "klaviyo.com",
+        "registered_domain": "klaviyo.com",
+        "site_fold": 2,
+        "url": "https://klaviyo.com",
+        "site_partition": "dev_v3"
+      },
+      {
+        "domain": "hubspot.com",
+        "registered_domain": "hubspot.com",
+        "site_fold": 2,
+        "url": "https://hubspot.com",
+        "site_partition": "dev_v3"
+      },
+      {
+        "domain": "indiatimes.com",
+        "registered_domain": "indiatimes.com",
+        "site_fold": 2,
+        "url": "https://indiatimes.com",
+        "site_partition": "dev_v3"
+      },
+      {
+        "domain": "ipify.org",
+        "registered_domain": "ipify.org",
+        "site_fold": 2,
+        "url": "https://www.ipify.org/",
+        "site_partition": "dev_v3"
+      },
+      {
+        "domain": "youtube.com",
+        "registered_domain": "youtube.com",
+        "site_fold": 3,
+        "url": "https://youtube.com",
+        "site_partition": "train"
+      },
+      {
+        "domain": "rustore.ru",
+        "registered_domain": "rustore.ru",
+        "site_fold": 3,
+        "url": "https://rustore.ru",
+        "site_partition": "dev_v3"
+      },
+      {
+        "domain": "playrix.com",
+        "registered_domain": "playrix.com",
+        "site_fold": 3,
+        "url": "https://playrix.com",
+        "site_partition": "dev_v3"
+      },
+      {
+        "domain": "huffpost.com",
+        "registered_domain": "huffpost.com",
+        "site_fold": 3,
+        "url": "https://huffpost.com",
+        "site_partition": "dev_v3"
+      },
+      {
+        "domain": "xnxx.com",
+        "registered_domain": "xnxx.com",
+        "site_fold": 3,
+        "url": "https://xnxx.com",
+        "site_partition": "dev_v3"
+      },
+      {
+        "domain": "telegram.org",
+        "registered_domain": "telegram.org",
+        "site_fold": 3,
+        "url": "https://telegram.org/",
+        "site_partition": "dev_v3"
+      },
+      {
+        "domain": "cpmstar.com",
+        "registered_domain": "cpmstar.com",
+        "site_fold": 3,
+        "url": "https://cpmstar.com",
+        "site_partition": "dev_v3"
+      },
+      {
+        "domain": "mailchimp.com",
+        "registered_domain": "mailchimp.com",
+        "site_fold": 3,
+        "url": "https://mailchimp.com",
+        "site_partition": "cal"
+      },
+      {
+        "domain": "miui.com",
+        "registered_domain": "miui.com",
+        "site_fold": 3,
+        "url": "https://miui.com",
+        "site_partition": "dev_v3"
+      },
+      {
+        "domain": "letsencrypt.org",
+        "registered_domain": "letsencrypt.org",
+        "site_fold": 3,
+        "url": "https://letsencrypt.org/docs/lencr.org/",
+        "site_partition": "dev_v3"
+      },
+      {
+        "domain": "intercom.com",
+        "registered_domain": "intercom.com",
+        "site_fold": 3,
+        "url": "https://intercom.com",
+        "site_partition": "dev_v3"
+      },
+      {
+        "domain": "hbr.org",
+        "registered_domain": "hbr.org",
+        "site_fold": 3,
+        "url": "https://hbr.org",
+        "site_partition": "dev_v3"
+      },
+      {
+        "domain": "mi.com",
+        "registered_domain": "mi.com",
+        "site_fold": 4,
+        "url": "https://mi.com",
+        "site_partition": "dev_v3"
+      },
+      {
+        "domain": "afternic.com",
+        "registered_domain": "afternic.com",
+        "site_fold": 4,
+        "url": "https://afternic.com",
+        "site_partition": "dev_v3"
+      },
+      {
+        "domain": "stumbleupon.com",
+        "registered_domain": "stumbleupon.com",
+        "site_fold": 4,
+        "url": "https://stumbleupon.com",
+        "site_partition": "train"
+      },
+      {
+        "domain": "buzzfeed.com",
+        "registered_domain": "buzzfeed.com",
+        "site_fold": 4,
+        "url": "https://buzzfeed.com",
+        "site_partition": "train"
+      },
+      {
+        "domain": "slideshare.net",
+        "registered_domain": "slideshare.net",
+        "site_fold": 4,
+        "url": "https://slideshare.net",
+        "site_partition": "train"
+      },
+      {
+        "domain": "tinyurl.com",
+        "registered_domain": "tinyurl.com",
+        "site_fold": 4,
+        "url": "https://tinyurl.com",
+        "site_partition": "cal"
+      },
+      {
+        "domain": "vk.ru",
+        "registered_domain": "vk.ru",
+        "site_fold": 4,
+        "url": "https://vk.ru/",
+        "site_partition": "dev_v3"
+      },
+      {
+        "domain": "cornell.edu",
+        "registered_domain": "cornell.edu",
+        "site_fold": 4,
+        "url": "https://cornell.edu",
+        "site_partition": "train"
+      },
+      {
+        "domain": "seznam.cz",
+        "registered_domain": "seznam.cz",
+        "site_fold": 4,
+        "url": "https://seznam.cz",
+        "site_partition": "dev_v3"
+      },
+      {
+        "domain": "whitehouse.gov",
+        "registered_domain": "whitehouse.gov",
+        "site_fold": 4,
+        "url": "https://whitehouse.gov",
+        "site_partition": "dev_v3"
+      },
+      {
+        "domain": "sitemaps.org",
+        "registered_domain": "sitemaps.org",
+        "site_fold": 4,
+        "url": "https://sitemaps.org",
+        "site_partition": "cal"
+      },
+      {
+        "domain": "bing.com",
+        "registered_domain": "bing.com",
+        "site_fold": 4,
+        "url": "https://bing.com",
+        "site_partition": "cal"
+      }
+    ],
+    "regions": [
+      {
+        "region": "chicago",
+        "new_capture_goal": 202,
+        "reused_visits": 38,
+        "new_eligible_visits": 12,
+        "actual_attempts": 14,
+        "failed_attempts": 1,
+        "failed_pcap_remnants": 0,
+        "successful_attempt_ids": [
+          "chicago-c2-w2-site-coverage-ss-w2-slot-47-top-a01",
+          "chicago-c2-w2-site-coverage-ss-w2-slot-47-pure-a01",
+          "chicago-c2-w2-site-coverage-hysteria2-w2-slot-40-top-a02",
+          "chicago-c2-w2-site-coverage-hysteria2-w2-slot-40-pure-a02"
+        ]
+      },
+      {
+        "region": "tokyo",
+        "new_capture_goal": 204,
+        "reused_visits": 36,
+        "new_eligible_visits": 6,
+        "actual_attempts": 6,
+        "failed_attempts": 0,
+        "failed_pcap_remnants": 0,
+        "successful_attempt_ids": [
+          "tokyo-c2-w2-site-coverage-hysteria2-w2-slot-58-pure-a01",
+          "tokyo-c2-w2-site-coverage-hysteria2-w2-slot-58-top-a01",
+          "tokyo-c2-w2-site-coverage-anytls-w2-slot-55-top-a01",
+          "tokyo-c2-w2-site-coverage-anytls-w2-slot-55-pure-a01"
+        ]
+      },
+      {
+        "region": "singapore",
+        "new_capture_goal": 196,
+        "reused_visits": 44,
+        "new_eligible_visits": 8,
+        "actual_attempts": 8,
+        "failed_attempts": 0,
+        "failed_pcap_remnants": 0,
+        "successful_attempt_ids": [
+          "singapore-c2-w2-site-coverage-ss-w2-slot-28-top-a01",
+          "singapore-c2-w2-site-coverage-ss-w2-slot-28-pure-a01",
+          "singapore-c2-w2-site-coverage-vless-w2-slot-20-pure-a01",
+          "singapore-c2-w2-site-coverage-vless-w2-slot-20-top-a01"
+        ]
+      }
+    ],
+    "execution_policy": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/c2-w2-site-coverage/registry/execution.json",
+    "qualified_site_registry": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/c2-w2-site-coverage/registry/shared_sites.json",
+    "interleaved_schedules": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/c2-w2-site-coverage/registry/interleaved_schedules.json",
+    "qualification": {
+      "ready": true,
+      "qualified_sites": 60,
+      "successful_regional_checks": 84,
+      "site_check_goal": 60,
+      "rejected_candidates": 47,
+      "exhausted_slots": []
+    },
+    "validation": {
+      "checked_epoch": 1794904872.2715595,
+      "status": "passed",
+      "tests": 80,
+      "errors": 0,
+      "failures": 0
+    },
+    "loader_guard": {
+      "checked_epoch": 1794905096.9344754,
+      "C6_sealed_no_raw_access": true,
+      "unselected_alias_no_raw_access": true,
+      "model_training_or_scores": false,
+      "path": "/mnt/data/zcx/paper3/code/evaluation/ws0_physical_data.py",
+      "canonical_audit_alias_excluded_before_split_check": true
+    },
+    "service": {
+      "MainPID": "720679",
+      "NRestarts": "0",
+      "ActiveState": "active",
+      "SubState": "running"
+    },
+    "C1_C4": "complete; no resumption",
+    "model_training_or_scores": false,
+    "additional_regression": {
+      "checked_epoch": 1794907050.7717445,
+      "status": "passed",
+      "tests": 83,
+      "returncode": 0,
+      "source": "/mnt/data/zcx/Tor_crawl/reports/scheduler-regression/source",
+      "log": "/mnt/data/zcx/Tor_crawl/reports/w7-feed-size-regression.log"
+    }
+  },
+  "validation": {
+    "checked_epoch": 1794904872.2715595,
+    "status": "passed",
+    "tests": 80,
+    "errors": 0,
+    "failures": 0
+  },
+  "loader_guard": {
+    "checked_epoch": 1794905096.9344754,
+    "C6_sealed_no_raw_access": true,
+    "unselected_alias_no_raw_access": true,
+    "model_training_or_scores": false,
+    "path": "/mnt/data/zcx/paper3/code/evaluation/ws0_physical_data.py",
+    "canonical_audit_alias_excluded_before_split_check": true
+  },
+  "feed_recovery": {
+    "checked_epoch": 1794907358.9451246,
+    "scope": "same-site RSS application QA only",
+    "original_url": "https://public-api.wordpress.com/rest/v1.2/freshly-pressed/feed",
+    "candidate_url": "https://public-api.wordpress.com/rest/v1.2/freshly-pressed/feed?number=3",
+    "result": {
+      "domain": "wordpress.com",
+      "registered_domain": "wordpress.com",
+      "site_partition": "confirm_S0",
+      "feed_urls": [
+        "https://public-api.wordpress.com/rest/v1.2/freshly-pressed/feed?number=3"
+      ],
+      "locator_revision": 4,
+      "kind": "w7",
+      "region": "chicago",
+      "results": {
+        "pure": {
+          "application_ok": true,
+          "url": "https://public-api.wordpress.com/rest/v1.2/freshly-pressed/feed?number=3",
+          "conditional_support": false,
+          "reference_bytes": 45155,
+          "reference_sha256": "c1754cbacbc95f34031c53f0cbc268808f56ed63b91bd0cc2a299313cf56be42",
+          "discovery_revision": 4,
+          "workload_type": "feed_discover",
+          "workload_variant": "default",
+          "duration_seconds": 2.042387317866087
+        },
+        "top": {
+          "application_ok": true,
+          "url": "https://public-api.wordpress.com/rest/v1.2/freshly-pressed/feed?number=3",
+          "conditional_support": false,
+          "reference_bytes": 45155,
+          "reference_sha256": "1896b3af654b8b7caf68691bf320cba5551158e99956827f1faee2647408eba2",
+          "discovery_revision": 4,
+          "workload_type": "feed_discover",
+          "workload_variant": "default",
+          "duration_seconds": 2.9914253428578377
+        }
+      },
+      "start_epoch": 1794907341.6128697,
+      "passed": true,
+      "url": "https://public-api.wordpress.com/rest/v1.2/freshly-pressed/feed?number=3",
+      "conditional_support": false,
+      "end_epoch": 1794907358.9433427
+    },
+    "model_features_or_scores_accessed": false
+  },
+  "feed_formal_verification": {
+    "checked_epoch": 1794907905.91031,
+    "status": "passed",
+    "actual_formal_pair": true,
+    "checks": [
+      {
+        "attempt_id": "tokyo-c6-heldout-workload-W7-vless-u056-top-a02",
+        "task_id": "tokyo-c6-heldout-workload-W7-vless-u056-top",
+        "condition": "top",
+        "eligible": true,
+        "pcap_retained": true,
+        "status": "eligible_task",
+        "application_endpoint_correction": {
+          "registry": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/c6-heldout-workload/registry/feed_endpoint_corrections.json",
+          "original_url": "https://public-api.wordpress.com/rest/v1.2/freshly-pressed/feed",
+          "url": "https://public-api.wordpress.com/rest/v1.2/freshly-pressed/feed?number=3",
+          "qa_epoch": 1794907358.9433427
+        },
+        "raw_directory": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/tokyo/c6-heldout-workload/raw/tokyo-c6-heldout-workload-W7-vless-u056-top-a02"
+      },
+      {
+        "attempt_id": "tokyo-c6-heldout-workload-W7-vless-u056-pure-a02",
+        "task_id": "tokyo-c6-heldout-workload-W7-vless-u056-pure",
+        "condition": "pure",
+        "eligible": true,
+        "pcap_retained": true,
+        "status": "eligible_task",
+        "application_endpoint_correction": {
+          "registry": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/c6-heldout-workload/registry/feed_endpoint_corrections.json",
+          "original_url": "https://public-api.wordpress.com/rest/v1.2/freshly-pressed/feed",
+          "url": "https://public-api.wordpress.com/rest/v1.2/freshly-pressed/feed?number=3",
+          "qa_epoch": 1794907358.9433427
+        },
+        "raw_directory": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/tokyo/c6-heldout-workload/raw/tokyo-c6-heldout-workload-W7-vless-u056-pure-a02"
+      }
+    ],
+    "model_features_or_scores_accessed": false,
+    "verified_pcap_files": 8
+  },
+  "active_workers": "720867 /usr/bin/python3 /mnt/data/zcx/Tor_crawl/code/paper3_interactive_worker.py --region chicago --mode formal --limit 12\n720870 /usr/bin/python3 /mnt/data/zcx/Tor_crawl/code/paper3_interactive_worker.py --region singapore --mode formal --limit 12\n",
+  "stop_markers": []
+}

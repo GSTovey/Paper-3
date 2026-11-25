@@ -1,0 +1,91 @@
+\documentclass[journal]{IEEEtran}
+
+% Core packages from the supplied IEEE Transactions template.
+\usepackage{amsmath,amsfonts}
+\usepackage{algorithmic}
+\usepackage{algorithm}
+\usepackage{array}
+\usepackage[caption=false,font=normalsize,labelfont=sf,textfont=sf]{subfig}
+\usepackage{textcomp}
+\usepackage{stfloats}
+\usepackage{url}
+\usepackage{verbatim}
+\usepackage{graphicx}
+\usepackage{cite}
+
+% Draft-only bilingual support. Compile this mode with XeLaTeX.
+% Remove this package and the bilingual blocks during final English cleanup.
+\usepackage{bilingual-draft}
+
+% Images placed in Figures/ can be referenced by filename.
+\graphicspath{{Figures/}}
+
+\hyphenation{op-tical net-works semi-conduc-tor IEEE-Xplore}
+
+\begin{document}
+
+\title{Paper Title}
+\author{Author Name}
+\maketitle
+
+\begin{zhblock}{paper-title-zh-01}
+% @zh-begin:paper-title-zh-01
+中文标题待填写。
+% @zh-end:paper-title-zh-01
+\end{zhblock}
+
+\begin{enblock}{paper-title-zh-01}{sha256:5525ed94107cfa16a32c0fb67f5216c1589f6bd27b2343d3db7cdda5f2d7bc41}
+% @en-begin:paper-title-zh-01 source_hash=sha256:5525ed94107cfa16a32c0fb67f5216c1589f6bd27b2343d3db7cdda5f2d7bc41
+Paper Title
+% @en-end:paper-title-zh-01
+\end{enblock}
+
+\begin{zhblock}{abstract-main-01}
+% @zh-begin:abstract-main-01
+在此填写论文的中文摘要。
+% @zh-end:abstract-main-01
+\end{zhblock}
+
+\begin{abstract}
+% @en-begin:abstract-main-01 source_hash=sha256:0fd87f6ae993ff30fa23228a74f5020dd82e9f3f4488a61f9a8baf44a5721ed9
+Write the English abstract here.
+% @en-end:abstract-main-01
+\end{abstract}
+
+\begin{zhblock}{keywords-main-01}
+% @zh-begin:keywords-main-01
+中文关键词待填写。
+% @zh-end:keywords-main-01
+\end{zhblock}
+
+\begin{IEEEkeywords}
+% @en-begin:keywords-main-01 source_hash=sha256:574aba88e93c7da86647892c4d18688b91128ea693c15b89993e80afdf631859
+Add English keywords here.
+% @en-end:keywords-main-01
+\end{IEEEkeywords}
+
+% Main text. Keep each section in its own file under Sections/.
+\input{Sections/01-introduction}
+\input{Sections/02-related-work}
+\input{Sections/02-background}
+\input{Sections/03-problem-setting}
+\input{Sections/04-method}
+\input{Sections/05-evaluation}
+\input{Sections/06-discussion}
+\input{Sections/07-conclusion}
+
+% Enable this block when an appendix is needed.
+% \appendices
+% \input{Sections/90-appendix}
+
+% Add acknowledgments when the manuscript is ready for that information.
+% \input{Sections/acknowledgments}
+
+% reference.bib contains verified entries copied from Traffic_Papers.
+\bibliographystyle{IEEEtran}
+\bibliography{reference}
+
+% Enable the biography file when author biographies are ready.
+% \input{Biography/author-biography}
+
+\end{document}

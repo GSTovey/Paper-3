@@ -1,0 +1,27 @@
+{
+  "run_id": "paper3-workload-shortcut-20261112",
+  "registered_utc": "2026-11-12T09:05:42.469249+00:00",
+  "score_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m0-20261112/ws6_stress",
+  "primary_workload": "W4",
+  "primary_view": "request_offset32",
+  "budget": 256,
+  "morphology_score": "z(log1p(same-direction observed event count)) + z(log1p(observed span ms))",
+  "coefficients": [
+    1.0,
+    1.0
+  ],
+  "calibration": "M0 W1 source Pure calibration fold only",
+  "component_controls": [
+    "event_count",
+    "observed_span"
+  ],
+  "model_training": false,
+  "new_classifier_fit": false,
+  "length_features_used": false,
+  "bootstrap_unit": "task_uid",
+  "bootstrap_repetitions": 500,
+  "bootstrap_seed": 42,
+  "no_score_handling": "unresolved, included in risk denominator, excluded from AUROC with classwise coverage",
+  "conclusion_scope": "ordering/threshold and morphology association diagnostics",
+  "rank_correlation_reference": "log1p(event_count)+log1p(observed_span_ms), before source standardization"
+}

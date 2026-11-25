@@ -1,0 +1,70 @@
+{
+  "status": "complete",
+  "files_sha256": {
+    "event_index.jsonl": "98c8b5e2deb44529e031b71fe0cfe67b9a368ec0a434dd47003ea5a99fa3c57c",
+    "exclusions.jsonl": "5b7fd53c636aeb62a169b60d7bb6a5e82eb7c29a5c705f7ce45fb592e6460b58",
+    "features.npy": "46307b71dfcfe9a01450f2d6f6351cb9872aeb2947b5c8f547b9c82547c66bb0",
+    "flow_manifest.jsonl": "fa0fb42ae91d14666195fbc3a52732b31111f92af16b7b554582da72e91a132d",
+    "lengths.npy": "42a73416cfaa48298e366c733a936457c25efb275758d9e431d8f1068eba6436",
+    "new_candidates.jsonl": "2153ab6c3cae939ae8d7123b47a3d430d35b0e5dbfd8d213e9bf60f27d4a0aac",
+    "source_hashes.json": "3e9e082f3ad5dd1e8a133650532a8f724fbf6e43efb0a391e7d0502cd8ddc9dd",
+    "task_manifest.jsonl": "31c84def3afd7c4f94a14c85e50039d76c343048302e7fa4c4c804beaae17406"
+  },
+  "snapshot_sha256": "ae47e79a7b90b56d58f2af28eba7e67a8c817688d09e052ece696de13da9904d",
+  "active_subcohort": {
+    "C4/default": 212,
+    "W1/default": 26945,
+    "W2/default": 1190,
+    "W3/ny_fixed": 1060,
+    "W4/multi_site": 1993,
+    "W4/ny_fixed": 1596,
+    "W5/ny_fixed": 1063
+  },
+  "counts": {
+    "C4": {
+      "tasks": 212,
+      "flows": 2587,
+      "scorable_up_tasks": 211,
+      "scorable_down_tasks": 212
+    },
+    "W1": {
+      "tasks": 26945,
+      "flows": 43330,
+      "scorable_up_tasks": 20900,
+      "scorable_down_tasks": 22100
+    },
+    "W2": {
+      "tasks": 1190,
+      "flows": 4977,
+      "scorable_up_tasks": 1137,
+      "scorable_down_tasks": 1152
+    },
+    "W3": {
+      "tasks": 1060,
+      "flows": 1060,
+      "scorable_up_tasks": 1060,
+      "scorable_down_tasks": 1060
+    },
+    "W4": {
+      "tasks": 3589,
+      "flows": 4862,
+      "scorable_up_tasks": 3582,
+      "scorable_down_tasks": 3169
+    },
+    "W5": {
+      "tasks": 1063,
+      "flows": 2727,
+      "scorable_up_tasks": 1063,
+      "scorable_down_tasks": 1063
+    }
+  },
+  "exclusions": {
+    "effective_domain_reserved": 927,
+    "pair_spans_reserved_or_disjoint_fold": 14
+  },
+  "fold_reassignments_due_to_effective_sites": 2599,
+  "w1_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m0-20261112",
+  "new_events": 7114,
+  "new_candidates": 16598,
+  "protected_inputs_read": false
+}

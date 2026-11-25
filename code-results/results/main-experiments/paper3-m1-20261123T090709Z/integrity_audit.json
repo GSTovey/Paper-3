@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "verified_at": "2026-11-24T05:27:43.777412+00:00",
+  "metric_rows": 194484,
+  "by_method": {
+    "C0": 72672,
+    "M1": 36516,
+    "C1": 71424,
+    "M1-rel": 13872
+  },
+  "counts_and_rates_consistent": true,
+  "strict_summary_json": true,
+  "complete_receipt_hashes_match": true,
+  "sealed_inputs_used": false
+}

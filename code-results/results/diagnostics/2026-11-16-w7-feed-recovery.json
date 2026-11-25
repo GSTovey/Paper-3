@@ -1,0 +1,362 @@
+{
+  "result": {
+    "checked_epoch": 1794795931.973246,
+    "status": "W7_qualified_and_round_unblocked",
+    "qualified_sites": 32,
+    "original_qualified_sites": 20,
+    "new_qualified_sites": 12,
+    "original_candidate_count": 134,
+    "original_candidate_registry_unchanged": true,
+    "heldout_partitions": {
+      "confirm_S0": 11,
+      "confirm_S1": 21
+    },
+    "source_registry": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/c6-heldout-workload/registry/w7_sites.json",
+    "prescreen_report": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/reports/w7_prescreen.json",
+    "validation_report": "/mnt/data/zcx/Tor_crawl/reports/w7-feed-recovery-validation.json",
+    "formal_schedule_tasks": 4880,
+    "formal_pairs": 2440,
+    "workload_counts": {
+      "W4": 2000,
+      "W7": 1200,
+      "W6": 1200,
+      "W2": 480
+    },
+    "all_qualified_sites_passed_ss_pure_and_top": true,
+    "RSS_Atom_max_bytes": 131072,
+    "model_features_or_scores_accessed": false,
+    "sites": [
+      {
+        "domain": "ted.com",
+        "url": "https://blog.ted.com/comments/feed/",
+        "site_partition": "confirm_S0",
+        "region": "tokyo",
+        "pure_bytes": 20915,
+        "top_bytes": 20915,
+        "locator_revision": 3,
+        "conditional_support": true
+      },
+      {
+        "domain": "conviva.com",
+        "url": "https://status.conviva.com/history.atom",
+        "site_partition": "confirm_S1",
+        "region": "chicago",
+        "pure_bytes": 53511,
+        "top_bytes": 53511,
+        "locator_revision": 3,
+        "conditional_support": true
+      },
+      {
+        "domain": "figma.com",
+        "url": "https://status.figma.com/history.atom",
+        "site_partition": "confirm_S1",
+        "region": "chicago",
+        "pure_bytes": 37891,
+        "top_bytes": 37891,
+        "locator_revision": 3,
+        "conditional_support": true
+      },
+      {
+        "domain": "nginx.org",
+        "url": "https://blog.nginx.org/comments/feed",
+        "site_partition": "confirm_S0",
+        "region": "chicago",
+        "pure_bytes": 2456,
+        "top_bytes": 2456,
+        "locator_revision": 2,
+        "conditional_support": true
+      },
+      {
+        "domain": "t-online.de",
+        "url": "https://www.t-online.de/feed.rss",
+        "site_partition": "confirm_S1",
+        "region": "chicago",
+        "pure_bytes": 108702,
+        "top_bytes": 108702,
+        "locator_revision": 1,
+        "conditional_support": false
+      },
+      {
+        "domain": "frontiersin.org",
+        "url": "https://www.frontiersin.org/news/rss",
+        "site_partition": "confirm_S1",
+        "region": "chicago",
+        "pure_bytes": 17493,
+        "top_bytes": 17493,
+        "locator_revision": 3,
+        "conditional_support": false
+      },
+      {
+        "domain": "spiegel.de",
+        "url": "https://www.spiegel.de/schlagzeilen/index.rss",
+        "site_partition": "confirm_S1",
+        "region": "chicago",
+        "pure_bytes": 32417,
+        "top_bytes": 32417,
+        "locator_revision": 1,
+        "conditional_support": false
+      },
+      {
+        "domain": "creativecommons.org",
+        "url": "https://creativecommons.org/comments/feed/",
+        "site_partition": "confirm_S0",
+        "region": "tokyo",
+        "pure_bytes": 844,
+        "top_bytes": 844,
+        "locator_revision": 3,
+        "conditional_support": true
+      },
+      {
+        "domain": "prnewswire.com",
+        "url": "https://www.prnewswire.com/rss/news-releases-list.rss",
+        "site_partition": "confirm_S0",
+        "region": "chicago",
+        "pure_bytes": 41566,
+        "top_bytes": 41566,
+        "locator_revision": 1,
+        "conditional_support": true
+      },
+      {
+        "domain": "gandi.net",
+        "url": "https://news.gandi.net/en/feed/",
+        "site_partition": "confirm_S1",
+        "region": "singapore",
+        "pure_bytes": 92775,
+        "top_bytes": 92775,
+        "locator_revision": 3,
+        "conditional_support": true
+      },
+      {
+        "domain": "npr.org",
+        "url": "https://feeds.npr.org/1002/rss.xml",
+        "site_partition": "confirm_S0",
+        "region": "chicago",
+        "pure_bytes": 14817,
+        "top_bytes": 14817,
+        "locator_revision": 1,
+        "conditional_support": false
+      },
+      {
+        "domain": "eporner.com",
+        "url": "https://www.eporner.com/feed.rss",
+        "site_partition": "confirm_S1",
+        "region": "chicago",
+        "pure_bytes": 15515,
+        "top_bytes": 15990,
+        "locator_revision": 2,
+        "conditional_support": false
+      },
+      {
+        "domain": "welt.de",
+        "url": "https://www.welt.de/feeds/latest.rss",
+        "site_partition": "confirm_S1",
+        "region": "singapore",
+        "pure_bytes": 51636,
+        "top_bytes": 51636,
+        "locator_revision": 3,
+        "conditional_support": false
+      },
+      {
+        "domain": "newrelic.com",
+        "url": "https://newrelic.com/rss.xml",
+        "site_partition": "confirm_S1",
+        "region": "chicago",
+        "pure_bytes": 9550,
+        "top_bytes": 9550,
+        "locator_revision": 1,
+        "conditional_support": true
+      },
+      {
+        "domain": "statcounter.com",
+        "url": "https://blog.statcounter.com/feed/",
+        "site_partition": "confirm_S0",
+        "region": "chicago",
+        "pure_bytes": 8064,
+        "top_bytes": 8064,
+        "locator_revision": 1,
+        "conditional_support": false
+      },
+      {
+        "domain": "redhat.com",
+        "url": "https://www.redhat.com/en/rss.xml",
+        "site_partition": "confirm_S1",
+        "region": "chicago",
+        "pure_bytes": 103491,
+        "top_bytes": 103491,
+        "locator_revision": 1,
+        "conditional_support": false
+      },
+      {
+        "domain": "yahoo.com",
+        "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=AAPL&region=US&lang=en-US",
+        "site_partition": "confirm_S0",
+        "region": "tokyo",
+        "pure_bytes": 11809,
+        "top_bytes": 11809,
+        "locator_revision": 3,
+        "conditional_support": false
+      },
+      {
+        "domain": "arxiv.org",
+        "url": "https://rss.arxiv.org/rss/physics.ed-ph",
+        "site_partition": "confirm_S1",
+        "region": "singapore",
+        "pure_bytes": 924,
+        "top_bytes": 924,
+        "locator_revision": 3,
+        "conditional_support": true
+      },
+      {
+        "domain": "latimes.com",
+        "url": "https://www.latimes.com/index.rss",
+        "site_partition": "confirm_S0",
+        "region": "chicago",
+        "pure_bytes": 57609,
+        "top_bytes": 57609,
+        "locator_revision": 1,
+        "conditional_support": false
+      },
+      {
+        "domain": "pendo.io",
+        "url": "https://status.pendo.io/history.atom",
+        "site_partition": "confirm_S1",
+        "region": "singapore",
+        "pure_bytes": 48718,
+        "top_bytes": 48718,
+        "locator_revision": 3,
+        "conditional_support": true
+      },
+      {
+        "domain": "avast.com",
+        "url": "https://blog.avast.com/rss.xml",
+        "site_partition": "confirm_S1",
+        "region": "chicago",
+        "pure_bytes": 29206,
+        "top_bytes": 29206,
+        "locator_revision": 2,
+        "conditional_support": false
+      },
+      {
+        "domain": "ovhcloud.com",
+        "url": "https://blog.ovhcloud.com/en/feed.xml",
+        "site_partition": "confirm_S1",
+        "region": "chicago",
+        "pure_bytes": 14504,
+        "top_bytes": 14504,
+        "locator_revision": 2,
+        "conditional_support": true
+      },
+      {
+        "domain": "rfc-editor.org",
+        "url": "https://www.rfc-editor.org/rfcrss.xml",
+        "site_partition": "confirm_S1",
+        "region": "chicago",
+        "pure_bytes": 13982,
+        "top_bytes": 13982,
+        "locator_revision": 1,
+        "conditional_support": true
+      },
+      {
+        "domain": "brave.com",
+        "url": "https://brave.com/index.xml",
+        "site_partition": "confirm_S1",
+        "region": "chicago",
+        "pure_bytes": 56473,
+        "top_bytes": 56473,
+        "locator_revision": 1,
+        "conditional_support": true
+      },
+      {
+        "domain": "wordpress.com",
+        "url": "https://public-api.wordpress.com/rest/v1.2/freshly-pressed/feed",
+        "site_partition": "confirm_S0",
+        "region": "chicago",
+        "pure_bytes": 121286,
+        "top_bytes": 121286,
+        "locator_revision": 2,
+        "conditional_support": false
+      },
+      {
+        "domain": "bsky.app",
+        "url": "https://status.bsky.app/history.atom",
+        "site_partition": "confirm_S1",
+        "region": "tokyo",
+        "pure_bytes": 46983,
+        "top_bytes": 46983,
+        "locator_revision": 3,
+        "conditional_support": false
+      },
+      {
+        "domain": "telefonica.de",
+        "url": "https://www.telefonica.de/o2/rss/news?group_id=62;pubdate=1",
+        "site_partition": "confirm_S1",
+        "region": "chicago",
+        "pure_bytes": 20719,
+        "top_bytes": 20719,
+        "locator_revision": 1,
+        "conditional_support": false
+      },
+      {
+        "domain": "youronlinechoices.com",
+        "url": "https://www.youronlinechoices.com/feed",
+        "site_partition": "confirm_S1",
+        "region": "chicago",
+        "pure_bytes": 9216,
+        "top_bytes": 9216,
+        "locator_revision": 1,
+        "conditional_support": true
+      },
+      {
+        "domain": "dropbox.com",
+        "url": "https://status.dropbox.com/history.atom",
+        "site_partition": "confirm_S0",
+        "region": "singapore",
+        "pure_bytes": 29462,
+        "top_bytes": 29462,
+        "locator_revision": 3,
+        "conditional_support": true
+      },
+      {
+        "domain": "stackadapt.com",
+        "url": "https://www.stackadapt.com/main/feed",
+        "site_partition": "confirm_S1",
+        "region": "chicago",
+        "pure_bytes": 14215,
+        "top_bytes": 14215,
+        "locator_revision": 1,
+        "conditional_support": true
+      },
+      {
+        "domain": "akismet.com",
+        "url": "https://akismet.com/feed/",
+        "site_partition": "confirm_S0",
+        "region": "chicago",
+        "pure_bytes": 55118,
+        "top_bytes": 55118,
+        "locator_revision": 1,
+        "conditional_support": true
+      },
+      {
+        "domain": "discord.com",
+        "url": "https://discord.com/blog/rss.xml",
+        "site_partition": "confirm_S1",
+        "region": "chicago",
+        "pure_bytes": 78148,
+        "top_bytes": 78148,
+        "locator_revision": 2,
+        "conditional_support": false
+      }
+    ]
+  },
+  "validation": {
+    "checked_epoch": 1794795835.4730546,
+    "status": "passed",
+    "tests": 56,
+    "errors": 0,
+    "failures": 0,
+    "changed_files": {
+      "paper3_interactive_workloads.py": "1a98ab6f63eb7f5981d2c7df811aab5a122847cb7a9f0377ec58c0532d4fa1a6",
+      "test_paper3_interactive.py": "614a11a864b0547d9058d71da39aa0b32ca69b27b5aa21f656cc2f7593fea952"
+    }
+  }
+}

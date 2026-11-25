@@ -1,0 +1,24 @@
+{
+  "pairs": 49855,
+  "candidate_flows": 637930,
+  "condition_wrapper_counts": {
+    "top/anytls": 21582,
+    "pure/anytls": 21803,
+    "top/hysteria2": 19097,
+    "pure/hysteria2": 18321,
+    "top/mieru": 21179,
+    "pure/mieru": 26905,
+    "top/ss": 1,
+    "pure/ss": 3,
+    "top/trojan": 461195,
+    "pure/trojan": 10008,
+    "top/vless": 19500,
+    "pure/vless": 18336
+  },
+  "failures": [],
+  "flow_labels_unknown": true,
+  "arrival_order_available": false,
+  "manifest_sha256": "23da3c28154cb95ca837d614a1a3da1caf5947a87dbb9afdea249aa86f9976e5",
+  "workers": 32,
+  "timeout_s": 90
+}

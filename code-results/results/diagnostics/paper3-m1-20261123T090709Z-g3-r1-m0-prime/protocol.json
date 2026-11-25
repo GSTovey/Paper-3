@@ -1,0 +1,36 @@
+{
+  "status": "frozen",
+  "frozen_at": "2026-11-23T09:17:54.575221+00:00",
+  "method": "M0-prime",
+  "run_id": "paper3-m1-20261123T090709Z-g3-r1-m0-prime",
+  "base_run": "paper3-m0-prime-20261120T083542Z",
+  "model_run": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m0-prime-20261120T083542Z",
+  "snapshot_sha256": "ae47e79a7b90b56d58f2af28eba7e67a8c817688d09e052ece696de13da9904d",
+  "split_plan_sha256": "e4cfa2e1916a0e14a090639e3df5ec4b0811711d8dde393207c4478e43bb213d",
+  "source_sha256": {
+    "run_rq2_observer_r1.py": "ffda198a3fce21f5691d2f3f9277c9fbf59129a185eee5a75f9808c169499691",
+    "paper3_frozen_checkpoint.py": "236be2d87c04b7e453c8360989b6ad29f7c2aad80dbd609de1234c0454ad26df"
+  },
+  "evaluation_pool": 212,
+  "collection_session_count": 473,
+  "excluded_protected": 261,
+  "starts": [
+    2,
+    4,
+    7,
+    10
+  ],
+  "budgets": [
+    16,
+    32,
+    64,
+    128,
+    256
+  ],
+  "source_threshold": "w1_common",
+  "offset": 32,
+  "state_policy_equivalence": "same anchored causal prefix; no later reset registered",
+  "bootstrap_repetitions": 300,
+  "bootstrap_seed": 42,
+  "sealed_inputs_used": false
+}

@@ -1,0 +1,55 @@
+{
+  "status": "frozen_before_independent_calibration_and_confirmation",
+  "source_run": "paper3-final-models-full-20261106",
+  "target_fpr": 0.01,
+  "pi_upper_grid": [
+    0,
+    0.01,
+    0.05,
+    0.1
+  ],
+  "grouping": [
+    "global",
+    "wrapper",
+    "transport"
+  ],
+  "min_group_size": 100,
+  "target_unlabeled_calibration": "existing calibration sites, all carrier groups scored by the same held-out-wrapper model",
+  "development_evaluation": "target wrapper train sites; model never trained on that wrapper",
+  "confirmation_evaluation": "target wrapper frozen confirmation sites, one frozen diagnostic pass",
+  "prevalence_cases": [
+    "natural collected mixture, pi assumption audited",
+    "label-constructed controlled pi<=.05 simulation; fitter receives scores/groups only"
+  ],
+  "finite_sample_rule": "ceil((n+1)*(1-alpha_mix)); infinity when rank exceeds n",
+  "bound": "Mixture identity requires population tail control and a valid pi upper bound. Finite-sample rank control is marginal under exchangeability. Group fallback controls its reference mixture and gives no wrapper-conditional guarantee.",
+  "flow_dependence": "paired tasks and repeated websites invalidate an unqualified IID flow guarantee; site-clustered uncertainty reported",
+  "models": [
+    "BCE GRU",
+    "class-conditional GRU LLR",
+    "TANDEM order-1 GRU adaptation"
+  ],
+  "views": [
+    "start",
+    "request",
+    "request_offset32"
+  ],
+  "direction_correction": "legacy model up=physical down, legacy model down=physical up",
+  "windows": [
+    16,
+    32,
+    64,
+    128
+  ],
+  "window_stride": 1,
+  "window_extent": "full retained client_outer sequence",
+  "primary_mixture_cases": "aligned horizon256 ever-alert plus all unaligned windows",
+  "first_IAT": "zero at each suffix-reset window",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "training": false,
+  "confirmation_used_for_fitting": false
+}

@@ -1,0 +1,3375 @@
+{
+  "status": "complete",
+  "failure_structure": {
+    "by_workload_carrier_region_label": [
+      {
+        "workload": "W2",
+        "carrier_id": "hysteria1",
+        "region": "chicago",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 23,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W2",
+        "carrier_id": "hysteria1",
+        "region": "chicago",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 23,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W2",
+        "carrier_id": "hysteria1",
+        "region": "singapore",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 28,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W2",
+        "carrier_id": "hysteria1",
+        "region": "singapore",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 28,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W2",
+        "carrier_id": "hysteria1",
+        "region": "tokyo",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 26,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W2",
+        "carrier_id": "hysteria1",
+        "region": "tokyo",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 26,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W2",
+        "carrier_id": "shadowtls3",
+        "region": "chicago",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 31,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W2",
+        "carrier_id": "shadowtls3",
+        "region": "chicago",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 32,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W2",
+        "carrier_id": "shadowtls3",
+        "region": "singapore",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 27,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W2",
+        "carrier_id": "shadowtls3",
+        "region": "singapore",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 27,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W2",
+        "carrier_id": "shadowtls3",
+        "region": "tokyo",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 28,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W2",
+        "carrier_id": "shadowtls3",
+        "region": "tokyo",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 29,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W2",
+        "carrier_id": "tuic",
+        "region": "chicago",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 29,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W2",
+        "carrier_id": "tuic",
+        "region": "chicago",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 29,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W2",
+        "carrier_id": "tuic",
+        "region": "singapore",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 22,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W2",
+        "carrier_id": "tuic",
+        "region": "singapore",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 23,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W2",
+        "carrier_id": "tuic",
+        "region": "tokyo",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 30,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W2",
+        "carrier_id": "tuic",
+        "region": "tokyo",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 32,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W2",
+        "carrier_id": "vless-reality",
+        "region": "chicago",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 26,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W2",
+        "carrier_id": "vless-reality",
+        "region": "chicago",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 28,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W2",
+        "carrier_id": "vless-reality",
+        "region": "singapore",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 21,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W2",
+        "carrier_id": "vless-reality",
+        "region": "singapore",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 21,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W2",
+        "carrier_id": "vless-reality",
+        "region": "tokyo",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 34,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W2",
+        "carrier_id": "vless-reality",
+        "region": "tokyo",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 36,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "anytls",
+        "region": "chicago",
+        "condition": "pure",
+        "scheduled": 33,
+        "attempts": 33,
+        "accepted": 33,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "anytls",
+        "region": "chicago",
+        "condition": "top",
+        "scheduled": 33,
+        "attempts": 35,
+        "accepted": 33,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "anytls",
+        "region": "singapore",
+        "condition": "pure",
+        "scheduled": 33,
+        "attempts": 33,
+        "accepted": 33,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "anytls",
+        "region": "singapore",
+        "condition": "top",
+        "scheduled": 33,
+        "attempts": 35,
+        "accepted": 33,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "anytls",
+        "region": "tokyo",
+        "condition": "pure",
+        "scheduled": 34,
+        "attempts": 36,
+        "accepted": 34,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "anytls",
+        "region": "tokyo",
+        "condition": "top",
+        "scheduled": 34,
+        "attempts": 36,
+        "accepted": 34,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "hysteria1",
+        "region": "chicago",
+        "condition": "pure",
+        "scheduled": 33,
+        "attempts": 33,
+        "accepted": 33,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "hysteria1",
+        "region": "chicago",
+        "condition": "top",
+        "scheduled": 33,
+        "attempts": 37,
+        "accepted": 33,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "hysteria1",
+        "region": "singapore",
+        "condition": "pure",
+        "scheduled": 33,
+        "attempts": 33,
+        "accepted": 33,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "hysteria1",
+        "region": "singapore",
+        "condition": "top",
+        "scheduled": 33,
+        "attempts": 34,
+        "accepted": 33,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "hysteria1",
+        "region": "tokyo",
+        "condition": "pure",
+        "scheduled": 34,
+        "attempts": 34,
+        "accepted": 34,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "hysteria1",
+        "region": "tokyo",
+        "condition": "top",
+        "scheduled": 34,
+        "attempts": 36,
+        "accepted": 34,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "hysteria2",
+        "region": "chicago",
+        "condition": "pure",
+        "scheduled": 33,
+        "attempts": 33,
+        "accepted": 33,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "hysteria2",
+        "region": "chicago",
+        "condition": "top",
+        "scheduled": 33,
+        "attempts": 39,
+        "accepted": 33,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "hysteria2",
+        "region": "singapore",
+        "condition": "pure",
+        "scheduled": 34,
+        "attempts": 41,
+        "accepted": 33,
+        "failed": 1,
+        "no_attempt": 0,
+        "final_failure_status": {
+          "http_unsuccessful": 1
+        }
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "hysteria2",
+        "region": "singapore",
+        "condition": "top",
+        "scheduled": 34,
+        "attempts": 35,
+        "accepted": 34,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "hysteria2",
+        "region": "tokyo",
+        "condition": "pure",
+        "scheduled": 33,
+        "attempts": 33,
+        "accepted": 33,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "hysteria2",
+        "region": "tokyo",
+        "condition": "top",
+        "scheduled": 33,
+        "attempts": 33,
+        "accepted": 33,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "shadowtls3",
+        "region": "chicago",
+        "condition": "pure",
+        "scheduled": 33,
+        "attempts": 33,
+        "accepted": 33,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "shadowtls3",
+        "region": "chicago",
+        "condition": "top",
+        "scheduled": 33,
+        "attempts": 36,
+        "accepted": 33,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "shadowtls3",
+        "region": "singapore",
+        "condition": "pure",
+        "scheduled": 34,
+        "attempts": 43,
+        "accepted": 33,
+        "failed": 1,
+        "no_attempt": 0,
+        "final_failure_status": {
+          "http_unsuccessful": 1
+        }
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "shadowtls3",
+        "region": "singapore",
+        "condition": "top",
+        "scheduled": 34,
+        "attempts": 35,
+        "accepted": 34,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "shadowtls3",
+        "region": "tokyo",
+        "condition": "pure",
+        "scheduled": 33,
+        "attempts": 33,
+        "accepted": 33,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "shadowtls3",
+        "region": "tokyo",
+        "condition": "top",
+        "scheduled": 33,
+        "attempts": 41,
+        "accepted": 32,
+        "failed": 1,
+        "no_attempt": 0,
+        "final_failure_status": {
+          "http_unsuccessful": 1
+        }
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "ss",
+        "region": "chicago",
+        "condition": "pure",
+        "scheduled": 34,
+        "attempts": 34,
+        "accepted": 34,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "ss",
+        "region": "chicago",
+        "condition": "top",
+        "scheduled": 34,
+        "attempts": 37,
+        "accepted": 34,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "ss",
+        "region": "singapore",
+        "condition": "pure",
+        "scheduled": 33,
+        "attempts": 34,
+        "accepted": 33,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "ss",
+        "region": "singapore",
+        "condition": "top",
+        "scheduled": 33,
+        "attempts": 35,
+        "accepted": 33,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "ss",
+        "region": "tokyo",
+        "condition": "pure",
+        "scheduled": 33,
+        "attempts": 33,
+        "accepted": 33,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "ss",
+        "region": "tokyo",
+        "condition": "top",
+        "scheduled": 33,
+        "attempts": 38,
+        "accepted": 33,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "trojan",
+        "region": "chicago",
+        "condition": "pure",
+        "scheduled": 33,
+        "attempts": 34,
+        "accepted": 33,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "trojan",
+        "region": "chicago",
+        "condition": "top",
+        "scheduled": 33,
+        "attempts": 37,
+        "accepted": 33,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "trojan",
+        "region": "singapore",
+        "condition": "pure",
+        "scheduled": 33,
+        "attempts": 33,
+        "accepted": 33,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "trojan",
+        "region": "singapore",
+        "condition": "top",
+        "scheduled": 33,
+        "attempts": 38,
+        "accepted": 33,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "trojan",
+        "region": "tokyo",
+        "condition": "pure",
+        "scheduled": 34,
+        "attempts": 34,
+        "accepted": 34,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "trojan",
+        "region": "tokyo",
+        "condition": "top",
+        "scheduled": 34,
+        "attempts": 38,
+        "accepted": 34,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "tuic",
+        "region": "chicago",
+        "condition": "pure",
+        "scheduled": 34,
+        "attempts": 34,
+        "accepted": 34,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "tuic",
+        "region": "chicago",
+        "condition": "top",
+        "scheduled": 34,
+        "attempts": 38,
+        "accepted": 34,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "tuic",
+        "region": "singapore",
+        "condition": "pure",
+        "scheduled": 33,
+        "attempts": 34,
+        "accepted": 33,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "tuic",
+        "region": "singapore",
+        "condition": "top",
+        "scheduled": 33,
+        "attempts": 36,
+        "accepted": 33,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "tuic",
+        "region": "tokyo",
+        "condition": "pure",
+        "scheduled": 33,
+        "attempts": 33,
+        "accepted": 33,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "tuic",
+        "region": "tokyo",
+        "condition": "top",
+        "scheduled": 33,
+        "attempts": 36,
+        "accepted": 33,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "vless",
+        "region": "chicago",
+        "condition": "pure",
+        "scheduled": 33,
+        "attempts": 33,
+        "accepted": 33,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "vless",
+        "region": "chicago",
+        "condition": "top",
+        "scheduled": 33,
+        "attempts": 36,
+        "accepted": 33,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "vless",
+        "region": "singapore",
+        "condition": "pure",
+        "scheduled": 34,
+        "attempts": 48,
+        "accepted": 32,
+        "failed": 2,
+        "no_attempt": 0,
+        "final_failure_status": {
+          "http_unsuccessful": 2
+        }
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "vless",
+        "region": "singapore",
+        "condition": "top",
+        "scheduled": 34,
+        "attempts": 41,
+        "accepted": 33,
+        "failed": 1,
+        "no_attempt": 0,
+        "final_failure_status": {
+          "http_unsuccessful": 1
+        }
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "vless",
+        "region": "tokyo",
+        "condition": "pure",
+        "scheduled": 33,
+        "attempts": 34,
+        "accepted": 33,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "vless",
+        "region": "tokyo",
+        "condition": "top",
+        "scheduled": 33,
+        "attempts": 39,
+        "accepted": 33,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "vless-reality",
+        "region": "chicago",
+        "condition": "pure",
+        "scheduled": 34,
+        "attempts": 35,
+        "accepted": 34,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "vless-reality",
+        "region": "chicago",
+        "condition": "top",
+        "scheduled": 34,
+        "attempts": 34,
+        "accepted": 34,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "vless-reality",
+        "region": "singapore",
+        "condition": "pure",
+        "scheduled": 33,
+        "attempts": 33,
+        "accepted": 33,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "vless-reality",
+        "region": "singapore",
+        "condition": "top",
+        "scheduled": 33,
+        "attempts": 34,
+        "accepted": 33,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "vless-reality",
+        "region": "tokyo",
+        "condition": "pure",
+        "scheduled": 33,
+        "attempts": 34,
+        "accepted": 33,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "vless-reality",
+        "region": "tokyo",
+        "condition": "top",
+        "scheduled": 33,
+        "attempts": 37,
+        "accepted": 33,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "vmess",
+        "region": "chicago",
+        "condition": "pure",
+        "scheduled": 34,
+        "attempts": 34,
+        "accepted": 34,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "vmess",
+        "region": "chicago",
+        "condition": "top",
+        "scheduled": 34,
+        "attempts": 35,
+        "accepted": 34,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "vmess",
+        "region": "singapore",
+        "condition": "pure",
+        "scheduled": 33,
+        "attempts": 33,
+        "accepted": 33,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "vmess",
+        "region": "singapore",
+        "condition": "top",
+        "scheduled": 33,
+        "attempts": 37,
+        "accepted": 33,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "vmess",
+        "region": "tokyo",
+        "condition": "pure",
+        "scheduled": 33,
+        "attempts": 33,
+        "accepted": 33,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W4",
+        "carrier_id": "vmess",
+        "region": "tokyo",
+        "condition": "top",
+        "scheduled": 33,
+        "attempts": 38,
+        "accepted": 32,
+        "failed": 1,
+        "no_attempt": 0,
+        "final_failure_status": {
+          "http_unsuccessful": 1
+        }
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "anytls",
+        "region": "chicago",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "anytls",
+        "region": "chicago",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "anytls",
+        "region": "singapore",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "anytls",
+        "region": "singapore",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 21,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "anytls",
+        "region": "tokyo",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "anytls",
+        "region": "tokyo",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "hysteria1",
+        "region": "chicago",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "hysteria1",
+        "region": "chicago",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "hysteria1",
+        "region": "singapore",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "hysteria1",
+        "region": "singapore",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "hysteria1",
+        "region": "tokyo",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 19,
+        "accepted": 18,
+        "failed": 1,
+        "no_attempt": 1,
+        "final_failure_status": {
+          "http_unsuccessful": 1
+        }
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "hysteria1",
+        "region": "tokyo",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 19,
+        "accepted": 19,
+        "failed": 0,
+        "no_attempt": 1,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "hysteria2",
+        "region": "chicago",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "hysteria2",
+        "region": "chicago",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "hysteria2",
+        "region": "singapore",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 21,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "hysteria2",
+        "region": "singapore",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "hysteria2",
+        "region": "tokyo",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "hysteria2",
+        "region": "tokyo",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "shadowtls3",
+        "region": "chicago",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "shadowtls3",
+        "region": "chicago",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 21,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "shadowtls3",
+        "region": "singapore",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "shadowtls3",
+        "region": "singapore",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "shadowtls3",
+        "region": "tokyo",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 19,
+        "accepted": 19,
+        "failed": 0,
+        "no_attempt": 1,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "shadowtls3",
+        "region": "tokyo",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 18,
+        "accepted": 18,
+        "failed": 0,
+        "no_attempt": 2,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "ss",
+        "region": "chicago",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "ss",
+        "region": "chicago",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "ss",
+        "region": "singapore",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "ss",
+        "region": "singapore",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "ss",
+        "region": "tokyo",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "ss",
+        "region": "tokyo",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "trojan",
+        "region": "chicago",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 21,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "trojan",
+        "region": "chicago",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "trojan",
+        "region": "singapore",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "trojan",
+        "region": "singapore",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "trojan",
+        "region": "tokyo",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "trojan",
+        "region": "tokyo",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 19,
+        "failed": 1,
+        "no_attempt": 0,
+        "final_failure_status": {
+          "http_unsuccessful": 1
+        }
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "tuic",
+        "region": "chicago",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "tuic",
+        "region": "chicago",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 21,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "tuic",
+        "region": "singapore",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "tuic",
+        "region": "singapore",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "tuic",
+        "region": "tokyo",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "tuic",
+        "region": "tokyo",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "vless",
+        "region": "chicago",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "vless",
+        "region": "chicago",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "vless",
+        "region": "singapore",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "vless",
+        "region": "singapore",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "vless",
+        "region": "tokyo",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 18,
+        "accepted": 18,
+        "failed": 0,
+        "no_attempt": 2,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "vless",
+        "region": "tokyo",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 18,
+        "accepted": 18,
+        "failed": 0,
+        "no_attempt": 2,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "vless-reality",
+        "region": "chicago",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "vless-reality",
+        "region": "chicago",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "vless-reality",
+        "region": "singapore",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "vless-reality",
+        "region": "singapore",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "vless-reality",
+        "region": "tokyo",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "vless-reality",
+        "region": "tokyo",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "vmess",
+        "region": "chicago",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "vmess",
+        "region": "chicago",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "vmess",
+        "region": "singapore",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "vmess",
+        "region": "singapore",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 21,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "vmess",
+        "region": "tokyo",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 18,
+        "accepted": 18,
+        "failed": 0,
+        "no_attempt": 2,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W6",
+        "carrier_id": "vmess",
+        "region": "tokyo",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 18,
+        "accepted": 18,
+        "failed": 0,
+        "no_attempt": 2,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "anytls",
+        "region": "chicago",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "anytls",
+        "region": "chicago",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "anytls",
+        "region": "singapore",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "anytls",
+        "region": "singapore",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 22,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "anytls",
+        "region": "tokyo",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 19,
+        "accepted": 19,
+        "failed": 0,
+        "no_attempt": 1,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "anytls",
+        "region": "tokyo",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 19,
+        "accepted": 18,
+        "failed": 1,
+        "no_attempt": 1,
+        "final_failure_status": {
+          "http_unsuccessful": 1
+        }
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "hysteria1",
+        "region": "chicago",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "hysteria1",
+        "region": "chicago",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "hysteria1",
+        "region": "singapore",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "hysteria1",
+        "region": "singapore",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "hysteria1",
+        "region": "tokyo",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "hysteria1",
+        "region": "tokyo",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 19,
+        "failed": 1,
+        "no_attempt": 0,
+        "final_failure_status": {
+          "http_unsuccessful": 1
+        }
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "hysteria2",
+        "region": "chicago",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "hysteria2",
+        "region": "chicago",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 21,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "hysteria2",
+        "region": "singapore",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 22,
+        "accepted": 19,
+        "failed": 1,
+        "no_attempt": 0,
+        "final_failure_status": {
+          "http_unsuccessful": 1
+        }
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "hysteria2",
+        "region": "singapore",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "hysteria2",
+        "region": "tokyo",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "hysteria2",
+        "region": "tokyo",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "shadowtls3",
+        "region": "chicago",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "shadowtls3",
+        "region": "chicago",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 21,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "shadowtls3",
+        "region": "singapore",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 21,
+        "accepted": 19,
+        "failed": 1,
+        "no_attempt": 0,
+        "final_failure_status": {
+          "http_unsuccessful": 1
+        }
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "shadowtls3",
+        "region": "singapore",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 21,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "shadowtls3",
+        "region": "tokyo",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "shadowtls3",
+        "region": "tokyo",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "ss",
+        "region": "chicago",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "ss",
+        "region": "chicago",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 21,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "ss",
+        "region": "singapore",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 22,
+        "accepted": 19,
+        "failed": 1,
+        "no_attempt": 0,
+        "final_failure_status": {
+          "http_unsuccessful": 1
+        }
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "ss",
+        "region": "singapore",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "ss",
+        "region": "tokyo",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 18,
+        "accepted": 18,
+        "failed": 0,
+        "no_attempt": 2,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "ss",
+        "region": "tokyo",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 18,
+        "accepted": 17,
+        "failed": 1,
+        "no_attempt": 2,
+        "final_failure_status": {
+          "http_unsuccessful": 1
+        }
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "trojan",
+        "region": "chicago",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "trojan",
+        "region": "chicago",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "trojan",
+        "region": "singapore",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "trojan",
+        "region": "singapore",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "trojan",
+        "region": "tokyo",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 19,
+        "failed": 1,
+        "no_attempt": 0,
+        "final_failure_status": {
+          "http_unsuccessful": 1
+        }
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "trojan",
+        "region": "tokyo",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 19,
+        "failed": 1,
+        "no_attempt": 0,
+        "final_failure_status": {
+          "http_unsuccessful": 1
+        }
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "tuic",
+        "region": "chicago",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "tuic",
+        "region": "chicago",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "tuic",
+        "region": "singapore",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 22,
+        "accepted": 19,
+        "failed": 1,
+        "no_attempt": 0,
+        "final_failure_status": {
+          "http_unsuccessful": 1
+        }
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "tuic",
+        "region": "singapore",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "tuic",
+        "region": "tokyo",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 19,
+        "accepted": 18,
+        "failed": 1,
+        "no_attempt": 1,
+        "final_failure_status": {
+          "capture_or_transport_failed": 1
+        }
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "tuic",
+        "region": "tokyo",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 19,
+        "accepted": 19,
+        "failed": 0,
+        "no_attempt": 1,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "vless",
+        "region": "chicago",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "vless",
+        "region": "chicago",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 23,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "vless",
+        "region": "singapore",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 22,
+        "accepted": 19,
+        "failed": 1,
+        "no_attempt": 0,
+        "final_failure_status": {
+          "http_unsuccessful": 1
+        }
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "vless",
+        "region": "singapore",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 21,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "vless",
+        "region": "tokyo",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 19,
+        "failed": 0,
+        "no_attempt": 1,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "vless",
+        "region": "tokyo",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 18,
+        "failed": 1,
+        "no_attempt": 1,
+        "final_failure_status": {
+          "http_unsuccessful": 1
+        }
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "vless-reality",
+        "region": "chicago",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "vless-reality",
+        "region": "chicago",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 21,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "vless-reality",
+        "region": "singapore",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 19,
+        "failed": 1,
+        "no_attempt": 0,
+        "final_failure_status": {
+          "http_unsuccessful": 1
+        }
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "vless-reality",
+        "region": "singapore",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "vless-reality",
+        "region": "tokyo",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 17,
+        "accepted": 17,
+        "failed": 0,
+        "no_attempt": 3,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "vless-reality",
+        "region": "tokyo",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 17,
+        "accepted": 16,
+        "failed": 1,
+        "no_attempt": 3,
+        "final_failure_status": {
+          "http_unsuccessful": 1
+        }
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "vmess",
+        "region": "chicago",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 21,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "vmess",
+        "region": "chicago",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 22,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "vmess",
+        "region": "singapore",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 22,
+        "accepted": 19,
+        "failed": 1,
+        "no_attempt": 0,
+        "final_failure_status": {
+          "http_unsuccessful": 1
+        }
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "vmess",
+        "region": "singapore",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 22,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "vmess",
+        "region": "tokyo",
+        "condition": "pure",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 20,
+        "failed": 0,
+        "no_attempt": 0,
+        "final_failure_status": {}
+      },
+      {
+        "workload": "W7",
+        "carrier_id": "vmess",
+        "region": "tokyo",
+        "condition": "top",
+        "scheduled": 20,
+        "attempts": 20,
+        "accepted": 19,
+        "failed": 1,
+        "no_attempt": 0,
+        "final_failure_status": {
+          "http_unsuccessful": 1
+        }
+      }
+    ],
+    "top_site_concentration": [
+      {
+        "workload": "W4",
+        "region": "all_regions",
+        "final_failures": 3,
+        "scheduled": 1000,
+        "sites_with_failures": 3,
+        "top_1_share": 0.3333333333333333,
+        "top_5_share": 1.0,
+        "ranked_site_counts_no_identity": [
+          {
+            "failed": 1,
+            "scheduled": 10,
+            "failure_rate": 0.1
+          },
+          {
+            "failed": 1,
+            "scheduled": 10,
+            "failure_rate": 0.1
+          },
+          {
+            "failed": 1,
+            "scheduled": 10,
+            "failure_rate": 0.1
+          }
+        ]
+      },
+      {
+        "workload": "W4",
+        "region": "chicago",
+        "final_failures": 0,
+        "scheduled": 334,
+        "sites_with_failures": 0,
+        "top_1_share": null,
+        "top_5_share": null,
+        "ranked_site_counts_no_identity": []
+      },
+      {
+        "workload": "W4",
+        "region": "singapore",
+        "final_failures": 1,
+        "scheduled": 333,
+        "sites_with_failures": 1,
+        "top_1_share": 1.0,
+        "top_5_share": 1.0,
+        "ranked_site_counts_no_identity": [
+          {
+            "failed": 1,
+            "scheduled": 3,
+            "failure_rate": 0.3333333333333333
+          }
+        ]
+      },
+      {
+        "workload": "W4",
+        "region": "tokyo",
+        "final_failures": 2,
+        "scheduled": 333,
+        "sites_with_failures": 2,
+        "top_1_share": 0.5,
+        "top_5_share": 1.0,
+        "ranked_site_counts_no_identity": [
+          {
+            "failed": 1,
+            "scheduled": 3,
+            "failure_rate": 0.3333333333333333
+          },
+          {
+            "failed": 1,
+            "scheduled": 4,
+            "failure_rate": 0.25
+          }
+        ]
+      },
+      {
+        "workload": "W7",
+        "region": "all_regions",
+        "final_failures": 7,
+        "scheduled": 600,
+        "sites_with_failures": 6,
+        "top_1_share": 0.2857142857142857,
+        "top_5_share": 0.8571428571428571,
+        "ranked_site_counts_no_identity": [
+          {
+            "failed": 2,
+            "scheduled": 20,
+            "failure_rate": 0.1
+          },
+          {
+            "failed": 1,
+            "scheduled": 20,
+            "failure_rate": 0.05
+          },
+          {
+            "failed": 1,
+            "scheduled": 20,
+            "failure_rate": 0.05
+          },
+          {
+            "failed": 1,
+            "scheduled": 20,
+            "failure_rate": 0.05
+          },
+          {
+            "failed": 1,
+            "scheduled": 20,
+            "failure_rate": 0.05
+          }
+        ]
+      },
+      {
+        "workload": "W7",
+        "region": "chicago",
+        "final_failures": 0,
+        "scheduled": 200,
+        "sites_with_failures": 0,
+        "top_1_share": null,
+        "top_5_share": null,
+        "ranked_site_counts_no_identity": []
+      },
+      {
+        "workload": "W7",
+        "region": "singapore",
+        "final_failures": 0,
+        "scheduled": 200,
+        "sites_with_failures": 0,
+        "top_1_share": null,
+        "top_5_share": null,
+        "ranked_site_counts_no_identity": []
+      },
+      {
+        "workload": "W7",
+        "region": "tokyo",
+        "final_failures": 7,
+        "scheduled": 200,
+        "sites_with_failures": 6,
+        "top_1_share": 0.2857142857142857,
+        "top_5_share": 0.8571428571428571,
+        "ranked_site_counts_no_identity": [
+          {
+            "failed": 2,
+            "scheduled": 7,
+            "failure_rate": 0.2857142857142857
+          },
+          {
+            "failed": 1,
+            "scheduled": 6,
+            "failure_rate": 0.16666666666666666
+          },
+          {
+            "failed": 1,
+            "scheduled": 7,
+            "failure_rate": 0.14285714285714285
+          },
+          {
+            "failed": 1,
+            "scheduled": 7,
+            "failure_rate": 0.14285714285714285
+          },
+          {
+            "failed": 1,
+            "scheduled": 7,
+            "failure_rate": 0.14285714285714285
+          }
+        ]
+      }
+    ],
+    "c6_source": "schedule and application acceptance journals only; no endpoint or per-attempt output",
+    "c6_journal_accepted": {
+      "W6": 1185,
+      "W7": 1168
+    },
+    "c6_expected_accepted": {
+      "W6": 1185,
+      "W7": 1168
+    },
+    "c6_pcap_read": false,
+    "c6_sealed_manifest_read": false,
+    "input_sha256": {
+      "/mnt/data/zcx/Tor_crawl/data/recapture-v3/c5-workload-train/metadata/accepted_capture_manifest.json": "45ff9f33a83439a55a6083ca4dbf96da45bda1dff5f91855778e3955e718c5d1",
+      "/mnt/data/zcx/Tor_crawl/data/recapture-v3/c5-workload-train/metadata/accepted_anchor_manifest.json": "7a79366727eab13cd19c51d3219c7f2a2abb28dfd64c52400b9a3c96194c90c0",
+      "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/chicago/c5-workload-train/metadata/schedule.json": "bb9c25b6b353da2190d7ef46b49da8b0c9ad6e6d3983c91ca92fe90a2fcb086a",
+      "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/chicago/c5-workload-train/metadata/attempts.jsonl": "ea988ae69950be8ba3e80175d6552467400d4095ae5d9cb4890debeaa9d0354b",
+      "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/chicago/c6-heldout-workload/metadata/schedule.json": "f6ca0c18ee55fa7ea79f545fb17720b9a5d60b0b3d42a62bb416341f58654ec0",
+      "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/chicago/c6-heldout-workload/metadata/attempts.jsonl": "ad2f31d8d33ae40e1a51b2a7f3c9572545ddb466da40ca74e3fbbe3fbe821e27",
+      "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/tokyo/c5-workload-train/metadata/schedule.json": "16a23a727bcae54457c7c776512021d72c74ad2916575496c7f2695f96128190",
+      "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/tokyo/c5-workload-train/metadata/attempts.jsonl": "5fc7dec71f5cda26c014225d8c39860a2a466754e5906d14507cc1803b55abb4",
+      "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/tokyo/c6-heldout-workload/metadata/schedule.json": "b1ca2a609aa5b45083b677eca054ec4929773abec43a85aea09448c06177ba2c",
+      "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/tokyo/c6-heldout-workload/metadata/attempts.jsonl": "e56d778973da6ed4e4a3b246055589adde989e0286d85dd808c249aab9f8f679",
+      "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/singapore/c5-workload-train/metadata/schedule.json": "7cc093f98d4813e508d8da02ad71de901e91dcfb57ef055fa5e54d86ba56ac74",
+      "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/singapore/c5-workload-train/metadata/attempts.jsonl": "e4e8709ccf6831c6c16fe6d06f38f02f7519897b88e73f4e30be6532ca81a89c",
+      "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/singapore/c6-heldout-workload/metadata/schedule.json": "b3b4d943c486a47a0ef4418e5c59a1ac97d972e24c0fb5448148802ca5b6e5a7",
+      "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/singapore/c6-heldout-workload/metadata/attempts.jsonl": "e4476482a6a7cde52de23000a0fa8c52b094d9b77526f83736cd58525c8cfde1"
+    }
+  },
+  "anchors": {
+    "accepted_by_region": {
+      "chicago": 80,
+      "tokyo": 80,
+      "singapore": 80
+    },
+    "eligible_after_protected_site_exclusion": 240,
+    "comparable_region": "chicago",
+    "same_listener_groups": 56,
+    "identical_server_hash_groups": 56,
+    "anchor_listener_match": 56,
+    "core_listener_match": 119,
+    "exact_hash_anchor_matches": 56,
+    "exact_hash_core_matches": 119,
+    "quantiles": [
+      0.1,
+      0.5,
+      0.9
+    ],
+    "distribution_by_carrier_condition": [
+      {
+        "carrier": "ss",
+        "condition": "pure",
+        "anchor_listener_match": {
+          "attempts": 14,
+          "attributed_connections": 29,
+          "candidate_connections": 29,
+          "attribution_coverage": 1.0,
+          "up": {
+            "events": [
+              14.0,
+              16.0,
+              113.6
+            ],
+            "span_seconds": [
+              0.787548828125,
+              1.4586379528045654,
+              2.690874147415161
+            ],
+            "median_frame_length": [
+              66.0,
+              66.0,
+              78.0
+            ]
+          },
+          "down": {
+            "events": [
+              12.8,
+              15.0,
+              184.2
+            ],
+            "span_seconds": [
+              0.7828689575195312,
+              1.0963239669799805,
+              2.4001562118530275
+            ],
+            "median_frame_length": [
+              78.0,
+              628.0,
+              1354.0
+            ]
+          }
+        },
+        "core_listener_match": {
+          "attempts": 31,
+          "attributed_connections": 66,
+          "candidate_connections": 69,
+          "attribution_coverage": 0.9565217391304348,
+          "up": {
+            "events": [
+              14.0,
+              16.0,
+              102.0
+            ],
+            "span_seconds": [
+              0.8220640420913696,
+              1.1955654621124268,
+              2.3410274982452393
+            ],
+            "median_frame_length": [
+              66.0,
+              78.0,
+              78.0
+            ]
+          },
+          "down": {
+            "events": [
+              12.5,
+              14.0,
+              180.0
+            ],
+            "span_seconds": [
+              0.7680709362030029,
+              1.1424570083618164,
+              2.0481200218200684
+            ],
+            "median_frame_length": [
+              74.0,
+              424.75,
+              1354.0
+            ]
+          }
+        },
+        "anchor_identical_server_hash": {
+          "attempts": 14,
+          "attributed_connections": 29,
+          "candidate_connections": 29,
+          "attribution_coverage": 1.0,
+          "up": {
+            "events": [
+              14.0,
+              16.0,
+              113.6
+            ],
+            "span_seconds": [
+              0.787548828125,
+              1.4586379528045654,
+              2.690874147415161
+            ],
+            "median_frame_length": [
+              66.0,
+              66.0,
+              78.0
+            ]
+          },
+          "down": {
+            "events": [
+              12.8,
+              15.0,
+              184.2
+            ],
+            "span_seconds": [
+              0.7828689575195312,
+              1.0963239669799805,
+              2.4001562118530275
+            ],
+            "median_frame_length": [
+              78.0,
+              628.0,
+              1354.0
+            ]
+          }
+        },
+        "core_identical_server_hash": {
+          "attempts": 31,
+          "attributed_connections": 66,
+          "candidate_connections": 69,
+          "attribution_coverage": 0.9565217391304348,
+          "up": {
+            "events": [
+              14.0,
+              16.0,
+              102.0
+            ],
+            "span_seconds": [
+              0.8220640420913696,
+              1.1955654621124268,
+              2.3410274982452393
+            ],
+            "median_frame_length": [
+              66.0,
+              78.0,
+              78.0
+            ]
+          },
+          "down": {
+            "events": [
+              12.5,
+              14.0,
+              180.0
+            ],
+            "span_seconds": [
+              0.7680709362030029,
+              1.1424570083618164,
+              2.0481200218200684
+            ],
+            "median_frame_length": [
+              74.0,
+              424.75,
+              1354.0
+            ]
+          }
+        }
+      },
+      {
+        "carrier": "ss",
+        "condition": "top",
+        "anchor_listener_match": {
+          "attempts": 14,
+          "attributed_connections": 31,
+          "candidate_connections": 31,
+          "attribution_coverage": 1.0,
+          "up": {
+            "events": [
+              14.0,
+              55.0,
+              108.0
+            ],
+            "span_seconds": [
+              3.864046835899353,
+              6.282918453216553,
+              11.545355916023254
+            ],
+            "median_frame_length": [
+              66.0,
+              94.0,
+              636.0
+            ]
+          },
+          "down": {
+            "events": [
+              20.0,
+              77.0,
+              178.0
+            ],
+            "span_seconds": [
+              3.691887354850769,
+              6.444674372673035,
+              11.516203927993775
+            ],
+            "median_frame_length": [
+              175.25000000000003,
+              636.0,
+              1354.0
+            ]
+          }
+        },
+        "core_listener_match": {
+          "attempts": 30,
+          "attributed_connections": 63,
+          "candidate_connections": 63,
+          "attribution_coverage": 1.0,
+          "up": {
+            "events": [
+              0.0,
+              49.0,
+              133.8
+            ],
+            "span_seconds": [
+              1.6061908245086671,
+              5.092596054077148,
+              8.757602500915528
+            ],
+            "median_frame_length": [
+              66.0,
+              86.0,
+              636.0
+            ]
+          },
+          "down": {
+            "events": [
+              0.20000000000000018,
+              67.0,
+              174.60000000000002
+            ],
+            "span_seconds": [
+              0.4434624910354614,
+              5.012627005577087,
+              8.728833436965942
+            ],
+            "median_frame_length": [
+              75.0,
+              636.0,
+              1354.0
+            ]
+          }
+        },
+        "anchor_identical_server_hash": {
+          "attempts": 14,
+          "attributed_connections": 31,
+          "candidate_connections": 31,
+          "attribution_coverage": 1.0,
+          "up": {
+            "events": [
+              14.0,
+              55.0,
+              108.0
+            ],
+            "span_seconds": [
+              3.864046835899353,
+              6.282918453216553,
+              11.545355916023254
+            ],
+            "median_frame_length": [
+              66.0,
+              94.0,
+              636.0
+            ]
+          },
+          "down": {
+            "events": [
+              20.0,
+              77.0,
+              178.0
+            ],
+            "span_seconds": [
+              3.691887354850769,
+              6.444674372673035,
+              11.516203927993775
+            ],
+            "median_frame_length": [
+              175.25000000000003,
+              636.0,
+              1354.0
+            ]
+          }
+        },
+        "core_identical_server_hash": {
+          "attempts": 30,
+          "attributed_connections": 63,
+          "candidate_connections": 63,
+          "attribution_coverage": 1.0,
+          "up": {
+            "events": [
+              0.0,
+              49.0,
+              133.8
+            ],
+            "span_seconds": [
+              1.6061908245086671,
+              5.092596054077148,
+              8.757602500915528
+            ],
+            "median_frame_length": [
+              66.0,
+              86.0,
+              636.0
+            ]
+          },
+          "down": {
+            "events": [
+              0.20000000000000018,
+              67.0,
+              174.60000000000002
+            ],
+            "span_seconds": [
+              0.4434624910354614,
+              5.012627005577087,
+              8.728833436965942
+            ],
+            "median_frame_length": [
+              75.0,
+              636.0,
+              1354.0
+            ]
+          }
+        }
+      },
+      {
+        "carrier": "trojan",
+        "condition": "pure",
+        "anchor_listener_match": {
+          "attempts": 14,
+          "attributed_connections": 29,
+          "candidate_connections": 29,
+          "attribution_coverage": 1.0,
+          "up": {
+            "events": [
+              18.0,
+              19.0,
+              110.59999999999998
+            ],
+            "span_seconds": [
+              1.2731834411621095,
+              1.6417880058288574,
+              3.003524875640869
+            ],
+            "median_frame_length": [
+              66.0,
+              78.0,
+              82.4
+            ]
+          },
+          "down": {
+            "events": [
+              16.0,
+              21.0,
+              187.2
+            ],
+            "span_seconds": [
+              1.024561357498169,
+              1.3733818531036377,
+              2.752339553833007
+            ],
+            "median_frame_length": [
+              78.0,
+              690.0,
+              1354.0
+            ]
+          }
+        },
+        "core_listener_match": {
+          "attempts": 29,
+          "attributed_connections": 63,
+          "candidate_connections": 63,
+          "attribution_coverage": 1.0,
+          "up": {
+            "events": [
+              18.2,
+              21.0,
+              95.20000000000014
+            ],
+            "span_seconds": [
+              1.254971694946289,
+              1.5555729866027832,
+              2.7399938583374026
+            ],
+            "median_frame_length": [
+              66.0,
+              78.0,
+              84.0
+            ]
+          },
+          "down": {
+            "events": [
+              17.0,
+              20.0,
+              168.20000000000033
+            ],
+            "span_seconds": [
+              1.0061288356781006,
+              1.3130769729614258,
+              2.3878243446350105
+            ],
+            "median_frame_length": [
+              78.0,
+              157.5,
+              1354.0
+            ]
+          }
+        },
+        "anchor_identical_server_hash": {
+          "attempts": 14,
+          "attributed_connections": 29,
+          "candidate_connections": 29,
+          "attribution_coverage": 1.0,
+          "up": {
+            "events": [
+              18.0,
+              19.0,
+              110.59999999999998
+            ],
+            "span_seconds": [
+              1.2731834411621095,
+              1.6417880058288574,
+              3.003524875640869
+            ],
+            "median_frame_length": [
+              66.0,
+              78.0,
+              82.4
+            ]
+          },
+          "down": {
+            "events": [
+              16.0,
+              21.0,
+              187.2
+            ],
+            "span_seconds": [
+              1.024561357498169,
+              1.3733818531036377,
+              2.752339553833007
+            ],
+            "median_frame_length": [
+              78.0,
+              690.0,
+              1354.0
+            ]
+          }
+        },
+        "core_identical_server_hash": {
+          "attempts": 29,
+          "attributed_connections": 63,
+          "candidate_connections": 63,
+          "attribution_coverage": 1.0,
+          "up": {
+            "events": [
+              18.2,
+              21.0,
+              95.20000000000014
+            ],
+            "span_seconds": [
+              1.254971694946289,
+              1.5555729866027832,
+              2.7399938583374026
+            ],
+            "median_frame_length": [
+              66.0,
+              78.0,
+              84.0
+            ]
+          },
+          "down": {
+            "events": [
+              17.0,
+              20.0,
+              168.20000000000033
+            ],
+            "span_seconds": [
+              1.0061288356781006,
+              1.3130769729614258,
+              2.3878243446350105
+            ],
+            "median_frame_length": [
+              78.0,
+              157.5,
+              1354.0
+            ]
+          }
+        }
+      },
+      {
+        "carrier": "trojan",
+        "condition": "top",
+        "anchor_listener_match": {
+          "attempts": 14,
+          "attributed_connections": 28,
+          "candidate_connections": 28,
+          "attribution_coverage": 1.0,
+          "up": {
+            "events": [
+              16.6,
+              57.5,
+              136.0
+            ],
+            "span_seconds": [
+              2.2615580320358277,
+              6.053560018539429,
+              10.330697798728943
+            ],
+            "median_frame_length": [
+              66.0,
+              78.0,
+              624.0
+            ]
+          },
+          "down": {
+            "events": [
+              29.1,
+              78.5,
+              191.10000000000002
+            ],
+            "span_seconds": [
+              2.286856436729431,
+              6.282986998558044,
+              10.401127767562867
+            ],
+            "median_frame_length": [
+              193.40000000000003,
+              1044.0,
+              1354.0
+            ]
+          }
+        },
+        "core_listener_match": {
+          "attempts": 29,
+          "attributed_connections": 61,
+          "candidate_connections": 61,
+          "attribution_coverage": 1.0,
+          "up": {
+            "events": [
+              0.0,
+              43.0,
+              144.0
+            ],
+            "span_seconds": [
+              2.839628505706787,
+              4.938832998275757,
+              8.441418790817266
+            ],
+            "median_frame_length": [
+              66.0,
+              86.0,
+              624.0
+            ]
+          },
+          "down": {
+            "events": [
+              0.0,
+              60.0,
+              185.0
+            ],
+            "span_seconds": [
+              2.8331624031066895,
+              4.935809850692749,
+              8.667042636871344
+            ],
+            "median_frame_length": [
+              243.2,
+              624.0,
+              1354.0
+            ]
+          }
+        },
+        "anchor_identical_server_hash": {
+          "attempts": 14,
+          "attributed_connections": 28,
+          "candidate_connections": 28,
+          "attribution_coverage": 1.0,
+          "up": {
+            "events": [
+              16.6,
+              57.5,
+              136.0
+            ],
+            "span_seconds": [
+              2.2615580320358277,
+              6.053560018539429,
+              10.330697798728943
+            ],
+            "median_frame_length": [
+              66.0,
+              78.0,
+              624.0
+            ]
+          },
+          "down": {
+            "events": [
+              29.1,
+              78.5,
+              191.10000000000002
+            ],
+            "span_seconds": [
+              2.286856436729431,
+              6.282986998558044,
+              10.401127767562867
+            ],
+            "median_frame_length": [
+              193.40000000000003,
+              1044.0,
+              1354.0
+            ]
+          }
+        },
+        "core_identical_server_hash": {
+          "attempts": 29,
+          "attributed_connections": 61,
+          "candidate_connections": 61,
+          "attribution_coverage": 1.0,
+          "up": {
+            "events": [
+              0.0,
+              43.0,
+              144.0
+            ],
+            "span_seconds": [
+              2.839628505706787,
+              4.938832998275757,
+              8.441418790817266
+            ],
+            "median_frame_length": [
+              66.0,
+              86.0,
+              624.0
+            ]
+          },
+          "down": {
+            "events": [
+              0.0,
+              60.0,
+              185.0
+            ],
+            "span_seconds": [
+              2.8331624031066895,
+              4.935809850692749,
+              8.667042636871344
+            ],
+            "median_frame_length": [
+              243.2,
+              624.0,
+              1354.0
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

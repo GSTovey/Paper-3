@@ -1,0 +1,118 @@
+{
+  "observed_epoch": 1793764323.7013645,
+  "dataset_root": "/mnt/data/zcx/Tor_crawl/data/recapture-v2/d1-formal-20261104",
+  "service": "MainPID=3948677\nExecMainStartTimestamp=Wed 2026-11-04 11:48:49 CST\nActiveState=active\nSubState=running\n",
+  "planned_attempts": 12000,
+  "finished_attempts": 8,
+  "eligible_attempts": 6,
+  "statuses": {
+    "eligible_task": 6,
+    "http_unsuccessful": 2
+  },
+  "collector_sha256": "f985f39bb7aa42e47a9adf1a618dc48cb657787d140208748c8239699933cd8b",
+  "repository_commit": "8908366cfc298763ed9ca388970da20d5864e00d",
+  "recent": [
+    {
+      "attempt_id": "r01-s0082-hysteria2-pure-a01",
+      "domain": "youtube-nocookie.com",
+      "condition": "pure",
+      "status": "http_unsuccessful",
+      "quality_checks": {
+        "client_outer": true,
+        "client_outer_frame_size": true,
+        "pre": true,
+        "vps_ingress": true,
+        "vps_ingress_frame_size": true,
+        "vps_egress": true,
+        "vps_egress_frame_size": true,
+        "cross_view_overlap": true,
+        "server_connection_log": true
+      },
+      "errors": [],
+      "http_status": null,
+      "pcap_bytes": {
+        "client_outer": 25420,
+        "pre": 10923,
+        "vps_ingress": 25337,
+        "vps_egress": 10477
+      }
+    },
+    {
+      "attempt_id": "r01-s0082-hysteria2-top-a01",
+      "domain": "youtube-nocookie.com",
+      "condition": "top",
+      "status": "http_unsuccessful",
+      "quality_checks": {
+        "client_outer": true,
+        "client_outer_frame_size": true,
+        "pre": true,
+        "vps_ingress": true,
+        "vps_ingress_frame_size": true,
+        "vps_egress": true,
+        "vps_egress_frame_size": true,
+        "cross_view_overlap": true,
+        "server_connection_log": true,
+        "tor_bootstrap": true
+      },
+      "errors": [],
+      "http_status": null,
+      "pcap_bytes": {
+        "client_outer": 113883,
+        "pre": 85724,
+        "vps_ingress": 109993,
+        "vps_egress": 87136
+      }
+    },
+    {
+      "attempt_id": "r01-s0072-ss-pure-a01",
+      "domain": "live.com",
+      "condition": "pure",
+      "status": "eligible_task",
+      "quality_checks": {
+        "client_outer": true,
+        "client_outer_frame_size": true,
+        "pre": true,
+        "vps_ingress": true,
+        "vps_ingress_frame_size": true,
+        "vps_egress": true,
+        "vps_egress_frame_size": true,
+        "cross_view_overlap": true,
+        "server_connection_log": true
+      },
+      "errors": [],
+      "http_status": 200,
+      "pcap_bytes": {
+        "client_outer": 51182,
+        "pre": 48732,
+        "vps_ingress": 51618,
+        "vps_egress": 49930
+      }
+    },
+    {
+      "attempt_id": "r01-s0072-ss-top-a01",
+      "domain": "live.com",
+      "condition": "top",
+      "status": "eligible_task",
+      "quality_checks": {
+        "client_outer": true,
+        "client_outer_frame_size": true,
+        "pre": true,
+        "vps_ingress": true,
+        "vps_ingress_frame_size": true,
+        "vps_egress": true,
+        "vps_egress_frame_size": true,
+        "cross_view_overlap": true,
+        "server_connection_log": true,
+        "tor_bootstrap": true
+      },
+      "errors": [],
+      "http_status": 200,
+      "pcap_bytes": {
+        "client_outer": 157000,
+        "pre": 147526,
+        "vps_ingress": 166331,
+        "vps_egress": 152610
+      }
+    }
+  ]
+}

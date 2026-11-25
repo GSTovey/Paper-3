@@ -1,0 +1,14 @@
+{
+  "legacy_local_endpoint_counts": {
+    "216.128.147.81": 5484
+  },
+  "all_legacy_local_endpoints_are_vps": true,
+  "corrected_meaning": {
+    "up": "client to VPS",
+    "down": "VPS to client"
+  },
+  "legacy_direction_mapping": {
+    "up": "physical down",
+    "down": "physical up"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "registered_utc": "2026-11-12T06:19:36.705139+00:00",
+  "m0_contexts_complete_at_registration": 47,
+  "preregistration_scope": "supplement before complete M0 result; baseline already partially executed",
+  "decision_metrics": [
+    "macro_fpr",
+    "worst_carrier_fpr",
+    "carrier_count_fpr_gt_5pct"
+  ],
+  "rules": {
+    "deployment_candidate": "macro<=.02 and worst<=.02, subject to recall interpretation",
+    "m1_intermediate": "macro or worst in (.02,.05]; success lower FPR and no Recall loss vs same-backbone BCE",
+    "m1_high_risk": "any carrier FPR>.05"
+  },
+  "family_reporting": "seen family new carrier vs absent training family; strict family holdout assigned to WS5",
+  "pure_site_curve": {
+    "sizes": [
+      50,
+      100,
+      200,
+      "all"
+    ],
+    "nested": true,
+    "site_seed": 42,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "backbone": "M0 calibration-selected BCE",
+    "positive_training_pool": "fixed",
+    "calibration": "fixed source fold",
+    "all_size": "reuse M0 checkpoint"
+  },
+  "m1_preparation_only": true,
+  "m1_defaults": {
+    "quantile": 0.99,
+    "margin": 0,
+    "weight": 1
+  },
+  "ws6_observer": {
+    "primary_visit_index": 6,
+    "view": "observer_suffix_offset32",
+    "budget": 256,
+    "state": "reset at observer start"
+  }
+}

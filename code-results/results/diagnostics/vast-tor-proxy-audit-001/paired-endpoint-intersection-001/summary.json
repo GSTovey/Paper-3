@@ -1,0 +1,36 @@
+{
+  "common_path_keys": 69950,
+  "exactly_one_common_endpoint_ip": 49855,
+  "zero_common_endpoint_ip": 20095,
+  "multiple_common_endpoint_ip": 0,
+  "wrapper_counts_exactly_one_common_ip": {
+    "anytls": 9998,
+    "hysteria2": 9943,
+    "mieru": 10000,
+    "ss": 1,
+    "trojan": 9942,
+    "vless": 9971,
+    "vmess": 0
+  },
+  "pilot_pairs": 751,
+  "pilot_unique_common_ip_port_pairs": 751,
+  "pilot_port_patterns": {
+    "anytls": "192.168.65.254:7897",
+    "hysteria2": "192.168.65.254:7897",
+    "mieru": "192.168.65.254:7897",
+    "ss": "209.248.42.195:10710 (one eligible pair)",
+    "trojan": "45.76.51.23:443",
+    "vless": "192.168.65.254:7897"
+  },
+  "flow_labels_assigned": false,
+  "interpretation": "paired endpoint intersection narrows target-flow candidates for a subset, but is not yet an independently validated flow label rule",
+  "full_port_audit": {
+    "rows": 49855,
+    "all_top_status_ok": true,
+    "all_pure_status_ok": true,
+    "unique_common_ip_port_pairs": 49855,
+    "csv_sha256": "2b3b180b4b632b77145f602a8108e171a4dc1161c6d567cebce569dbc71e32fc",
+    "remote_run": "/mnt/data/zcx/Vast_World_Traffic_Dataset/Experiments/paper3_min_validation_001/results/vast_full_tcp_endpoint_audit_002/paired_port_intersection_full_001/"
+  },
+  "candidate_selector_status": "validated_for_common_endpoint_selection_only"
+}

@@ -1,0 +1,23 @@
+{
+  "status": "final_eligible_manifest_from_attempts_journal",
+  "created_utc": "2026-11-05T18:15:02.116185+00:00",
+  "journal_attempt_ids": 4509,
+  "eligible_records": 3000,
+  "counts_by_wrapper_condition": {
+    "trojan|top": 228,
+    "trojan|pure": 274,
+    "ss|pure": 272,
+    "ss|top": 225,
+    "hysteria2|pure": 280,
+    "hysteria2|top": 222,
+    "vmess|top": 216,
+    "vmess|pure": 281,
+    "vless|pure": 273,
+    "vless|top": 225,
+    "anytls|top": 226,
+    "anytls|pure": 278
+  },
+  "missing_pcap": 0,
+  "source": "metadata/attempts.jsonl plus raw result.json and four PCAP existence",
+  "no_hashes": true
+}

@@ -1,0 +1,30 @@
+{
+  "status": "complete",
+  "source": "paper3-final-models-full-20261106",
+  "unique_models_replayed": 324,
+  "row_counts": {
+    "wrapper_metrics.csv": 3240,
+    "unaligned_window_metrics.csv": 864,
+    "length_matched_metrics.csv": 1188,
+    "mixture_calibration_metrics.csv": 28512,
+    "confirmation_metrics.csv": 28512,
+    "pure_tail_quantiles.csv": 3564,
+    "first_alert_costs.csv": 269989
+  },
+  "length_summary_rows": 360,
+  "mixture_threshold_records": 28512,
+  "max_observed_events": 1120,
+  "window_stride": 1,
+  "windows": [
+    16,
+    32,
+    64,
+    128
+  ],
+  "confirmation_used_for_fitting": false,
+  "confirmation_used_for_selection": false,
+  "calibration_evaluation_sites_disjoint": true,
+  "direction_labels_corrected": true,
+  "model_training_runs": 0,
+  "tests": 10
+}

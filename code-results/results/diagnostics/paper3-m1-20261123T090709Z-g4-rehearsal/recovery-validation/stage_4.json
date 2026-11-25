@@ -1,0 +1,11 @@
+{
+  "stage": 4,
+  "completed_at": "2026-11-24T04:11:06.500618+00:00",
+  "outputs_sha256": {
+    "sealed_metrics.csv": "34a5a3ffeb565da21dc8de640de5905fb294a38ce09b688dccd22a7d66f03ae7",
+    "sealed_metrics.jsonl": "1fc4633c1e21a5b013df977245d13c0f2ab676b125b3c71f3829028c5ded5b47",
+    "site_metrics.csv": "b72727c5430229f22d4593707ef3b24b0666d4d6e8f88207e6813395d106e68f",
+    "confirmation_carrier_metrics.csv": "d84b1c241e630b1a0466580d206735b8f514cf03f8dcbdee47fa7c9b3d7ebcea",
+    "confirmation_vs_development.csv": "aaa9a79dad6dee0889c4f9daa3648aa8112898c03521507cfe52c0f23a36d37f"
+  }
+}

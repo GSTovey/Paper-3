@@ -1,0 +1,108 @@
+{
+  "start_utc": "2026-11-05T08:21:46.737515+00:00",
+  "configuration": "same 36 folds, 12 epochs, 32 hidden units, seeds 42/43/44, CPU; six independent wrapper workers",
+  "processes": [
+    {
+      "worker": 0,
+      "pid": 2267859,
+      "command": [
+        "/mnt/data/zcx/paper3/.venv-outer-gate/bin/python",
+        "-u",
+        "/mnt/data/zcx/paper3/code/evaluation/run_outer_gate.py",
+        "--input",
+        "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-gate-log-sni-s0-20261105",
+        "--output",
+        "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-gate-parallel-s0-20261105/worker-0",
+        "--shard-index",
+        "0",
+        "--shard-count",
+        "6"
+      ]
+    },
+    {
+      "worker": 1,
+      "pid": 2267860,
+      "command": [
+        "/mnt/data/zcx/paper3/.venv-outer-gate/bin/python",
+        "-u",
+        "/mnt/data/zcx/paper3/code/evaluation/run_outer_gate.py",
+        "--input",
+        "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-gate-log-sni-s0-20261105",
+        "--output",
+        "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-gate-parallel-s0-20261105/worker-1",
+        "--shard-index",
+        "1",
+        "--shard-count",
+        "6"
+      ]
+    },
+    {
+      "worker": 2,
+      "pid": 2267861,
+      "command": [
+        "/mnt/data/zcx/paper3/.venv-outer-gate/bin/python",
+        "-u",
+        "/mnt/data/zcx/paper3/code/evaluation/run_outer_gate.py",
+        "--input",
+        "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-gate-log-sni-s0-20261105",
+        "--output",
+        "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-gate-parallel-s0-20261105/worker-2",
+        "--shard-index",
+        "2",
+        "--shard-count",
+        "6"
+      ]
+    },
+    {
+      "worker": 3,
+      "pid": 2267862,
+      "command": [
+        "/mnt/data/zcx/paper3/.venv-outer-gate/bin/python",
+        "-u",
+        "/mnt/data/zcx/paper3/code/evaluation/run_outer_gate.py",
+        "--input",
+        "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-gate-log-sni-s0-20261105",
+        "--output",
+        "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-gate-parallel-s0-20261105/worker-3",
+        "--shard-index",
+        "3",
+        "--shard-count",
+        "6"
+      ]
+    },
+    {
+      "worker": 4,
+      "pid": 2267863,
+      "command": [
+        "/mnt/data/zcx/paper3/.venv-outer-gate/bin/python",
+        "-u",
+        "/mnt/data/zcx/paper3/code/evaluation/run_outer_gate.py",
+        "--input",
+        "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-gate-log-sni-s0-20261105",
+        "--output",
+        "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-gate-parallel-s0-20261105/worker-4",
+        "--shard-index",
+        "4",
+        "--shard-count",
+        "6"
+      ]
+    },
+    {
+      "worker": 5,
+      "pid": 2267864,
+      "command": [
+        "/mnt/data/zcx/paper3/.venv-outer-gate/bin/python",
+        "-u",
+        "/mnt/data/zcx/paper3/code/evaluation/run_outer_gate.py",
+        "--input",
+        "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-gate-log-sni-s0-20261105",
+        "--output",
+        "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-gate-parallel-s0-20261105/worker-5",
+        "--shard-index",
+        "5",
+        "--shard-count",
+        "6"
+      ]
+    }
+  ]
+}

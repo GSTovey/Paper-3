@@ -1,0 +1,7213 @@
+{
+  "per_combination": 60,
+  "selected_tasks": [
+    {
+      "attempt_id": "r01-s0001-anytls-pure-a01",
+      "task_id": "r01-s0001-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793767352.77959,
+        1793767356.0867512
+      ]
+    },
+    {
+      "attempt_id": "r01-s0007-anytls-pure-a01",
+      "task_id": "r01-s0007-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793806192.5604763,
+        1793806194.4969437
+      ]
+    },
+    {
+      "attempt_id": "r01-s0014-anytls-pure-a01",
+      "task_id": "r01-s0014-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793806840.6865942,
+        1793806843.9972157
+      ]
+    },
+    {
+      "attempt_id": "r01-s0021-anytls-pure-a01",
+      "task_id": "r01-s0021-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793793481.1572912,
+        1793793485.7561674
+      ]
+    },
+    {
+      "attempt_id": "r01-s0027-anytls-pure-a01",
+      "task_id": "r01-s0027-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793770242.948919,
+        1793770244.8795023
+      ]
+    },
+    {
+      "attempt_id": "r01-s0032-anytls-pure-a01",
+      "task_id": "r01-s0032-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793806760.6272774,
+        1793806763.2881176
+      ]
+    },
+    {
+      "attempt_id": "r01-s0040-anytls-pure-a01",
+      "task_id": "r01-s0040-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793787959.4271908,
+        1793787964.8542762
+      ]
+    },
+    {
+      "attempt_id": "r01-s0046-anytls-pure-a01",
+      "task_id": "r01-s0046-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793780344.88152,
+        1793780348.3637986
+      ]
+    },
+    {
+      "attempt_id": "r01-s0052-anytls-pure-a01",
+      "task_id": "r01-s0052-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793787676.5104353,
+        1793787680.8090208
+      ]
+    },
+    {
+      "attempt_id": "r01-s0056-anytls-pure-a01",
+      "task_id": "r01-s0056-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793816243.018175,
+        1793816246.0728025
+      ]
+    },
+    {
+      "attempt_id": "r01-s0066-anytls-pure-a01",
+      "task_id": "r01-s0066-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793797896.8405986,
+        1793797898.1913216
+      ]
+    },
+    {
+      "attempt_id": "r01-s0073-anytls-pure-a01",
+      "task_id": "r01-s0073-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793792915.0245438,
+        1793792917.4887264
+      ]
+    },
+    {
+      "attempt_id": "r01-s0078-anytls-pure-a01",
+      "task_id": "r01-s0078-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793816993.1033401,
+        1793816995.4695141
+      ]
+    },
+    {
+      "attempt_id": "r01-s0087-anytls-pure-a01",
+      "task_id": "r01-s0087-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793806883.0169861,
+        1793806885.5576694
+      ]
+    },
+    {
+      "attempt_id": "r01-s0092-anytls-pure-a01",
+      "task_id": "r01-s0092-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793804793.7153053,
+        1793804797.162877
+      ]
+    },
+    {
+      "attempt_id": "r01-s0098-anytls-pure-a01",
+      "task_id": "r01-s0098-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793767804.2025077,
+        1793767806.9512901
+      ]
+    },
+    {
+      "attempt_id": "r01-s0103-anytls-pure-a01",
+      "task_id": "r01-s0103-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793786401.9277704,
+        1793786404.3985522
+      ]
+    },
+    {
+      "attempt_id": "r01-s0108-anytls-pure-a01",
+      "task_id": "r01-s0108-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793815876.6845953,
+        1793815879.313347
+      ]
+    },
+    {
+      "attempt_id": "r01-s0115-anytls-pure-a01",
+      "task_id": "r01-s0115-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793777839.6716478,
+        1793777842.9920845
+      ]
+    },
+    {
+      "attempt_id": "r01-s0119-anytls-pure-a01",
+      "task_id": "r01-s0119-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793797084.2035787,
+        1793797087.0496616
+      ]
+    },
+    {
+      "attempt_id": "r01-s0126-anytls-pure-a01",
+      "task_id": "r01-s0126-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793800238.6613147,
+        1793800243.6616795
+      ]
+    },
+    {
+      "attempt_id": "r01-s0132-anytls-pure-a01",
+      "task_id": "r01-s0132-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793778116.8461199,
+        1793778119.8525887
+      ]
+    },
+    {
+      "attempt_id": "r01-s0137-anytls-pure-a01",
+      "task_id": "r01-s0137-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793764790.1705055,
+        1793764792.909494
+      ]
+    },
+    {
+      "attempt_id": "r01-s0144-anytls-pure-a01",
+      "task_id": "r01-s0144-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793776326.1046338,
+        1793776329.1922007
+      ]
+    },
+    {
+      "attempt_id": "r01-s0152-anytls-pure-a01",
+      "task_id": "r01-s0152-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793790959.5668247,
+        1793790961.7604513
+      ]
+    },
+    {
+      "attempt_id": "r01-s0157-anytls-pure-a01",
+      "task_id": "r01-s0157-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793817373.329452,
+        1793817377.4308977
+      ]
+    },
+    {
+      "attempt_id": "r01-s0166-anytls-pure-a01",
+      "task_id": "r01-s0166-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793783876.3861213,
+        1793783881.3485959
+      ]
+    },
+    {
+      "attempt_id": "r01-s0176-anytls-pure-a01",
+      "task_id": "r01-s0176-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793765318.240755,
+        1793765320.5033784
+      ]
+    },
+    {
+      "attempt_id": "r01-s0181-anytls-pure-a01",
+      "task_id": "r01-s0181-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793770150.7660346,
+        1793770156.3854334
+      ]
+    },
+    {
+      "attempt_id": "r01-s0188-anytls-pure-a01",
+      "task_id": "r01-s0188-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793815074.7341714,
+        1793815077.683146
+      ]
+    },
+    {
+      "attempt_id": "r01-s0195-anytls-pure-a01",
+      "task_id": "r01-s0195-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793810588.0355954,
+        1793810589.217735
+      ]
+    },
+    {
+      "attempt_id": "r01-s0200-anytls-pure-a01",
+      "task_id": "r01-s0200-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793809276.2722652,
+        1793809279.026784
+      ]
+    },
+    {
+      "attempt_id": "r02-s0005-anytls-pure-a01",
+      "task_id": "r02-s0005-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793862789.2952974,
+        1793862792.4649057
+      ]
+    },
+    {
+      "attempt_id": "r02-s0014-anytls-pure-a01",
+      "task_id": "r02-s0014-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793849834.4726017,
+        1793849837.9469872
+      ]
+    },
+    {
+      "attempt_id": "r02-s0021-anytls-pure-a01",
+      "task_id": "r02-s0021-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793858040.5376759,
+        1793858045.115589
+      ]
+    },
+    {
+      "attempt_id": "r02-s0025-anytls-pure-a01",
+      "task_id": "r02-s0025-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793849510.1903336,
+        1793849512.9688823
+      ]
+    },
+    {
+      "attempt_id": "r02-s0036-anytls-pure-a01",
+      "task_id": "r02-s0036-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793888757.571917,
+        1793888760.5409882
+      ]
+    },
+    {
+      "attempt_id": "r02-s0042-anytls-pure-a01",
+      "task_id": "r02-s0042-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793848540.5141978,
+        1793848543.6849341
+      ]
+    },
+    {
+      "attempt_id": "r02-s0046-anytls-pure-a01",
+      "task_id": "r02-s0046-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793876548.097071,
+        1793876550.8771164
+      ]
+    },
+    {
+      "attempt_id": "r02-s0054-anytls-pure-a01",
+      "task_id": "r02-s0054-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793878512.2575707,
+        1793878514.8530393
+      ]
+    },
+    {
+      "attempt_id": "r02-s0065-anytls-pure-a01",
+      "task_id": "r02-s0065-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793846714.5005703,
+        1793846716.3315601
+      ]
+    },
+    {
+      "attempt_id": "r02-s0070-anytls-pure-a01",
+      "task_id": "r02-s0070-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793888238.045472,
+        1793888240.7756574
+      ]
+    },
+    {
+      "attempt_id": "r02-s0078-anytls-pure-a01",
+      "task_id": "r02-s0078-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793884212.248237,
+        1793884214.8205767
+      ]
+    },
+    {
+      "attempt_id": "r02-s0086-anytls-pure-a01",
+      "task_id": "r02-s0086-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793848895.6804318,
+        1793848897.8949223
+      ]
+    },
+    {
+      "attempt_id": "r02-s0091-anytls-pure-a01",
+      "task_id": "r02-s0091-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793850517.2808008,
+        1793850522.5456586
+      ]
+    },
+    {
+      "attempt_id": "r02-s0099-anytls-pure-a01",
+      "task_id": "r02-s0099-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793860768.6417854,
+        1793860777.003365
+      ]
+    },
+    {
+      "attempt_id": "r02-s0105-anytls-pure-a01",
+      "task_id": "r02-s0105-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793882155.5078373,
+        1793882157.6782975
+      ]
+    },
+    {
+      "attempt_id": "r02-s0112-anytls-pure-a01",
+      "task_id": "r02-s0112-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793874152.8913193,
+        1793874155.627647
+      ]
+    },
+    {
+      "attempt_id": "r02-s0117-anytls-pure-a01",
+      "task_id": "r02-s0117-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793861514.816951,
+        1793861519.8672695
+      ]
+    },
+    {
+      "attempt_id": "r02-s0123-anytls-pure-a01",
+      "task_id": "r02-s0123-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793851868.39729,
+        1793851870.478401
+      ]
+    },
+    {
+      "attempt_id": "r02-s0131-anytls-pure-a01",
+      "task_id": "r02-s0131-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793873993.1270454,
+        1793873996.0118566
+      ]
+    },
+    {
+      "attempt_id": "r02-s0137-anytls-pure-a01",
+      "task_id": "r02-s0137-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793869856.5492787,
+        1793869859.6541991
+      ]
+    },
+    {
+      "attempt_id": "r02-s0147-anytls-pure-a01",
+      "task_id": "r02-s0147-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793891037.6315873,
+        1793891041.5746655
+      ]
+    },
+    {
+      "attempt_id": "r02-s0155-anytls-pure-a01",
+      "task_id": "r02-s0155-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793856158.9651222,
+        1793856162.4873405
+      ]
+    },
+    {
+      "attempt_id": "r02-s0163-anytls-pure-a01",
+      "task_id": "r02-s0163-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793883663.0624926,
+        1793883668.124986
+      ]
+    },
+    {
+      "attempt_id": "r02-s0171-anytls-pure-a01",
+      "task_id": "r02-s0171-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793875594.823729,
+        1793875600.2005904
+      ]
+    },
+    {
+      "attempt_id": "r02-s0179-anytls-pure-a01",
+      "task_id": "r02-s0179-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793846302.0856192,
+        1793846305.146677
+      ]
+    },
+    {
+      "attempt_id": "r02-s0188-anytls-pure-a01",
+      "task_id": "r02-s0188-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793883191.4533145,
+        1793883194.756437
+      ]
+    },
+    {
+      "attempt_id": "r02-s0194-anytls-pure-a01",
+      "task_id": "r02-s0194-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793819101.838652,
+        1793819104.0401897
+      ]
+    },
+    {
+      "attempt_id": "r02-s0200-anytls-pure-a01",
+      "task_id": "r02-s0200-anytls-pure",
+      "condition": "pure",
+      "wrapper": "anytls",
+      "request_window": [
+        1793881815.2902634,
+        1793881818.101052
+      ]
+    },
+    {
+      "attempt_id": "r01-s0001-anytls-top-a01",
+      "task_id": "r01-s0001-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793767377.0619516,
+        1793767381.775617
+      ]
+    },
+    {
+      "attempt_id": "r01-s0007-anytls-top-a01",
+      "task_id": "r01-s0007-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793806212.79986,
+        1793806217.0706682
+      ]
+    },
+    {
+      "attempt_id": "r01-s0014-anytls-top-a01",
+      "task_id": "r01-s0014-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793806862.055048,
+        1793806869.4422193
+      ]
+    },
+    {
+      "attempt_id": "r01-s0019-anytls-top-a01",
+      "task_id": "r01-s0019-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793775250.0045643,
+        1793775257.5804744
+      ]
+    },
+    {
+      "attempt_id": "r01-s0024-anytls-top-a01",
+      "task_id": "r01-s0024-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793817047.2877538,
+        1793817051.4501936
+      ]
+    },
+    {
+      "attempt_id": "r01-s0037-anytls-top-a01",
+      "task_id": "r01-s0037-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793773063.4118545,
+        1793773065.2423062
+      ]
+    },
+    {
+      "attempt_id": "r01-s0044-anytls-top-a01",
+      "task_id": "r01-s0044-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793813082.969467,
+        1793813087.4270685
+      ]
+    },
+    {
+      "attempt_id": "r01-s0051-anytls-top-a01",
+      "task_id": "r01-s0051-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793764541.602265,
+        1793764543.7302628
+      ]
+    },
+    {
+      "attempt_id": "r01-s0057-anytls-top-a01",
+      "task_id": "r01-s0057-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793800188.7514312,
+        1793800202.408938
+      ]
+    },
+    {
+      "attempt_id": "r01-s0065-anytls-top-a01",
+      "task_id": "r01-s0065-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793808469.6226497,
+        1793808473.2454681
+      ]
+    },
+    {
+      "attempt_id": "r01-s0071-anytls-top-a01",
+      "task_id": "r01-s0071-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793794329.7301831,
+        1793794336.6755157
+      ]
+    },
+    {
+      "attempt_id": "r01-s0077-anytls-top-a01",
+      "task_id": "r01-s0077-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793812520.0725803,
+        1793812525.087071
+      ]
+    },
+    {
+      "attempt_id": "r01-s0083-anytls-top-a01",
+      "task_id": "r01-s0083-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793792475.702168,
+        1793792485.002691
+      ]
+    },
+    {
+      "attempt_id": "r01-s0092-anytls-top-a01",
+      "task_id": "r01-s0092-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793804816.0770686,
+        1793804822.089136
+      ]
+    },
+    {
+      "attempt_id": "r01-s0098-anytls-top-a01",
+      "task_id": "r01-s0098-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793767784.685558,
+        1793767787.97429
+      ]
+    },
+    {
+      "attempt_id": "r01-s0102-anytls-top-a01",
+      "task_id": "r01-s0102-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793798244.9062252,
+        1793798277.303234
+      ]
+    },
+    {
+      "attempt_id": "r01-s0107-anytls-top-a01",
+      "task_id": "r01-s0107-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793781584.5475566,
+        1793781596.5492098
+      ]
+    },
+    {
+      "attempt_id": "r01-s0116-anytls-top-a01",
+      "task_id": "r01-s0116-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793773325.089777,
+        1793773329.8336484
+      ]
+    },
+    {
+      "attempt_id": "r01-s0120-anytls-top-a01",
+      "task_id": "r01-s0120-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793799894.1594872,
+        1793799897.0971403
+      ]
+    },
+    {
+      "attempt_id": "r01-s0123-anytls-top-a01",
+      "task_id": "r01-s0123-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793764940.8006015,
+        1793764944.3601713
+      ]
+    },
+    {
+      "attempt_id": "r01-s0132-anytls-top-a01",
+      "task_id": "r01-s0132-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793778089.8212245,
+        1793778102.0879953
+      ]
+    },
+    {
+      "attempt_id": "r01-s0138-anytls-top-a01",
+      "task_id": "r01-s0138-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793811209.1482134,
+        1793811216.4565115
+      ]
+    },
+    {
+      "attempt_id": "r01-s0144-anytls-top-a01",
+      "task_id": "r01-s0144-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793776304.0668314,
+        1793776308.4943533
+      ]
+    },
+    {
+      "attempt_id": "r01-s0155-anytls-top-a01",
+      "task_id": "r01-s0155-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793816720.0844154,
+        1793816724.9655616
+      ]
+    },
+    {
+      "attempt_id": "r01-s0162-anytls-top-a01",
+      "task_id": "r01-s0162-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793800931.9281123,
+        1793800937.097491
+      ]
+    },
+    {
+      "attempt_id": "r01-s0171-anytls-top-a01",
+      "task_id": "r01-s0171-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793791171.5584419,
+        1793791178.0684571
+      ]
+    },
+    {
+      "attempt_id": "r01-s0178-anytls-top-a01",
+      "task_id": "r01-s0178-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793781827.3326278,
+        1793781829.6719058
+      ]
+    },
+    {
+      "attempt_id": "r01-s0184-anytls-top-a01",
+      "task_id": "r01-s0184-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793782715.9862216,
+        1793782725.220908
+      ]
+    },
+    {
+      "attempt_id": "r01-s0190-anytls-top-a01",
+      "task_id": "r01-s0190-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793779444.2024472,
+        1793779446.2691293
+      ]
+    },
+    {
+      "attempt_id": "r01-s0196-anytls-top-a01",
+      "task_id": "r01-s0196-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793774279.929226,
+        1793774287.3333457
+      ]
+    },
+    {
+      "attempt_id": "r02-s0001-anytls-top-a01",
+      "task_id": "r02-s0001-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793881836.5160294,
+        1793881840.4586158
+      ]
+    },
+    {
+      "attempt_id": "r02-s0007-anytls-top-a01",
+      "task_id": "r02-s0007-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793864139.372302,
+        1793864145.1550808
+      ]
+    },
+    {
+      "attempt_id": "r02-s0017-anytls-top-a01",
+      "task_id": "r02-s0017-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793885804.8967206,
+        1793885807.8785312
+      ]
+    },
+    {
+      "attempt_id": "r02-s0022-anytls-top-a01",
+      "task_id": "r02-s0022-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793860561.3992593,
+        1793860564.0082228
+      ]
+    },
+    {
+      "attempt_id": "r02-s0028-anytls-top-a01",
+      "task_id": "r02-s0028-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793848010.9300206,
+        1793848015.067052
+      ]
+    },
+    {
+      "attempt_id": "r02-s0037-anytls-top-a01",
+      "task_id": "r02-s0037-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793853928.0786781,
+        1793853930.4270794
+      ]
+    },
+    {
+      "attempt_id": "r02-s0043-anytls-top-a01",
+      "task_id": "r02-s0043-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793871713.1197226,
+        1793871718.0519123
+      ]
+    },
+    {
+      "attempt_id": "r02-s0049-anytls-top-a01",
+      "task_id": "r02-s0049-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793859279.5535693,
+        1793859288.6878648
+      ]
+    },
+    {
+      "attempt_id": "r02-s0057-anytls-top-a01",
+      "task_id": "r02-s0057-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793891532.5043275,
+        1793891535.9560754
+      ]
+    },
+    {
+      "attempt_id": "r02-s0069-anytls-top-a01",
+      "task_id": "r02-s0069-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793873683.9426413,
+        1793873689.2923138
+      ]
+    },
+    {
+      "attempt_id": "r02-s0074-anytls-top-a01",
+      "task_id": "r02-s0074-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793882296.7663693,
+        1793882300.0904174
+      ]
+    },
+    {
+      "attempt_id": "r02-s0078-anytls-top-a01",
+      "task_id": "r02-s0078-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793884190.7190204,
+        1793884197.9473886
+      ]
+    },
+    {
+      "attempt_id": "r02-s0086-anytls-top-a01",
+      "task_id": "r02-s0086-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793848916.313287,
+        1793848918.88736
+      ]
+    },
+    {
+      "attempt_id": "r02-s0092-anytls-top-a01",
+      "task_id": "r02-s0092-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793892890.7157161,
+        1793892896.7557158
+      ]
+    },
+    {
+      "attempt_id": "r02-s0102-anytls-top-a01",
+      "task_id": "r02-s0102-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793879360.132775,
+        1793879364.4215438
+      ]
+    },
+    {
+      "attempt_id": "r02-s0106-anytls-top-a01",
+      "task_id": "r02-s0106-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793878392.8489587,
+        1793878401.0414443
+      ]
+    },
+    {
+      "attempt_id": "r02-s0111-anytls-top-a01",
+      "task_id": "r02-s0111-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793893379.9445007,
+        1793893385.0482383
+      ]
+    },
+    {
+      "attempt_id": "r02-s0119-anytls-top-a01",
+      "task_id": "r02-s0119-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793854853.172898,
+        1793854857.8311245
+      ]
+    },
+    {
+      "attempt_id": "r02-s0123-anytls-top-a01",
+      "task_id": "r02-s0123-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793851851.9448776,
+        1793851854.8825924
+      ]
+    },
+    {
+      "attempt_id": "r02-s0128-anytls-top-a01",
+      "task_id": "r02-s0128-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793867631.0035293,
+        1793867635.3581276
+      ]
+    },
+    {
+      "attempt_id": "r02-s0137-anytls-top-a01",
+      "task_id": "r02-s0137-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793869879.1884782,
+        1793869886.208626
+      ]
+    },
+    {
+      "attempt_id": "r02-s0143-anytls-top-a01",
+      "task_id": "r02-s0143-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793884022.600442,
+        1793884027.0810196
+      ]
+    },
+    {
+      "attempt_id": "r02-s0153-anytls-top-a01",
+      "task_id": "r02-s0153-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793857914.3220122,
+        1793857919.2215462
+      ]
+    },
+    {
+      "attempt_id": "r02-s0159-anytls-top-a01",
+      "task_id": "r02-s0159-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793869206.4175854,
+        1793869209.22667
+      ]
+    },
+    {
+      "attempt_id": "r02-s0170-anytls-top-a01",
+      "task_id": "r02-s0170-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793859144.9691412,
+        1793859154.2310846
+      ]
+    },
+    {
+      "attempt_id": "r02-s0177-anytls-top-a01",
+      "task_id": "r02-s0177-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793868986.2295778,
+        1793868994.3371193
+      ]
+    },
+    {
+      "attempt_id": "r02-s0183-anytls-top-a01",
+      "task_id": "r02-s0183-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793887251.1616697,
+        1793887255.5142999
+      ]
+    },
+    {
+      "attempt_id": "r02-s0188-anytls-top-a01",
+      "task_id": "r02-s0188-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793883169.8130188,
+        1793883176.499858
+      ]
+    },
+    {
+      "attempt_id": "r02-s0193-anytls-top-a01",
+      "task_id": "r02-s0193-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793867368.8798983,
+        1793867372.0137272
+      ]
+    },
+    {
+      "attempt_id": "r02-s0199-anytls-top-a01",
+      "task_id": "r02-s0199-anytls-top",
+      "condition": "top",
+      "wrapper": "anytls",
+      "request_window": [
+        1793861308.3602014,
+        1793861315.411753
+      ]
+    },
+    {
+      "attempt_id": "r01-s0001-hysteria2-pure-a01",
+      "task_id": "r01-s0001-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793793942.9245846,
+        1793793945.4028971
+      ]
+    },
+    {
+      "attempt_id": "r01-s0007-hysteria2-pure-a01",
+      "task_id": "r01-s0007-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793788701.5985234,
+        1793788703.8208945
+      ]
+    },
+    {
+      "attempt_id": "r01-s0014-hysteria2-pure-a01",
+      "task_id": "r01-s0014-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793806093.3391607,
+        1793806096.3987422
+      ]
+    },
+    {
+      "attempt_id": "r01-s0021-hysteria2-pure-a01",
+      "task_id": "r01-s0021-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793783682.6022933,
+        1793783686.4670768
+      ]
+    },
+    {
+      "attempt_id": "r01-s0027-hysteria2-pure-a01",
+      "task_id": "r01-s0027-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793817245.5175319,
+        1793817246.8148172
+      ]
+    },
+    {
+      "attempt_id": "r01-s0036-hysteria2-pure-a01",
+      "task_id": "r01-s0036-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793803206.6557858,
+        1793803208.083505
+      ]
+    },
+    {
+      "attempt_id": "r01-s0040-hysteria2-pure-a01",
+      "task_id": "r01-s0040-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793765785.761388,
+        1793765789.2370663
+      ]
+    },
+    {
+      "attempt_id": "r01-s0046-hysteria2-pure-a01",
+      "task_id": "r01-s0046-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793784246.1630418,
+        1793784248.539402
+      ]
+    },
+    {
+      "attempt_id": "r01-s0052-hysteria2-pure-a01",
+      "task_id": "r01-s0052-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793795961.8840718,
+        1793795965.598335
+      ]
+    },
+    {
+      "attempt_id": "r01-s0057-hysteria2-pure-a01",
+      "task_id": "r01-s0057-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793802441.565857,
+        1793802443.9532251
+      ]
+    },
+    {
+      "attempt_id": "r01-s0066-hysteria2-pure-a01",
+      "task_id": "r01-s0066-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793786275.3369539,
+        1793786276.6348262
+      ]
+    },
+    {
+      "attempt_id": "r01-s0072-hysteria2-pure-a01",
+      "task_id": "r01-s0072-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793789146.2792609,
+        1793789149.723918
+      ]
+    },
+    {
+      "attempt_id": "r01-s0078-hysteria2-pure-a01",
+      "task_id": "r01-s0078-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793793419.3783257,
+        1793793422.0521905
+      ]
+    },
+    {
+      "attempt_id": "r01-s0083-hysteria2-pure-a01",
+      "task_id": "r01-s0083-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793811776.4694169,
+        1793811779.870733
+      ]
+    },
+    {
+      "attempt_id": "r01-s0090-hysteria2-pure-a01",
+      "task_id": "r01-s0090-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793814049.829389,
+        1793814052.305699
+      ]
+    },
+    {
+      "attempt_id": "r01-s0097-hysteria2-pure-a01",
+      "task_id": "r01-s0097-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793787800.14241,
+        1793787808.7378476
+      ]
+    },
+    {
+      "attempt_id": "r01-s0102-hysteria2-pure-a01",
+      "task_id": "r01-s0102-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793813868.3706083,
+        1793813870.3586519
+      ]
+    },
+    {
+      "attempt_id": "r01-s0106-hysteria2-pure-a01",
+      "task_id": "r01-s0106-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793800641.900593,
+        1793800646.8229353
+      ]
+    },
+    {
+      "attempt_id": "r01-s0112-hysteria2-pure-a01",
+      "task_id": "r01-s0112-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793776028.6738417,
+        1793776031.2984865
+      ]
+    },
+    {
+      "attempt_id": "r01-s0118-hysteria2-pure-a01",
+      "task_id": "r01-s0118-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793801720.2108455,
+        1793801725.1383722
+      ]
+    },
+    {
+      "attempt_id": "r01-s0125-hysteria2-pure-a01",
+      "task_id": "r01-s0125-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793780160.7073438,
+        1793780167.6778827
+      ]
+    },
+    {
+      "attempt_id": "r01-s0130-hysteria2-pure-a01",
+      "task_id": "r01-s0130-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793775672.5292835,
+        1793775675.4649398
+      ]
+    },
+    {
+      "attempt_id": "r01-s0135-hysteria2-pure-a01",
+      "task_id": "r01-s0135-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793791525.2203407,
+        1793791526.7328103
+      ]
+    },
+    {
+      "attempt_id": "r01-s0143-hysteria2-pure-a01",
+      "task_id": "r01-s0143-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793774574.6258402,
+        1793774577.0000107
+      ]
+    },
+    {
+      "attempt_id": "r01-s0149-hysteria2-pure-a01",
+      "task_id": "r01-s0149-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793776968.440689,
+        1793776972.4153
+      ]
+    },
+    {
+      "attempt_id": "r01-s0156-hysteria2-pure-a01",
+      "task_id": "r01-s0156-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793766145.6472473,
+        1793766148.8338313
+      ]
+    },
+    {
+      "attempt_id": "r01-s0166-hysteria2-pure-a01",
+      "task_id": "r01-s0166-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793813183.3455036,
+        1793813187.3322246
+      ]
+    },
+    {
+      "attempt_id": "r01-s0176-hysteria2-pure-a01",
+      "task_id": "r01-s0176-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793806977.8321955,
+        1793806978.9896083
+      ]
+    },
+    {
+      "attempt_id": "r01-s0181-hysteria2-pure-a01",
+      "task_id": "r01-s0181-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793770091.9982326,
+        1793770096.134299
+      ]
+    },
+    {
+      "attempt_id": "r01-s0188-hysteria2-pure-a01",
+      "task_id": "r01-s0188-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793811701.8482573,
+        1793811704.6958928
+      ]
+    },
+    {
+      "attempt_id": "r01-s0195-hysteria2-pure-a01",
+      "task_id": "r01-s0195-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793801352.4572072,
+        1793801353.7458222
+      ]
+    },
+    {
+      "attempt_id": "r01-s0200-hysteria2-pure-a01",
+      "task_id": "r01-s0200-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793814282.1821544,
+        1793814284.5721111
+      ]
+    },
+    {
+      "attempt_id": "r02-s0005-hysteria2-pure-a01",
+      "task_id": "r02-s0005-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793882235.4063408,
+        1793882237.704704
+      ]
+    },
+    {
+      "attempt_id": "r02-s0014-hysteria2-pure-a01",
+      "task_id": "r02-s0014-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793862157.6844668,
+        1793862162.6024382
+      ]
+    },
+    {
+      "attempt_id": "r02-s0022-hysteria2-pure-a01",
+      "task_id": "r02-s0022-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793852999.0799067,
+        1793853000.514362
+      ]
+    },
+    {
+      "attempt_id": "r02-s0029-hysteria2-pure-a01",
+      "task_id": "r02-s0029-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793893106.44149,
+        1793893107.7052326
+      ]
+    },
+    {
+      "attempt_id": "r02-s0038-hysteria2-pure-a01",
+      "task_id": "r02-s0038-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793885703.5364537,
+        1793885706.3356354
+      ]
+    },
+    {
+      "attempt_id": "r02-s0044-hysteria2-pure-a01",
+      "task_id": "r02-s0044-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793848741.9637086,
+        1793848744.0671747
+      ]
+    },
+    {
+      "attempt_id": "r02-s0051-hysteria2-pure-a01",
+      "task_id": "r02-s0051-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793846732.1813161,
+        1793846733.7747083
+      ]
+    },
+    {
+      "attempt_id": "r02-s0055-hysteria2-pure-a01",
+      "task_id": "r02-s0055-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793874209.0506256,
+        1793874211.7302592
+      ]
+    },
+    {
+      "attempt_id": "r02-s0065-hysteria2-pure-a01",
+      "task_id": "r02-s0065-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793891410.7686787,
+        1793891412.5236058
+      ]
+    },
+    {
+      "attempt_id": "r02-s0071-hysteria2-pure-a01",
+      "task_id": "r02-s0071-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793884524.4696875,
+        1793884527.1681545
+      ]
+    },
+    {
+      "attempt_id": "r02-s0077-hysteria2-pure-a01",
+      "task_id": "r02-s0077-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793878438.5757697,
+        1793878440.9214528
+      ]
+    },
+    {
+      "attempt_id": "r02-s0086-hysteria2-pure-a01",
+      "task_id": "r02-s0086-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793869008.8517904,
+        1793869010.9560816
+      ]
+    },
+    {
+      "attempt_id": "r02-s0091-hysteria2-pure-a01",
+      "task_id": "r02-s0091-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793875029.696789,
+        1793875034.6610646
+      ]
+    },
+    {
+      "attempt_id": "r02-s0099-hysteria2-pure-a01",
+      "task_id": "r02-s0099-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793868943.9927688,
+        1793868948.4279678
+      ]
+    },
+    {
+      "attempt_id": "r02-s0104-hysteria2-pure-a01",
+      "task_id": "r02-s0104-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793850082.7199972,
+        1793850086.4018505
+      ]
+    },
+    {
+      "attempt_id": "r02-s0108-hysteria2-pure-a01",
+      "task_id": "r02-s0108-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793875442.1626801,
+        1793875445.0357547
+      ]
+    },
+    {
+      "attempt_id": "r02-s0115-hysteria2-pure-a01",
+      "task_id": "r02-s0115-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793888217.0409296,
+        1793888224.1670249
+      ]
+    },
+    {
+      "attempt_id": "r02-s0120-hysteria2-pure-a01",
+      "task_id": "r02-s0120-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793853985.5190215,
+        1793853987.5246425
+      ]
+    },
+    {
+      "attempt_id": "r02-s0127-hysteria2-pure-a01",
+      "task_id": "r02-s0127-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793876934.3162663,
+        1793876937.3062656
+      ]
+    },
+    {
+      "attempt_id": "r02-s0134-hysteria2-pure-a01",
+      "task_id": "r02-s0134-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793884166.5835762,
+        1793884170.7595606
+      ]
+    },
+    {
+      "attempt_id": "r02-s0141-hysteria2-pure-a01",
+      "task_id": "r02-s0141-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793854316.5620008,
+        1793854318.2843204
+      ]
+    },
+    {
+      "attempt_id": "r02-s0150-hysteria2-pure-a01",
+      "task_id": "r02-s0150-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793879901.5209541,
+        1793879903.7581034
+      ]
+    },
+    {
+      "attempt_id": "r02-s0156-hysteria2-pure-a01",
+      "task_id": "r02-s0156-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793877799.6693916,
+        1793877803.0404491
+      ]
+    },
+    {
+      "attempt_id": "r02-s0166-hysteria2-pure-a01",
+      "task_id": "r02-s0166-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793869838.376704,
+        1793869842.6082125
+      ]
+    },
+    {
+      "attempt_id": "r02-s0177-hysteria2-pure-a01",
+      "task_id": "r02-s0177-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793876507.3120096,
+        1793876511.2017083
+      ]
+    },
+    {
+      "attempt_id": "r02-s0187-hysteria2-pure-a01",
+      "task_id": "r02-s0187-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793872358.3228383,
+        1793872360.3482597
+      ]
+    },
+    {
+      "attempt_id": "r02-s0194-hysteria2-pure-a01",
+      "task_id": "r02-s0194-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793882878.8635216,
+        1793882881.2259645
+      ]
+    },
+    {
+      "attempt_id": "r02-s0200-hysteria2-pure-a01",
+      "task_id": "r02-s0200-hysteria2-pure",
+      "condition": "pure",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793819580.431305,
+        1793819582.8900747
+      ]
+    },
+    {
+      "attempt_id": "r01-s0001-hysteria2-top-a01",
+      "task_id": "r01-s0001-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793793923.336449,
+        1793793928.7322857
+      ]
+    },
+    {
+      "attempt_id": "r01-s0007-hysteria2-top-a01",
+      "task_id": "r01-s0007-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793788683.3381393,
+        1793788686.9337802
+      ]
+    },
+    {
+      "attempt_id": "r01-s0013-hysteria2-top-a01",
+      "task_id": "r01-s0013-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793809574.0706196,
+        1793809578.5041635
+      ]
+    },
+    {
+      "attempt_id": "r01-s0019-hysteria2-top-a01",
+      "task_id": "r01-s0019-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793781474.328247,
+        1793781479.348415
+      ]
+    },
+    {
+      "attempt_id": "r01-s0024-hysteria2-top-a01",
+      "task_id": "r01-s0024-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793809897.3884344,
+        1793809918.8217075
+      ]
+    },
+    {
+      "attempt_id": "r01-s0029-hysteria2-top-a01",
+      "task_id": "r01-s0029-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793795345.097762,
+        1793795347.5228145
+      ]
+    },
+    {
+      "attempt_id": "r01-s0037-hysteria2-top-a01",
+      "task_id": "r01-s0037-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793784998.2519512,
+        1793785000.0407786
+      ]
+    },
+    {
+      "attempt_id": "r01-s0043-hysteria2-top-a01",
+      "task_id": "r01-s0043-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793813104.5385623,
+        1793813116.959357
+      ]
+    },
+    {
+      "attempt_id": "r01-s0048-hysteria2-top-a01",
+      "task_id": "r01-s0048-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793775538.3729103,
+        1793775542.4174893
+      ]
+    },
+    {
+      "attempt_id": "r01-s0056-hysteria2-top-a01",
+      "task_id": "r01-s0056-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793789470.0436704,
+        1793789479.1125946
+      ]
+    },
+    {
+      "attempt_id": "r01-s0061-hysteria2-top-a01",
+      "task_id": "r01-s0061-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793813978.9759433,
+        1793813984.1357186
+      ]
+    },
+    {
+      "attempt_id": "r01-s0070-hysteria2-top-a01",
+      "task_id": "r01-s0070-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793787301.3407636,
+        1793787311.136791
+      ]
+    },
+    {
+      "attempt_id": "r01-s0077-hysteria2-top-a01",
+      "task_id": "r01-s0077-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793777553.699104,
+        1793777563.9665442
+      ]
+    },
+    {
+      "attempt_id": "r01-s0081-hysteria2-top-a01",
+      "task_id": "r01-s0081-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793788069.4946086,
+        1793788074.4301436
+      ]
+    },
+    {
+      "attempt_id": "r01-s0090-hysteria2-top-a01",
+      "task_id": "r01-s0090-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793814069.7763617,
+        1793814076.9583313
+      ]
+    },
+    {
+      "attempt_id": "r01-s0099-hysteria2-top-a01",
+      "task_id": "r01-s0099-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793807518.5808039,
+        1793807533.858935
+      ]
+    },
+    {
+      "attempt_id": "r01-s0105-hysteria2-top-a01",
+      "task_id": "r01-s0105-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793813409.120516,
+        1793813413.0459294
+      ]
+    },
+    {
+      "attempt_id": "r01-s0111-hysteria2-top-a01",
+      "task_id": "r01-s0111-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793785187.7256975,
+        1793785195.5958915
+      ]
+    },
+    {
+      "attempt_id": "r01-s0117-hysteria2-top-a01",
+      "task_id": "r01-s0117-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793776779.8290484,
+        1793776784.5711823
+      ]
+    },
+    {
+      "attempt_id": "r01-s0121-hysteria2-top-a01",
+      "task_id": "r01-s0121-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793777509.944581,
+        1793777513.0226758
+      ]
+    },
+    {
+      "attempt_id": "r01-s0127-hysteria2-top-a01",
+      "task_id": "r01-s0127-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793783964.5553963,
+        1793783969.9597857
+      ]
+    },
+    {
+      "attempt_id": "r01-s0135-hysteria2-top-a01",
+      "task_id": "r01-s0135-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793791545.7120705,
+        1793791548.7503636
+      ]
+    },
+    {
+      "attempt_id": "r01-s0140-hysteria2-top-a01",
+      "task_id": "r01-s0140-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793775348.6500208,
+        1793775357.3487542
+      ]
+    },
+    {
+      "attempt_id": "r01-s0148-hysteria2-top-a01",
+      "task_id": "r01-s0148-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793795092.330286,
+        1793795106.0449245
+      ]
+    },
+    {
+      "attempt_id": "r01-s0158-hysteria2-top-a01",
+      "task_id": "r01-s0158-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793773460.1214895,
+        1793773466.2902014
+      ]
+    },
+    {
+      "attempt_id": "r01-s0171-hysteria2-top-a01",
+      "task_id": "r01-s0171-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793814032.2716205,
+        1793814036.593996
+      ]
+    },
+    {
+      "attempt_id": "r01-s0177-hysteria2-top-a01",
+      "task_id": "r01-s0177-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793788788.0771081,
+        1793788795.529551
+      ]
+    },
+    {
+      "attempt_id": "r01-s0184-hysteria2-top-a01",
+      "task_id": "r01-s0184-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793815301.3295743,
+        1793815306.840849
+      ]
+    },
+    {
+      "attempt_id": "r01-s0190-hysteria2-top-a01",
+      "task_id": "r01-s0190-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793784425.0813048,
+        1793784428.8302903
+      ]
+    },
+    {
+      "attempt_id": "r01-s0195-hysteria2-top-a01",
+      "task_id": "r01-s0195-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793801372.0011678,
+        1793801373.9769225
+      ]
+    },
+    {
+      "attempt_id": "r01-s0199-hysteria2-top-a01",
+      "task_id": "r01-s0199-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793817731.4767487,
+        1793817735.8692544
+      ]
+    },
+    {
+      "attempt_id": "r02-s0005-hysteria2-top-a01",
+      "task_id": "r02-s0005-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793882216.888864,
+        1793882220.8352354
+      ]
+    },
+    {
+      "attempt_id": "r02-s0013-hysteria2-top-a01",
+      "task_id": "r02-s0013-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793873791.243544,
+        1793873795.316962
+      ]
+    },
+    {
+      "attempt_id": "r02-s0019-hysteria2-top-a01",
+      "task_id": "r02-s0019-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793851436.9158,
+        1793851441.853124
+      ]
+    },
+    {
+      "attempt_id": "r02-s0023-hysteria2-top-a01",
+      "task_id": "r02-s0023-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793879945.854348,
+        1793879949.6294026
+      ]
+    },
+    {
+      "attempt_id": "r02-s0029-hysteria2-top-a01",
+      "task_id": "r02-s0029-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793893125.2952318,
+        1793893127.0245192
+      ]
+    },
+    {
+      "attempt_id": "r02-s0040-hysteria2-top-a01",
+      "task_id": "r02-s0040-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793871413.0596154,
+        1793871419.3925443
+      ]
+    },
+    {
+      "attempt_id": "r02-s0045-hysteria2-top-a01",
+      "task_id": "r02-s0045-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793875887.621685,
+        1793875892.651171
+      ]
+    },
+    {
+      "attempt_id": "r02-s0051-hysteria2-top-a01",
+      "task_id": "r02-s0051-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793846754.7168195,
+        1793846756.8110385
+      ]
+    },
+    {
+      "attempt_id": "r02-s0057-hysteria2-top-a01",
+      "task_id": "r02-s0057-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793862683.2804568,
+        1793862686.974184
+      ]
+    },
+    {
+      "attempt_id": "r02-s0066-hysteria2-top-a01",
+      "task_id": "r02-s0066-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793849653.7932336,
+        1793849655.5897481
+      ]
+    },
+    {
+      "attempt_id": "r02-s0074-hysteria2-top-a01",
+      "task_id": "r02-s0074-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793861283.5946126,
+        1793861287.179853
+      ]
+    },
+    {
+      "attempt_id": "r02-s0081-hysteria2-top-a01",
+      "task_id": "r02-s0081-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793860358.9975204,
+        1793860364.3091576
+      ]
+    },
+    {
+      "attempt_id": "r02-s0091-hysteria2-top-a01",
+      "task_id": "r02-s0091-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793875008.0320094,
+        1793875014.8229914
+      ]
+    },
+    {
+      "attempt_id": "r02-s0099-hysteria2-top-a01",
+      "task_id": "r02-s0099-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793868919.2256405,
+        1793868928.1376781
+      ]
+    },
+    {
+      "attempt_id": "r02-s0103-hysteria2-top-a01",
+      "task_id": "r02-s0103-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793890752.6055112,
+        1793890759.4451184
+      ]
+    },
+    {
+      "attempt_id": "r02-s0106-hysteria2-top-a01",
+      "task_id": "r02-s0106-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793891448.2196956,
+        1793891454.172154
+      ]
+    },
+    {
+      "attempt_id": "r02-s0114-hysteria2-top-a01",
+      "task_id": "r02-s0114-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793855176.4154112,
+        1793855178.522321
+      ]
+    },
+    {
+      "attempt_id": "r02-s0119-hysteria2-top-a01",
+      "task_id": "r02-s0119-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793883779.5084548,
+        1793883784.4571426
+      ]
+    },
+    {
+      "attempt_id": "r02-s0126-hysteria2-top-a01",
+      "task_id": "r02-s0126-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793882176.1430144,
+        1793882180.5745475
+      ]
+    },
+    {
+      "attempt_id": "r02-s0131-hysteria2-top-a01",
+      "task_id": "r02-s0131-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793873167.6776776,
+        1793873171.764026
+      ]
+    },
+    {
+      "attempt_id": "r02-s0138-hysteria2-top-a01",
+      "task_id": "r02-s0138-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793846518.011589,
+        1793846520.0685823
+      ]
+    },
+    {
+      "attempt_id": "r02-s0144-hysteria2-top-a01",
+      "task_id": "r02-s0144-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793874754.820397,
+        1793874757.975336
+      ]
+    },
+    {
+      "attempt_id": "r02-s0153-hysteria2-top-a01",
+      "task_id": "r02-s0153-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793865389.6522274,
+        1793865393.5724075
+      ]
+    },
+    {
+      "attempt_id": "r02-s0162-hysteria2-top-a01",
+      "task_id": "r02-s0162-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793891613.443079,
+        1793891619.933902
+      ]
+    },
+    {
+      "attempt_id": "r02-s0174-hysteria2-top-a01",
+      "task_id": "r02-s0174-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793884754.4818966,
+        1793884759.7373352
+      ]
+    },
+    {
+      "attempt_id": "r02-s0182-hysteria2-top-a01",
+      "task_id": "r02-s0182-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793869688.0646298,
+        1793869690.6241367
+      ]
+    },
+    {
+      "attempt_id": "r02-s0189-hysteria2-top-a01",
+      "task_id": "r02-s0189-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793859678.4571445,
+        1793859687.9530654
+      ]
+    },
+    {
+      "attempt_id": "r02-s0194-hysteria2-top-a01",
+      "task_id": "r02-s0194-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793882858.449892,
+        1793882863.2393777
+      ]
+    },
+    {
+      "attempt_id": "r02-s0199-hysteria2-top-a01",
+      "task_id": "r02-s0199-hysteria2-top",
+      "condition": "top",
+      "wrapper": "hysteria2",
+      "request_window": [
+        1793870241.592173,
+        1793870246.1339166
+      ]
+    },
+    {
+      "attempt_id": "r01-s0001-ss-pure-a01",
+      "task_id": "r01-s0001-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793796032.6881592,
+        1793796035.761269
+      ]
+    },
+    {
+      "attempt_id": "r01-s0007-ss-pure-a01",
+      "task_id": "r01-s0007-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793801593.4746962,
+        1793801595.528831
+      ]
+    },
+    {
+      "attempt_id": "r01-s0014-ss-pure-a01",
+      "task_id": "r01-s0014-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793784691.2129347,
+        1793784696.0187733
+      ]
+    },
+    {
+      "attempt_id": "r01-s0021-ss-pure-a01",
+      "task_id": "r01-s0021-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793812164.614199,
+        1793812167.4681907
+      ]
+    },
+    {
+      "attempt_id": "r01-s0025-ss-pure-a01",
+      "task_id": "r01-s0025-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793779855.893525,
+        1793779859.5851293
+      ]
+    },
+    {
+      "attempt_id": "r01-s0032-ss-pure-a01",
+      "task_id": "r01-s0032-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793814948.207946,
+        1793814951.3554225
+      ]
+    },
+    {
+      "attempt_id": "r01-s0040-ss-pure-a01",
+      "task_id": "r01-s0040-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793814413.459871,
+        1793814416.7328
+      ]
+    },
+    {
+      "attempt_id": "r01-s0045-ss-pure-a01",
+      "task_id": "r01-s0045-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793782354.184303,
+        1793782358.8604083
+      ]
+    },
+    {
+      "attempt_id": "r01-s0051-ss-pure-a01",
+      "task_id": "r01-s0051-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793775923.294619,
+        1793775924.932715
+      ]
+    },
+    {
+      "attempt_id": "r01-s0055-ss-pure-a01",
+      "task_id": "r01-s0055-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793793073.2851698,
+        1793793075.5181882
+      ]
+    },
+    {
+      "attempt_id": "r01-s0065-ss-pure-a01",
+      "task_id": "r01-s0065-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793783440.5622733,
+        1793783442.594256
+      ]
+    },
+    {
+      "attempt_id": "r01-s0071-ss-pure-a01",
+      "task_id": "r01-s0071-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793810781.83469,
+        1793810784.7480388
+      ]
+    },
+    {
+      "attempt_id": "r01-s0076-ss-pure-a01",
+      "task_id": "r01-s0076-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793792318.746451,
+        1793792322.659318
+      ]
+    },
+    {
+      "attempt_id": "r01-s0081-ss-pure-a01",
+      "task_id": "r01-s0081-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793764449.6813622,
+        1793764453.5348487
+      ]
+    },
+    {
+      "attempt_id": "r01-s0089-ss-pure-a01",
+      "task_id": "r01-s0089-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793782470.741344,
+        1793782472.993641
+      ]
+    },
+    {
+      "attempt_id": "r01-s0096-ss-pure-a01",
+      "task_id": "r01-s0096-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793793561.585586,
+        1793793564.0147777
+      ]
+    },
+    {
+      "attempt_id": "r01-s0100-ss-pure-a01",
+      "task_id": "r01-s0100-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793798446.2056324,
+        1793798449.7214727
+      ]
+    },
+    {
+      "attempt_id": "r01-s0105-ss-pure-a01",
+      "task_id": "r01-s0105-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793786184.9849591,
+        1793786186.9530306
+      ]
+    },
+    {
+      "attempt_id": "r01-s0111-ss-pure-a01",
+      "task_id": "r01-s0111-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793805356.4154558,
+        1793805359.690871
+      ]
+    },
+    {
+      "attempt_id": "r01-s0116-ss-pure-a01",
+      "task_id": "r01-s0116-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793786445.1342673,
+        1793786446.9597678
+      ]
+    },
+    {
+      "attempt_id": "r01-s0122-ss-pure-a01",
+      "task_id": "r01-s0122-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793768475.851751,
+        1793768480.5839357
+      ]
+    },
+    {
+      "attempt_id": "r01-s0127-ss-pure-a01",
+      "task_id": "r01-s0127-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793785139.697037,
+        1793785142.6117694
+      ]
+    },
+    {
+      "attempt_id": "r01-s0133-ss-pure-a01",
+      "task_id": "r01-s0133-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793772261.9123833,
+        1793772263.714927
+      ]
+    },
+    {
+      "attempt_id": "r01-s0140-ss-pure-a01",
+      "task_id": "r01-s0140-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793768209.4489956,
+        1793768213.5313172
+      ]
+    },
+    {
+      "attempt_id": "r01-s0147-ss-pure-a01",
+      "task_id": "r01-s0147-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793809397.5454676,
+        1793809402.497829
+      ]
+    },
+    {
+      "attempt_id": "r01-s0153-ss-pure-a01",
+      "task_id": "r01-s0153-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793793631.046896,
+        1793793633.3513544
+      ]
+    },
+    {
+      "attempt_id": "r01-s0159-ss-pure-a01",
+      "task_id": "r01-s0159-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793808999.8283358,
+        1793809002.1219666
+      ]
+    },
+    {
+      "attempt_id": "r01-s0170-ss-pure-a01",
+      "task_id": "r01-s0170-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793765020.5108917,
+        1793765023.3277118
+      ]
+    },
+    {
+      "attempt_id": "r01-s0178-ss-pure-a01",
+      "task_id": "r01-s0178-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793799714.3594773,
+        1793799716.100164
+      ]
+    },
+    {
+      "attempt_id": "r01-s0183-ss-pure-a01",
+      "task_id": "r01-s0183-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793801309.6929648,
+        1793801311.971363
+      ]
+    },
+    {
+      "attempt_id": "r01-s0192-ss-pure-a01",
+      "task_id": "r01-s0192-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793799942.5753977,
+        1793799946.08437
+      ]
+    },
+    {
+      "attempt_id": "r01-s0196-ss-pure-a01",
+      "task_id": "r01-s0196-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793773649.3020072,
+        1793773657.0815916
+      ]
+    },
+    {
+      "attempt_id": "r02-s0001-ss-pure-a01",
+      "task_id": "r02-s0001-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793872076.144351,
+        1793872078.807348
+      ]
+    },
+    {
+      "attempt_id": "r02-s0009-ss-pure-a01",
+      "task_id": "r02-s0009-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793856223.4085457,
+        1793856226.0006986
+      ]
+    },
+    {
+      "attempt_id": "r02-s0018-ss-pure-a01",
+      "task_id": "r02-s0018-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793869452.5587606,
+        1793869460.230504
+      ]
+    },
+    {
+      "attempt_id": "r02-s0025-ss-pure-a01",
+      "task_id": "r02-s0025-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793879541.962167,
+        1793879545.1406076
+      ]
+    },
+    {
+      "attempt_id": "r02-s0032-ss-pure-a01",
+      "task_id": "r02-s0032-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793859992.7896585,
+        1793859995.8775978
+      ]
+    },
+    {
+      "attempt_id": "r02-s0040-ss-pure-a01",
+      "task_id": "r02-s0040-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793870522.3651319,
+        1793870526.9594235
+      ]
+    },
+    {
+      "attempt_id": "r02-s0046-ss-pure-a01",
+      "task_id": "r02-s0046-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793867055.5224516,
+        1793867058.4933302
+      ]
+    },
+    {
+      "attempt_id": "r02-s0051-ss-pure-a01",
+      "task_id": "r02-s0051-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793866139.6979983,
+        1793866140.8938076
+      ]
+    },
+    {
+      "attempt_id": "r02-s0056-ss-pure-a01",
+      "task_id": "r02-s0056-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793872851.148112,
+        1793872854.7925706
+      ]
+    },
+    {
+      "attempt_id": "r02-s0065-ss-pure-a01",
+      "task_id": "r02-s0065-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793873848.740141,
+        1793873850.730926
+      ]
+    },
+    {
+      "attempt_id": "r02-s0074-ss-pure-a01",
+      "task_id": "r02-s0074-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793875425.6026397,
+        1793875427.8603418
+      ]
+    },
+    {
+      "attempt_id": "r02-s0086-ss-pure-a01",
+      "task_id": "r02-s0086-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793847476.1927238,
+        1793847478.0278296
+      ]
+    },
+    {
+      "attempt_id": "r02-s0091-ss-pure-a01",
+      "task_id": "r02-s0091-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793880983.3473535,
+        1793880987.9614682
+      ]
+    },
+    {
+      "attempt_id": "r02-s0098-ss-pure-a01",
+      "task_id": "r02-s0098-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793860818.776507,
+        1793860821.4019377
+      ]
+    },
+    {
+      "attempt_id": "r02-s0102-ss-pure-a01",
+      "task_id": "r02-s0102-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793889319.4636452,
+        1793889321.777541
+      ]
+    },
+    {
+      "attempt_id": "r02-s0108-ss-pure-a01",
+      "task_id": "r02-s0108-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793846279.72362,
+        1793846283.5538843
+      ]
+    },
+    {
+      "attempt_id": "r02-s0116-ss-pure-a01",
+      "task_id": "r02-s0116-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793861220.2651975,
+        1793861222.086193
+      ]
+    },
+    {
+      "attempt_id": "r02-s0123-ss-pure-a01",
+      "task_id": "r02-s0123-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793887762.3588438,
+        1793887764.3015757
+      ]
+    },
+    {
+      "attempt_id": "r02-s0130-ss-pure-a01",
+      "task_id": "r02-s0130-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793846141.2917926,
+        1793846143.566218
+      ]
+    },
+    {
+      "attempt_id": "r02-s0135-ss-pure-a01",
+      "task_id": "r02-s0135-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793889699.0167956,
+        1793889700.3245564
+      ]
+    },
+    {
+      "attempt_id": "r02-s0143-ss-pure-a01",
+      "task_id": "r02-s0143-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793847750.0050762,
+        1793847753.1503448
+      ]
+    },
+    {
+      "attempt_id": "r02-s0152-ss-pure-a01",
+      "task_id": "r02-s0152-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793871261.823752,
+        1793871263.6700861
+      ]
+    },
+    {
+      "attempt_id": "r02-s0159-ss-pure-a01",
+      "task_id": "r02-s0159-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793820850.7615008,
+        1793820852.9959204
+      ]
+    },
+    {
+      "attempt_id": "r02-s0171-ss-pure-a01",
+      "task_id": "r02-s0171-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793864917.7941866,
+        1793864921.1360023
+      ]
+    },
+    {
+      "attempt_id": "r02-s0178-ss-pure-a01",
+      "task_id": "r02-s0178-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793891889.808841,
+        1793891891.3886979
+      ]
+    },
+    {
+      "attempt_id": "r02-s0184-ss-pure-a01",
+      "task_id": "r02-s0184-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793845838.1037557,
+        1793845841.6644013
+      ]
+    },
+    {
+      "attempt_id": "r02-s0192-ss-pure-a01",
+      "task_id": "r02-s0192-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793872252.515851,
+        1793872255.7832103
+      ]
+    },
+    {
+      "attempt_id": "r02-s0200-ss-pure-a01",
+      "task_id": "r02-s0200-ss-pure",
+      "condition": "pure",
+      "wrapper": "ss",
+      "request_window": [
+        1793848582.864197,
+        1793848586.1963658
+      ]
+    },
+    {
+      "attempt_id": "r01-s0001-ss-top-a01",
+      "task_id": "r01-s0001-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793796012.2430341,
+        1793796018.279466
+      ]
+    },
+    {
+      "attempt_id": "r01-s0008-ss-top-a01",
+      "task_id": "r01-s0008-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793801272.9882178,
+        1793801277.423249
+      ]
+    },
+    {
+      "attempt_id": "r01-s0017-ss-top-a01",
+      "task_id": "r01-s0017-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793814897.0161285,
+        1793814899.3655515
+      ]
+    },
+    {
+      "attempt_id": "r01-s0022-ss-top-a01",
+      "task_id": "r01-s0022-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793774788.386395,
+        1793774791.1323197
+      ]
+    },
+    {
+      "attempt_id": "r01-s0027-ss-top-a01",
+      "task_id": "r01-s0027-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793791677.1824148,
+        1793791679.2102127
+      ]
+    },
+    {
+      "attempt_id": "r01-s0038-ss-top-a01",
+      "task_id": "r01-s0038-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793807604.168231,
+        1793807609.074381
+      ]
+    },
+    {
+      "attempt_id": "r01-s0044-ss-top-a01",
+      "task_id": "r01-s0044-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793789064.0510523,
+        1793789068.783535
+      ]
+    },
+    {
+      "attempt_id": "r01-s0049-ss-top-a01",
+      "task_id": "r01-s0049-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793803294.811163,
+        1793803301.0365455
+      ]
+    },
+    {
+      "attempt_id": "r01-s0054-ss-top-a01",
+      "task_id": "r01-s0054-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793817859.7440224,
+        1793817867.2975833
+      ]
+    },
+    {
+      "attempt_id": "r01-s0065-ss-top-a01",
+      "task_id": "r01-s0065-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793783462.7586114,
+        1793783471.063205
+      ]
+    },
+    {
+      "attempt_id": "r01-s0071-ss-top-a01",
+      "task_id": "r01-s0071-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793810802.093501,
+        1793810809.110744
+      ]
+    },
+    {
+      "attempt_id": "r01-s0076-ss-top-a01",
+      "task_id": "r01-s0076-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793792297.9939563,
+        1793792305.0772593
+      ]
+    },
+    {
+      "attempt_id": "r01-s0081-ss-top-a01",
+      "task_id": "r01-s0081-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793764471.046598,
+        1793764474.7646768
+      ]
+    },
+    {
+      "attempt_id": "r01-s0090-ss-top-a01",
+      "task_id": "r01-s0090-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793769445.9244328,
+        1793769451.6735518
+      ]
+    },
+    {
+      "attempt_id": "r01-s0099-ss-top-a01",
+      "task_id": "r01-s0099-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793767827.1276212,
+        1793767837.7316692
+      ]
+    },
+    {
+      "attempt_id": "r01-s0104-ss-top-a01",
+      "task_id": "r01-s0104-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793775851.8959997,
+        1793775861.870228
+      ]
+    },
+    {
+      "attempt_id": "r01-s0111-ss-top-a01",
+      "task_id": "r01-s0111-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793805378.003479,
+        1793805384.7176673
+      ]
+    },
+    {
+      "attempt_id": "r01-s0118-ss-top-a01",
+      "task_id": "r01-s0118-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793790392.5795293,
+        1793790403.8238392
+      ]
+    },
+    {
+      "attempt_id": "r01-s0121-ss-top-a01",
+      "task_id": "r01-s0121-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793804253.1301541,
+        1793804258.1556008
+      ]
+    },
+    {
+      "attempt_id": "r01-s0126-ss-top-a01",
+      "task_id": "r01-s0126-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793781022.4813018,
+        1793781028.3957205
+      ]
+    },
+    {
+      "attempt_id": "r01-s0132-ss-top-a01",
+      "task_id": "r01-s0132-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793776258.5865512,
+        1793776263.1872168
+      ]
+    },
+    {
+      "attempt_id": "r01-s0141-ss-top-a01",
+      "task_id": "r01-s0141-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793792894.321177,
+        1793792897.2467828
+      ]
+    },
+    {
+      "attempt_id": "r01-s0150-ss-top-a01",
+      "task_id": "r01-s0150-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793784283.758691,
+        1793784287.5877454
+      ]
+    },
+    {
+      "attempt_id": "r01-s0156-ss-top-a01",
+      "task_id": "r01-s0156-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793773988.094561,
+        1793773994.2739387
+      ]
+    },
+    {
+      "attempt_id": "r01-s0163-ss-top-a01",
+      "task_id": "r01-s0163-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793799089.4035869,
+        1793799096.161688
+      ]
+    },
+    {
+      "attempt_id": "r01-s0174-ss-top-a01",
+      "task_id": "r01-s0174-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793784099.6385155,
+        1793784109.2180076
+      ]
+    },
+    {
+      "attempt_id": "r01-s0183-ss-top-a01",
+      "task_id": "r01-s0183-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793801334.1053572,
+        1793801338.0943804
+      ]
+    },
+    {
+      "attempt_id": "r01-s0189-ss-top-a01",
+      "task_id": "r01-s0189-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793774056.1586132,
+        1793774061.6284156
+      ]
+    },
+    {
+      "attempt_id": "r01-s0193-ss-top-a01",
+      "task_id": "r01-s0193-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793811591.6580055,
+        1793811595.6655045
+      ]
+    },
+    {
+      "attempt_id": "r01-s0199-ss-top-a01",
+      "task_id": "r01-s0199-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793786002.9208276,
+        1793786007.5664096
+      ]
+    },
+    {
+      "attempt_id": "r02-s0007-ss-top-a01",
+      "task_id": "r02-s0007-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793867122.9785933,
+        1793867128.4426763
+      ]
+    },
+    {
+      "attempt_id": "r02-s0014-ss-top-a01",
+      "task_id": "r02-s0014-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793892248.496231,
+        1793892260.801752
+      ]
+    },
+    {
+      "attempt_id": "r02-s0018-ss-top-a01",
+      "task_id": "r02-s0018-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793869480.0344796,
+        1793869491.288807
+      ]
+    },
+    {
+      "attempt_id": "r02-s0024-ss-top-a01",
+      "task_id": "r02-s0024-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793891732.8633063,
+        1793891737.376344
+      ]
+    },
+    {
+      "attempt_id": "r02-s0031-ss-top-a01",
+      "task_id": "r02-s0031-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793853624.4444807,
+        1793853632.7907867
+      ]
+    },
+    {
+      "attempt_id": "r02-s0040-ss-top-a01",
+      "task_id": "r02-s0040-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793870500.622063,
+        1793870507.623843
+      ]
+    },
+    {
+      "attempt_id": "r02-s0045-ss-top-a01",
+      "task_id": "r02-s0045-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793885779.1194115,
+        1793885783.8198211
+      ]
+    },
+    {
+      "attempt_id": "r02-s0049-ss-top-a01",
+      "task_id": "r02-s0049-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793858131.8041384,
+        1793858137.193194
+      ]
+    },
+    {
+      "attempt_id": "r02-s0056-ss-top-a01",
+      "task_id": "r02-s0056-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793872829.0445719,
+        1793872836.4658678
+      ]
+    },
+    {
+      "attempt_id": "r02-s0065-ss-top-a01",
+      "task_id": "r02-s0065-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793873870.6401308,
+        1793873875.1150815
+      ]
+    },
+    {
+      "attempt_id": "r02-s0070-ss-top-a01",
+      "task_id": "r02-s0070-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793882565.028513,
+        1793882570.6255605
+      ]
+    },
+    {
+      "attempt_id": "r02-s0076-ss-top-a01",
+      "task_id": "r02-s0076-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793891221.5463903,
+        1793891227.2994895
+      ]
+    },
+    {
+      "attempt_id": "r02-s0080-ss-top-a01",
+      "task_id": "r02-s0080-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793885103.5261238,
+        1793885107.2660182
+      ]
+    },
+    {
+      "attempt_id": "r02-s0092-ss-top-a01",
+      "task_id": "r02-s0092-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793848704.162205,
+        1793848710.0655951
+      ]
+    },
+    {
+      "attempt_id": "r02-s0100-ss-top-a01",
+      "task_id": "r02-s0100-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793885474.2605772,
+        1793885481.8038714
+      ]
+    },
+    {
+      "attempt_id": "r02-s0105-ss-top-a01",
+      "task_id": "r02-s0105-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793875503.268699,
+        1793875506.9271328
+      ]
+    },
+    {
+      "attempt_id": "r02-s0111-ss-top-a01",
+      "task_id": "r02-s0111-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793886233.8093143,
+        1793886238.577216
+      ]
+    },
+    {
+      "attempt_id": "r02-s0118-ss-top-a01",
+      "task_id": "r02-s0118-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793857776.824931,
+        1793857790.6477404
+      ]
+    },
+    {
+      "attempt_id": "r02-s0123-ss-top-a01",
+      "task_id": "r02-s0123-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793887783.1906106,
+        1793887786.1048026
+      ]
+    },
+    {
+      "attempt_id": "r02-s0128-ss-top-a01",
+      "task_id": "r02-s0128-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793851398.3636813,
+        1793851401.8098578
+      ]
+    },
+    {
+      "attempt_id": "r02-s0137-ss-top-a01",
+      "task_id": "r02-s0137-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793888696.2608407,
+        1793888704.5637598
+      ]
+    },
+    {
+      "attempt_id": "r02-s0143-ss-top-a01",
+      "task_id": "r02-s0143-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793847728.9881456,
+        1793847734.7821736
+      ]
+    },
+    {
+      "attempt_id": "r02-s0150-ss-top-a01",
+      "task_id": "r02-s0150-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793878717.7479973,
+        1793878722.1987386
+      ]
+    },
+    {
+      "attempt_id": "r02-s0156-ss-top-a01",
+      "task_id": "r02-s0156-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793868010.2308953,
+        1793868014.3398418
+      ]
+    },
+    {
+      "attempt_id": "r02-s0168-ss-top-a01",
+      "task_id": "r02-s0168-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793849441.571919,
+        1793849443.6343994
+      ]
+    },
+    {
+      "attempt_id": "r02-s0176-ss-top-a01",
+      "task_id": "r02-s0176-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793884099.9130383,
+        1793884103.3085666
+      ]
+    },
+    {
+      "attempt_id": "r02-s0182-ss-top-a01",
+      "task_id": "r02-s0182-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793876267.3899612,
+        1793876270.084117
+      ]
+    },
+    {
+      "attempt_id": "r02-s0187-ss-top-a01",
+      "task_id": "r02-s0187-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793848294.933052,
+        1793848297.9684577
+      ]
+    },
+    {
+      "attempt_id": "r02-s0192-ss-top-a01",
+      "task_id": "r02-s0192-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793872220.671841,
+        1793872235.6311321
+      ]
+    },
+    {
+      "attempt_id": "r02-s0198-ss-top-a01",
+      "task_id": "r02-s0198-ss-top",
+      "condition": "top",
+      "wrapper": "ss",
+      "request_window": [
+        1793890887.6201856,
+        1793890893.4889674
+      ]
+    },
+    {
+      "attempt_id": "r01-s0001-trojan-pure-a01",
+      "task_id": "r01-s0001-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793813662.271508,
+        1793813665.0759323
+      ]
+    },
+    {
+      "attempt_id": "r01-s0007-trojan-pure-a01",
+      "task_id": "r01-s0007-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793778227.2083552,
+        1793778230.8769124
+      ]
+    },
+    {
+      "attempt_id": "r01-s0014-trojan-pure-a01",
+      "task_id": "r01-s0014-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793792243.0509572,
+        1793792247.7656338
+      ]
+    },
+    {
+      "attempt_id": "r01-s0021-trojan-pure-a01",
+      "task_id": "r01-s0021-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793766604.5189147,
+        1793766610.3202653
+      ]
+    },
+    {
+      "attempt_id": "r01-s0027-trojan-pure-a01",
+      "task_id": "r01-s0027-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793764958.2964535,
+        1793764959.7359328
+      ]
+    },
+    {
+      "attempt_id": "r01-s0032-trojan-pure-a01",
+      "task_id": "r01-s0032-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793809822.4037497,
+        1793809825.77321
+      ]
+    },
+    {
+      "attempt_id": "r01-s0040-trojan-pure-a01",
+      "task_id": "r01-s0040-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793784756.2283688,
+        1793784760.8166845
+      ]
+    },
+    {
+      "attempt_id": "r01-s0045-trojan-pure-a01",
+      "task_id": "r01-s0045-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793792663.091091,
+        1793792667.3645318
+      ]
+    },
+    {
+      "attempt_id": "r01-s0051-trojan-pure-a01",
+      "task_id": "r01-s0051-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793780032.5504568,
+        1793780034.0964775
+      ]
+    },
+    {
+      "attempt_id": "r01-s0056-trojan-pure-a01",
+      "task_id": "r01-s0056-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793785383.940523,
+        1793785390.5251522
+      ]
+    },
+    {
+      "attempt_id": "r01-s0065-trojan-pure-a01",
+      "task_id": "r01-s0065-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793765154.77091,
+        1793765157.167618
+      ]
+    },
+    {
+      "attempt_id": "r01-s0071-trojan-pure-a01",
+      "task_id": "r01-s0071-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793800134.952197,
+        1793800139.3509367
+      ]
+    },
+    {
+      "attempt_id": "r01-s0077-trojan-pure-a01",
+      "task_id": "r01-s0077-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793818806.4299912,
+        1793818809.283587
+      ]
+    },
+    {
+      "attempt_id": "r01-s0081-trojan-pure-a01",
+      "task_id": "r01-s0081-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793799693.2481945,
+        1793799697.1843507
+      ]
+    },
+    {
+      "attempt_id": "r01-s0090-trojan-pure-a01",
+      "task_id": "r01-s0090-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793805871.2297313,
+        1793805874.5248473
+      ]
+    },
+    {
+      "attempt_id": "r01-s0096-trojan-pure-a01",
+      "task_id": "r01-s0096-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793767397.465201,
+        1793767402.006581
+      ]
+    },
+    {
+      "attempt_id": "r01-s0101-trojan-pure-a01",
+      "task_id": "r01-s0101-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793814266.3897462,
+        1793814269.2436254
+      ]
+    },
+    {
+      "attempt_id": "r01-s0106-trojan-pure-a01",
+      "task_id": "r01-s0106-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793780082.5008276,
+        1793780088.7810445
+      ]
+    },
+    {
+      "attempt_id": "r01-s0111-trojan-pure-a01",
+      "task_id": "r01-s0111-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793810482.0349956,
+        1793810485.3960786
+      ]
+    },
+    {
+      "attempt_id": "r01-s0117-trojan-pure-a01",
+      "task_id": "r01-s0117-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793771349.085304,
+        1793771353.9209077
+      ]
+    },
+    {
+      "attempt_id": "r01-s0123-trojan-pure-a01",
+      "task_id": "r01-s0123-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793805681.2885075,
+        1793805683.5285552
+      ]
+    },
+    {
+      "attempt_id": "r01-s0128-trojan-pure-a01",
+      "task_id": "r01-s0128-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793783006.02568,
+        1793783009.8138952
+      ]
+    },
+    {
+      "attempt_id": "r01-s0134-trojan-pure-a01",
+      "task_id": "r01-s0134-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793783744.8868246,
+        1793783749.8063595
+      ]
+    },
+    {
+      "attempt_id": "r01-s0140-trojan-pure-a01",
+      "task_id": "r01-s0140-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793796521.6752834,
+        1793796525.4482114
+      ]
+    },
+    {
+      "attempt_id": "r01-s0148-trojan-pure-a01",
+      "task_id": "r01-s0148-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793773762.17335,
+        1793773765.6378574
+      ]
+    },
+    {
+      "attempt_id": "r01-s0155-trojan-pure-a01",
+      "task_id": "r01-s0155-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793787593.1418269,
+        1793787596.3947904
+      ]
+    },
+    {
+      "attempt_id": "r01-s0162-trojan-pure-a01",
+      "task_id": "r01-s0162-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793801769.248738,
+        1793801774.7454562
+      ]
+    },
+    {
+      "attempt_id": "r01-s0171-trojan-pure-a01",
+      "task_id": "r01-s0171-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793781845.2638805,
+        1793781849.0570798
+      ]
+    },
+    {
+      "attempt_id": "r01-s0179-trojan-pure-a01",
+      "task_id": "r01-s0179-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793785933.5518458,
+        1793785936.9192195
+      ]
+    },
+    {
+      "attempt_id": "r01-s0184-trojan-pure-a01",
+      "task_id": "r01-s0184-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793797827.2673242,
+        1793797833.5685604
+      ]
+    },
+    {
+      "attempt_id": "r01-s0193-trojan-pure-a01",
+      "task_id": "r01-s0193-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793770659.0741167,
+        1793770661.0560482
+      ]
+    },
+    {
+      "attempt_id": "r01-s0197-trojan-pure-a01",
+      "task_id": "r01-s0197-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793795782.1290836,
+        1793795785.523836
+      ]
+    },
+    {
+      "attempt_id": "r02-s0005-trojan-pure-a01",
+      "task_id": "r02-s0005-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793893255.6527624,
+        1793893258.595247
+      ]
+    },
+    {
+      "attempt_id": "r02-s0013-trojan-pure-a01",
+      "task_id": "r02-s0013-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793847928.1024435,
+        1793847932.3284018
+      ]
+    },
+    {
+      "attempt_id": "r02-s0020-trojan-pure-a01",
+      "task_id": "r02-s0020-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793876647.808192,
+        1793876651.8575335
+      ]
+    },
+    {
+      "attempt_id": "r02-s0028-trojan-pure-a01",
+      "task_id": "r02-s0028-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793882815.0110612,
+        1793882817.035383
+      ]
+    },
+    {
+      "attempt_id": "r02-s0039-trojan-pure-a01",
+      "task_id": "r02-s0039-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793851755.8007812,
+        1793851758.784037
+      ]
+    },
+    {
+      "attempt_id": "r02-s0044-trojan-pure-a01",
+      "task_id": "r02-s0044-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793865700.1332738,
+        1793865706.1841831
+      ]
+    },
+    {
+      "attempt_id": "r02-s0051-trojan-pure-a01",
+      "task_id": "r02-s0051-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793857297.7378733,
+        1793857299.090171
+      ]
+    },
+    {
+      "attempt_id": "r02-s0055-trojan-pure-a01",
+      "task_id": "r02-s0055-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793845513.388416,
+        1793845519.1401637
+      ]
+    },
+    {
+      "attempt_id": "r02-s0065-trojan-pure-a01",
+      "task_id": "r02-s0065-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793889812.4776537,
+        1793889815.9007165
+      ]
+    },
+    {
+      "attempt_id": "r02-s0071-trojan-pure-a01",
+      "task_id": "r02-s0071-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793874497.870869,
+        1793874503.50349
+      ]
+    },
+    {
+      "attempt_id": "r02-s0076-trojan-pure-a01",
+      "task_id": "r02-s0076-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793876332.4991267,
+        1793876337.2664523
+      ]
+    },
+    {
+      "attempt_id": "r02-s0087-trojan-pure-a01",
+      "task_id": "r02-s0087-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793877918.9121683,
+        1793877923.6008446
+      ]
+    },
+    {
+      "attempt_id": "r02-s0096-trojan-pure-a01",
+      "task_id": "r02-s0096-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793885542.3146923,
+        1793885545.1236804
+      ]
+    },
+    {
+      "attempt_id": "r02-s0100-trojan-pure-a01",
+      "task_id": "r02-s0100-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793873403.7376907,
+        1793873409.5149238
+      ]
+    },
+    {
+      "attempt_id": "r02-s0105-trojan-pure-a01",
+      "task_id": "r02-s0105-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793880675.5212603,
+        1793880679.170266
+      ]
+    },
+    {
+      "attempt_id": "r02-s0111-trojan-pure-a01",
+      "task_id": "r02-s0111-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793849617.9587781,
+        1793849621.433736
+      ]
+    },
+    {
+      "attempt_id": "r02-s0119-trojan-pure-a01",
+      "task_id": "r02-s0119-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793888550.1127212,
+        1793888565.6110668
+      ]
+    },
+    {
+      "attempt_id": "r02-s0126-trojan-pure-a01",
+      "task_id": "r02-s0126-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793861666.2938466,
+        1793861671.9054797
+      ]
+    },
+    {
+      "attempt_id": "r02-s0131-trojan-pure-a01",
+      "task_id": "r02-s0131-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793878554.1386497,
+        1793878557.7931442
+      ]
+    },
+    {
+      "attempt_id": "r02-s0137-trojan-pure-a01",
+      "task_id": "r02-s0137-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793862281.595365,
+        1793862285.2124674
+      ]
+    },
+    {
+      "attempt_id": "r02-s0144-trojan-pure-a01",
+      "task_id": "r02-s0144-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793868124.2373378,
+        1793868130.0884833
+      ]
+    },
+    {
+      "attempt_id": "r02-s0152-trojan-pure-a01",
+      "task_id": "r02-s0152-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793849034.639363,
+        1793849036.378835
+      ]
+    },
+    {
+      "attempt_id": "r02-s0159-trojan-pure-a01",
+      "task_id": "r02-s0159-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793867851.1878161,
+        1793867855.6077552
+      ]
+    },
+    {
+      "attempt_id": "r02-s0170-trojan-pure-a01",
+      "task_id": "r02-s0170-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793855281.5685763,
+        1793855285.8680537
+      ]
+    },
+    {
+      "attempt_id": "r02-s0178-trojan-pure-a01",
+      "task_id": "r02-s0178-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793885842.27074,
+        1793885844.289386
+      ]
+    },
+    {
+      "attempt_id": "r02-s0187-trojan-pure-a01",
+      "task_id": "r02-s0187-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793873724.1130905,
+        1793873727.454824
+      ]
+    },
+    {
+      "attempt_id": "r02-s0195-trojan-pure-a01",
+      "task_id": "r02-s0195-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793868655.5465004,
+        1793868656.9017155
+      ]
+    },
+    {
+      "attempt_id": "r02-s0200-trojan-pure-a01",
+      "task_id": "r02-s0200-trojan-pure",
+      "condition": "pure",
+      "wrapper": "trojan",
+      "request_window": [
+        1793869346.8633215,
+        1793869350.9980934
+      ]
+    },
+    {
+      "attempt_id": "r01-s0001-trojan-top-a01",
+      "task_id": "r01-s0001-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793813644.588421,
+        1793813648.1273487
+      ]
+    },
+    {
+      "attempt_id": "r01-s0007-trojan-top-a01",
+      "task_id": "r01-s0007-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793778251.21828,
+        1793778255.8063796
+      ]
+    },
+    {
+      "attempt_id": "r01-s0014-trojan-top-a01",
+      "task_id": "r01-s0014-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793792267.3937244,
+        1793792276.174312
+      ]
+    },
+    {
+      "attempt_id": "r01-s0020-trojan-top-a01",
+      "task_id": "r01-s0020-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793777672.5650163,
+        1793777676.9818997
+      ]
+    },
+    {
+      "attempt_id": "r01-s0024-trojan-top-a01",
+      "task_id": "r01-s0024-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793768343.0680196,
+        1793768347.7574131
+      ]
+    },
+    {
+      "attempt_id": "r01-s0029-trojan-top-a01",
+      "task_id": "r01-s0029-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793790124.9971688,
+        1793790127.3431897
+      ]
+    },
+    {
+      "attempt_id": "r01-s0038-trojan-top-a01",
+      "task_id": "r01-s0038-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793783990.2534316,
+        1793783998.2218142
+      ]
+    },
+    {
+      "attempt_id": "r01-s0045-trojan-top-a01",
+      "task_id": "r01-s0045-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793792639.278713,
+        1793792647.0041049
+      ]
+    },
+    {
+      "attempt_id": "r01-s0051-trojan-top-a01",
+      "task_id": "r01-s0051-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793780014.6068356,
+        1793780017.6643646
+      ]
+    },
+    {
+      "attempt_id": "r01-s0057-trojan-top-a01",
+      "task_id": "r01-s0057-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793765135.086096,
+        1793765140.2230752
+      ]
+    },
+    {
+      "attempt_id": "r01-s0065-trojan-top-a01",
+      "task_id": "r01-s0065-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793765175.4921868,
+        1793765179.8621979
+      ]
+    },
+    {
+      "attempt_id": "r01-s0071-trojan-top-a01",
+      "task_id": "r01-s0071-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793800160.899579,
+        1793800169.1206398
+      ]
+    },
+    {
+      "attempt_id": "r01-s0076-trojan-top-a01",
+      "task_id": "r01-s0076-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793818172.1445498,
+        1793818178.1422088
+      ]
+    },
+    {
+      "attempt_id": "r01-s0080-trojan-top-a01",
+      "task_id": "r01-s0080-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793793655.6431375,
+        1793793662.8754508
+      ]
+    },
+    {
+      "attempt_id": "r01-s0090-trojan-top-a01",
+      "task_id": "r01-s0090-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793805892.9091573,
+        1793805897.021481
+      ]
+    },
+    {
+      "attempt_id": "r01-s0094-trojan-top-a01",
+      "task_id": "r01-s0094-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793787368.7013674,
+        1793787377.09499
+      ]
+    },
+    {
+      "attempt_id": "r01-s0101-trojan-top-a01",
+      "task_id": "r01-s0101-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793814248.9884582,
+        1793814253.1883216
+      ]
+    },
+    {
+      "attempt_id": "r01-s0104-trojan-top-a01",
+      "task_id": "r01-s0104-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793803226.2341201,
+        1793803235.1438828
+      ]
+    },
+    {
+      "attempt_id": "r01-s0108-trojan-top-a01",
+      "task_id": "r01-s0108-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793786758.4416122,
+        1793786765.7410858
+      ]
+    },
+    {
+      "attempt_id": "r01-s0117-trojan-top-a01",
+      "task_id": "r01-s0117-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793771374.7853065,
+        1793771383.823367
+      ]
+    },
+    {
+      "attempt_id": "r01-s0121-trojan-top-a01",
+      "task_id": "r01-s0121-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793784469.91031,
+        1793784472.5382018
+      ]
+    },
+    {
+      "attempt_id": "r01-s0126-trojan-top-a01",
+      "task_id": "r01-s0126-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793768042.194604,
+        1793768046.442112
+      ]
+    },
+    {
+      "attempt_id": "r01-s0132-trojan-top-a01",
+      "task_id": "r01-s0132-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793778735.5178642,
+        1793778740.7649791
+      ]
+    },
+    {
+      "attempt_id": "r01-s0141-trojan-top-a01",
+      "task_id": "r01-s0141-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793764223.4058802,
+        1793764226.0189111
+      ]
+    },
+    {
+      "attempt_id": "r01-s0150-trojan-top-a01",
+      "task_id": "r01-s0150-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793809668.090619,
+        1793809672.5086904
+      ]
+    },
+    {
+      "attempt_id": "r01-s0158-trojan-top-a01",
+      "task_id": "r01-s0158-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793800620.400595,
+        1793800627.1595805
+      ]
+    },
+    {
+      "attempt_id": "r01-s0168-trojan-top-a01",
+      "task_id": "r01-s0168-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793810028.1511648,
+        1793810030.5553966
+      ]
+    },
+    {
+      "attempt_id": "r01-s0176-trojan-top-a01",
+      "task_id": "r01-s0176-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793802808.4579132,
+        1793802810.7225866
+      ]
+    },
+    {
+      "attempt_id": "r01-s0183-trojan-top-a01",
+      "task_id": "r01-s0183-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793816315.3696456,
+        1793816319.3215082
+      ]
+    },
+    {
+      "attempt_id": "r01-s0190-trojan-top-a01",
+      "task_id": "r01-s0190-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793814360.15851,
+        1793814361.8802552
+      ]
+    },
+    {
+      "attempt_id": "r01-s0194-trojan-top-a01",
+      "task_id": "r01-s0194-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793796345.2854748,
+        1793796353.1556509
+      ]
+    },
+    {
+      "attempt_id": "r01-s0199-trojan-top-a01",
+      "task_id": "r01-s0199-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793815935.6337848,
+        1793815945.6625323
+      ]
+    },
+    {
+      "attempt_id": "r02-s0007-trojan-top-a01",
+      "task_id": "r02-s0007-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793887120.226367,
+        1793887124.9113684
+      ]
+    },
+    {
+      "attempt_id": "r02-s0014-trojan-top-a01",
+      "task_id": "r02-s0014-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793871113.8170466,
+        1793871119.1437182
+      ]
+    },
+    {
+      "attempt_id": "r02-s0022-trojan-top-a01",
+      "task_id": "r02-s0022-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793872294.5650113,
+        1793872298.132305
+      ]
+    },
+    {
+      "attempt_id": "r02-s0031-trojan-top-a01",
+      "task_id": "r02-s0031-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793890450.601896,
+        1793890457.5409813
+      ]
+    },
+    {
+      "attempt_id": "r02-s0038-trojan-top-a01",
+      "task_id": "r02-s0038-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793876242.5617316,
+        1793876248.3280058
+      ]
+    },
+    {
+      "attempt_id": "r02-s0043-trojan-top-a01",
+      "task_id": "r02-s0043-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793876069.2221727,
+        1793876076.649819
+      ]
+    },
+    {
+      "attempt_id": "r02-s0048-trojan-top-a01",
+      "task_id": "r02-s0048-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793874395.1840594,
+        1793874399.0453289
+      ]
+    },
+    {
+      "attempt_id": "r02-s0056-trojan-top-a01",
+      "task_id": "r02-s0056-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793874793.3206298,
+        1793874801.2524521
+      ]
+    },
+    {
+      "attempt_id": "r02-s0065-trojan-top-a01",
+      "task_id": "r02-s0065-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793889854.5999982,
+        1793889861.358324
+      ]
+    },
+    {
+      "attempt_id": "r02-s0070-trojan-top-a01",
+      "task_id": "r02-s0070-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793852078.041192,
+        1793852084.608437
+      ]
+    },
+    {
+      "attempt_id": "r02-s0074-trojan-top-a01",
+      "task_id": "r02-s0074-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793881994.1417186,
+        1793881997.8913329
+      ]
+    },
+    {
+      "attempt_id": "r02-s0078-trojan-top-a01",
+      "task_id": "r02-s0078-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793883687.3535585,
+        1793883692.086157
+      ]
+    },
+    {
+      "attempt_id": "r02-s0090-trojan-top-a01",
+      "task_id": "r02-s0090-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793854675.6293542,
+        1793854681.8485806
+      ]
+    },
+    {
+      "attempt_id": "r02-s0099-trojan-top-a01",
+      "task_id": "r02-s0099-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793890070.4134407,
+        1793890087.4725046
+      ]
+    },
+    {
+      "attempt_id": "r02-s0103-trojan-top-a01",
+      "task_id": "r02-s0103-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793892416.9643607,
+        1793892422.6176975
+      ]
+    },
+    {
+      "attempt_id": "r02-s0108-trojan-top-a01",
+      "task_id": "r02-s0108-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793854449.572972,
+        1793854456.3503067
+      ]
+    },
+    {
+      "attempt_id": "r02-s0119-trojan-top-a01",
+      "task_id": "r02-s0119-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793888530.7169013,
+        1793888535.2818322
+      ]
+    },
+    {
+      "attempt_id": "r02-s0125-trojan-top-a01",
+      "task_id": "r02-s0125-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793866521.6893823,
+        1793866534.281415
+      ]
+    },
+    {
+      "attempt_id": "r02-s0128-trojan-top-a01",
+      "task_id": "r02-s0128-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793875847.3611147,
+        1793875850.9621913
+      ]
+    },
+    {
+      "attempt_id": "r02-s0135-trojan-top-a01",
+      "task_id": "r02-s0135-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793879088.645466,
+        1793879091.650376
+      ]
+    },
+    {
+      "attempt_id": "r02-s0143-trojan-top-a01",
+      "task_id": "r02-s0143-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793877629.824439,
+        1793877634.8496501
+      ]
+    },
+    {
+      "attempt_id": "r02-s0153-trojan-top-a01",
+      "task_id": "r02-s0153-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793857165.7716694,
+        1793857172.581875
+      ]
+    },
+    {
+      "attempt_id": "r02-s0162-trojan-top-a01",
+      "task_id": "r02-s0162-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793881294.0900228,
+        1793881300.8290274
+      ]
+    },
+    {
+      "attempt_id": "r02-s0174-trojan-top-a01",
+      "task_id": "r02-s0174-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793852921.7692938,
+        1793852927.0440836
+      ]
+    },
+    {
+      "attempt_id": "r02-s0178-trojan-top-a01",
+      "task_id": "r02-s0178-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793885863.4429011,
+        1793885866.72729
+      ]
+    },
+    {
+      "attempt_id": "r02-s0184-trojan-top-a01",
+      "task_id": "r02-s0184-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793848783.9320219,
+        1793848789.354931
+      ]
+    },
+    {
+      "attempt_id": "r02-s0193-trojan-top-a01",
+      "task_id": "r02-s0193-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793857235.6534357,
+        1793857238.2266135
+      ]
+    },
+    {
+      "attempt_id": "r02-s0199-trojan-top-a01",
+      "task_id": "r02-s0199-trojan-top",
+      "condition": "top",
+      "wrapper": "trojan",
+      "request_window": [
+        1793855153.5215406,
+        1793855158.310392
+      ]
+    },
+    {
+      "attempt_id": "r01-s0001-vless-pure-a01",
+      "task_id": "r01-s0001-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793808433.508032,
+        1793808436.359397
+      ]
+    },
+    {
+      "attempt_id": "r01-s0007-vless-pure-a01",
+      "task_id": "r01-s0007-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793786603.6025977,
+        1793786606.4769206
+      ]
+    },
+    {
+      "attempt_id": "r01-s0014-vless-pure-a01",
+      "task_id": "r01-s0014-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793777038.779888,
+        1793777043.5678766
+      ]
+    },
+    {
+      "attempt_id": "r01-s0021-vless-pure-a01",
+      "task_id": "r01-s0021-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793806387.0876846,
+        1793806390.6071954
+      ]
+    },
+    {
+      "attempt_id": "r01-s0025-vless-pure-a01",
+      "task_id": "r01-s0025-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793816387.8513951,
+        1793816391.4520488
+      ]
+    },
+    {
+      "attempt_id": "r01-s0032-vless-pure-a01",
+      "task_id": "r01-s0032-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793787779.9589624,
+        1793787785.0528622
+      ]
+    },
+    {
+      "attempt_id": "r01-s0040-vless-pure-a01",
+      "task_id": "r01-s0040-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793791737.4046855,
+        1793791742.6668608
+      ]
+    },
+    {
+      "attempt_id": "r01-s0045-vless-pure-a01",
+      "task_id": "r01-s0045-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793789571.1115332,
+        1793789575.2719069
+      ]
+    },
+    {
+      "attempt_id": "r01-s0052-vless-pure-a01",
+      "task_id": "r01-s0052-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793796163.4187486,
+        1793796167.6524615
+      ]
+    },
+    {
+      "attempt_id": "r01-s0056-vless-pure-a01",
+      "task_id": "r01-s0056-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793767235.072242,
+        1793767240.591426
+      ]
+    },
+    {
+      "attempt_id": "r01-s0066-vless-pure-a01",
+      "task_id": "r01-s0066-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793791720.855516,
+        1793791722.4415367
+      ]
+    },
+    {
+      "attempt_id": "r01-s0072-vless-pure-a01",
+      "task_id": "r01-s0072-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793781362.2426538,
+        1793781367.1788042
+      ]
+    },
+    {
+      "attempt_id": "r01-s0077-vless-pure-a01",
+      "task_id": "r01-s0077-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793766462.1207333,
+        1793766467.5077043
+      ]
+    },
+    {
+      "attempt_id": "r01-s0083-vless-pure-a01",
+      "task_id": "r01-s0083-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793765716.345315,
+        1793765721.2609677
+      ]
+    },
+    {
+      "attempt_id": "r01-s0090-vless-pure-a01",
+      "task_id": "r01-s0090-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793774105.439296,
+        1793774109.9919834
+      ]
+    },
+    {
+      "attempt_id": "r01-s0096-vless-pure-a01",
+      "task_id": "r01-s0096-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793793202.404157,
+        1793793206.0800178
+      ]
+    },
+    {
+      "attempt_id": "r01-s0101-vless-pure-a01",
+      "task_id": "r01-s0101-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793771658.3865907,
+        1793771664.9713967
+      ]
+    },
+    {
+      "attempt_id": "r01-s0105-vless-pure-a01",
+      "task_id": "r01-s0105-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793804148.5864952,
+        1793804151.1726415
+      ]
+    },
+    {
+      "attempt_id": "r01-s0111-vless-pure-a01",
+      "task_id": "r01-s0111-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793769211.0452464,
+        1793769214.7907403
+      ]
+    },
+    {
+      "attempt_id": "r01-s0117-vless-pure-a01",
+      "task_id": "r01-s0117-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793800970.882815,
+        1793800975.7792664
+      ]
+    },
+    {
+      "attempt_id": "r01-s0122-vless-pure-a01",
+      "task_id": "r01-s0122-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793787940.3926167,
+        1793787944.4022486
+      ]
+    },
+    {
+      "attempt_id": "r01-s0128-vless-pure-a01",
+      "task_id": "r01-s0128-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793812727.2650907,
+        1793812729.5676067
+      ]
+    },
+    {
+      "attempt_id": "r01-s0133-vless-pure-a01",
+      "task_id": "r01-s0133-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793771069.7597005,
+        1793771071.8035998
+      ]
+    },
+    {
+      "attempt_id": "r01-s0140-vless-pure-a01",
+      "task_id": "r01-s0140-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793803902.5801935,
+        1793803906.1476967
+      ]
+    },
+    {
+      "attempt_id": "r01-s0148-vless-pure-a01",
+      "task_id": "r01-s0148-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793810729.6103497,
+        1793810732.335027
+      ]
+    },
+    {
+      "attempt_id": "r01-s0153-vless-pure-a01",
+      "task_id": "r01-s0153-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793805642.4968574,
+        1793805645.1339982
+      ]
+    },
+    {
+      "attempt_id": "r01-s0162-vless-pure-a01",
+      "task_id": "r01-s0162-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793790690.012152,
+        1793790695.3173594
+      ]
+    },
+    {
+      "attempt_id": "r01-s0170-vless-pure-a01",
+      "task_id": "r01-s0170-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793771980.9405313,
+        1793771984.5558598
+      ]
+    },
+    {
+      "attempt_id": "r01-s0178-vless-pure-a01",
+      "task_id": "r01-s0178-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793774417.5994725,
+        1793774420.9879086
+      ]
+    },
+    {
+      "attempt_id": "r01-s0184-vless-pure-a01",
+      "task_id": "r01-s0184-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793797101.7755423,
+        1793797108.6284027
+      ]
+    },
+    {
+      "attempt_id": "r01-s0192-vless-pure-a01",
+      "task_id": "r01-s0192-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793794351.1931608,
+        1793794357.8942974
+      ]
+    },
+    {
+      "attempt_id": "r01-s0197-vless-pure-a01",
+      "task_id": "r01-s0197-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793812299.6247132,
+        1793812302.7108045
+      ]
+    },
+    {
+      "attempt_id": "r02-s0003-vless-pure-a01",
+      "task_id": "r02-s0003-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793847068.6221638,
+        1793847076.1987128
+      ]
+    },
+    {
+      "attempt_id": "r02-s0008-vless-pure-a01",
+      "task_id": "r02-s0008-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793863066.6805518,
+        1793863070.2002966
+      ]
+    },
+    {
+      "attempt_id": "r02-s0018-vless-pure-a01",
+      "task_id": "r02-s0018-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793881475.2344034,
+        1793881484.4048548
+      ]
+    },
+    {
+      "attempt_id": "r02-s0022-vless-pure-a01",
+      "task_id": "r02-s0022-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793847766.6393483,
+        1793847768.294886
+      ]
+    },
+    {
+      "attempt_id": "r02-s0028-vless-pure-a01",
+      "task_id": "r02-s0028-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793859639.2934206,
+        1793859641.1902487
+      ]
+    },
+    {
+      "attempt_id": "r02-s0038-vless-pure-a01",
+      "task_id": "r02-s0038-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793854103.8959095,
+        1793854107.0335407
+      ]
+    },
+    {
+      "attempt_id": "r02-s0043-vless-pure-a01",
+      "task_id": "r02-s0043-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793886623.169913,
+        1793886626.475848
+      ]
+    },
+    {
+      "attempt_id": "r02-s0048-vless-pure-a01",
+      "task_id": "r02-s0048-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793892910.3833947,
+        1793892912.7992578
+      ]
+    },
+    {
+      "attempt_id": "r02-s0053-vless-pure-a01",
+      "task_id": "r02-s0053-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793854239.9562447,
+        1793854242.779631
+      ]
+    },
+    {
+      "attempt_id": "r02-s0065-vless-pure-a01",
+      "task_id": "r02-s0065-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793887640.351209,
+        1793887642.776933
+      ]
+    },
+    {
+      "attempt_id": "r02-s0071-vless-pure-a01",
+      "task_id": "r02-s0071-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793854085.115364,
+        1793854090.221767
+      ]
+    },
+    {
+      "attempt_id": "r02-s0076-vless-pure-a01",
+      "task_id": "r02-s0076-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793847829.4523513,
+        1793847834.1255376
+      ]
+    },
+    {
+      "attempt_id": "r02-s0083-vless-pure-a01",
+      "task_id": "r02-s0083-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793884686.7402823,
+        1793884692.8856542
+      ]
+    },
+    {
+      "attempt_id": "r02-s0090-vless-pure-a01",
+      "task_id": "r02-s0090-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793868077.1452162,
+        1793868081.396743
+      ]
+    },
+    {
+      "attempt_id": "r02-s0098-vless-pure-a01",
+      "task_id": "r02-s0098-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793856569.5522785,
+        1793856573.061809
+      ]
+    },
+    {
+      "attempt_id": "r02-s0105-vless-pure-a01",
+      "task_id": "r02-s0105-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793858152.6278508,
+        1793858155.853049
+      ]
+    },
+    {
+      "attempt_id": "r02-s0114-vless-pure-a01",
+      "task_id": "r02-s0114-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793886569.8703434,
+        1793886571.3385699
+      ]
+    },
+    {
+      "attempt_id": "r02-s0119-vless-pure-a01",
+      "task_id": "r02-s0119-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793879595.7813733,
+        1793879601.2628956
+      ]
+    },
+    {
+      "attempt_id": "r02-s0127-vless-pure-a01",
+      "task_id": "r02-s0127-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793883033.1533413,
+        1793883036.497938
+      ]
+    },
+    {
+      "attempt_id": "r02-s0134-vless-pure-a01",
+      "task_id": "r02-s0134-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793889980.156509,
+        1793889986.186468
+      ]
+    },
+    {
+      "attempt_id": "r02-s0143-vless-pure-a01",
+      "task_id": "r02-s0143-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793846550.7999737,
+        1793846554.7405143
+      ]
+    },
+    {
+      "attempt_id": "r02-s0150-vless-pure-a01",
+      "task_id": "r02-s0150-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793872869.797666,
+        1793872873.8341303
+      ]
+    },
+    {
+      "attempt_id": "r02-s0158-vless-pure-a01",
+      "task_id": "r02-s0158-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793853575.474616,
+        1793853581.17597
+      ]
+    },
+    {
+      "attempt_id": "r02-s0171-vless-pure-a01",
+      "task_id": "r02-s0171-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793851103.347877,
+        1793851106.872213
+      ]
+    },
+    {
+      "attempt_id": "r02-s0178-vless-pure-a01",
+      "task_id": "r02-s0178-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793879685.74007,
+        1793879687.8358543
+      ]
+    },
+    {
+      "attempt_id": "r02-s0184-vless-pure-a01",
+      "task_id": "r02-s0184-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793889088.993325,
+        1793889093.448809
+      ]
+    },
+    {
+      "attempt_id": "r02-s0192-vless-pure-a01",
+      "task_id": "r02-s0192-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793887346.356649,
+        1793887350.0045316
+      ]
+    },
+    {
+      "attempt_id": "r02-s0198-vless-pure-a01",
+      "task_id": "r02-s0198-vless-pure",
+      "condition": "pure",
+      "wrapper": "vless",
+      "request_window": [
+        1793877154.308557,
+        1793877158.461528
+      ]
+    },
+    {
+      "attempt_id": "r01-s0001-vless-top-a01",
+      "task_id": "r01-s0001-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793808414.806885,
+        1793808419.8209996
+      ]
+    },
+    {
+      "attempt_id": "r01-s0008-vless-top-a01",
+      "task_id": "r01-s0008-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793783663.2246451,
+        1793783668.3989596
+      ]
+    },
+    {
+      "attempt_id": "r01-s0017-vless-top-a01",
+      "task_id": "r01-s0017-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793780490.109247,
+        1793780493.5360804
+      ]
+    },
+    {
+      "attempt_id": "r01-s0020-vless-top-a01",
+      "task_id": "r01-s0020-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793779679.0550444,
+        1793779683.097669
+      ]
+    },
+    {
+      "attempt_id": "r01-s0025-vless-top-a01",
+      "task_id": "r01-s0025-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793816408.28136,
+        1793816414.7332442
+      ]
+    },
+    {
+      "attempt_id": "r01-s0034-vless-top-a01",
+      "task_id": "r01-s0034-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793766518.4862216,
+        1793766522.209246
+      ]
+    },
+    {
+      "attempt_id": "r01-s0043-vless-top-a01",
+      "task_id": "r01-s0043-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793810114.83441,
+        1793810118.4438562
+      ]
+    },
+    {
+      "attempt_id": "r01-s0048-vless-top-a01",
+      "task_id": "r01-s0048-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793789189.5483508,
+        1793789194.4927301
+      ]
+    },
+    {
+      "attempt_id": "r01-s0053-vless-top-a01",
+      "task_id": "r01-s0053-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793770465.2657883,
+        1793770467.5242777
+      ]
+    },
+    {
+      "attempt_id": "r01-s0057-vless-top-a01",
+      "task_id": "r01-s0057-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793812989.5779207,
+        1793812992.2989123
+      ]
+    },
+    {
+      "attempt_id": "r01-s0068-vless-top-a01",
+      "task_id": "r01-s0068-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793768726.4537702,
+        1793768730.798698
+      ]
+    },
+    {
+      "attempt_id": "r01-s0073-vless-top-a01",
+      "task_id": "r01-s0073-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793785259.0685034,
+        1793785269.6024864
+      ]
+    },
+    {
+      "attempt_id": "r01-s0079-vless-top-a01",
+      "task_id": "r01-s0079-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793779023.4120576,
+        1793779028.363285
+      ]
+    },
+    {
+      "attempt_id": "r01-s0083-vless-top-a01",
+      "task_id": "r01-s0083-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793765739.6994514,
+        1793765746.1425767
+      ]
+    },
+    {
+      "attempt_id": "r01-s0091-vless-top-a01",
+      "task_id": "r01-s0091-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793815400.8525705,
+        1793815415.1213846
+      ]
+    },
+    {
+      "attempt_id": "r01-s0098-vless-top-a01",
+      "task_id": "r01-s0098-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793811450.4285507,
+        1793811452.9200659
+      ]
+    },
+    {
+      "attempt_id": "r01-s0103-vless-top-a01",
+      "task_id": "r01-s0103-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793775903.208432,
+        1793775907.7330334
+      ]
+    },
+    {
+      "attempt_id": "r01-s0107-vless-top-a01",
+      "task_id": "r01-s0107-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793812800.9079895,
+        1793812813.5475342
+      ]
+    },
+    {
+      "attempt_id": "r01-s0114-vless-top-a01",
+      "task_id": "r01-s0114-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793797230.76259,
+        1793797234.5115254
+      ]
+    },
+    {
+      "attempt_id": "r01-s0119-vless-top-a01",
+      "task_id": "r01-s0119-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793793304.5679178,
+        1793793309.984422
+      ]
+    },
+    {
+      "attempt_id": "r01-s0125-vless-top-a01",
+      "task_id": "r01-s0125-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793810683.2838342,
+        1793810693.806028
+      ]
+    },
+    {
+      "attempt_id": "r01-s0131-vless-top-a01",
+      "task_id": "r01-s0131-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793793982.771827,
+        1793793991.9022014
+      ]
+    },
+    {
+      "attempt_id": "r01-s0137-vless-top-a01",
+      "task_id": "r01-s0137-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793782101.5719173,
+        1793782118.1704967
+      ]
+    },
+    {
+      "attempt_id": "r01-s0143-vless-top-a01",
+      "task_id": "r01-s0143-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793798385.4438472,
+        1793798391.6880069
+      ]
+    },
+    {
+      "attempt_id": "r01-s0153-vless-top-a01",
+      "task_id": "r01-s0153-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793805662.4638047,
+        1793805667.7489252
+      ]
+    },
+    {
+      "attempt_id": "r01-s0162-vless-top-a01",
+      "task_id": "r01-s0162-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793790668.9110026,
+        1793790674.9517205
+      ]
+    },
+    {
+      "attempt_id": "r01-s0171-vless-top-a01",
+      "task_id": "r01-s0171-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793815604.5377443,
+        1793815608.75416
+      ]
+    },
+    {
+      "attempt_id": "r01-s0178-vless-top-a01",
+      "task_id": "r01-s0178-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793774441.0154147,
+        1793774444.8496623
+      ]
+    },
+    {
+      "attempt_id": "r01-s0183-vless-top-a01",
+      "task_id": "r01-s0183-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793792011.33337,
+        1793792020.3812404
+      ]
+    },
+    {
+      "attempt_id": "r01-s0189-vless-top-a01",
+      "task_id": "r01-s0189-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793817207.7238376,
+        1793817212.3387759
+      ]
+    },
+    {
+      "attempt_id": "r01-s0195-vless-top-a01",
+      "task_id": "r01-s0195-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793785521.3928096,
+        1793785523.5184338
+      ]
+    },
+    {
+      "attempt_id": "r02-s0001-vless-top-a01",
+      "task_id": "r02-s0001-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793873343.6741905,
+        1793873347.676706
+      ]
+    },
+    {
+      "attempt_id": "r02-s0005-vless-top-a01",
+      "task_id": "r02-s0005-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793859096.45973,
+        1793859101.9564917
+      ]
+    },
+    {
+      "attempt_id": "r02-s0013-vless-top-a01",
+      "task_id": "r02-s0013-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793855715.6453576,
+        1793855721.627256
+      ]
+    },
+    {
+      "attempt_id": "r02-s0019-vless-top-a01",
+      "task_id": "r02-s0019-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793865960.343128,
+        1793865966.8657892
+      ]
+    },
+    {
+      "attempt_id": "r02-s0024-vless-top-a01",
+      "task_id": "r02-s0024-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793870131.8558235,
+        1793870137.7557902
+      ]
+    },
+    {
+      "attempt_id": "r02-s0029-vless-top-a01",
+      "task_id": "r02-s0029-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793886487.9111385,
+        1793886490.95385
+      ]
+    },
+    {
+      "attempt_id": "r02-s0042-vless-top-a01",
+      "task_id": "r02-s0042-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793889930.725976,
+        1793889940.7659724
+      ]
+    },
+    {
+      "attempt_id": "r02-s0047-vless-top-a01",
+      "task_id": "r02-s0047-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793851140.781253,
+        1793851142.523296
+      ]
+    },
+    {
+      "attempt_id": "r02-s0053-vless-top-a01",
+      "task_id": "r02-s0053-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793854261.3787136,
+        1793854264.3371537
+      ]
+    },
+    {
+      "attempt_id": "r02-s0065-vless-top-a01",
+      "task_id": "r02-s0065-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793887661.396889,
+        1793887664.9985356
+      ]
+    },
+    {
+      "attempt_id": "r02-s0071-vless-top-a01",
+      "task_id": "r02-s0071-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793854061.621277,
+        1793854071.1466622
+      ]
+    },
+    {
+      "attempt_id": "r02-s0074-vless-top-a01",
+      "task_id": "r02-s0074-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793891157.1491992,
+        1793891161.8133519
+      ]
+    },
+    {
+      "attempt_id": "r02-s0081-vless-top-a01",
+      "task_id": "r02-s0081-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793863833.8310053,
+        1793863839.692107
+      ]
+    },
+    {
+      "attempt_id": "r02-s0091-vless-top-a01",
+      "task_id": "r02-s0091-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793853544.4249096,
+        1793853553.36653
+      ]
+    },
+    {
+      "attempt_id": "r02-s0099-vless-top-a01",
+      "task_id": "r02-s0099-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793853314.437204,
+        1793853328.3185296
+      ]
+    },
+    {
+      "attempt_id": "r02-s0105-vless-top-a01",
+      "task_id": "r02-s0105-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793858188.9506688,
+        1793858196.7173593
+      ]
+    },
+    {
+      "attempt_id": "r02-s0111-vless-top-a01",
+      "task_id": "r02-s0111-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793886421.352634,
+        1793886427.8820171
+      ]
+    },
+    {
+      "attempt_id": "r02-s0118-vless-top-a01",
+      "task_id": "r02-s0118-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793885441.6130998,
+        1793885454.4797893
+      ]
+    },
+    {
+      "attempt_id": "r02-s0123-vless-top-a01",
+      "task_id": "r02-s0123-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793868262.3809159,
+        1793868268.1557856
+      ]
+    },
+    {
+      "attempt_id": "r02-s0132-vless-top-a01",
+      "task_id": "r02-s0132-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793893324.3266451,
+        1793893336.0300171
+      ]
+    },
+    {
+      "attempt_id": "r02-s0138-vless-top-a01",
+      "task_id": "r02-s0138-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793862512.588377,
+        1793862519.064801
+      ]
+    },
+    {
+      "attempt_id": "r02-s0144-vless-top-a01",
+      "task_id": "r02-s0144-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793855814.5354831,
+        1793855819.688446
+      ]
+    },
+    {
+      "attempt_id": "r02-s0155-vless-top-a01",
+      "task_id": "r02-s0155-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793857086.2385652,
+        1793857092.9631953
+      ]
+    },
+    {
+      "attempt_id": "r02-s0162-vless-top-a01",
+      "task_id": "r02-s0162-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793852825.4045672,
+        1793852832.0946476
+      ]
+    },
+    {
+      "attempt_id": "r02-s0176-vless-top-a01",
+      "task_id": "r02-s0176-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793871524.5086873,
+        1793871526.6044493
+      ]
+    },
+    {
+      "attempt_id": "r02-s0182-vless-top-a01",
+      "task_id": "r02-s0182-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793877886.138907,
+        1793877889.1191497
+      ]
+    },
+    {
+      "attempt_id": "r02-s0187-vless-top-a01",
+      "task_id": "r02-s0187-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793876417.563031,
+        1793876421.1508026
+      ]
+    },
+    {
+      "attempt_id": "r02-s0192-vless-top-a01",
+      "task_id": "r02-s0192-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793887368.1683638,
+        1793887374.5595257
+      ]
+    },
+    {
+      "attempt_id": "r02-s0198-vless-top-a01",
+      "task_id": "r02-s0198-vless-top",
+      "condition": "top",
+      "wrapper": "vless",
+      "request_window": [
+        1793877176.6476395,
+        1793877181.172133
+      ]
+    },
+    {
+      "attempt_id": "r01-s0001-vmess-pure-a01",
+      "task_id": "r01-s0001-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793802505.0105424,
+        1793802508.7774243
+      ]
+    },
+    {
+      "attempt_id": "r01-s0007-vmess-pure-a01",
+      "task_id": "r01-s0007-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793813543.1316938,
+        1793813545.6532066
+      ]
+    },
+    {
+      "attempt_id": "r01-s0014-vmess-pure-a01",
+      "task_id": "r01-s0014-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793764390.3389592,
+        1793764394.3831065
+      ]
+    },
+    {
+      "attempt_id": "r01-s0021-vmess-pure-a01",
+      "task_id": "r01-s0021-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793782235.7236462,
+        1793782240.713941
+      ]
+    },
+    {
+      "attempt_id": "r01-s0027-vmess-pure-a01",
+      "task_id": "r01-s0027-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793803386.1328676,
+        1793803387.4534388
+      ]
+    },
+    {
+      "attempt_id": "r01-s0036-vmess-pure-a01",
+      "task_id": "r01-s0036-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793777693.5705078,
+        1793777695.9141772
+      ]
+    },
+    {
+      "attempt_id": "r01-s0040-vmess-pure-a01",
+      "task_id": "r01-s0040-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793783383.9212308,
+        1793783388.9449105
+      ]
+    },
+    {
+      "attempt_id": "r01-s0046-vmess-pure-a01",
+      "task_id": "r01-s0046-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793799960.3757014,
+        1793799963.3424134
+      ]
+    },
+    {
+      "attempt_id": "r01-s0052-vmess-pure-a01",
+      "task_id": "r01-s0052-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793804213.7412145,
+        1793804217.6227963
+      ]
+    },
+    {
+      "attempt_id": "r01-s0058-vmess-pure-a01",
+      "task_id": "r01-s0058-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793789287.2638667,
+        1793789289.0665562
+      ]
+    },
+    {
+      "attempt_id": "r01-s0068-vmess-pure-a01",
+      "task_id": "r01-s0068-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793805514.481677,
+        1793805517.2464685
+      ]
+    },
+    {
+      "attempt_id": "r01-s0073-vmess-pure-a01",
+      "task_id": "r01-s0073-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793815638.1059198,
+        1793815640.51307
+      ]
+    },
+    {
+      "attempt_id": "r01-s0079-vmess-pure-a01",
+      "task_id": "r01-s0079-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793812375.4059834,
+        1793812378.3775616
+      ]
+    },
+    {
+      "attempt_id": "r01-s0087-vmess-pure-a01",
+      "task_id": "r01-s0087-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793796876.9336503,
+        1793796880.0596812
+      ]
+    },
+    {
+      "attempt_id": "r01-s0091-vmess-pure-a01",
+      "task_id": "r01-s0091-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793806992.1572807,
+        1793806998.0311804
+      ]
+    },
+    {
+      "attempt_id": "r01-s0098-vmess-pure-a01",
+      "task_id": "r01-s0098-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793774489.301933,
+        1793774492.3594353
+      ]
+    },
+    {
+      "attempt_id": "r01-s0103-vmess-pure-a01",
+      "task_id": "r01-s0103-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793779513.0136552,
+        1793779517.5937958
+      ]
+    },
+    {
+      "attempt_id": "r01-s0108-vmess-pure-a01",
+      "task_id": "r01-s0108-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793775405.6390808,
+        1793775410.170715
+      ]
+    },
+    {
+      "attempt_id": "r01-s0114-vmess-pure-a01",
+      "task_id": "r01-s0114-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793786022.4010005,
+        1793786023.8445406
+      ]
+    },
+    {
+      "attempt_id": "r01-s0119-vmess-pure-a01",
+      "task_id": "r01-s0119-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793797669.6440742,
+        1793797675.8890576
+      ]
+    },
+    {
+      "attempt_id": "r01-s0126-vmess-pure-a01",
+      "task_id": "r01-s0126-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793807450.8712063,
+        1793807455.1165135
+      ]
+    },
+    {
+      "attempt_id": "r01-s0132-vmess-pure-a01",
+      "task_id": "r01-s0132-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793802385.149288,
+        1793802388.692587
+      ]
+    },
+    {
+      "attempt_id": "r01-s0137-vmess-pure-a01",
+      "task_id": "r01-s0137-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793810209.1594932,
+        1793810212.1245244
+      ]
+    },
+    {
+      "attempt_id": "r01-s0144-vmess-pure-a01",
+      "task_id": "r01-s0144-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793770201.3148901,
+        1793770204.3603637
+      ]
+    },
+    {
+      "attempt_id": "r01-s0151-vmess-pure-a01",
+      "task_id": "r01-s0151-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793811481.2893548,
+        1793811484.690998
+      ]
+    },
+    {
+      "attempt_id": "r01-s0158-vmess-pure-a01",
+      "task_id": "r01-s0158-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793809591.68495,
+        1793809595.540352
+      ]
+    },
+    {
+      "attempt_id": "r01-s0166-vmess-pure-a01",
+      "task_id": "r01-s0166-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793788961.270599,
+        1793788968.4523153
+      ]
+    },
+    {
+      "attempt_id": "r01-s0176-vmess-pure-a01",
+      "task_id": "r01-s0176-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793790087.4870057,
+        1793790089.046359
+      ]
+    },
+    {
+      "attempt_id": "r01-s0182-vmess-pure-a01",
+      "task_id": "r01-s0182-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793791926.5703404,
+        1793791928.5899942
+      ]
+    },
+    {
+      "attempt_id": "r01-s0189-vmess-pure-a01",
+      "task_id": "r01-s0189-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793781995.3276458,
+        1793781998.4937322
+      ]
+    },
+    {
+      "attempt_id": "r01-s0195-vmess-pure-a01",
+      "task_id": "r01-s0195-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793805781.7628498,
+        1793805782.9735088
+      ]
+    },
+    {
+      "attempt_id": "r01-s0200-vmess-pure-a01",
+      "task_id": "r01-s0200-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793809380.4761045,
+        1793809384.2086039
+      ]
+    },
+    {
+      "attempt_id": "r02-s0006-vmess-pure-a01",
+      "task_id": "r02-s0006-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793877221.0016255,
+        1793877225.1210678
+      ]
+    },
+    {
+      "attempt_id": "r02-s0018-vmess-pure-a01",
+      "task_id": "r02-s0018-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793870343.8987098,
+        1793870356.9588206
+      ]
+    },
+    {
+      "attempt_id": "r02-s0023-vmess-pure-a01",
+      "task_id": "r02-s0023-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793874312.386798,
+        1793874314.4098897
+      ]
+    },
+    {
+      "attempt_id": "r02-s0031-vmess-pure-a01",
+      "task_id": "r02-s0031-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793893516.5115628,
+        1793893521.8825858
+      ]
+    },
+    {
+      "attempt_id": "r02-s0040-vmess-pure-a01",
+      "task_id": "r02-s0040-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793882603.2555416,
+        1793882608.0631235
+      ]
+    },
+    {
+      "attempt_id": "r02-s0046-vmess-pure-a01",
+      "task_id": "r02-s0046-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793874634.70617,
+        1793874637.6246629
+      ]
+    },
+    {
+      "attempt_id": "r02-s0051-vmess-pure-a01",
+      "task_id": "r02-s0051-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793848860.4294055,
+        1793848861.9037824
+      ]
+    },
+    {
+      "attempt_id": "r02-s0058-vmess-pure-a01",
+      "task_id": "r02-s0058-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793872758.984917,
+        1793872760.6160967
+      ]
+    },
+    {
+      "attempt_id": "r02-s0070-vmess-pure-a01",
+      "task_id": "r02-s0070-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793860971.145856,
+        1793860974.7988017
+      ]
+    },
+    {
+      "attempt_id": "r02-s0076-vmess-pure-a01",
+      "task_id": "r02-s0076-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793869590.1029134,
+        1793869596.6093788
+      ]
+    },
+    {
+      "attempt_id": "r02-s0080-vmess-pure-a01",
+      "task_id": "r02-s0080-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793856715.6701543,
+        1793856718.477056
+      ]
+    },
+    {
+      "attempt_id": "r02-s0089-vmess-pure-a01",
+      "task_id": "r02-s0089-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793885560.3009338,
+        1793885562.9858701
+      ]
+    },
+    {
+      "attempt_id": "r02-s0096-vmess-pure-a01",
+      "task_id": "r02-s0096-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793882754.8057594,
+        1793882757.5966728
+      ]
+    },
+    {
+      "attempt_id": "r02-s0101-vmess-pure-a01",
+      "task_id": "r02-s0101-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793858950.3702464,
+        1793858953.7464507
+      ]
+    },
+    {
+      "attempt_id": "r02-s0105-vmess-pure-a01",
+      "task_id": "r02-s0105-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793886400.7671258,
+        1793886403.1113706
+      ]
+    },
+    {
+      "attempt_id": "r02-s0111-vmess-pure-a01",
+      "task_id": "r02-s0111-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793883273.278198,
+        1793883277.2735121
+      ]
+    },
+    {
+      "attempt_id": "r02-s0117-vmess-pure-a01",
+      "task_id": "r02-s0117-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793871645.5173802,
+        1793871649.7910945
+      ]
+    },
+    {
+      "attempt_id": "r02-s0123-vmess-pure-a01",
+      "task_id": "r02-s0123-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793870477.5189986,
+        1793870480.935182
+      ]
+    },
+    {
+      "attempt_id": "r02-s0128-vmess-pure-a01",
+      "task_id": "r02-s0128-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793861722.8823702,
+        1793861727.5169017
+      ]
+    },
+    {
+      "attempt_id": "r02-s0134-vmess-pure-a01",
+      "task_id": "r02-s0134-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793892337.792622,
+        1793892342.9764407
+      ]
+    },
+    {
+      "attempt_id": "r02-s0141-vmess-pure-a01",
+      "task_id": "r02-s0141-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793891077.0314977,
+        1793891078.5369034
+      ]
+    },
+    {
+      "attempt_id": "r02-s0149-vmess-pure-a01",
+      "task_id": "r02-s0149-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793883518.0348125,
+        1793883524.835458
+      ]
+    },
+    {
+      "attempt_id": "r02-s0155-vmess-pure-a01",
+      "task_id": "r02-s0155-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793869227.9201186,
+        1793869233.527194
+      ]
+    },
+    {
+      "attempt_id": "r02-s0166-vmess-pure-a01",
+      "task_id": "r02-s0166-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793885923.1245556,
+        1793885928.8433964
+      ]
+    },
+    {
+      "attempt_id": "r02-s0177-vmess-pure-a01",
+      "task_id": "r02-s0177-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793870628.2949955,
+        1793870633.8222997
+      ]
+    },
+    {
+      "attempt_id": "r02-s0188-vmess-pure-a01",
+      "task_id": "r02-s0188-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793857314.4280703,
+        1793857320.7502031
+      ]
+    },
+    {
+      "attempt_id": "r02-s0195-vmess-pure-a01",
+      "task_id": "r02-s0195-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793852421.8565352,
+        1793852423.047391
+      ]
+    },
+    {
+      "attempt_id": "r02-s0200-vmess-pure-a01",
+      "task_id": "r02-s0200-vmess-pure",
+      "condition": "pure",
+      "wrapper": "vmess",
+      "request_window": [
+        1793855565.608743,
+        1793855569.9766338
+      ]
+    },
+    {
+      "attempt_id": "r01-s0001-vmess-top-a01",
+      "task_id": "r01-s0001-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793802484.9044683,
+        1793802490.319283
+      ]
+    },
+    {
+      "attempt_id": "r01-s0008-vmess-top-a01",
+      "task_id": "r01-s0008-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793802543.4715483,
+        1793802546.8250945
+      ]
+    },
+    {
+      "attempt_id": "r01-s0014-vmess-top-a01",
+      "task_id": "r01-s0014-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793764368.787964,
+        1793764375.0543222
+      ]
+    },
+    {
+      "attempt_id": "r01-s0023-vmess-top-a01",
+      "task_id": "r01-s0023-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793815771.190718,
+        1793815773.4951878
+      ]
+    },
+    {
+      "attempt_id": "r01-s0028-vmess-top-a01",
+      "task_id": "r01-s0028-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793802189.8646605,
+        1793802193.763818
+      ]
+    },
+    {
+      "attempt_id": "r01-s0034-vmess-top-a01",
+      "task_id": "r01-s0034-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793797417.3305485,
+        1793797421.7236388
+      ]
+    },
+    {
+      "attempt_id": "r01-s0040-vmess-top-a01",
+      "task_id": "r01-s0040-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793783409.3591504,
+        1793783419.9097447
+      ]
+    },
+    {
+      "attempt_id": "r01-s0045-vmess-top-a01",
+      "task_id": "r01-s0045-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793805801.0894864,
+        1793805806.6581404
+      ]
+    },
+    {
+      "attempt_id": "r01-s0049-vmess-top-a01",
+      "task_id": "r01-s0049-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793804432.706923,
+        1793804438.7951913
+      ]
+    },
+    {
+      "attempt_id": "r01-s0058-vmess-top-a01",
+      "task_id": "r01-s0058-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793789264.944326,
+        1793789269.883241
+      ]
+    },
+    {
+      "attempt_id": "r01-s0068-vmess-top-a01",
+      "task_id": "r01-s0068-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793805497.3015583,
+        1793805501.0914893
+      ]
+    },
+    {
+      "attempt_id": "r01-s0074-vmess-top-a01",
+      "task_id": "r01-s0074-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793810951.2312207,
+        1793810965.273792
+      ]
+    },
+    {
+      "attempt_id": "r01-s0081-vmess-top-a01",
+      "task_id": "r01-s0081-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793767699.9370298,
+        1793767704.6336153
+      ]
+    },
+    {
+      "attempt_id": "r01-s0091-vmess-top-a01",
+      "task_id": "r01-s0091-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793807016.174127,
+        1793807023.0161555
+      ]
+    },
+    {
+      "attempt_id": "r01-s0099-vmess-top-a01",
+      "task_id": "r01-s0099-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793775967.900373,
+        1793775985.323427
+      ]
+    },
+    {
+      "attempt_id": "r01-s0105-vmess-top-a01",
+      "task_id": "r01-s0105-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793779723.4901545,
+        1793779728.1226184
+      ]
+    },
+    {
+      "attempt_id": "r01-s0108-vmess-top-a01",
+      "task_id": "r01-s0108-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793775381.1963139,
+        1793775388.592215
+      ]
+    },
+    {
+      "attempt_id": "r01-s0117-vmess-top-a01",
+      "task_id": "r01-s0117-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793790611.286617,
+        1793790618.1067185
+      ]
+    },
+    {
+      "attempt_id": "r01-s0121-vmess-top-a01",
+      "task_id": "r01-s0121-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793764774.1312485,
+        1793764776.1895483
+      ]
+    },
+    {
+      "attempt_id": "r01-s0125-vmess-top-a01",
+      "task_id": "r01-s0125-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793816675.2916527,
+        1793816686.4426954
+      ]
+    },
+    {
+      "attempt_id": "r01-s0131-vmess-top-a01",
+      "task_id": "r01-s0131-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793766876.0527937,
+        1793766882.6562686
+      ]
+    },
+    {
+      "attempt_id": "r01-s0140-vmess-top-a01",
+      "task_id": "r01-s0140-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793766103.9089243,
+        1793766109.3249495
+      ]
+    },
+    {
+      "attempt_id": "r01-s0144-vmess-top-a01",
+      "task_id": "r01-s0144-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793770180.3181884,
+        1793770184.8055725
+      ]
+    },
+    {
+      "attempt_id": "r01-s0153-vmess-top-a01",
+      "task_id": "r01-s0153-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793765416.3018441,
+        1793765422.5012567
+      ]
+    },
+    {
+      "attempt_id": "r01-s0159-vmess-top-a01",
+      "task_id": "r01-s0159-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793800578.4386952,
+        1793800583.391545
+      ]
+    },
+    {
+      "attempt_id": "r01-s0170-vmess-top-a01",
+      "task_id": "r01-s0170-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793791633.2019947,
+        1793791640.561396
+      ]
+    },
+    {
+      "attempt_id": "r01-s0177-vmess-top-a01",
+      "task_id": "r01-s0177-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793767090.6760662,
+        1793767099.4107249
+      ]
+    },
+    {
+      "attempt_id": "r01-s0184-vmess-top-a01",
+      "task_id": "r01-s0184-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793802584.3244815,
+        1793802596.5503132
+      ]
+    },
+    {
+      "attempt_id": "r01-s0192-vmess-top-a01",
+      "task_id": "r01-s0192-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793818309.9043872,
+        1793818314.3085673
+      ]
+    },
+    {
+      "attempt_id": "r01-s0196-vmess-top-a01",
+      "task_id": "r01-s0196-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793784715.6895108,
+        1793784722.7575812
+      ]
+    },
+    {
+      "attempt_id": "r02-s0004-vmess-top-a01",
+      "task_id": "r02-s0004-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793851793.8454955,
+        1793851797.7979352
+      ]
+    },
+    {
+      "attempt_id": "r02-s0009-vmess-top-a01",
+      "task_id": "r02-s0009-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793854934.3545713,
+        1793854957.102935
+      ]
+    },
+    {
+      "attempt_id": "r02-s0019-vmess-top-a01",
+      "task_id": "r02-s0019-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793886711.3480942,
+        1793886717.1368825
+      ]
+    },
+    {
+      "attempt_id": "r02-s0023-vmess-top-a01",
+      "task_id": "r02-s0023-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793874333.7933302,
+        1793874336.2313821
+      ]
+    },
+    {
+      "attempt_id": "r02-s0029-vmess-top-a01",
+      "task_id": "r02-s0029-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793877499.132874,
+        1793877501.66611
+      ]
+    },
+    {
+      "attempt_id": "r02-s0042-vmess-top-a01",
+      "task_id": "r02-s0042-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793882990.6667674,
+        1793882999.749054
+      ]
+    },
+    {
+      "attempt_id": "r02-s0045-vmess-top-a01",
+      "task_id": "r02-s0045-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793861985.1629944,
+        1793861990.6360044
+      ]
+    },
+    {
+      "attempt_id": "r02-s0051-vmess-top-a01",
+      "task_id": "r02-s0051-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793848879.8983748,
+        1793848882.149834
+      ]
+    },
+    {
+      "attempt_id": "r02-s0057-vmess-top-a01",
+      "task_id": "r02-s0057-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793886023.7258637,
+        1793886027.0980258
+      ]
+    },
+    {
+      "attempt_id": "r02-s0070-vmess-top-a01",
+      "task_id": "r02-s0070-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793860951.1874995,
+        1793860956.1811328
+      ]
+    },
+    {
+      "attempt_id": "r02-s0074-vmess-top-a01",
+      "task_id": "r02-s0074-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793848351.137737,
+        1793848355.5077026
+      ]
+    },
+    {
+      "attempt_id": "r02-s0078-vmess-top-a01",
+      "task_id": "r02-s0078-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793873531.7810862,
+        1793873539.7497885
+      ]
+    },
+    {
+      "attempt_id": "r02-s0083-vmess-top-a01",
+      "task_id": "r02-s0083-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793892360.4609306,
+        1793892370.8669147
+      ]
+    },
+    {
+      "attempt_id": "r02-s0092-vmess-top-a01",
+      "task_id": "r02-s0092-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793892769.1291795,
+        1793892776.3908253
+      ]
+    },
+    {
+      "attempt_id": "r02-s0099-vmess-top-a01",
+      "task_id": "r02-s0099-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793881525.7596104,
+        1793881537.5427642
+      ]
+    },
+    {
+      "attempt_id": "r02-s0104-vmess-top-a01",
+      "task_id": "r02-s0104-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793868543.9082742,
+        1793868551.1529617
+      ]
+    },
+    {
+      "attempt_id": "r02-s0108-vmess-top-a01",
+      "task_id": "r02-s0108-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793867275.5264444,
+        1793867281.4512546
+      ]
+    },
+    {
+      "attempt_id": "r02-s0116-vmess-top-a01",
+      "task_id": "r02-s0116-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793886185.061574,
+        1793886193.6106663
+      ]
+    },
+    {
+      "attempt_id": "r02-s0120-vmess-top-a01",
+      "task_id": "r02-s0120-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793850697.3363638,
+        1793850700.1130652
+      ]
+    },
+    {
+      "attempt_id": "r02-s0125-vmess-top-a01",
+      "task_id": "r02-s0125-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793884420.0626583,
+        1793884432.2622132
+      ]
+    },
+    {
+      "attempt_id": "r02-s0128-vmess-top-a01",
+      "task_id": "r02-s0128-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793861697.7828329,
+        1793861704.4390986
+      ]
+    },
+    {
+      "attempt_id": "r02-s0135-vmess-top-a01",
+      "task_id": "r02-s0135-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793852211.9538233,
+        1793852215.22882
+      ]
+    },
+    {
+      "attempt_id": "r02-s0140-vmess-top-a01",
+      "task_id": "r02-s0140-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793868173.96307,
+        1793868178.562651
+      ]
+    },
+    {
+      "attempt_id": "r02-s0148-vmess-top-a01",
+      "task_id": "r02-s0148-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793881655.452376,
+        1793881660.785124
+      ]
+    },
+    {
+      "attempt_id": "r02-s0158-vmess-top-a01",
+      "task_id": "r02-s0158-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793883859.7825878,
+        1793883865.9081976
+      ]
+    },
+    {
+      "attempt_id": "r02-s0163-vmess-top-a01",
+      "task_id": "r02-s0163-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793888641.7133803,
+        1793888660.7993596
+      ]
+    },
+    {
+      "attempt_id": "r02-s0177-vmess-top-a01",
+      "task_id": "r02-s0177-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793870653.6491723,
+        1793870660.9138923
+      ]
+    },
+    {
+      "attempt_id": "r02-s0188-vmess-top-a01",
+      "task_id": "r02-s0188-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793857340.1227815,
+        1793857347.342327
+      ]
+    },
+    {
+      "attempt_id": "r02-s0193-vmess-top-a01",
+      "task_id": "r02-s0193-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793883083.2819824,
+        1793883086.8574839
+      ]
+    },
+    {
+      "attempt_id": "r02-s0199-vmess-top-a01",
+      "task_id": "r02-s0199-vmess-top",
+      "condition": "top",
+      "wrapper": "vmess",
+      "request_window": [
+        1793879829.0019014,
+        1793879834.2973802
+      ]
+    }
+  ],
+  "event_counts": {
+    "start": 204704,
+    "request": 159075
+  },
+  "candidate_counts": {
+    "start": 1326,
+    "request": 1257
+  }
+}

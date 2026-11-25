@@ -1,0 +1,13 @@
+{
+  "status": "complete",
+  "completed_at": "2026-11-25T02:16:26.691541+00:00",
+  "contexts": 144,
+  "rows": 4044,
+  "source_sha256": "337bbdf56d4f7a090a97dbe6c73c60ede349fec9c5955a71c50e86111cd671f1",
+  "outputs_sha256": {
+    "failure_decomposition_audited.csv": "99424796629f40002532096d1c85aca5b07371ea758a70dc1ba00aa493853cd3",
+    "failure_decomposition_summary.csv": "6794774052ee5e839d7f3f41b26cd28190786c8d046c1c95801c19ce8b9b0f3b"
+  },
+  "note": "Pooled-target calibration and feasible carrier calibration are distinct; site-only source-calibration comparisons are not paired-candidate ranking evidence.",
+  "sealed_inputs_used": false
+}

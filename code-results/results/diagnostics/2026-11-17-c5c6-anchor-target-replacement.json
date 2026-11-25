@@ -1,0 +1,63 @@
+{
+  "checked_epoch": 1794882029.618609,
+  "policy": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/c5-workload-train/registry/anchor_target_replacements.json",
+  "status": "before_anchors_complete_and_formal_collection_started",
+  "effective_before_anchor_tasks": 240,
+  "replacement_before_tasks": 12,
+  "retired_original_successes_preserved": 6,
+  "formal_source_manifest": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/c5-workload-train/metadata/anchors-before-eligible.json",
+  "regions": [
+    {
+      "region": "chicago",
+      "replaced_domain": "squarespace.com",
+      "replacement_domain": "ntp.org",
+      "replacement_successes": 4,
+      "active_original_successes": 76,
+      "effective_anchor_tasks": 80,
+      "replacement_attempt_ids": [
+        "chicago-c5c6-anchor-target-before-ntp-org-ss-pure-a01",
+        "chicago-c5c6-anchor-target-before-ntp-org-ss-top-a01",
+        "chicago-c5c6-anchor-target-before-ntp-org-trojan-pure-a01",
+        "chicago-c5c6-anchor-target-before-ntp-org-trojan-top-a01"
+      ]
+    },
+    {
+      "region": "tokyo",
+      "replaced_domain": "squarespace.com",
+      "replacement_domain": "ntp.org",
+      "replacement_successes": 4,
+      "active_original_successes": 76,
+      "effective_anchor_tasks": 80,
+      "replacement_attempt_ids": [
+        "tokyo-c5c6-anchor-target-before-ntp-org-ss-pure-a01",
+        "tokyo-c5c6-anchor-target-before-ntp-org-ss-top-a01",
+        "tokyo-c5c6-anchor-target-before-ntp-org-trojan-pure-a01",
+        "tokyo-c5c6-anchor-target-before-ntp-org-trojan-top-a01"
+      ]
+    },
+    {
+      "region": "singapore",
+      "replaced_domain": "squarespace.com",
+      "replacement_domain": "ntp.org",
+      "replacement_successes": 4,
+      "active_original_successes": 76,
+      "effective_anchor_tasks": 80,
+      "replacement_attempt_ids": [
+        "singapore-c5c6-anchor-target-before-ntp-org-ss-pure-a01",
+        "singapore-c5c6-anchor-target-before-ntp-org-ss-top-a01",
+        "singapore-c5c6-anchor-target-before-ntp-org-trojan-pure-a01",
+        "singapore-c5c6-anchor-target-before-ntp-org-trojan-top-a01"
+      ]
+    }
+  ],
+  "validation": {
+    "checked_epoch": 1794881616.01083,
+    "status": "passed",
+    "tests": 61,
+    "errors": 0,
+    "failures": 0
+  },
+  "round_state": "formal_interleaved",
+  "model_features_or_scores_accessed": false,
+  "service": "MainPID=317043\nActiveState=active\nSubState=running\n"
+}

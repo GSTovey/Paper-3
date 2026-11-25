@@ -1,0 +1,41 @@
+{
+  "status": "draft",
+  "mode": "sealed",
+  "opening_authorized": false,
+  "source_sha256": {
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/recovery-source/open_sealed.py": "eb88f85d8ca71bed43e0f4f691faeb622baade4dfc78f9bb9f2ae8a023ae314d",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/recovery-source/run_sealed_rehearsal.py": "e6007b2f4739435d3d66a6cd5fe21c8a0fd471e4b713dbbe82b827ed7e8ceaa8",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/source/evaluation/paper3_frozen_checkpoint.py": "236be2d87c04b7e453c8360989b6ad29f7c2aad80dbd609de1234c0454ad26df",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/source/evaluation/paper3_m0_prime_data.py": "4daa13c4b5d4846122621b95079b6e9aebfbc21d20a43fb8091bfc122a7e04a2",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/source/evaluation/ws0_physical_data.py": "b6acdc4066d6baa5a4b33a0498a81ee6a8e4eb0c62a304c7cb14cb5c21f31612",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/source/evaluation/run_m0_prime.py": "e2f3edb1ee7d83cca1c1065096082d58f9d2a19411cb44edcd32a69dfbc7fb6a",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/source/evaluation/run_m0_baselines.py": "d8b609ca674f7462917589b07d69cf62110e376697398f91a92d1d4b9143e57c",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/source/models/outer_gate_models.py": "28bdbee6e40a797c6a6d450fb1b941e3c640db4404303ff8254c800b020a56ee",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/source/evaluation/run_m1_protocol.py": "98b3b960007b277a124c0a14f7f97441624e855b90a6ff862b855074f350c07e",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m0-20261112/source/prepare_m0_development.py": "1b1fbcd4adfafb1de8d2e41ea0a91d00daa1e305a608a0e964ffe81fcdd42566",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/opening-source/open_sealed.py": "9d318d1ed6ed5c615c3cb5fd7f944607d4d265265659186eb4e9f0b17f255422",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/opening-source/sealed_output_tables.py": "90778557a416016624e23410a9b55f75a5ff4943a8f18164fa6157e8e92ff635",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/opening-source/validate_sealed_output_tables.py": "9f434fa148f7806bedb9f7a6ac2b5abeabe1121738943378d8781723d236c915",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/opening-source/crash-recovery/open_sealed.py": "c53388905300e9dc3ea2783cdc6f6aca66511121b11b3641163d2e53eff3400c",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/opening-source/crash-recovery/sealed_stage_runtime.py": "02faf3531f17689366935b8591491c92237ccd5deeb0970299dc3b9f3f9a6708",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/opening-source/crash-recovery/validate_sealed_crash_recovery.py": "110e58b1bb721503e258169134f9ed3da1c68e4de9469413dfcb234399bec2ff"
+  },
+  "threshold_rule": null,
+  "g2_grouping_decision": null,
+  "methods": [
+    {
+      "name": null,
+      "context": null,
+      "direction": null,
+      "selected": null,
+      "selected_sha256": null,
+      "checkpoint_sha256": {},
+      "thresholds": {},
+      "trained_carriers": [],
+      "development_reference_metrics": []
+    }
+  ],
+  "legacy_w1_extractor": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m0-20261112/source/prepare_m0_development.py",
+  "workers": 4,
+  "opening_directory": null
+}

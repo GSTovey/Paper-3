@@ -1,0 +1,283 @@
+{
+  "status": "pass",
+  "completed_at": "2026-11-25T04:16:54.645089+00:00",
+  "run_id": "paper3-g2-a4-20261124T083506Z",
+  "source_sha256": "f7bc2b049399ee32a9f49bdfab6043014c2e49cbd2cd82d53ebf926cfed832d6",
+  "opening_receipt_sha256": "300896d263923b0a19607d7c559153e9ffb03a1345b583eec18dac2cd1c123db",
+  "method_freeze_sha256": "dca474789579845711e35e25a6da1f161dcbbc122905b0233d8440b7dfbe709a",
+  "metric_rows": 76542,
+  "fitted_instances": 576000,
+  "source_fallback_exact": true,
+  "group_threshold_support_verified": true,
+  "actual_primary_group_support": {
+    "C6_W6": {
+      "source": 300
+    },
+    "C6_W7": {
+      "source": 300
+    },
+    "confirmation_W1": {
+      "group": 300
+    }
+  },
+  "primary_metric_activation": [
+    {
+      "population": "C6_W6",
+      "unit": "flow",
+      "status": "inactive",
+      "rows": 780
+    },
+    {
+      "population": "C6_W6",
+      "unit": "session",
+      "status": "inactive",
+      "rows": 420
+    },
+    {
+      "population": "C6_W7",
+      "unit": "flow",
+      "status": "inactive",
+      "rows": 1032
+    },
+    {
+      "population": "C6_W7",
+      "unit": "visit",
+      "status": "inactive",
+      "rows": 672
+    },
+    {
+      "population": "confirmation_W1",
+      "unit": "flow",
+      "status": "active",
+      "rows": 2034
+    },
+    {
+      "population": "confirmation_W1",
+      "unit": "visit",
+      "status": "active",
+      "rows": 1674
+    }
+  ],
+  "development_primary_naive_n100_activation": {
+    "inactive": 22224,
+    "partial": 2580,
+    "active": 33168
+  },
+  "development_target_only_support": [
+    {
+      "axis": "site",
+      "target": "W4/ny_fixed",
+      "direction": "up",
+      "status": "inactive",
+      "model_specifications": 3
+    },
+    {
+      "axis": "site",
+      "target": "W1/default",
+      "direction": "up",
+      "status": "partial",
+      "model_specifications": 15
+    },
+    {
+      "axis": "site",
+      "target": "W2/default",
+      "direction": "up",
+      "status": "inactive",
+      "model_specifications": 15
+    },
+    {
+      "axis": "site",
+      "target": "W4/multi_site",
+      "direction": "up",
+      "status": "inactive",
+      "model_specifications": 15
+    },
+    {
+      "axis": "site",
+      "target": "W4/ny_fixed",
+      "direction": "down",
+      "status": "inactive",
+      "model_specifications": 3
+    },
+    {
+      "axis": "site",
+      "target": "W1/default",
+      "direction": "down",
+      "status": "partial",
+      "model_specifications": 15
+    },
+    {
+      "axis": "site",
+      "target": "W2/default",
+      "direction": "down",
+      "status": "inactive",
+      "model_specifications": 15
+    },
+    {
+      "axis": "site",
+      "target": "W4/multi_site",
+      "direction": "down",
+      "status": "inactive",
+      "model_specifications": 15
+    },
+    {
+      "axis": "load",
+      "target": "W1/default",
+      "direction": "up",
+      "status": "active",
+      "model_specifications": 15
+    },
+    {
+      "axis": "load",
+      "target": "W1/default",
+      "direction": "down",
+      "status": "active",
+      "model_specifications": 15
+    },
+    {
+      "axis": "load",
+      "target": "W2/default",
+      "direction": "up",
+      "status": "partial",
+      "model_specifications": 15
+    },
+    {
+      "axis": "load",
+      "target": "W2/default",
+      "direction": "down",
+      "status": "partial",
+      "model_specifications": 15
+    },
+    {
+      "axis": "load",
+      "target": "W4/multi_site",
+      "direction": "up",
+      "status": "inactive",
+      "model_specifications": 15
+    },
+    {
+      "axis": "load",
+      "target": "W4/ny_fixed",
+      "direction": "up",
+      "status": "inactive",
+      "model_specifications": 3
+    },
+    {
+      "axis": "load",
+      "target": "W4/multi_site",
+      "direction": "down",
+      "status": "inactive",
+      "model_specifications": 15
+    },
+    {
+      "axis": "load",
+      "target": "W4/ny_fixed",
+      "direction": "down",
+      "status": "inactive",
+      "model_specifications": 3
+    },
+    {
+      "axis": "carrier",
+      "target": "W1/default",
+      "direction": "up",
+      "status": "active",
+      "model_specifications": 150
+    },
+    {
+      "axis": "carrier",
+      "target": "W2/default",
+      "direction": "up",
+      "status": "active",
+      "model_specifications": 105
+    },
+    {
+      "axis": "carrier",
+      "target": "W4/multi_site",
+      "direction": "up",
+      "status": "inactive",
+      "model_specifications": 150
+    },
+    {
+      "axis": "carrier",
+      "target": "W4/ny_fixed",
+      "direction": "up",
+      "status": "inactive",
+      "model_specifications": 18
+    },
+    {
+      "axis": "carrier",
+      "target": "W1/default",
+      "direction": "down",
+      "status": "active",
+      "model_specifications": 150
+    },
+    {
+      "axis": "carrier",
+      "target": "W2/default",
+      "direction": "down",
+      "status": "active",
+      "model_specifications": 105
+    },
+    {
+      "axis": "carrier",
+      "target": "W4/multi_site",
+      "direction": "down",
+      "status": "inactive",
+      "model_specifications": 150
+    },
+    {
+      "axis": "carrier",
+      "target": "W4/ny_fixed",
+      "direction": "down",
+      "status": "inactive",
+      "model_specifications": 18
+    },
+    {
+      "axis": "carrier",
+      "target": "W2/default",
+      "direction": "up",
+      "status": "inactive",
+      "model_specifications": 45
+    },
+    {
+      "axis": "carrier",
+      "target": "W2/default",
+      "direction": "down",
+      "status": "inactive",
+      "model_specifications": 45
+    },
+    {
+      "axis": "w4_transfer",
+      "target": "W4/ny_fixed",
+      "direction": "up",
+      "status": "inactive",
+      "model_specifications": 3
+    },
+    {
+      "axis": "w4_transfer",
+      "target": "W4/ny_fixed",
+      "direction": "down",
+      "status": "inactive",
+      "model_specifications": 3
+    },
+    {
+      "axis": "w4_transfer",
+      "target": "W4/multi_site",
+      "direction": "up",
+      "status": "inactive",
+      "model_specifications": 3
+    },
+    {
+      "axis": "w4_transfer",
+      "target": "W4/multi_site",
+      "direction": "down",
+      "status": "inactive",
+      "model_specifications": 3
+    }
+  ],
+  "old_audit_counter_note": "execution_audit.primary_carrier_activation_status includes all rules; the explicitly naive-only counts are reported here.",
+  "consumed_final_holdout": true,
+  "sealed_inputs_used": true,
+  "training_performed": false,
+  "deleted_files": 0
+}

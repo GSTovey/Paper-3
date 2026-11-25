@@ -1,0 +1,71 @@
+{
+  "start_utc": "2026-11-06T03:45:59.887377+00:00",
+  "jobs": [
+    {
+      "worker": 0,
+      "pid": 2909744,
+      "command": [
+        "/mnt/data/zcx/paper3/.venv-outer-gate/bin/python",
+        "-u",
+        "/mnt/data/zcx/paper3/code/evaluation/run_independent_calibration.py",
+        "--worker",
+        "0"
+      ]
+    },
+    {
+      "worker": 1,
+      "pid": 2909745,
+      "command": [
+        "/mnt/data/zcx/paper3/.venv-outer-gate/bin/python",
+        "-u",
+        "/mnt/data/zcx/paper3/code/evaluation/run_independent_calibration.py",
+        "--worker",
+        "1"
+      ]
+    },
+    {
+      "worker": 2,
+      "pid": 2909746,
+      "command": [
+        "/mnt/data/zcx/paper3/.venv-outer-gate/bin/python",
+        "-u",
+        "/mnt/data/zcx/paper3/code/evaluation/run_independent_calibration.py",
+        "--worker",
+        "2"
+      ]
+    },
+    {
+      "worker": 3,
+      "pid": 2909747,
+      "command": [
+        "/mnt/data/zcx/paper3/.venv-outer-gate/bin/python",
+        "-u",
+        "/mnt/data/zcx/paper3/code/evaluation/run_independent_calibration.py",
+        "--worker",
+        "3"
+      ]
+    },
+    {
+      "worker": 4,
+      "pid": 2909748,
+      "command": [
+        "/mnt/data/zcx/paper3/.venv-outer-gate/bin/python",
+        "-u",
+        "/mnt/data/zcx/paper3/code/evaluation/run_independent_calibration.py",
+        "--worker",
+        "4"
+      ]
+    },
+    {
+      "worker": 5,
+      "pid": 2909749,
+      "command": [
+        "/mnt/data/zcx/paper3/.venv-outer-gate/bin/python",
+        "-u",
+        "/mnt/data/zcx/paper3/code/evaluation/run_independent_calibration.py",
+        "--worker",
+        "5"
+      ]
+    }
+  ]
+}

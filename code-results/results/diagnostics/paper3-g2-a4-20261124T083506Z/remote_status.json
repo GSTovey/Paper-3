@@ -1,0 +1,12 @@
+{
+  "captured_at": "2026-11-25T04:18:17.448417+00:00",
+  "run_id": "paper3-g2-a4-20261124T083506Z",
+  "remote_root": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-g2-a4-20261124T083506Z",
+  "development_complete": true,
+  "rehearsal_validated": true,
+  "method_frozen": true,
+  "sealed_opening_complete": true,
+  "all_complete": true,
+  "reporting_complete": true,
+  "large_remote_only": "PCAPs, checkpoint weights, extracted tensors, score arrays, full per-repetition traces and logs"
+}

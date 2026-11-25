@@ -1,0 +1,126 @@
+{
+  "checked_at_epoch": 1794794144.8181636,
+  "deployment_epoch": 1794793664.6853263,
+  "regions": {
+    "chicago": {
+      "new_attempts": 8,
+      "new_successes": 8,
+      "failed_pcap_remnants": 0,
+      "successful_attempt_ids": [
+        "chicago-c2-workload-stress-i01765-vmess-pure-a02",
+        "chicago-c2-workload-stress-i01766-anytls-pure-a01",
+        "chicago-c2-workload-stress-i01767-vmess-pure-a01",
+        "chicago-c2-workload-stress-i01768-ss-pure-a01",
+        "chicago-c2-workload-stress-i01769-vmess-pure-a01",
+        "chicago-c2-workload-stress-i01770-anytls-pure-a01",
+        "chicago-c2-workload-stress-i01771-anytls-pure-a01",
+        "chicago-c2-workload-stress-i01772-trojan-pure-a01"
+      ]
+    },
+    "tokyo": {
+      "new_attempts": 8,
+      "new_successes": 0,
+      "failed_pcap_remnants": 0,
+      "successful_attempt_ids": []
+    },
+    "singapore": {
+      "new_attempts": 9,
+      "new_successes": 0,
+      "failed_pcap_remnants": 0,
+      "successful_attempt_ids": []
+    }
+  },
+  "storage": {
+    "checked_epoch": 1794794140.1274266,
+    "root": "/mnt/data/zcx/Tor_crawl",
+    "allocated_bytes": 90109120512,
+    "allocated_GB": 90.109,
+    "limit_bytes": null,
+    "remaining_GB": null,
+    "blocked": false,
+    "requested_absolute_max_bytes": null,
+    "mode": "observe_only"
+  },
+  "new_successful_tasks": 8,
+  "new_valid_pcap_files": 32,
+  "service": "MainPID=3004191\nNRestarts=0\nActiveState=active\nSubState=running\n",
+  "crossed_old_limit_and_running": true,
+  "deployment": {
+    "changed_at_epoch": 1794793664.6853263,
+    "authorization": "2026-11-16 user removed directory storage quotas and prioritized completion of the existing capture campaign",
+    "policy": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/registry/storage_policy.json",
+    "policy_before": {
+      "before_sha256": "bc645584ec9d58dfc998767a17a36ee5f805330670f64fd18deb245db10ea173",
+      "baseline": "/mnt/data/zcx/Tor_crawl/reports/scheduler-regression/baseline/bc645584ec9d58dfc998767a17a36ee5f805330670f64fd18deb245db10ea173-storage_policy.json"
+    },
+    "storage_service_before": {
+      "before_sha256": "b033c5d011b65e89b69dfbbdfc40fbead44395b8bc3aaf9b2dd1ca39af08f6cf",
+      "baseline": "/mnt/data/zcx/Tor_crawl/reports/scheduler-regression/baseline/b033c5d011b65e89b69dfbbdfc40fbead44395b8bc3aaf9b2dd1ca39af08f6cf-paper3-storage-guard.service"
+    },
+    "code_versions": {
+      "paper3_storage_guard.py": {
+        "before_sha256": "fefaa2b382cb438d70e34c05317249b54255064bb395ec521457ffeba46ba9e2",
+        "baseline": "/mnt/data/zcx/Tor_crawl/reports/scheduler-regression/baseline/fefaa2b382cb438d70e34c05317249b54255064bb395ec521457ffeba46ba9e2-paper3_storage_guard.py",
+        "after_sha256": "6ab052e2bb829a5c9b3b1d3589bb7ca839bd32df2d66edab7787b5ff4caa9ced"
+      },
+      "paper3_region_worker.py": {
+        "before_sha256": "b279391bda7a64f00f95ff33042456d8125ca6c8a7e989aafecc0ea41feffdb3",
+        "baseline": "/mnt/data/zcx/Tor_crawl/reports/scheduler-regression/baseline/b279391bda7a64f00f95ff33042456d8125ca6c8a7e989aafecc0ea41feffdb3-paper3_region_worker.py",
+        "after_sha256": "07f62c63001ebea27e39fc3d260909c92ca3014a57a30fa31fea7de392b95b84"
+      },
+      "paper3_interactive_worker.py": {
+        "before_sha256": "b5739c468d6cb86186731b35e6eb3c6f860aad63ff992a4be61cfd939ad6b837",
+        "baseline": "/mnt/data/zcx/Tor_crawl/reports/scheduler-regression/baseline/b5739c468d6cb86186731b35e6eb3c6f860aad63ff992a4be61cfd939ad6b837-paper3_interactive_worker.py",
+        "after_sha256": "6189e572fc164f0fe1bb00fd1a1684aaf620ceb598006cabeba778f170062e55"
+      },
+      "paper3_capture_inventory.py": {
+        "before_sha256": "5c421a70e7712ffdadb6b4d02dcb79abac4d4c15b34edca6e6796149a53ef0b9",
+        "baseline": "/mnt/data/zcx/Tor_crawl/reports/scheduler-regression/baseline/5c421a70e7712ffdadb6b4d02dcb79abac4d4c15b34edca6e6796149a53ef0b9-paper3_capture_inventory.py",
+        "after_sha256": "77ab01035dbeceb7947a1f295d8a3f33973b2b86ef6eb0410bbaf7a6ed0acdd8"
+      },
+      "test_paper3_storage_guard.py": {
+        "after_sha256": "5b63087037934bae621d805890858712c69be1b5e1c8c90acccdc78e8a7991f8"
+      }
+    },
+    "validation": {
+      "status": "passed",
+      "tests_run": 50,
+      "errors": 0,
+      "failures": 0,
+      "source": "scheduler-regression/source",
+      "files": {
+        "paper3_storage_guard.py": "6ab052e2bb829a5c9b3b1d3589bb7ca839bd32df2d66edab7787b5ff4caa9ced",
+        "paper3_region_worker.py": "07f62c63001ebea27e39fc3d260909c92ca3014a57a30fa31fea7de392b95b84",
+        "paper3_interactive_worker.py": "6189e572fc164f0fe1bb00fd1a1684aaf620ceb598006cabeba778f170062e55",
+        "paper3_capture_inventory.py": "77ab01035dbeceb7947a1f295d8a3f33973b2b86ef6eb0410bbaf7a6ed0acdd8",
+        "test_paper3_storage_guard.py": "5b63087037934bae621d805890858712c69be1b5e1c8c90acccdc78e8a7991f8"
+      }
+    },
+    "storage_snapshot": {
+      "checked_epoch": 1794793662.8294163,
+      "root": "/mnt/data/zcx/Tor_crawl",
+      "allocated_bytes": 89982586880,
+      "allocated_GB": 89.983,
+      "limit_bytes": null,
+      "remaining_GB": null,
+      "blocked": false,
+      "requested_absolute_max_bytes": null,
+      "mode": "observe_only"
+    },
+    "collection_service": "MainPID=3004191\nActiveState=active\nSubState=running\n"
+  },
+  "validation": {
+    "status": "passed",
+    "tests_run": 50,
+    "errors": 0,
+    "failures": 0,
+    "source": "scheduler-regression/source",
+    "files": {
+      "paper3_storage_guard.py": "6ab052e2bb829a5c9b3b1d3589bb7ca839bd32df2d66edab7787b5ff4caa9ced",
+      "paper3_region_worker.py": "07f62c63001ebea27e39fc3d260909c92ca3014a57a30fa31fea7de392b95b84",
+      "paper3_interactive_worker.py": "6189e572fc164f0fe1bb00fd1a1684aaf620ceb598006cabeba778f170062e55",
+      "paper3_capture_inventory.py": "77ab01035dbeceb7947a1f295d8a3f33973b2b86ef6eb0410bbaf7a6ed0acdd8",
+      "test_paper3_storage_guard.py": "5b63087037934bae621d805890858712c69be1b5e1c8c90acccdc78e8a7991f8"
+    }
+  }
+}

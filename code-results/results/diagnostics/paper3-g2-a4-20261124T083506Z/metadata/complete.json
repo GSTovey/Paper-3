@@ -1,0 +1,51 @@
+{
+  "status": "complete",
+  "completed_at": "2026-11-25T02:01:13.101113+00:00",
+  "outputs_sha256": {
+    "tasks.jsonl": "aa6b199934cc86356e9992a53f4cd1e6a2a1f0e674eb8a0ea30402bef9561393",
+    "exclusions.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "reference_quantity.csv": "9ffd161d2f83d80a00e79b9fa5b09ad0dc53e339284b02e6d1024acd5a6635c8",
+    "domain_folds.json": "b90d63cf7e3381e0cacb1605aaf956713427987388a2301475b91d09900b1159"
+  },
+  "registered_at": "2026-11-25T02:01:13.049440+00:00",
+  "tasks": 12565,
+  "source_metadata_sha256": {
+    "/mnt/data/zcx/Tor_crawl/data/recapture-v3/registry/site_sources/public_suffix_list.dat": "019fcc1daca33416846853ee1f3b99ea6cc6f03388ecd4ce3e5317039bcfd004",
+    "/mnt/data/zcx/Tor_crawl/data/recapture-v3/registry/existing_site_partition.json": "9ad6f45d0cae668ffca510a57a315b481dd4eb8318b969112269a954a4c0b9e5",
+    "/mnt/data/zcx/Tor_crawl/data/recapture-v3/registry/site_partition_v3.json": "13604752785682f993a3a9cfd849a271dffce510adb55a348c0d3d5226097c86",
+    "/mnt/data/zcx/Tor_crawl/data/recapture-v3/c5-workload-train/registry/development_sites.json": "eb01e88ed8a3500c30357363d130441fb58d072c7670457dab9fde72abf2c21a",
+    "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/chicago/c1-intervention/metadata/collection_accepted_manifest.jsonl": "e362b476fbc38f7c6658e32cb947b25de1d2c76b62d7d827140aefdbc460b7bd",
+    "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/chicago/c2-pure-w1/metadata/collection_accepted_manifest.jsonl": "94a2e5fea3a0cf84664933a3e6a0c79bb8073819f84852420c4825fa6127e13b",
+    "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/chicago/c3-carrier-family/metadata/attempts.jsonl": "88ac617f31a5f83a22ca5615e3e140a2d668cc2f815f3ffc4a8d3a365a67d2fc",
+    "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/chicago/c3-success-fill/metadata/attempts.jsonl": "9aac3264940e9533cae7ea2d53d7248d534a8d0a91ce5d3a2ef111288f208b11",
+    "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/tokyo/c1-intervention/metadata/collection_accepted_manifest.jsonl": "74ada3a7cca9d0d71a7d73acca65a90c41900f57223deda99c32317e010f10c7",
+    "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/tokyo/c2-pure-w1/metadata/collection_accepted_manifest.jsonl": "ee9079d6ba0ee3b5306d92a25c13c0eed79d2001e3548af38d1c4262afd5e5aa",
+    "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/tokyo/c3-carrier-family/metadata/attempts.jsonl": "929596252340318a64a14c61c44cb9ca3e5cf4e857d7f99878947700c3f9455f",
+    "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/tokyo/c3-success-fill/metadata/attempts.jsonl": "daa561ad3614a7c19a57f59e0292f7def445989474befabc5b65e6887146b646",
+    "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/singapore/c1-intervention/metadata/collection_accepted_manifest.jsonl": "a146cfe30607ed5ea02f846c8fb0df2d99416218e5bd4d7d91370ea529789d35",
+    "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/singapore/c2-pure-w1/metadata/collection_accepted_manifest.jsonl": "0d508b5bd6757878545e861280107647a4389b91529bd96a895ca018fe39caf8",
+    "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/singapore/c3-carrier-family/metadata/attempts.jsonl": "c84ac8d569918dfd80391f004f47a94d046319eeb2d6e70defcc2bb3f236aa87",
+    "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/singapore/c3-success-fill/metadata/attempts.jsonl": "310a967a86df4cca5b40c8e1d031eb3e060c49504679770a77e0e43dc4e34d1d",
+    "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-workstreams-20261111/ws0-physical-input/task_manifest.jsonl": "674e106382dd6a7f1eebd85af923f41d069b4b1d6bf8b55227c9931754ac51d2",
+    "/mnt/data/zcx/Tor_crawl/data/recapture-v3/c6-heldout-workload/registry/sealed_manifest.json": "1a6d1a6f32714606592753f0df77568ec85bee63f0cf85490606812739d74ea0"
+  },
+  "task_manifest_sha256": "aa6b199934cc86356e9992a53f4cd1e6a2a1f0e674eb8a0ea30402bef9561393",
+  "reference_quantity_sha256": "9ffd161d2f83d80a00e79b9fa5b09ad0dc53e339284b02e6d1024acd5a6635c8",
+  "by_workload": {
+    "W1": 10212,
+    "W7": 1168,
+    "W6": 1185
+  },
+  "by_partition": {
+    "train": 354,
+    "confirm_S1": 9237,
+    "dev_v3": 232,
+    "confirm_S0": 1004,
+    "confirmation": 553,
+    "sealed_workload": 1185
+  },
+  "metadata_only": true,
+  "pcap_content_read": false,
+  "model_features_extracted": false,
+  "support_statement": "Visit counts and capture-level flow metadata do not certify scoreable per-group support."
+}

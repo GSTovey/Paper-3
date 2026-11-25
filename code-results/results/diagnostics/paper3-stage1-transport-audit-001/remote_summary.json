@@ -1,0 +1,28 @@
+{
+  "raw_root": "/mnt/data/zcx/Vast_World_Traffic_Dataset/Raw_Pcap/Tor_proxy_family",
+  "pcap_count": 139950,
+  "ok_count": 139949,
+  "error_count": 1,
+  "groups": {
+    "Pure_Proxy": 70000,
+    "Tor_over_Proxy": 69950
+  },
+  "wrappers": {
+    "ss": 19990,
+    "vless": 20000,
+    "trojan": 19971,
+    "anytls": 20000,
+    "hysteria2": 19991,
+    "mieru": 20000,
+    "vmess": 19998
+  },
+  "udp_present_by_wrapper": {},
+  "quic_present_by_wrapper": {},
+  "hysteria2_udp_pcaps": 0,
+  "hysteria2_quic_pcaps": 0,
+  "hysteria2_total_pcaps": 19991,
+  "event_order": "capture_time_order",
+  "arrival_order_available": false,
+  "labels_assigned": false,
+  "csv_sha256": "e2f75294a6cd8aecff5ee1169219f1706672bae303f0fac732b2f861cbea441a"
+}

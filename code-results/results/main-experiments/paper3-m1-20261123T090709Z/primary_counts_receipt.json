@@ -1,0 +1,29 @@
+{
+  "status": "complete",
+  "generated_at": "2026-11-24T03:28:59.733535+00:00",
+  "contexts": 144,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "snapshot_sha256": "ae47e79a7b90b56d58f2af28eba7e67a8c817688d09e052ece696de13da9904d",
+  "split_plan_sha256": "e4cfa2e1916a0e14a090639e3df5ec4b0811711d8dde393207c4478e43bb213d",
+  "protocol_sha256": "49b6ee6d1046daad51c1705d6debe7785952966e37226b456f5cceeabd58b7c3",
+  "source_sha256": "2b44b9c1f3fa109a38efde36a2445ec1e90b94c1708abe30cd28b2ed5472e4d3",
+  "products": {
+    "metrics-primary.jsonl.gz": {
+      "rows": 180612,
+      "sha256": "0b32bfd3a5b38aa43a28e76df882ad04b865dacb30da6ef67a05948274026283"
+    },
+    "selection-primary.jsonl.gz": {
+      "rows": 288,
+      "sha256": "0881f87a5a34d0dae6c3657573aa6763876109d0addd8cc5b0e3c90248e7f5bd"
+    },
+    "tail-trace-primary.jsonl.gz": {
+      "rows": 26172,
+      "sha256": "219e89826033f6a10d58e8c54e672f162624ed33d4da4b988db946e67334be2c"
+    }
+  },
+  "sealed_inputs_used": false
+}

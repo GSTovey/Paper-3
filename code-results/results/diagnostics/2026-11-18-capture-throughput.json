@@ -1,0 +1,814 @@
+{
+  "before": {
+    "measured_epoch": 1794968530.5249472,
+    "since_epoch": 1794925330.5249472,
+    "until_epoch": 1794968530.5249472,
+    "window_hours": 12.0,
+    "attempts": 977,
+    "eligible": 949,
+    "workload_metrics": {
+      "W7": {
+        "total": {
+          "n": 232,
+          "mean": 137.917,
+          "median": 108.5,
+          "p90": 242.227,
+          "sum": 31996.808
+        },
+        "application": {
+          "n": 232,
+          "mean": 89.947,
+          "median": 90.192,
+          "p90": 90.203,
+          "sum": 20867.75
+        },
+        "bootstrap": {
+          "n": 116,
+          "mean": 4.201,
+          "median": 4.002,
+          "p90": 5.037,
+          "sum": 487.295
+        },
+        "teardown": {
+          "n": 232,
+          "mean": 24.888,
+          "median": 5.958,
+          "p90": 88.966,
+          "sum": 5773.953
+        },
+        "quality_postprocess": {
+          "n": 232,
+          "mean": 1.201,
+          "median": 1.034,
+          "p90": 1.271,
+          "sum": 278.66
+        },
+        "drain_wait_seconds": {
+          "n": 232,
+          "mean": 18.512,
+          "median": 2.672,
+          "p90": 77.149,
+          "sum": 4294.899
+        },
+        "drain_transfer_seconds": {
+          "n": 232,
+          "mean": 5.813,
+          "median": 0.715,
+          "p90": 9.979,
+          "sum": 1348.515
+        },
+        "NY_admission_wait": {
+          "n": 232,
+          "mean": 0.393,
+          "median": 0.0,
+          "p90": 0.0,
+          "sum": 91.118
+        }
+      },
+      "W4": {
+        "total": {
+          "n": 358,
+          "mean": 118.001,
+          "median": 100.673,
+          "p90": 190.039,
+          "sum": 42244.374
+        },
+        "application": {
+          "n": 357,
+          "mean": 58.596,
+          "median": 60.193,
+          "p90": 60.238,
+          "sum": 20918.877
+        },
+        "bootstrap": {
+          "n": 177,
+          "mean": 4.501,
+          "median": 4.348,
+          "p90": 5.148,
+          "sum": 796.689
+        },
+        "teardown": {
+          "n": 358,
+          "mean": 35.564,
+          "median": 31.017,
+          "p90": 88.677,
+          "sum": 12731.931
+        },
+        "quality_postprocess": {
+          "n": 358,
+          "mean": 1.203,
+          "median": 0.95,
+          "p90": 1.226,
+          "sum": 430.733
+        },
+        "drain_wait_seconds": {
+          "n": 358,
+          "mean": 32.58,
+          "median": 28.535,
+          "p90": 85.597,
+          "sum": 11663.545
+        },
+        "drain_transfer_seconds": {
+          "n": 358,
+          "mean": 2.422,
+          "median": 0.514,
+          "p90": 6.874,
+          "sum": 867.173
+        },
+        "NY_admission_wait": {
+          "n": 358,
+          "mean": 0.261,
+          "median": 0.0,
+          "p90": 0.0,
+          "sum": 93.326
+        }
+      },
+      "W2": {
+        "total": {
+          "n": 205,
+          "mean": 104.146,
+          "median": 97.745,
+          "p90": 171.103,
+          "sum": 21349.952
+        },
+        "application": {
+          "n": 205,
+          "mean": 8.548,
+          "median": 7.55,
+          "p90": 14.565,
+          "sum": 1752.36
+        },
+        "bootstrap": {
+          "n": 103,
+          "mean": 4.438,
+          "median": 4.355,
+          "p90": 5.044,
+          "sum": 457.097
+        },
+        "teardown": {
+          "n": 205,
+          "mean": 75.054,
+          "median": 80.903,
+          "p90": 97.554,
+          "sum": 15386.058
+        },
+        "quality_postprocess": {
+          "n": 205,
+          "mean": 1.173,
+          "median": 1.095,
+          "p90": 1.362,
+          "sum": 240.546
+        },
+        "drain_wait_seconds": {
+          "n": 205,
+          "mean": 69.068,
+          "median": 76.27,
+          "p90": 91.7,
+          "sum": 14158.922
+        },
+        "drain_transfer_seconds": {
+          "n": 205,
+          "mean": 5.422,
+          "median": 1.115,
+          "p90": 13.986,
+          "sum": 1111.426
+        },
+        "NY_admission_wait": {
+          "n": 205,
+          "mean": 2.009,
+          "median": 0,
+          "p90": 0.0,
+          "sum": 411.743
+        }
+      },
+      "W6": {
+        "total": {
+          "n": 182,
+          "mean": 135.649,
+          "median": 106.946,
+          "p90": 224.402,
+          "sum": 24688.095
+        },
+        "application": {
+          "n": 182,
+          "mean": 91.978,
+          "median": 92.262,
+          "p90": 93.606,
+          "sum": 16739.961
+        },
+        "teardown": {
+          "n": 182,
+          "mean": 22.561,
+          "median": 4.651,
+          "p90": 77.749,
+          "sum": 4106.148
+        },
+        "quality_postprocess": {
+          "n": 182,
+          "mean": 1.019,
+          "median": 0.953,
+          "p90": 1.215,
+          "sum": 185.526
+        },
+        "drain_wait_seconds": {
+          "n": 182,
+          "mean": 18.471,
+          "median": 1.865,
+          "p90": 70.726,
+          "sum": 3361.76
+        },
+        "drain_transfer_seconds": {
+          "n": 182,
+          "mean": 3.525,
+          "median": 0.614,
+          "p90": 5.872,
+          "sum": 641.508
+        },
+        "NY_admission_wait": {
+          "n": 182,
+          "mean": 3.946,
+          "median": 0.0,
+          "p90": 0.0,
+          "sum": 718.158
+        },
+        "bootstrap": {
+          "n": 91,
+          "mean": 4.223,
+          "median": 3.989,
+          "p90": 5.045,
+          "sum": 384.271
+        }
+      }
+    },
+    "regions": {
+      "chicago": {
+        "attempts": 325,
+        "eligible": 307,
+        "attempt_hours": 11.2284,
+        "between_attempt_gaps": {
+          "n": 324,
+          "mean": 7.547,
+          "median": 0.944,
+          "p90": 5.33,
+          "sum": 2445.067
+        }
+      },
+      "tokyo": {
+        "attempts": 326,
+        "eligible": 323,
+        "attempt_hours": 11.2715,
+        "between_attempt_gaps": {
+          "n": 325,
+          "mean": 6.617,
+          "median": 0.826,
+          "p90": 5.607,
+          "sum": 2150.667
+        }
+      },
+      "singapore": {
+        "attempts": 326,
+        "eligible": 319,
+        "attempt_hours": 10.911,
+        "between_attempt_gaps": {
+          "n": 325,
+          "mean": 11.604,
+          "median": 0.695,
+          "p90": 4.648,
+          "sum": 3771.407
+        }
+      }
+    },
+    "quality": {
+      "missing_success_sets": 0,
+      "failed_pcap_remnants": 0,
+      "kernel_drop_views": 0,
+      "SSH_contaminated_views": 0,
+      "ny_peak": 2,
+      "same_region_peak": {
+        "chicago": 1,
+        "tokyo": 1,
+        "singapore": 1
+      }
+    },
+    "failures": [
+      {
+        "attempt_id": "chicago-c2-w2-site-coverage-vless-w2-slot-21-top-a01",
+        "status": "http_unsuccessful",
+        "errors": [],
+        "application_error": null
+      },
+      {
+        "attempt_id": "chicago-c6-heldout-workload-W7-vless-u001-top-a01",
+        "status": "http_unsuccessful",
+        "errors": [],
+        "application_error": null
+      },
+      {
+        "attempt_id": "chicago-c5-workload-train-W4-hysteria2-u001-top-a01",
+        "status": "http_unsuccessful",
+        "errors": [],
+        "application_error": null
+      },
+      {
+        "attempt_id": "chicago-c5-workload-train-W4-anytls-u047-top-a01",
+        "status": "http_unsuccessful",
+        "errors": [],
+        "application_error": null
+      },
+      {
+        "attempt_id": "chicago-c6-heldout-workload-W7-hysteria2-u001-top-a01",
+        "status": "http_unsuccessful",
+        "errors": [],
+        "application_error": null
+      },
+      {
+        "attempt_id": "chicago-c5-workload-train-W2-shadowtls3-u025-top-a01",
+        "status": "http_unsuccessful",
+        "errors": [],
+        "application_error": "ConnectTimeout: SOCKSHTTPSConnectionPool(host='tailscale.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<urllib3.contrib.socks.SOCKSHTTPSConnection object at 0x7f6b4a576e40>, 'Connection to tailscale.com timed out. (connect timeout=20)'))"
+      },
+      {
+        "attempt_id": "chicago-c5-workload-train-W2-shadowtls3-u025-top-a02",
+        "status": "http_unsuccessful",
+        "errors": [],
+        "application_error": null
+      },
+      {
+        "attempt_id": "chicago-c5-workload-train-W4-vless-reality-u090-pure-a01",
+        "status": "capture_or_transport_failed",
+        "errors": [
+          "server_log_unavailable: SSH control read to 216.128.147.81 failed after three attempts: SSH ssh: connect to host 216.128.147.81 port 22: Connection timed out\r\n"
+        ],
+        "application_error": "ReadTimeout: SOCKSHTTPSConnectionPool(host='giphy.com', port=443): Read timed out. (read timeout=20)"
+      },
+      {
+        "attempt_id": "chicago-c5-workload-train-W2-shadowtls3-u025-top-a03",
+        "status": "capture_or_transport_failed",
+        "errors": [],
+        "application_error": null
+      },
+      {
+        "attempt_id": "chicago-c5-workload-train-W4-ss-u021-top-a01",
+        "status": "http_unsuccessful",
+        "errors": [],
+        "application_error": "ReadTimeout: SOCKSHTTPSConnectionPool(host='cdnvideo.ru', port=443): Read timed out. (read timeout=15)"
+      },
+      {
+        "attempt_id": "chicago-c5-workload-train-W4-tuic-u024-top-a01",
+        "status": "http_unsuccessful",
+        "errors": [],
+        "application_error": null
+      },
+      {
+        "attempt_id": "chicago-c6-heldout-workload-W7-vmess-u057-top-a01",
+        "status": "http_unsuccessful",
+        "errors": [],
+        "application_error": null
+      },
+      {
+        "attempt_id": "chicago-c6-heldout-workload-W6-shadowtls3-u040-top-a01",
+        "status": "http_unsuccessful",
+        "errors": [],
+        "application_error": "WebSocketConnectionClosedException: Connection to remote host was lost."
+      },
+      {
+        "attempt_id": "chicago-c5-workload-train-W4-hysteria1-u086-top-a01",
+        "status": "http_unsuccessful",
+        "errors": [],
+        "application_error": null
+      },
+      {
+        "attempt_id": "chicago-c5-workload-train-W4-trojan-u047-top-a01",
+        "status": "http_unsuccessful",
+        "errors": [],
+        "application_error": null
+      },
+      {
+        "attempt_id": "chicago-c5-workload-train-W4-tuic-u021-top-a01",
+        "status": "http_unsuccessful",
+        "errors": [],
+        "application_error": "ReadTimeout: SOCKSHTTPSConnectionPool(host='cdnvideo.ru', port=443): Read timed out. (read timeout=15)"
+      },
+      {
+        "attempt_id": "chicago-c5-workload-train-W4-hysteria1-u023-top-a01",
+        "status": "http_unsuccessful",
+        "errors": [],
+        "application_error": null
+      },
+      {
+        "attempt_id": "chicago-c2-w2-site-coverage-hysteria2-w2-slot-54-top-a01",
+        "status": "http_unsuccessful",
+        "errors": [],
+        "application_error": "ReadTimeout: SOCKSHTTPSConnectionPool(host='vk.ru', port=443): Read timed out. (read timeout=20)"
+      },
+      {
+        "attempt_id": "tokyo-c5-workload-train-W4-anytls-u078-pure-a01",
+        "status": "capture_or_transport_failed",
+        "errors": [
+          "server_log_unavailable: SSH control read to 167.179.76.55 failed after three attempts: SSH ssh: connect to host 167.179.76.55 port 22: Connection timed out\r\n"
+        ],
+        "application_error": "ConnectionError: SOCKSHTTPSConnectionPool(host='www.youtube.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.contrib.socks.SOCKSHTTPSConnection object at 0x7f68f8b4ee90>: Failed to establish a new connection: 0x01: General SOCKS server failure'))"
+      },
+      {
+        "attempt_id": "tokyo-c5-workload-train-W4-anytls-u078-top-a01",
+        "status": "capture_or_transport_failed",
+        "errors": [
+          "RuntimeError: AnyTLS warmup request unsuccessful"
+        ],
+        "application_error": null
+      },
+      {
+        "attempt_id": "tokyo-c5-workload-train-W2-vless-reality-u010-top-a01",
+        "status": "http_unsuccessful",
+        "errors": [],
+        "application_error": "SSLError: SOCKSHTTPSConnectionPool(host='ca.gov', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))"
+      },
+      {
+        "attempt_id": "singapore-c6-heldout-workload-W7-vless-u033-top-a01",
+        "status": "http_unsuccessful",
+        "errors": [],
+        "application_error": null
+      },
+      {
+        "attempt_id": "singapore-c6-heldout-workload-W7-vless-u018-pure-a01",
+        "status": "http_unsuccessful",
+        "errors": [],
+        "application_error": null
+      },
+      {
+        "attempt_id": "singapore-c6-heldout-workload-W6-hysteria2-u036-pure-a01",
+        "status": "capture_or_transport_failed",
+        "errors": [],
+        "application_error": "ProxyError: General SOCKS server failure"
+      },
+      {
+        "attempt_id": "singapore-c6-heldout-workload-W7-vmess-u002-pure-a01",
+        "status": "capture_or_transport_failed",
+        "errors": [
+          "server_log_unavailable: SSH control read to 139.180.222.118 failed after three attempts: SSH ssh: connect to host 139.180.222.118 port 2222: Connection timed out\r\n"
+        ],
+        "application_error": "ReadTimeout: SOCKSHTTPSConnectionPool(host='status.figma.com', port=443): Read timed out. (read timeout=20)"
+      },
+      {
+        "attempt_id": "singapore-c6-heldout-workload-W7-vmess-u002-top-a01",
+        "status": "capture_or_transport_failed",
+        "errors": [],
+        "application_error": "ReadTimeout: SOCKSHTTPSConnectionPool(host='status.figma.com', port=443): Read timed out. (read timeout=20)"
+      },
+      {
+        "attempt_id": "singapore-c5-workload-train-W4-ss-u020-top-a01",
+        "status": "http_unsuccessful",
+        "errors": [],
+        "application_error": null
+      },
+      {
+        "attempt_id": "singapore-c5-workload-train-W4-anytls-u001-top-a01",
+        "status": "http_unsuccessful",
+        "errors": [],
+        "application_error": null
+      }
+    ],
+    "source_versions": {
+      "paper3_regional_capture.py": "7579882a05705c9536c313d2e5209bdc972db59bae11daefa7bf12f6ab50dbd6",
+      "paper3_interactive_campaign.py": "40a5fc111a445485b91b145dafae970e8432b6083f08deb281b41defe9544950"
+    },
+    "scope": "collector wall times and application/capture QA only",
+    "model_features_or_scores_accessed": false
+  },
+  "after": {
+    "measured_epoch": 1794968989.7041202,
+    "since_epoch": 1794968662.903337,
+    "until_epoch": 1794968989.7041202,
+    "window_hours": 0.0908,
+    "attempts": 13,
+    "eligible": 13,
+    "workload_metrics": {
+      "W2": {
+        "total": {
+          "n": 8,
+          "mean": 20.358,
+          "median": 21.734,
+          "p90": 34.103,
+          "sum": 162.861
+        },
+        "application": {
+          "n": 8,
+          "mean": 7.233,
+          "median": 6.645,
+          "p90": 15.345,
+          "sum": 57.866
+        },
+        "teardown": {
+          "n": 8,
+          "mean": 6.093,
+          "median": 7.567,
+          "p90": 9.701,
+          "sum": 48.743
+        },
+        "quality_postprocess": {
+          "n": 8,
+          "mean": 1.185,
+          "median": 1.148,
+          "p90": 1.616,
+          "sum": 9.483
+        },
+        "drain_wait_seconds": {
+          "n": 8,
+          "mean": 1.291,
+          "median": 0.0,
+          "p90": 5.894,
+          "sum": 10.324
+        },
+        "drain_transfer_seconds": {
+          "n": 8,
+          "mean": 4.239,
+          "median": 3.469,
+          "p90": 9.078,
+          "sum": 33.913
+        },
+        "NY_admission_wait": {
+          "n": 8,
+          "mean": 0.0,
+          "median": 0.0,
+          "p90": 0.0,
+          "sum": 0.0
+        },
+        "bootstrap": {
+          "n": 4,
+          "mean": 4.971,
+          "median": 4.8,
+          "p90": 6.384,
+          "sum": 19.885
+        }
+      },
+      "W6": {
+        "total": {
+          "n": 1,
+          "mean": 115.477,
+          "median": 115.477,
+          "p90": 115.477,
+          "sum": 115.477
+        },
+        "application": {
+          "n": 1,
+          "mean": 92.111,
+          "median": 92.111,
+          "p90": 92.111,
+          "sum": 92.111
+        },
+        "teardown": {
+          "n": 1,
+          "mean": 2.476,
+          "median": 2.476,
+          "p90": 2.476,
+          "sum": 2.476
+        },
+        "quality_postprocess": {
+          "n": 1,
+          "mean": 1.09,
+          "median": 1.09,
+          "p90": 1.09,
+          "sum": 1.09
+        },
+        "drain_wait_seconds": {
+          "n": 1,
+          "mean": 0.0,
+          "median": 0.0,
+          "p90": 0.0,
+          "sum": 0.0
+        },
+        "drain_transfer_seconds": {
+          "n": 1,
+          "mean": 1.967,
+          "median": 1.967,
+          "p90": 1.967,
+          "sum": 1.967
+        },
+        "NY_admission_wait": {
+          "n": 1,
+          "mean": 0.0,
+          "median": 0.0,
+          "p90": 0.0,
+          "sum": 0.0
+        }
+      },
+      "W7": {
+        "total": {
+          "n": 2,
+          "mean": 103.312,
+          "median": 103.312,
+          "p90": 107.252,
+          "sum": 206.624
+        },
+        "application": {
+          "n": 2,
+          "mean": 90.182,
+          "median": 90.182,
+          "p90": 90.196,
+          "sum": 180.364
+        },
+        "bootstrap": {
+          "n": 1,
+          "mean": 5.441,
+          "median": 5.441,
+          "p90": 5.441,
+          "sum": 5.441
+        },
+        "teardown": {
+          "n": 2,
+          "mean": 5.491,
+          "median": 5.491,
+          "p90": 6.644,
+          "sum": 10.981
+        },
+        "quality_postprocess": {
+          "n": 2,
+          "mean": 1.364,
+          "median": 1.364,
+          "p90": 1.559,
+          "sum": 2.729
+        },
+        "drain_wait_seconds": {
+          "n": 2,
+          "mean": 0.675,
+          "median": 0.675,
+          "p90": 1.35,
+          "sum": 1.351
+        },
+        "drain_transfer_seconds": {
+          "n": 2,
+          "mean": 4.245,
+          "median": 4.245,
+          "p90": 4.67,
+          "sum": 8.49
+        },
+        "NY_admission_wait": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0,
+          "p90": 0,
+          "sum": 0
+        }
+      },
+      "W4": {
+        "total": {
+          "n": 2,
+          "mean": 68.397,
+          "median": 68.397,
+          "p90": 71.179,
+          "sum": 136.794
+        },
+        "application": {
+          "n": 2,
+          "mean": 60.198,
+          "median": 60.198,
+          "p90": 60.203,
+          "sum": 120.395
+        },
+        "bootstrap": {
+          "n": 1,
+          "mean": 4.352,
+          "median": 4.352,
+          "p90": 4.352,
+          "sum": 4.352
+        },
+        "teardown": {
+          "n": 2,
+          "mean": 1.932,
+          "median": 1.932,
+          "p90": 2.54,
+          "sum": 3.864
+        },
+        "quality_postprocess": {
+          "n": 2,
+          "mean": 0.895,
+          "median": 0.895,
+          "p90": 0.908,
+          "sum": 1.79
+        },
+        "drain_wait_seconds": {
+          "n": 2,
+          "mean": 0.0,
+          "median": 0.0,
+          "p90": 0.0,
+          "sum": 0.001
+        },
+        "drain_transfer_seconds": {
+          "n": 2,
+          "mean": 1.366,
+          "median": 1.366,
+          "p90": 1.917,
+          "sum": 2.731
+        },
+        "NY_admission_wait": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0,
+          "p90": 0,
+          "sum": 0
+        }
+      }
+    },
+    "regions": {
+      "chicago": {
+        "attempts": 3,
+        "eligible": 3,
+        "attempt_hours": 0.0451,
+        "between_attempt_gaps": {
+          "n": 2,
+          "mean": 1.063,
+          "median": 1.063,
+          "p90": 1.407,
+          "sum": 2.127
+        }
+      },
+      "tokyo": {
+        "attempts": 4,
+        "eligible": 4,
+        "attempt_hours": 0.0744,
+        "between_attempt_gaps": {
+          "n": 3,
+          "mean": 0.92,
+          "median": 0.645,
+          "p90": 1.558,
+          "sum": 2.76
+        }
+      },
+      "singapore": {
+        "attempts": 6,
+        "eligible": 6,
+        "attempt_hours": 0.0532,
+        "between_attempt_gaps": {
+          "n": 5,
+          "mean": 0.654,
+          "median": 0.574,
+          "p90": 1.048,
+          "sum": 3.269
+        }
+      }
+    },
+    "quality": {
+      "missing_success_sets": 0,
+      "failed_pcap_remnants": 0,
+      "kernel_drop_views": 0,
+      "SSH_contaminated_views": 0,
+      "ny_peak": 2,
+      "same_region_peak": {
+        "chicago": 1,
+        "tokyo": 1,
+        "singapore": 1
+      }
+    },
+    "failures": [],
+    "source_versions": {
+      "paper3_regional_capture.py": "b56826d259cff9215f4b370bdafb389d4222ce2de03d541e2e4e7bff48b7c1cd",
+      "paper3_interactive_campaign.py": "2308cad65b9dccd21c3a040a39bd15754fe54d621ced6e96afe2da9d17c58b2e"
+    },
+    "scope": "collector wall times and application/capture QA only",
+    "model_features_or_scores_accessed": false
+  },
+  "repair": {
+    "deployed_epoch": 1794968662.903337,
+    "per_view_drain_limit_bytes_per_second": 131072,
+    "maximum_paired_drain_rate_bytes_per_second": 262144,
+    "maximum_concurrent_draining_visits": 1,
+    "application_overlap_across_regions": true,
+    "spare_lane_unit": "one complete Pure/ToP pair",
+    "scope": "capture transport and scheduling",
+    "source_handover": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/metadata/scheduler_handover.json"
+  },
+  "resource_probe": {
+    "source": "live one-second administrative probes during the 2026-11-18 diagnosis",
+    "linux_load_average": [
+      0.8,
+      0.6,
+      0.54
+    ],
+    "linux_memory_available_kB": 204769900,
+    "linux_NIC_Mbps": 1000,
+    "VPS_CPU_busy_percent": {
+      "chicago": 1.98,
+      "tokyo": 0.0,
+      "singapore": 1.98,
+      "new_york": 2.97
+    }
+  },
+  "regression": {
+    "checked_epoch": 1794968394.5476058,
+    "status": "passed",
+    "tests": 87,
+    "returncode": 0,
+    "source": "/mnt/data/zcx/Tor_crawl/reports/scheduler-regression/source"
+  },
+  "service_verification": {
+    "service": {
+      "MainPID": "1808557",
+      "NRestarts": "0",
+      "ActiveState": "active",
+      "SubState": "running"
+    },
+    "workers": "1808741 /usr/bin/python3 /mnt/data/zcx/Tor_crawl/code/paper3_interactive_worker.py --region chicago --mode formal --limit 12\n1808743 /usr/bin/python3 /mnt/data/zcx/Tor_crawl/code/paper3_interactive_worker.py --region tokyo --mode formal --limit 12\n1808744 /usr/bin/python3 /mnt/data/zcx/Tor_crawl/code/paper3_interactive_worker.py --region singapore --mode formal --limit 12\n",
+    "stop_markers": [],
+    "checked_epoch": 1794969480.7435062
+  }
+}

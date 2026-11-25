@@ -1,0 +1,54 @@
+{
+  "manifest": "/mnt/data/zcx/Vast_World_Traffic_Dataset/Experiments/openworld_tor_flow_v1/manifests/v5/pcap_protocol_audit_002/candidate_pcap_manifest.parquet",
+  "manifest_sha256": "70cff85b8ce29713cd61ba9f134acfb0a26de17648a4b72f6c0a3388b41bd8c2",
+  "manifest_rows": 874590,
+  "sample_id_unique": 874590,
+  "source_pcap_unique": 874590,
+  "bag_id_unique": 874590,
+  "tor_proxy_family_rows": 278173,
+  "tor_over_proxy_rows": 69950,
+  "pure_proxy_rows": 70000,
+  "traffic_pairs_rows": 138223,
+  "label_scope_counts": {
+    "campaign_anchored": 139950,
+    "unmapped": 138223
+  },
+  "family_counts": {
+    "audit_other": 138223,
+    "tor_over_anytls": 10000,
+    "tor_over_vless": 10000,
+    "pure_proxy_vless": 10000,
+    "pure_proxy_anytls": 10000,
+    "pure_proxy_trojan": 10000,
+    "tor_over_mieru": 10000,
+    "pure_proxy_mieru": 10000,
+    "pure_proxy_ss": 10000,
+    "pure_proxy_hysteria2": 10000,
+    "pure_proxy_vmess": 10000,
+    "tor_over_vmess": 9998,
+    "tor_over_hysteria2": 9991,
+    "tor_over_ss": 9990,
+    "tor_over_trojan": 9971
+  },
+  "split_counts": {
+    "dev_train": 161903,
+    "validation": 48112,
+    "confirmation_v5": 39956,
+    "calibration": 28202
+  },
+  "split_group_split_overlap": 0,
+  "top_pure_common_path_keys": 69950,
+  "top_pure_common_same_split_group": 69950,
+  "top_pure_common_same_split": 69950,
+  "flow_label_status": "campaign_or_pcap_scope_only",
+  "label_purity_evidence": {
+    "preregistered_protocol": "/mnt/data/zcx/Vast_World_Traffic_Dataset/Experiments/openworld_tor_flow_v1/reports/v5_preregistered_protocol.md",
+    "preregistered_protocol_sha256": "7b58f58e7974fe22660c85c442f424897900070622594b6ee24e1b5f76a5705d",
+    "statement": "directory and capture labels are presence metadata, not flow labels; campaign_anchored establishes Tor presence at bag level",
+    "auxiliary_flows_inherit_label": false,
+    "content_evidence_verified_for_tor_proxy_family": false,
+    "flow_level_labels_claimed": false,
+    "corrected_pipeline": "/mnt/data/zcx/Vast_World_Traffic_Dataset/Experiments/openworld_tor_flow_v1/src/vastbench/torsift_corrected/pipeline.py",
+    "corrected_pipeline_sha256": "b2950844e5179ac543a88022c641989cac81f3a6471079b0e3079829f0f0bd59"
+  }
+}

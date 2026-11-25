@@ -1,0 +1,634 @@
+{
+  "generated_at": "2026-11-20T13:12:57+08:00",
+  "remote_snapshot": "/mnt/data/zcx/Tor_crawl/reports/capture-data-actuals-20261120T131257+0800.json",
+  "archives": [
+    {
+      "path": "/mnt/data/zcx/Vast_World_Traffic_Dataset/Raw_Pcap/Tor-over-Proxy",
+      "pcap_paths": 9022,
+      "physical_unique_pcaps": 9022,
+      "physical_unique_bytes": 45010625273,
+      "observation_pairs": {
+        "complete": 0,
+        "pre_only": 0,
+        "post_only": 0
+      }
+    },
+    {
+      "path": "/mnt/data/zcx/Vast_World_Traffic_Dataset/Raw_Pcap/Tor_proxy_family",
+      "pcap_paths": 278173,
+      "physical_unique_pcaps": 278173,
+      "physical_unique_bytes": 56773537885,
+      "observation_pairs": {
+        "complete": 68978,
+        "pre_only": 14,
+        "post_only": 253
+      }
+    },
+    {
+      "path": "/mnt/data/zcx/dataset_2610/pcap",
+      "pcap_paths": 78899,
+      "physical_unique_pcaps": 78899,
+      "physical_unique_bytes": 19923317763,
+      "observation_pairs": {
+        "complete": 21027,
+        "pre_only": 0,
+        "post_only": 0
+      }
+    }
+  ],
+  "aggregate": {
+    "journal_valid": {
+      "pcaps": 211904,
+      "bytes": 89773339634
+    },
+    "core": {
+      "pcaps": 12000,
+      "bytes": 1982435422
+    },
+    "v3_all_valid": {
+      "pcaps": 199824,
+      "bytes": 87754497955
+    },
+    "v3_formal": {
+      "pcaps": 197200,
+      "bytes": 86035965726
+    },
+    "v3_additional_valid": {
+      "pcaps": 2624,
+      "bytes": 1718532229
+    },
+    "controlled_formal": {
+      "pcaps": 209200,
+      "bytes": 88018401148
+    }
+  },
+  "groups": [
+    {
+      "campaign": "d1-formal-20261104",
+      "region": null,
+      "role": "formal_core",
+      "valid_four_view_tasks": 3000,
+      "physical_unique_valid_pcaps": 12000,
+      "superseded_anchor_successes": 0
+    },
+    {
+      "campaign": "anchor-after",
+      "region": "chicago",
+      "role": "formal_supplement",
+      "valid_four_view_tasks": 80,
+      "physical_unique_valid_pcaps": 320,
+      "superseded_anchor_successes": 0
+    },
+    {
+      "campaign": "anchor-before",
+      "region": "chicago",
+      "role": "formal_supplement",
+      "valid_four_view_tasks": 80,
+      "physical_unique_valid_pcaps": 320,
+      "superseded_anchor_successes": 0
+    },
+    {
+      "campaign": "c1-intervention",
+      "region": "chicago",
+      "role": "formal_supplement",
+      "valid_four_view_tasks": 1440,
+      "physical_unique_valid_pcaps": 5760,
+      "superseded_anchor_successes": 0
+    },
+    {
+      "campaign": "c2-pure-w1",
+      "region": "chicago",
+      "role": "formal_supplement",
+      "valid_four_view_tasks": 6505,
+      "physical_unique_valid_pcaps": 26020,
+      "superseded_anchor_successes": 0
+    },
+    {
+      "campaign": "c2-w2-site-coverage",
+      "region": "chicago",
+      "role": "formal_supplement",
+      "valid_four_view_tasks": 204,
+      "physical_unique_valid_pcaps": 816,
+      "superseded_anchor_successes": 0
+    },
+    {
+      "campaign": "c2-workload-stress",
+      "region": "chicago",
+      "role": "formal_supplement",
+      "valid_four_view_tasks": 1575,
+      "physical_unique_valid_pcaps": 6300,
+      "superseded_anchor_successes": 0
+    },
+    {
+      "campaign": "c3-carrier-family",
+      "region": "chicago",
+      "role": "formal_supplement",
+      "valid_four_view_tasks": 4068,
+      "physical_unique_valid_pcaps": 16272,
+      "superseded_anchor_successes": 0
+    },
+    {
+      "campaign": "c3-success-fill",
+      "region": "chicago",
+      "role": "formal_supplement",
+      "valid_four_view_tasks": 188,
+      "physical_unique_valid_pcaps": 752,
+      "superseded_anchor_successes": 0
+    },
+    {
+      "campaign": "c4-steady-session",
+      "region": "chicago",
+      "role": "formal_supplement",
+      "valid_four_view_tasks": 161,
+      "physical_unique_valid_pcaps": 644,
+      "superseded_anchor_successes": 0
+    },
+    {
+      "campaign": "c5-workload-train",
+      "region": "chicago",
+      "role": "formal_supplement",
+      "valid_four_view_tasks": 825,
+      "physical_unique_valid_pcaps": 3300,
+      "superseded_anchor_successes": 0
+    },
+    {
+      "campaign": "c5c6-anchor-before",
+      "region": "chicago",
+      "role": "formal_supplement",
+      "valid_four_view_tasks": 76,
+      "physical_unique_valid_pcaps": 304,
+      "superseded_anchor_successes": 2
+    },
+    {
+      "campaign": "c5c6-anchor-target-before",
+      "region": "chicago",
+      "role": "formal_supplement",
+      "valid_four_view_tasks": 4,
+      "physical_unique_valid_pcaps": 16,
+      "superseded_anchor_successes": 0
+    },
+    {
+      "campaign": "c6-heldout-workload",
+      "region": "chicago",
+      "role": "formal_supplement",
+      "valid_four_view_tasks": 800,
+      "physical_unique_valid_pcaps": 3200,
+      "superseded_anchor_successes": 0
+    },
+    {
+      "campaign": "cross-region-reference",
+      "region": "chicago",
+      "role": "formal_supplement",
+      "valid_four_view_tasks": 480,
+      "physical_unique_valid_pcaps": 1920,
+      "superseded_anchor_successes": 0
+    },
+    {
+      "campaign": "w2-development-fill",
+      "region": null,
+      "role": "development_site_qualification",
+      "valid_four_view_tasks": 45,
+      "physical_unique_valid_pcaps": 180,
+      "superseded_anchor_successes": 0
+    },
+    {
+      "campaign": "anchor-after",
+      "region": "singapore",
+      "role": "formal_supplement",
+      "valid_four_view_tasks": 80,
+      "physical_unique_valid_pcaps": 320,
+      "superseded_anchor_successes": 0
+    },
+    {
+      "campaign": "anchor-before",
+      "region": "singapore",
+      "role": "formal_supplement",
+      "valid_four_view_tasks": 14,
+      "physical_unique_valid_pcaps": 56,
+      "superseded_anchor_successes": 0
+    },
+    {
+      "campaign": "c1-intervention",
+      "region": "singapore",
+      "role": "formal_supplement",
+      "valid_four_view_tasks": 1439,
+      "physical_unique_valid_pcaps": 5756,
+      "superseded_anchor_successes": 0
+    },
+    {
+      "campaign": "c2-pure-w1",
+      "region": "singapore",
+      "role": "formal_supplement",
+      "valid_four_view_tasks": 6497,
+      "physical_unique_valid_pcaps": 25988,
+      "superseded_anchor_successes": 0
+    },
+    {
+      "campaign": "c2-w2-site-coverage",
+      "region": "singapore",
+      "role": "formal_supplement",
+      "valid_four_view_tasks": 206,
+      "physical_unique_valid_pcaps": 824,
+      "superseded_anchor_successes": 0
+    },
+    {
+      "campaign": "c2-workload-stress",
+      "region": "singapore",
+      "role": "formal_supplement",
+      "valid_four_view_tasks": 1584,
+      "physical_unique_valid_pcaps": 6336,
+      "superseded_anchor_successes": 0
+    },
+    {
+      "campaign": "c3-carrier-family",
+      "region": "singapore",
+      "role": "formal_supplement",
+      "valid_four_view_tasks": 3958,
+      "physical_unique_valid_pcaps": 15832,
+      "superseded_anchor_successes": 0
+    },
+    {
+      "campaign": "c3-success-fill",
+      "region": "singapore",
+      "role": "formal_supplement",
+      "valid_four_view_tasks": 298,
+      "physical_unique_valid_pcaps": 1192,
+      "superseded_anchor_successes": 0
+    },
+    {
+      "campaign": "c4-steady-session",
+      "region": "singapore",
+      "role": "formal_supplement",
+      "valid_four_view_tasks": 152,
+      "physical_unique_valid_pcaps": 608,
+      "superseded_anchor_successes": 0
+    },
+    {
+      "campaign": "c5-workload-train",
+      "region": "singapore",
+      "role": "formal_supplement",
+      "valid_four_view_tasks": 821,
+      "physical_unique_valid_pcaps": 3284,
+      "superseded_anchor_successes": 0
+    },
+    {
+      "campaign": "c5c6-anchor-before",
+      "region": "singapore",
+      "role": "formal_supplement",
+      "valid_four_view_tasks": 76,
+      "physical_unique_valid_pcaps": 304,
+      "superseded_anchor_successes": 2
+    },
+    {
+      "campaign": "c5c6-anchor-target-before",
+      "region": "singapore",
+      "role": "formal_supplement",
+      "valid_four_view_tasks": 4,
+      "physical_unique_valid_pcaps": 16,
+      "superseded_anchor_successes": 0
+    },
+    {
+      "campaign": "c6-heldout-workload",
+      "region": "singapore",
+      "role": "formal_supplement",
+      "valid_four_view_tasks": 793,
+      "physical_unique_valid_pcaps": 3172,
+      "superseded_anchor_successes": 0
+    },
+    {
+      "campaign": "cross-region-reference",
+      "region": "singapore",
+      "role": "formal_supplement",
+      "valid_four_view_tasks": 480,
+      "physical_unique_valid_pcaps": 1920,
+      "superseded_anchor_successes": 0
+    },
+    {
+      "campaign": "anchor-after",
+      "region": "tokyo",
+      "role": "formal_supplement",
+      "valid_four_view_tasks": 80,
+      "physical_unique_valid_pcaps": 320,
+      "superseded_anchor_successes": 0
+    },
+    {
+      "campaign": "anchor-before",
+      "region": "tokyo",
+      "role": "formal_supplement",
+      "valid_four_view_tasks": 80,
+      "physical_unique_valid_pcaps": 320,
+      "superseded_anchor_successes": 0
+    },
+    {
+      "campaign": "c1-intervention",
+      "region": "tokyo",
+      "role": "formal_supplement",
+      "valid_four_view_tasks": 1438,
+      "physical_unique_valid_pcaps": 5752,
+      "superseded_anchor_successes": 0
+    },
+    {
+      "campaign": "c2-pure-w1",
+      "region": "tokyo",
+      "role": "formal_supplement",
+      "valid_four_view_tasks": 6509,
+      "physical_unique_valid_pcaps": 26036,
+      "superseded_anchor_successes": 0
+    },
+    {
+      "campaign": "c2-w2-site-coverage",
+      "region": "tokyo",
+      "role": "formal_supplement",
+      "valid_four_view_tasks": 204,
+      "physical_unique_valid_pcaps": 816,
+      "superseded_anchor_successes": 0
+    },
+    {
+      "campaign": "c2-workload-stress",
+      "region": "tokyo",
+      "role": "formal_supplement",
+      "valid_four_view_tasks": 1591,
+      "physical_unique_valid_pcaps": 6364,
+      "superseded_anchor_successes": 0
+    },
+    {
+      "campaign": "c3-carrier-family",
+      "region": "tokyo",
+      "role": "formal_supplement",
+      "valid_four_view_tasks": 3952,
+      "physical_unique_valid_pcaps": 15808,
+      "superseded_anchor_successes": 0
+    },
+    {
+      "campaign": "c3-success-fill",
+      "region": "tokyo",
+      "role": "formal_supplement",
+      "valid_four_view_tasks": 304,
+      "physical_unique_valid_pcaps": 1216,
+      "superseded_anchor_successes": 0
+    },
+    {
+      "campaign": "c4-steady-session",
+      "region": "tokyo",
+      "role": "formal_supplement",
+      "valid_four_view_tasks": 160,
+      "physical_unique_valid_pcaps": 640,
+      "superseded_anchor_successes": 0
+    },
+    {
+      "campaign": "c5-workload-train",
+      "region": "tokyo",
+      "role": "formal_supplement",
+      "valid_four_view_tasks": 774,
+      "physical_unique_valid_pcaps": 3096,
+      "superseded_anchor_successes": 0
+    },
+    {
+      "campaign": "c5c6-anchor-before",
+      "region": "tokyo",
+      "role": "formal_supplement",
+      "valid_four_view_tasks": 76,
+      "physical_unique_valid_pcaps": 304,
+      "superseded_anchor_successes": 2
+    },
+    {
+      "campaign": "c5c6-anchor-target-before",
+      "region": "tokyo",
+      "role": "formal_supplement",
+      "valid_four_view_tasks": 4,
+      "physical_unique_valid_pcaps": 16,
+      "superseded_anchor_successes": 0
+    },
+    {
+      "campaign": "c6-heldout-workload",
+      "region": "tokyo",
+      "role": "formal_supplement",
+      "valid_four_view_tasks": 760,
+      "physical_unique_valid_pcaps": 3040,
+      "superseded_anchor_successes": 0
+    },
+    {
+      "campaign": "cross-region-reference",
+      "region": "tokyo",
+      "role": "formal_supplement",
+      "valid_four_view_tasks": 480,
+      "physical_unique_valid_pcaps": 1920,
+      "superseded_anchor_successes": 0
+    }
+  ],
+  "unindexed_validation": [
+    {
+      "path": "/mnt/data/zcx/Tor_crawl/data/recapture-v2/pilot",
+      "pcap_paths": 143,
+      "physical_unique_pcaps": 143,
+      "physical_unique_bytes": 99203809,
+      "observation_pairs": {
+        "complete": 0,
+        "pre_only": 0,
+        "post_only": 0
+      }
+    },
+    {
+      "path": "/mnt/data/zcx/Tor_crawl/data/recapture-v2/d1-aligned",
+      "pcap_paths": 600,
+      "physical_unique_pcaps": 600,
+      "physical_unique_bytes": 553674700,
+      "observation_pairs": {
+        "complete": 0,
+        "pre_only": 0,
+        "post_only": 0
+      }
+    }
+  ],
+  "totals": {
+    "c1-intervention": {
+      "successful_tasks": 4317
+    },
+    "c2-pure-w1": {
+      "successful_tasks": 19511
+    },
+    "c3-carrier-family": {
+      "successful_tasks": 11978
+    },
+    "c2-workload-stress": {
+      "successful_tasks": 4750
+    },
+    "c4-steady-session": {
+      "successful_tasks": 473
+    },
+    "cross-region-reference": {
+      "successful_tasks": 1440
+    },
+    "anchor-before": {
+      "successful_tasks": 174
+    },
+    "anchor-after": {
+      "successful_tasks": 240
+    },
+    "c5-workload-train": {
+      "successful_tasks": 2420
+    },
+    "c6-heldout-workload": {
+      "successful_tasks": 2353
+    },
+    "c5c6-anchor-before": {
+      "successful_tasks": 228
+    },
+    "c3-success-fill": {
+      "successful_tasks": 790
+    },
+    "c5c6-anchor-target-before": {
+      "successful_tasks": 12
+    },
+    "c2-w2-site-coverage": {
+      "successful_tasks": 614
+    }
+  },
+  "c2_w2": {
+    "source": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/c2-w2-site-coverage/metadata/accepted_w2_cohort.json",
+    "recorded_at": "2026-11-20T12:56:30+08:00",
+    "workloads": {
+      "W2": {
+        "visits": 710,
+        "reused": 96,
+        "regions": {
+          "chicago": 240,
+          "tokyo": 230,
+          "singapore": 240
+        },
+        "conditions": {
+          "top": 355,
+          "pure": 355
+        },
+        "complete_pairs": 355
+      }
+    }
+  },
+  "c6": {
+    "source": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/c6-heldout-workload/registry/sealed_manifest.json",
+    "recorded_at": "2026-11-20T12:56:30+08:00",
+    "workloads": {
+      "W7": {
+        "visits": 1168,
+        "reused": 0,
+        "regions": {
+          "chicago": 400,
+          "tokyo": 375,
+          "singapore": 393
+        },
+        "conditions": {
+          "top": 585,
+          "pure": 583
+        },
+        "complete_pairs": 577
+      },
+      "W6": {
+        "visits": 1185,
+        "reused": 0,
+        "regions": {
+          "chicago": 400,
+          "tokyo": 385,
+          "singapore": 400
+        },
+        "conditions": {
+          "pure": 593,
+          "top": 592
+        },
+        "complete_pairs": 591
+      }
+    }
+  },
+  "c5_workloads": {
+    "W2": {
+      "visits": 474,
+      "regions": {
+        "chicago": 160,
+        "singapore": 160,
+        "tokyo": 154
+      }
+    },
+    "W4": {
+      "visits": 1946,
+      "regions": {
+        "chicago": 665,
+        "singapore": 661,
+        "tokyo": 620
+      }
+    }
+  },
+  "regions_by_job": {
+    "anchor-after": {
+      "chicago": 80,
+      "singapore": 80,
+      "tokyo": 80
+    },
+    "anchor-before": {
+      "chicago": 80,
+      "singapore": 14,
+      "tokyo": 80
+    },
+    "c1-intervention": {
+      "chicago": 1440,
+      "singapore": 1439,
+      "tokyo": 1438
+    },
+    "c2-pure-w1": {
+      "chicago": 6505,
+      "singapore": 6497,
+      "tokyo": 6509
+    },
+    "c2-w2-site-coverage": {
+      "chicago": 204,
+      "singapore": 206,
+      "tokyo": 204
+    },
+    "c2-workload-stress": {
+      "chicago": 1575,
+      "singapore": 1584,
+      "tokyo": 1591
+    },
+    "c3-carrier-family": {
+      "chicago": 4068,
+      "singapore": 3958,
+      "tokyo": 3952
+    },
+    "c3-success-fill": {
+      "chicago": 188,
+      "singapore": 298,
+      "tokyo": 304
+    },
+    "c4-steady-session": {
+      "chicago": 161,
+      "singapore": 152,
+      "tokyo": 160
+    },
+    "c5-workload-train": {
+      "chicago": 825,
+      "singapore": 821,
+      "tokyo": 774
+    },
+    "c5c6-anchor-before": {
+      "chicago": 76,
+      "singapore": 76,
+      "tokyo": 76
+    },
+    "c5c6-anchor-target-before": {
+      "chicago": 4,
+      "singapore": 4,
+      "tokyo": 4
+    },
+    "c6-heldout-workload": {
+      "chicago": 800,
+      "singapore": 793,
+      "tokyo": 760
+    },
+    "cross-region-reference": {
+      "chicago": 480,
+      "singapore": 480,
+      "tokyo": 480
+    }
+  },
+  "storage": {
+    "allocated_GB": 98.438
+  }
+}

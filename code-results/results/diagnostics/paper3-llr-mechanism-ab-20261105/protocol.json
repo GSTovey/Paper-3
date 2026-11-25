@@ -1,0 +1,93 @@
+{
+  "status": "protocol_frozen_before_diagnostics",
+  "code_revision": "conditional-evidence-ab-20261105",
+  "source_run": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-gate-parallel-s0-20261105",
+  "checkpoints": "existing 324 neural checkpoints; no retraining",
+  "views": [
+    "start",
+    "request",
+    "request_offset32"
+  ],
+  "directions": [
+    "up",
+    "down"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "target_wrappers": [
+    "anytls",
+    "hysteria2",
+    "ss",
+    "trojan",
+    "vless",
+    "vmess"
+  ],
+  "experiment_A": {
+    "model": "generative_gru",
+    "additive_groups": [
+      "frame_length",
+      "payload_length",
+      "IAT",
+      "flags"
+    ],
+    "segments": [
+      "model_events_1_32",
+      "model_events_33_256"
+    ],
+    "flow_outcome": "existing source-calibrated 1% ever-alert policy at at-most-256 events",
+    "density_checks": [
+      "true-class standardized residual mean, std, skew, kurtosis, tail proportions",
+      "lag-1 residual correlation",
+      "cross-feature residual correlation",
+      "variance clamp rates",
+      "Bernoulli flag calibration"
+    ],
+    "score_deletions": "remove only a coordinate log-density contribution with frozen hidden state; source recalibrate, diagnostic only; not retrained input ablation"
+  },
+  "experiment_B": {
+    "models": [
+      "bce_gru",
+      "generative_gru",
+      "tandem_order1_gru"
+    ],
+    "horizons": [
+      16,
+      32,
+      64,
+      128,
+      256
+    ],
+    "policies": [
+      "terminal_capped",
+      "ever_alert"
+    ],
+    "ranking": [
+      "AUROC",
+      "AUPRC"
+    ],
+    "calibration": "source Pure only, same order statistic rule as original run",
+    "distributions": [
+      "source_calibration",
+      "target_development"
+    ],
+    "oracle": "target-label ROC/threshold shown only as descriptive diagnostic; never replaces source threshold",
+    "common_reachable_cohorts": [
+      32,
+      64,
+      128,
+      256
+    ]
+  },
+  "primary_outputs": "per-wrapper/per-direction scores plus common-cohort summaries",
+  "new_models": false,
+  "s1_training": false,
+  "confirmation_used": false,
+  "limits": [
+    "A is density-output accounting, not causal feature importance",
+    "No full-flow conclusion beyond at most 256 model events",
+    "Seeds are repeated fits, not independent new negative samples"
+  ]
+}

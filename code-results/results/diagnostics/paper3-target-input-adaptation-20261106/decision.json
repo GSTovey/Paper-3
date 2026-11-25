@@ -1,0 +1,115 @@
+{
+  "gates": [
+    {
+      "method": "bce_gru",
+      "direction": "up",
+      "conditional_training_triggered": false,
+      "wrappers": [
+        {
+          "wrapper": "anytls",
+          "passed": false,
+          "recall_delta": -0.012750455373406196,
+          "fpr_delta": -0.01,
+          "recall_delta_site_low": -0.025367465415019764,
+          "recall_delta_site_high": -0.002873152709359606,
+          "fpr_delta_site_low": -0.02588996763754045,
+          "fpr_delta_site_high": 0.0016106987156828082
+        },
+        {
+          "wrapper": "hysteria2",
+          "passed": false,
+          "recall_delta": -0.16568047337278108,
+          "fpr_delta": -0.167487684729064,
+          "recall_delta_site_low": -0.22223837209302327,
+          "recall_delta_site_high": -0.11260737481667715,
+          "fpr_delta_site_low": -0.22813127345727513,
+          "fpr_delta_site_high": -0.10886804304541577
+        }
+      ]
+    },
+    {
+      "method": "bce_gru",
+      "direction": "down",
+      "conditional_training_triggered": false,
+      "wrappers": [
+        {
+          "wrapper": "anytls",
+          "passed": false,
+          "recall_delta": -0.028233151183970857,
+          "fpr_delta": -0.026666666666666665,
+          "recall_delta_site_low": -0.03910740728276234,
+          "recall_delta_site_high": -0.017412593625280193,
+          "fpr_delta_site_low": -0.04402515723270441,
+          "fpr_delta_site_high": -0.013400335008375211
+        },
+        {
+          "wrapper": "hysteria2",
+          "passed": false,
+          "recall_delta": 0.03550295857988165,
+          "fpr_delta": 0.0016420361247947454,
+          "recall_delta_site_low": 0.020028615772625866,
+          "recall_delta_site_high": 0.051296296296296284,
+          "fpr_delta_site_low": 0.0,
+          "fpr_delta_site_high": 0.0053198600523381495
+        }
+      ]
+    },
+    {
+      "method": "generative_gru",
+      "direction": "up",
+      "conditional_training_triggered": false,
+      "wrappers": [
+        {
+          "wrapper": "anytls",
+          "passed": true,
+          "recall_delta": 0.004553734061930783,
+          "fpr_delta": -0.011666666666666667,
+          "recall_delta_site_low": 0.0,
+          "recall_delta_site_high": 0.010698077756901283,
+          "fpr_delta_site_low": -0.024393232902917266,
+          "fpr_delta_site_high": -0.0016499617942089776
+        },
+        {
+          "wrapper": "hysteria2",
+          "passed": false,
+          "recall_delta": 0.16568047337278105,
+          "fpr_delta": 0.11658456486042694,
+          "recall_delta_site_low": 0.10740079365079364,
+          "recall_delta_site_high": 0.22840223944875104,
+          "fpr_delta_site_low": 0.04899604072398189,
+          "fpr_delta_site_high": 0.18997695852534563
+        }
+      ]
+    },
+    {
+      "method": "generative_gru",
+      "direction": "down",
+      "conditional_training_triggered": false,
+      "wrappers": [
+        {
+          "wrapper": "anytls",
+          "passed": false,
+          "recall_delta": -0.05282331511839708,
+          "fpr_delta": -0.005,
+          "recall_delta_site_low": -0.06774115031388049,
+          "recall_delta_site_high": -0.03766402405686168,
+          "fpr_delta_site_low": -0.011273509685286804,
+          "fpr_delta_site_high": 0.0
+        },
+        {
+          "wrapper": "hysteria2",
+          "passed": false,
+          "recall_delta": 0.09664694280078895,
+          "fpr_delta": 0.27093596059113306,
+          "recall_delta_site_low": 0.060037378658831395,
+          "recall_delta_site_high": 0.13454227870385652,
+          "fpr_delta_site_low": 0.2185479559748428,
+          "fpr_delta_site_high": 0.3284140080674734
+        }
+      ]
+    }
+  ],
+  "rule": "Predeclared primary target_all statistics replacement must reduce FPR without recall loss on both difficult carriers.",
+  "target_pure_oracle": "site-isolated labeled reference at nominal 1%; not an upper bound on feature adaptation",
+  "confirmation_evaluated": false
+}

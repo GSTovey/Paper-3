@@ -1,0 +1,10 @@
+{
+  "status": "complete",
+  "rows": 21120,
+  "recalibration_sha256": "5c90d640ad00a524bdc56a74d2515023634d20d27018e8d9ee08cb0e00c1a87f",
+  "c2_comparison_sha256": "01b50dc8f5dee08c1cbfa39cee3ecb6a72729949f2801484e67372a9b7b13585",
+  "source_sha256": "d844266ea929f78242c395997df8e5dd3480bd3ecce3cbfcdb2f29b06797e78b",
+  "model": "C0 M0-prime",
+  "baseline_threshold": "full_source",
+  "sealed_inputs_used": false
+}

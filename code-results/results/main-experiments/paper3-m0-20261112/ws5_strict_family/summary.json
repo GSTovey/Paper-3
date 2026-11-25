@@ -1,0 +1,815 @@
+{
+  "status": "complete",
+  "completed_contexts": 30,
+  "expected_contexts": 30,
+  "metric_rows": 300,
+  "deployment_output": "undecided",
+  "raw_metric_interpretation": "diagnostic scores on wholly held-out families before family gating",
+  "confirmation_used": false,
+  "raw_score_aggregates": [
+    {
+      "method": "bce_gru",
+      "direction": "down",
+      "heldout_family": "tcp_opaque",
+      "raw_fpr": 0.0002764531066417859,
+      "raw_recall": 0.5443349753694582,
+      "deployment_output": "undecided",
+      "deployment_decided_coverage": 0.0,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fpr": 0.00020733982998133942,
+          "recall": 0.5455665024630542,
+          "negative": 4823,
+          "positive": 812,
+          "fp": 1,
+          "tp": 443
+        },
+        {
+          "seed": 43,
+          "fpr": 0.00041467965996267884,
+          "recall": 0.5381773399014779,
+          "negative": 4823,
+          "positive": 812,
+          "fp": 2,
+          "tp": 437
+        },
+        {
+          "seed": 44,
+          "fpr": 0.00020733982998133942,
+          "recall": 0.5492610837438424,
+          "negative": 4823,
+          "positive": 812,
+          "fp": 1,
+          "tp": 446
+        }
+      ]
+    },
+    {
+      "method": "bce_gru",
+      "direction": "down",
+      "heldout_family": "tcp_tls_visible",
+      "raw_fpr": 0.00638415298101162,
+      "raw_recall": 0.45915010589878785,
+      "deployment_output": "undecided",
+      "deployment_decided_coverage": 0.0,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fpr": 0.006130576811205084,
+          "recall": 0.4635663106664864,
+          "negative": 22347,
+          "positive": 7397,
+          "fp": 137,
+          "tp": 3429
+        },
+        {
+          "seed": 43,
+          "fpr": 0.0058620843961158095,
+          "recall": 0.4500473164796539,
+          "negative": 22347,
+          "positive": 7397,
+          "fp": 131,
+          "tp": 3329
+        },
+        {
+          "seed": 44,
+          "fpr": 0.007159797735713966,
+          "recall": 0.4638366905502231,
+          "negative": 22347,
+          "positive": 7397,
+          "fp": 160,
+          "tp": 3431
+        }
+      ]
+    },
+    {
+      "method": "bce_gru",
+      "direction": "down",
+      "heldout_family": "udp_quic_visible",
+      "raw_fpr": 0.0310935841043531,
+      "raw_recall": 0.9005602240896359,
+      "deployment_output": "undecided",
+      "deployment_decided_coverage": 0.0,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fpr": 0.030031851964204458,
+          "recall": 0.880061115355233,
+          "negative": 6593,
+          "positive": 2618,
+          "fp": 198,
+          "tp": 2304
+        },
+        {
+          "seed": 43,
+          "fpr": 0.0232064310632489,
+          "recall": 0.8907563025210085,
+          "negative": 6593,
+          "positive": 2618,
+          "fp": 153,
+          "tp": 2332
+        },
+        {
+          "seed": 44,
+          "fpr": 0.040042469285605946,
+          "recall": 0.9308632543926662,
+          "negative": 6593,
+          "positive": 2618,
+          "fp": 264,
+          "tp": 2437
+        }
+      ]
+    },
+    {
+      "method": "bce_gru",
+      "direction": "up",
+      "heldout_family": "tcp_opaque",
+      "raw_fpr": 0.0,
+      "raw_recall": 0.5775862068965517,
+      "deployment_output": "undecided",
+      "deployment_decided_coverage": 0.0,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fpr": 0.0,
+          "recall": 0.5886699507389163,
+          "negative": 4823,
+          "positive": 812,
+          "fp": 0,
+          "tp": 478
+        },
+        {
+          "seed": 43,
+          "fpr": 0.0,
+          "recall": 0.5665024630541872,
+          "negative": 4823,
+          "positive": 812,
+          "fp": 0,
+          "tp": 460
+        },
+        {
+          "seed": 44,
+          "fpr": 0.0,
+          "recall": 0.5775862068965517,
+          "negative": 4823,
+          "positive": 812,
+          "fp": 0,
+          "tp": 469
+        }
+      ]
+    },
+    {
+      "method": "bce_gru",
+      "direction": "up",
+      "heldout_family": "tcp_tls_visible",
+      "raw_fpr": 0.01700451962232067,
+      "raw_recall": 0.3698346176377811,
+      "deployment_output": "undecided",
+      "deployment_decided_coverage": 0.0,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fpr": 0.022150624244865084,
+          "recall": 0.3842098147897796,
+          "negative": 22347,
+          "positive": 7397,
+          "fp": 495,
+          "tp": 2842
+        },
+        {
+          "seed": 43,
+          "fpr": 0.017675750660043853,
+          "recall": 0.37028525077734215,
+          "negative": 22347,
+          "positive": 7397,
+          "fp": 395,
+          "tp": 2739
+        },
+        {
+          "seed": 44,
+          "fpr": 0.011187183962053072,
+          "recall": 0.35500878734622143,
+          "negative": 22347,
+          "positive": 7397,
+          "fp": 250,
+          "tp": 2626
+        }
+      ]
+    },
+    {
+      "method": "bce_gru",
+      "direction": "up",
+      "heldout_family": "udp_quic_visible",
+      "raw_fpr": 0.08225896152484959,
+      "raw_recall": 0.5641711229946523,
+      "deployment_output": "undecided",
+      "deployment_decided_coverage": 0.0,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fpr": 0.07993326255119065,
+          "recall": 0.5962566844919787,
+          "negative": 6593,
+          "positive": 2618,
+          "fp": 527,
+          "tp": 1561
+        },
+        {
+          "seed": 43,
+          "fpr": 0.0888821477324435,
+          "recall": 0.5859434682964094,
+          "negative": 6593,
+          "positive": 2618,
+          "fp": 586,
+          "tp": 1534
+        },
+        {
+          "seed": 44,
+          "fpr": 0.0779614742909146,
+          "recall": 0.5103132161955691,
+          "negative": 6593,
+          "positive": 2618,
+          "fp": 514,
+          "tp": 1336
+        }
+      ]
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "down",
+      "heldout_family": "tcp_opaque",
+      "raw_fpr": 0.0,
+      "raw_recall": 0.49507389162561577,
+      "deployment_output": "undecided",
+      "deployment_decided_coverage": 0.0,
+      "seed_integer_counts": [
+        {
+          "seed": 0,
+          "fpr": 0.0,
+          "recall": 0.49507389162561577,
+          "negative": 4823,
+          "positive": 812,
+          "fp": 0,
+          "tp": 402
+        }
+      ]
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "down",
+      "heldout_family": "tcp_tls_visible",
+      "raw_fpr": 0.028057457376829104,
+      "raw_recall": 0.5901040962552386,
+      "deployment_output": "undecided",
+      "deployment_decided_coverage": 0.0,
+      "seed_integer_counts": [
+        {
+          "seed": 0,
+          "fpr": 0.028057457376829104,
+          "recall": 0.5901040962552386,
+          "negative": 22347,
+          "positive": 7397,
+          "fp": 627,
+          "tp": 4365
+        }
+      ]
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "down",
+      "heldout_family": "udp_quic_visible",
+      "raw_fpr": 0.022751403003185195,
+      "raw_recall": 0.713903743315508,
+      "deployment_output": "undecided",
+      "deployment_decided_coverage": 0.0,
+      "seed_integer_counts": [
+        {
+          "seed": 0,
+          "fpr": 0.022751403003185195,
+          "recall": 0.713903743315508,
+          "negative": 6593,
+          "positive": 2618,
+          "fp": 150,
+          "tp": 1869
+        }
+      ]
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "up",
+      "heldout_family": "tcp_opaque",
+      "raw_fpr": 0.0,
+      "raw_recall": 0.08497536945812807,
+      "deployment_output": "undecided",
+      "deployment_decided_coverage": 0.0,
+      "seed_integer_counts": [
+        {
+          "seed": 0,
+          "fpr": 0.0,
+          "recall": 0.08497536945812807,
+          "negative": 4823,
+          "positive": 812,
+          "fp": 0,
+          "tp": 69
+        }
+      ]
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "up",
+      "heldout_family": "tcp_tls_visible",
+      "raw_fpr": 0.12037409943169106,
+      "raw_recall": 0.5688792753819116,
+      "deployment_output": "undecided",
+      "deployment_decided_coverage": 0.0,
+      "seed_integer_counts": [
+        {
+          "seed": 0,
+          "fpr": 0.12037409943169106,
+          "recall": 0.5688792753819116,
+          "negative": 22347,
+          "positive": 7397,
+          "fp": 2690,
+          "tp": 4208
+        }
+      ]
+    },
+    {
+      "method": "causal_statistics_lr",
+      "direction": "up",
+      "heldout_family": "udp_quic_visible",
+      "raw_fpr": 0.145457303200364,
+      "raw_recall": 0.3758594346829641,
+      "deployment_output": "undecided",
+      "deployment_decided_coverage": 0.0,
+      "seed_integer_counts": [
+        {
+          "seed": 0,
+          "fpr": 0.145457303200364,
+          "recall": 0.3758594346829641,
+          "negative": 6593,
+          "positive": 2618,
+          "fp": 959,
+          "tp": 984
+        }
+      ]
+    },
+    {
+      "method": "generative_gru",
+      "direction": "down",
+      "heldout_family": "tcp_opaque",
+      "raw_fpr": 0.0032483240030409845,
+      "raw_recall": 0.35385878489326766,
+      "deployment_output": "undecided",
+      "deployment_decided_coverage": 0.0,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fpr": 0.003110097449720091,
+          "recall": 0.3768472906403941,
+          "negative": 4823,
+          "positive": 812,
+          "fp": 15,
+          "tp": 306
+        },
+        {
+          "seed": 43,
+          "fpr": 0.0033174372797014308,
+          "recall": 0.3485221674876847,
+          "negative": 4823,
+          "positive": 812,
+          "fp": 16,
+          "tp": 283
+        },
+        {
+          "seed": 44,
+          "fpr": 0.0033174372797014308,
+          "recall": 0.33620689655172414,
+          "negative": 4823,
+          "positive": 812,
+          "fp": 16,
+          "tp": 273
+        }
+      ]
+    },
+    {
+      "method": "generative_gru",
+      "direction": "down",
+      "heldout_family": "tcp_tls_visible",
+      "raw_fpr": 0.001282797094315419,
+      "raw_recall": 0.2503267090261818,
+      "deployment_output": "undecided",
+      "deployment_decided_coverage": 0.0,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fpr": 0.000939723452812458,
+          "recall": 0.2168446667567933,
+          "negative": 22347,
+          "positive": 7397,
+          "fp": 21,
+          "tp": 1604
+        },
+        {
+          "seed": 43,
+          "fpr": 0.001700451962232067,
+          "recall": 0.27375963228335815,
+          "negative": 22347,
+          "positive": 7397,
+          "fp": 38,
+          "tp": 2025
+        },
+        {
+          "seed": 44,
+          "fpr": 0.0012082158679017317,
+          "recall": 0.26037582803839393,
+          "negative": 22347,
+          "positive": 7397,
+          "fp": 27,
+          "tp": 1926
+        }
+      ]
+    },
+    {
+      "method": "generative_gru",
+      "direction": "down",
+      "heldout_family": "udp_quic_visible",
+      "raw_fpr": 0.18155619596541786,
+      "raw_recall": 0.4611662846956965,
+      "deployment_output": "undecided",
+      "deployment_decided_coverage": 0.0,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fpr": 0.1782193235249507,
+          "recall": 0.43391902215431627,
+          "negative": 6593,
+          "positive": 2618,
+          "fp": 1175,
+          "tp": 1136
+        },
+        {
+          "seed": 43,
+          "fpr": 0.19672379796754133,
+          "recall": 0.49732620320855614,
+          "negative": 6593,
+          "positive": 2618,
+          "fp": 1297,
+          "tp": 1302
+        },
+        {
+          "seed": 44,
+          "fpr": 0.16972546640376157,
+          "recall": 0.452253628724217,
+          "negative": 6593,
+          "positive": 2618,
+          "fp": 1119,
+          "tp": 1184
+        }
+      ]
+    },
+    {
+      "method": "generative_gru",
+      "direction": "up",
+      "heldout_family": "tcp_opaque",
+      "raw_fpr": 0.0,
+      "raw_recall": 0.5295566502463055,
+      "deployment_output": "undecided",
+      "deployment_decided_coverage": 0.0,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fpr": 0.0,
+          "recall": 0.5283251231527094,
+          "negative": 4823,
+          "positive": 812,
+          "fp": 0,
+          "tp": 429
+        },
+        {
+          "seed": 43,
+          "fpr": 0.0,
+          "recall": 0.5332512315270936,
+          "negative": 4823,
+          "positive": 812,
+          "fp": 0,
+          "tp": 433
+        },
+        {
+          "seed": 44,
+          "fpr": 0.0,
+          "recall": 0.5270935960591133,
+          "negative": 4823,
+          "positive": 812,
+          "fp": 0,
+          "tp": 428
+        }
+      ]
+    },
+    {
+      "method": "generative_gru",
+      "direction": "up",
+      "heldout_family": "tcp_tls_visible",
+      "raw_fpr": 0.25651467012723556,
+      "raw_recall": 0.5358929295660403,
+      "deployment_output": "undecided",
+      "deployment_decided_coverage": 0.0,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fpr": 0.2551125430706582,
+          "recall": 0.5352169798566987,
+          "negative": 22347,
+          "positive": 7397,
+          "fp": 5701,
+          "tp": 3959
+        },
+        {
+          "seed": 43,
+          "fpr": 0.2559627690517743,
+          "recall": 0.5326483709612004,
+          "negative": 22347,
+          "positive": 7397,
+          "fp": 5720,
+          "tp": 3940
+        },
+        {
+          "seed": 44,
+          "fpr": 0.25846869825927415,
+          "recall": 0.5398134378802217,
+          "negative": 22347,
+          "positive": 7397,
+          "fp": 5776,
+          "tp": 3993
+        }
+      ]
+    },
+    {
+      "method": "generative_gru",
+      "direction": "up",
+      "heldout_family": "udp_quic_visible",
+      "raw_fpr": 0.04257040295262652,
+      "raw_recall": 0.5557677616501145,
+      "deployment_output": "undecided",
+      "deployment_decided_coverage": 0.0,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fpr": 0.04140755346579706,
+          "recall": 0.6031321619556914,
+          "negative": 6593,
+          "positive": 2618,
+          "fp": 273,
+          "tp": 1579
+        },
+        {
+          "seed": 43,
+          "fpr": 0.0656757166691946,
+          "recall": 0.6508785332314744,
+          "negative": 6593,
+          "positive": 2618,
+          "fp": 433,
+          "tp": 1704
+        },
+        {
+          "seed": 44,
+          "fpr": 0.02062793872288791,
+          "recall": 0.413292589763178,
+          "negative": 6593,
+          "positive": 2618,
+          "fp": 136,
+          "tp": 1082
+        }
+      ]
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "down",
+      "heldout_family": "tcp_opaque",
+      "raw_fpr": 0.0002073398299813394,
+      "raw_recall": 0.3107553366174056,
+      "deployment_output": "undecided",
+      "deployment_decided_coverage": 0.0,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fpr": 0.00041467965996267884,
+          "recall": 0.31157635467980294,
+          "negative": 4823,
+          "positive": 812,
+          "fp": 2,
+          "tp": 253
+        },
+        {
+          "seed": 43,
+          "fpr": 0.00020733982998133942,
+          "recall": 0.3054187192118227,
+          "negative": 4823,
+          "positive": 812,
+          "fp": 1,
+          "tp": 248
+        },
+        {
+          "seed": 44,
+          "fpr": 0.0,
+          "recall": 0.31527093596059114,
+          "negative": 4823,
+          "positive": 812,
+          "fp": 0,
+          "tp": 256
+        }
+      ]
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "down",
+      "heldout_family": "tcp_tls_visible",
+      "raw_fpr": 0.005146104622544413,
+      "raw_recall": 0.3186877562975981,
+      "deployment_output": "undecided",
+      "deployment_decided_coverage": 0.0,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fpr": 0.005459345773481899,
+          "recall": 0.32878193862376637,
+          "negative": 22347,
+          "positive": 7397,
+          "fp": 122,
+          "tp": 2432
+        },
+        {
+          "seed": 43,
+          "fpr": 0.005235602094240838,
+          "recall": 0.30999053670406923,
+          "negative": 22347,
+          "positive": 7397,
+          "fp": 117,
+          "tp": 2293
+        },
+        {
+          "seed": 44,
+          "fpr": 0.004743365999910503,
+          "recall": 0.31729079356495876,
+          "negative": 22347,
+          "positive": 7397,
+          "fp": 106,
+          "tp": 2347
+        }
+      ]
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "down",
+      "heldout_family": "udp_quic_visible",
+      "raw_fpr": 0.04095252540573335,
+      "raw_recall": 0.8433919022154317,
+      "deployment_output": "undecided",
+      "deployment_decided_coverage": 0.0,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fpr": 0.03807068102532989,
+          "recall": 0.838044308632544,
+          "negative": 6593,
+          "positive": 2618,
+          "fp": 251,
+          "tp": 2194
+        },
+        {
+          "seed": 43,
+          "fpr": 0.043986045806158044,
+          "recall": 0.8456837280366692,
+          "negative": 6593,
+          "positive": 2618,
+          "fp": 290,
+          "tp": 2214
+        },
+        {
+          "seed": 44,
+          "fpr": 0.04080084938571212,
+          "recall": 0.8464476699770818,
+          "negative": 6593,
+          "positive": 2618,
+          "fp": 269,
+          "tp": 2216
+        }
+      ]
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "up",
+      "heldout_family": "tcp_opaque",
+      "raw_fpr": 0.0003455663833022324,
+      "raw_recall": 0.4289819376026273,
+      "deployment_output": "undecided",
+      "deployment_decided_coverage": 0.0,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fpr": 0.00020733982998133942,
+          "recall": 0.4458128078817734,
+          "negative": 4823,
+          "positive": 812,
+          "fp": 1,
+          "tp": 362
+        },
+        {
+          "seed": 43,
+          "fpr": 0.00020733982998133942,
+          "recall": 0.4211822660098522,
+          "negative": 4823,
+          "positive": 812,
+          "fp": 1,
+          "tp": 342
+        },
+        {
+          "seed": 44,
+          "fpr": 0.0006220194899440182,
+          "recall": 0.41995073891625617,
+          "negative": 4823,
+          "positive": 812,
+          "fp": 3,
+          "tp": 341
+        }
+      ]
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "up",
+      "heldout_family": "tcp_tls_visible",
+      "raw_fpr": 0.002252353037693352,
+      "raw_recall": 0.21287909512865577,
+      "deployment_output": "undecided",
+      "deployment_decided_coverage": 0.0,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fpr": 0.0016109544905356424,
+          "recall": 0.21170744896579693,
+          "negative": 22347,
+          "positive": 7397,
+          "fp": 36,
+          "tp": 1566
+        },
+        {
+          "seed": 43,
+          "fpr": 0.003445652660312346,
+          "recall": 0.23198594024604569,
+          "negative": 22347,
+          "positive": 7397,
+          "fp": 77,
+          "tp": 1716
+        },
+        {
+          "seed": 44,
+          "fpr": 0.001700451962232067,
+          "recall": 0.19494389617412464,
+          "negative": 22347,
+          "positive": 7397,
+          "fp": 38,
+          "tp": 1442
+        }
+      ]
+    },
+    {
+      "method": "tandem_order1_gru",
+      "direction": "up",
+      "heldout_family": "udp_quic_visible",
+      "raw_fpr": 0.06972041053642752,
+      "raw_recall": 0.8320600967659791,
+      "deployment_output": "undecided",
+      "deployment_decided_coverage": 0.0,
+      "seed_integer_counts": [
+        {
+          "seed": 42,
+          "fpr": 0.07234946155012892,
+          "recall": 0.8537051184110007,
+          "negative": 6593,
+          "positive": 2618,
+          "fp": 477,
+          "tp": 2235
+        },
+        {
+          "seed": 43,
+          "fpr": 0.07462460185044745,
+          "recall": 0.819327731092437,
+          "negative": 6593,
+          "positive": 2618,
+          "fp": 492,
+          "tp": 2145
+        },
+        {
+          "seed": 44,
+          "fpr": 0.062187168208706206,
+          "recall": 0.8231474407944996,
+          "negative": 6593,
+          "positive": 2618,
+          "fp": 410,
+          "tp": 2155
+        }
+      ]
+    }
+  ]
+}

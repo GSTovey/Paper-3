@@ -1,0 +1,152 @@
+{
+  "status": "final_data_rerun_comparison",
+  "created_utc": "2026-11-05T19:26:07.208507+00:00",
+  "s0_successful_tasks": 1633,
+  "final_successful_tasks": 3000,
+  "final_mapping_rows": 5484,
+  "final_pilot_tasks": 720,
+  "final_pilot_event_candidates": 1326,
+  "models_trained": 324,
+  "metrics_scope": "request_offset32, 256-event ever-alert, wrapper macro average over three seeds",
+  "rows": [
+    {
+      "snapshot": "S0",
+      "view": "request_offset32",
+      "direction": "down",
+      "method": "bce_gru",
+      "budget": "256",
+      "policy": "ever_alert",
+      "recall": 0.6150935882118679,
+      "fpr": 0.02888888888888889,
+      "coverage": 0.020316021418962594
+    },
+    {
+      "snapshot": "S0",
+      "view": "request_offset32",
+      "direction": "down",
+      "method": "generative_gru",
+      "budget": "256",
+      "policy": "ever_alert",
+      "recall": 0.51698194610381,
+      "fpr": 0.02888888888888889,
+      "coverage": 0.020316021418962594
+    },
+    {
+      "snapshot": "S0",
+      "view": "request_offset32",
+      "direction": "down",
+      "method": "tandem_order1_gru",
+      "budget": "256",
+      "policy": "ever_alert",
+      "recall": 0.6230286738351255,
+      "fpr": 0.03333333333333333,
+      "coverage": 0.020316021418962594
+    },
+    {
+      "snapshot": "S0",
+      "view": "request_offset32",
+      "direction": "up",
+      "method": "bce_gru",
+      "budget": "256",
+      "policy": "ever_alert",
+      "recall": 0.41762246117084834,
+      "fpr": 0.09333333333333334,
+      "coverage": 0.00766941391941392
+    },
+    {
+      "snapshot": "S0",
+      "view": "request_offset32",
+      "direction": "up",
+      "method": "generative_gru",
+      "budget": "256",
+      "policy": "ever_alert",
+      "recall": 0.5551274392672242,
+      "fpr": 0.05333333333333334,
+      "coverage": 0.00766941391941392
+    },
+    {
+      "snapshot": "S0",
+      "view": "request_offset32",
+      "direction": "up",
+      "method": "tandem_order1_gru",
+      "budget": "256",
+      "policy": "ever_alert",
+      "recall": 0.4031627505641842,
+      "fpr": 0.10666666666666667,
+      "coverage": 0.00766941391941392
+    },
+    {
+      "snapshot": "final-3000",
+      "view": "request_offset32",
+      "direction": "down",
+      "method": "bce_gru",
+      "budget": "256",
+      "policy": "ever_alert",
+      "recall": 0.405113242147892,
+      "fpr": 0.04958779377384028,
+      "coverage": 0.0039974562136220314
+    },
+    {
+      "snapshot": "final-3000",
+      "view": "request_offset32",
+      "direction": "down",
+      "method": "generative_gru",
+      "budget": "256",
+      "policy": "ever_alert",
+      "recall": 0.543453435711434,
+      "fpr": 0.058662483081087735,
+      "coverage": 0.0039974562136220314
+    },
+    {
+      "snapshot": "final-3000",
+      "view": "request_offset32",
+      "direction": "down",
+      "method": "tandem_order1_gru",
+      "budget": "256",
+      "policy": "ever_alert",
+      "recall": 0.2917422744984368,
+      "fpr": 0.06976744186046512,
+      "coverage": 0.0039974562136220314
+    },
+    {
+      "snapshot": "final-3000",
+      "view": "request_offset32",
+      "direction": "up",
+      "method": "bce_gru",
+      "budget": "256",
+      "policy": "ever_alert",
+      "recall": 0.5267180089624326,
+      "fpr": 0.04761904761904762,
+      "coverage": 0.01690609598826601
+    },
+    {
+      "snapshot": "final-3000",
+      "view": "request_offset32",
+      "direction": "up",
+      "method": "generative_gru",
+      "budget": "256",
+      "policy": "ever_alert",
+      "recall": 0.4556617560250515,
+      "fpr": 0.02479512471387039,
+      "coverage": 0.01690609598826601
+    },
+    {
+      "snapshot": "final-3000",
+      "view": "request_offset32",
+      "direction": "up",
+      "method": "tandem_order1_gru",
+      "budget": "256",
+      "policy": "ever_alert",
+      "recall": 0.4761505010753029,
+      "fpr": 0.03968253968253968,
+      "coverage": 0.01690609598826601
+    }
+  ],
+  "interpretation": [
+    "The final collection changes the development sample composition and operating point.",
+    "Generative GRU uplink recall falls while BCE uplink recall rises. Generative GRU downlink recall rises while BCE downlink recall falls.",
+    "Empirical FPR remains above the nominal 1 percent target in these small resolved pilot cohorts.",
+    "No monotonic improvement follows from adding successful tasks. The added tasks change calibration and wrapper/site composition.",
+    "S0 final confirmation tasks remain excluded from training and calibration."
+  ]
+}

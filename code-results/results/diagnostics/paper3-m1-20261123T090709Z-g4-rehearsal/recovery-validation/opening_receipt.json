@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "mode": "rehearsal",
+  "sealed_inputs_used": false,
+  "methods": "M0-prime development fixture",
+  "opening_owner": {
+    "method_freeze_sha256": "b094835b7dd14b57e486ec73430d2bb3819eefb2bef49b4e354c18a6d3956435",
+    "sealed_manifest_sha256": "1525d9075c2e17594ba59ec37b873704ddae95b145409972e776770e4b609922",
+    "hostname": "debian",
+    "pid": 5779,
+    "process_start": "1664188823",
+    "resume_reason": null,
+    "generation": 1
+  },
+  "method_freeze_sha256": "b094835b7dd14b57e486ec73430d2bb3819eefb2bef49b4e354c18a6d3956435",
+  "sealed_manifest_sha256": "1525d9075c2e17594ba59ec37b873704ddae95b145409972e776770e4b609922"
+}

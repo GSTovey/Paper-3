@@ -1,0 +1,875 @@
+{
+  "status": "complete",
+  "contexts": [
+    "load-W2-up-f0",
+    "load-W2-up-f1",
+    "load-W2-up-f2",
+    "load-W2-up-f3",
+    "load-W2-up-f4",
+    "load-W4-up-f0",
+    "load-W4-down-f0",
+    "load-W4-up-f1",
+    "load-W4-down-f1",
+    "load-W4-up-f2",
+    "load-W4-up-f3",
+    "load-W4-down-f3",
+    "load-W4-up-f4",
+    "carrier-anytls-up-f0",
+    "carrier-anytls-up-f1",
+    "carrier-anytls-up-f2",
+    "carrier-anytls-up-f3",
+    "carrier-anytls-up-f4",
+    "carrier-anytls-down-f4",
+    "carrier-hysteria1-up-f0",
+    "carrier-hysteria1-up-f1",
+    "carrier-hysteria1-up-f2",
+    "carrier-hysteria1-up-f3",
+    "carrier-hysteria2-up-f0",
+    "carrier-hysteria2-up-f1",
+    "carrier-hysteria2-down-f1",
+    "carrier-hysteria2-up-f2",
+    "carrier-hysteria2-up-f3",
+    "carrier-shadowtls3-up-f0",
+    "carrier-shadowtls3-up-f1",
+    "carrier-shadowtls3-up-f2",
+    "carrier-shadowtls3-up-f3",
+    "carrier-shadowtls3-down-f3",
+    "carrier-shadowtls3-up-f4",
+    "carrier-ss-up-f0",
+    "carrier-ss-up-f1",
+    "carrier-ss-up-f2",
+    "carrier-ss-up-f3",
+    "carrier-ss-up-f4",
+    "carrier-trojan-up-f0",
+    "carrier-trojan-down-f0",
+    "carrier-trojan-up-f1",
+    "carrier-trojan-up-f2",
+    "carrier-trojan-up-f3",
+    "carrier-tuic-up-f0",
+    "carrier-tuic-up-f1",
+    "carrier-tuic-up-f2",
+    "carrier-tuic-up-f3",
+    "carrier-tuic-up-f4",
+    "carrier-vless-up-f0",
+    "carrier-vless-down-f0",
+    "carrier-vless-up-f1",
+    "carrier-vless-up-f2",
+    "carrier-vless-up-f3",
+    "carrier-vless-up-f4",
+    "carrier-vless-reality-up-f0",
+    "carrier-vless-reality-up-f1",
+    "carrier-vless-reality-up-f2",
+    "carrier-vless-reality-up-f3",
+    "carrier-vless-reality-up-f4",
+    "carrier-vmess-up-f0",
+    "carrier-vmess-up-f1",
+    "carrier-vmess-up-f2",
+    "carrier-vmess-up-f3",
+    "carrier-vmess-up-f4"
+  ],
+  "skipped": [
+    "load-W1-up-f0",
+    "load-W1-down-f0",
+    "load-W1-up-f1",
+    "load-W1-down-f1",
+    "load-W1-up-f2",
+    "load-W1-down-f2",
+    "load-W1-up-f3",
+    "load-W1-down-f3",
+    "load-W1-up-f4",
+    "load-W1-down-f4",
+    "load-W2-down-f0",
+    "load-W2-down-f1",
+    "load-W2-down-f2",
+    "load-W2-down-f3",
+    "load-W2-down-f4",
+    "load-W4-down-f2",
+    "load-W4-down-f4",
+    "carrier-anytls-down-f0",
+    "carrier-anytls-down-f1",
+    "carrier-anytls-down-f2",
+    "carrier-anytls-down-f3",
+    "carrier-hysteria1-down-f0",
+    "carrier-hysteria1-down-f1",
+    "carrier-hysteria1-down-f2",
+    "carrier-hysteria1-down-f3",
+    "carrier-hysteria1-up-f4",
+    "carrier-hysteria1-down-f4",
+    "carrier-hysteria2-down-f0",
+    "carrier-hysteria2-down-f2",
+    "carrier-hysteria2-down-f3",
+    "carrier-hysteria2-up-f4",
+    "carrier-hysteria2-down-f4",
+    "carrier-shadowtls3-down-f0",
+    "carrier-shadowtls3-down-f1",
+    "carrier-shadowtls3-down-f2",
+    "carrier-shadowtls3-down-f4",
+    "carrier-ss-down-f0",
+    "carrier-ss-down-f1",
+    "carrier-ss-down-f2",
+    "carrier-ss-down-f3",
+    "carrier-ss-down-f4",
+    "carrier-trojan-down-f1",
+    "carrier-trojan-down-f2",
+    "carrier-trojan-down-f3",
+    "carrier-trojan-up-f4",
+    "carrier-trojan-down-f4",
+    "carrier-tuic-down-f0",
+    "carrier-tuic-down-f1",
+    "carrier-tuic-down-f2",
+    "carrier-tuic-down-f3",
+    "carrier-tuic-down-f4",
+    "carrier-vless-down-f1",
+    "carrier-vless-down-f2",
+    "carrier-vless-down-f3",
+    "carrier-vless-down-f4",
+    "carrier-vless-reality-down-f0",
+    "carrier-vless-reality-down-f1",
+    "carrier-vless-reality-down-f2",
+    "carrier-vless-reality-down-f3",
+    "carrier-vless-reality-down-f4",
+    "carrier-vmess-down-f0",
+    "carrier-vmess-down-f1",
+    "carrier-vmess-down-f2",
+    "carrier-vmess-down-f3",
+    "carrier-vmess-down-f4"
+  ],
+  "metrics": 105360,
+  "sealed_inputs_used": false,
+  "deployment_effective": false,
+  "c2_grouping": "G2",
+  "decisions": [
+    {
+      "grouping": "G1",
+      "rule": "naive",
+      "passed": false,
+      "outcomes": [
+        {
+          "target_fraction": 0.05,
+          "prevalence": 0.001,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.1032412931173868,
+          "recall_delta": -0.03376667299169858,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.05,
+          "prevalence": 0.005,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.07240898456791559,
+          "recall_delta": -0.06380110193404519,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.2,
+          "prevalence": 0.001,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.03309191703891334,
+          "recall_delta": -0.17338681273466047,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.2,
+          "prevalence": 0.005,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.026087969705958426,
+          "recall_delta": -0.23893290114181154,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.5,
+          "prevalence": 0.001,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.016767141700049146,
+          "recall_delta": -0.34960682733084636,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.5,
+          "prevalence": 0.005,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.013141318818396433,
+          "recall_delta": -0.3958310618785751,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "grouping": "G1",
+      "rule": "robust_actual",
+      "passed": false,
+      "outcomes": [
+        {
+          "target_fraction": 0.05,
+          "prevalence": 0.001,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.09877693807478208,
+          "recall_delta": -0.03682234319131163,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.05,
+          "prevalence": 0.005,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.06744420529027975,
+          "recall_delta": -0.07035556483518814,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.2,
+          "prevalence": 0.001,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.0310032949527131,
+          "recall_delta": -0.18917769920914962,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.2,
+          "prevalence": 0.005,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.023109208084010846,
+          "recall_delta": -0.26670626222617355,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.5,
+          "prevalence": 0.001,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.0136134104567884,
+          "recall_delta": -0.3941368740510892,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.5,
+          "prevalence": 0.005,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.01116297846287442,
+          "recall_delta": -0.4241005294610958,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "grouping": "G1",
+      "rule": "robust_double",
+      "passed": false,
+      "outcomes": [
+        {
+          "target_fraction": 0.05,
+          "prevalence": 0.001,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.09877693807478208,
+          "recall_delta": -0.03682234319131163,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.05,
+          "prevalence": 0.005,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.06736670393400603,
+          "recall_delta": -0.0745492877789111,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.2,
+          "prevalence": 0.001,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.0310032949527131,
+          "recall_delta": -0.18917769920914962,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.2,
+          "prevalence": 0.005,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.023109208084010846,
+          "recall_delta": -0.26670626222617355,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.5,
+          "prevalence": 0.001,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.0136134104567884,
+          "recall_delta": -0.3941368740510892,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.5,
+          "prevalence": 0.005,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.010858425394502255,
+          "recall_delta": -0.42661135197191835,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "grouping": "G1",
+      "rule": "robust_5pct",
+      "passed": false,
+      "outcomes": [
+        {
+          "target_fraction": 0.05,
+          "prevalence": 0.001,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.09368734378008571,
+          "recall_delta": -0.04300429082755806,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.05,
+          "prevalence": 0.005,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.06421408053641234,
+          "recall_delta": -0.08151470298485915,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.2,
+          "prevalence": 0.001,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.03084553061659651,
+          "recall_delta": -0.19416937372707255,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.2,
+          "prevalence": 0.005,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.0224253383669076,
+          "recall_delta": -0.2788460347054463,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.5,
+          "prevalence": 0.001,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.012089286428031424,
+          "recall_delta": -0.40594668469499984,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.5,
+          "prevalence": 0.005,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.00943925539551413,
+          "recall_delta": -0.4393523465135244,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "grouping": "G2",
+      "rule": "naive",
+      "passed": false,
+      "outcomes": [
+        {
+          "target_fraction": 0.05,
+          "prevalence": 0.001,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.1032412931173868,
+          "recall_delta": -0.03376667299169858,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.05,
+          "prevalence": 0.005,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.07240898456791559,
+          "recall_delta": -0.06380110193404519,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.2,
+          "prevalence": 0.001,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.03309191703891334,
+          "recall_delta": -0.17338681273466047,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.2,
+          "prevalence": 0.005,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.026087969705958426,
+          "recall_delta": -0.23893290114181154,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.5,
+          "prevalence": 0.001,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.016767141700049146,
+          "recall_delta": -0.34960682733084636,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.5,
+          "prevalence": 0.005,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.013141318818396433,
+          "recall_delta": -0.3958310618785751,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "grouping": "G2",
+      "rule": "robust_actual",
+      "passed": false,
+      "outcomes": [
+        {
+          "target_fraction": 0.05,
+          "prevalence": 0.001,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.09877693807478208,
+          "recall_delta": -0.03682234319131163,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.05,
+          "prevalence": 0.005,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.06744420529027975,
+          "recall_delta": -0.07035556483518814,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.2,
+          "prevalence": 0.001,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.0310032949527131,
+          "recall_delta": -0.18917769920914962,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.2,
+          "prevalence": 0.005,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.023109208084010846,
+          "recall_delta": -0.26670626222617355,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.5,
+          "prevalence": 0.001,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.0136134104567884,
+          "recall_delta": -0.3941368740510892,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.5,
+          "prevalence": 0.005,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.01116297846287442,
+          "recall_delta": -0.4241005294610958,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "grouping": "G2",
+      "rule": "robust_double",
+      "passed": false,
+      "outcomes": [
+        {
+          "target_fraction": 0.05,
+          "prevalence": 0.001,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.09877693807478208,
+          "recall_delta": -0.03682234319131163,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.05,
+          "prevalence": 0.005,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.06736670393400603,
+          "recall_delta": -0.0745492877789111,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.2,
+          "prevalence": 0.001,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.0310032949527131,
+          "recall_delta": -0.18917769920914962,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.2,
+          "prevalence": 0.005,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.023109208084010846,
+          "recall_delta": -0.26670626222617355,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.5,
+          "prevalence": 0.001,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.0136134104567884,
+          "recall_delta": -0.3941368740510892,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.5,
+          "prevalence": 0.005,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.010858425394502255,
+          "recall_delta": -0.42661135197191835,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "grouping": "G2",
+      "rule": "robust_5pct",
+      "passed": false,
+      "outcomes": [
+        {
+          "target_fraction": 0.05,
+          "prevalence": 0.001,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.09368734378008571,
+          "recall_delta": -0.04300429082755806,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.05,
+          "prevalence": 0.005,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.06421408053641234,
+          "recall_delta": -0.08151470298485915,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.2,
+          "prevalence": 0.001,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.03084553061659651,
+          "recall_delta": -0.19416937372707255,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.2,
+          "prevalence": 0.005,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.0224253383669076,
+          "recall_delta": -0.2788460347054463,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.5,
+          "prevalence": 0.001,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.012089286428031424,
+          "recall_delta": -0.40594668469499984,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.5,
+          "prevalence": 0.005,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.00943925539551413,
+          "recall_delta": -0.4393523465135244,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "grouping": "G3",
+      "rule": "naive",
+      "passed": false,
+      "outcomes": [
+        {
+          "target_fraction": 0.05,
+          "prevalence": 0.001,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.1032412931173868,
+          "recall_delta": -0.03376667299169858,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.05,
+          "prevalence": 0.005,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.07240898456791559,
+          "recall_delta": -0.06380110193404519,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.2,
+          "prevalence": 0.001,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.03309191703891334,
+          "recall_delta": -0.17338681273466047,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.2,
+          "prevalence": 0.005,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.026087969705958426,
+          "recall_delta": -0.23893290114181154,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.5,
+          "prevalence": 0.001,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.016767141700049146,
+          "recall_delta": -0.34960682733084636,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.5,
+          "prevalence": 0.005,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.013141318818396433,
+          "recall_delta": -0.3958310618785751,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "grouping": "G3",
+      "rule": "robust_actual",
+      "passed": false,
+      "outcomes": [
+        {
+          "target_fraction": 0.05,
+          "prevalence": 0.001,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.09877693807478208,
+          "recall_delta": -0.03682234319131163,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.05,
+          "prevalence": 0.005,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.06744420529027975,
+          "recall_delta": -0.07035556483518814,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.2,
+          "prevalence": 0.001,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.0310032949527131,
+          "recall_delta": -0.18917769920914962,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.2,
+          "prevalence": 0.005,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.023109208084010846,
+          "recall_delta": -0.26670626222617355,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.5,
+          "prevalence": 0.001,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.0136134104567884,
+          "recall_delta": -0.3941368740510892,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.5,
+          "prevalence": 0.005,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.01116297846287442,
+          "recall_delta": -0.4241005294610958,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "grouping": "G3",
+      "rule": "robust_double",
+      "passed": false,
+      "outcomes": [
+        {
+          "target_fraction": 0.05,
+          "prevalence": 0.001,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.09877693807478208,
+          "recall_delta": -0.03682234319131163,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.05,
+          "prevalence": 0.005,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.06736670393400603,
+          "recall_delta": -0.0745492877789111,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.2,
+          "prevalence": 0.001,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.0310032949527131,
+          "recall_delta": -0.18917769920914962,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.2,
+          "prevalence": 0.005,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.023109208084010846,
+          "recall_delta": -0.26670626222617355,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.5,
+          "prevalence": 0.001,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.0136134104567884,
+          "recall_delta": -0.3941368740510892,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.5,
+          "prevalence": 0.005,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.010858425394502255,
+          "recall_delta": -0.42661135197191835,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "grouping": "G3",
+      "rule": "robust_5pct",
+      "passed": false,
+      "outcomes": [
+        {
+          "target_fraction": 0.05,
+          "prevalence": 0.001,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.09368734378008571,
+          "recall_delta": -0.04300429082755806,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.05,
+          "prevalence": 0.005,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.06421408053641234,
+          "recall_delta": -0.08151470298485915,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.2,
+          "prevalence": 0.001,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.03084553061659651,
+          "recall_delta": -0.19416937372707255,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.2,
+          "prevalence": 0.005,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.0224253383669076,
+          "recall_delta": -0.2788460347054463,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.5,
+          "prevalence": 0.001,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.012089286428031424,
+          "recall_delta": -0.40594668469499984,
+          "passes": false
+        },
+        {
+          "target_fraction": 0.5,
+          "prevalence": 0.005,
+          "evaluated": 33,
+          "registered": 45,
+          "mean_fpr": 0.00943925539551413,
+          "recall_delta": -0.4393523465135244,
+          "passes": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "protocol.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-calibration-independent-20261106/protocol.json",
+    "bytes": 1900
+  },
+  "run_manifest.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-calibration-independent-20261106/run_manifest.json",
+    "bytes": 1665
+  },
+  "input_validation.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-calibration-independent-20261106/input_validation.json",
+    "bytes": 384
+  },
+  "feature_replay_validation.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-calibration-independent-20261106/feature_replay_validation.json",
+    "bytes": 118
+  },
+  "test_results.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-calibration-independent-20261106/test_results.json",
+    "bytes": 216
+  },
+  "summary.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-calibration-independent-20261106/summary.json",
+    "bytes": 793
+  },
+  "decision.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-calibration-independent-20261106/decision.json",
+    "bytes": 3445
+  },
+  "wrapper_metrics.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-calibration-independent-20261106/wrapper_metrics.csv",
+    "bytes": 1119347
+  },
+  "length_coverage.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-calibration-independent-20261106/length_coverage.csv",
+    "bytes": 63521
+  },
+  "length_only_metrics.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-calibration-independent-20261106/length_only_metrics.csv",
+    "bytes": 1955
+  },
+  "length_matched_metrics.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-calibration-independent-20261106/length_matched_metrics.csv",
+    "bytes": 422534
+  },
+  "unaligned_window_metrics.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-calibration-independent-20261106/unaligned_window_metrics.csv",
+    "bytes": 318526
+  },
+  "macro_summary.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-calibration-independent-20261106/macro_summary.csv",
+    "bytes": 20054
+  },
+  "pure_tail_quantiles.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-calibration-independent-20261106/pure_tail_quantiles.csv",
+    "bytes": 666793
+  },
+  "mixture_summary.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-calibration-independent-20261106/mixture_summary.csv",
+    "bytes": 521413
+  },
+  "confirmation_summary.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-calibration-independent-20261106/confirmation_summary.csv",
+    "bytes": 473290
+  },
+  "mixture_primary_metrics.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-calibration-independent-20261106/mixture_primary_metrics.csv",
+    "bytes": 834719
+  },
+  "confirmation_primary_metrics.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-calibration-independent-20261106/confirmation_primary_metrics.csv",
+    "bytes": 755269
+  },
+  "calibration_thresholds.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-calibration-independent-20261106/calibration_thresholds.json",
+    "bytes": 13485
+  },
+  "alert_cost_summary.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-calibration-independent-20261106/alert_cost_summary.csv",
+    "bytes": 15940
+  },
+  "false_alert_examples.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-calibration-independent-20261106/false_alert_examples.json",
+    "bytes": 19680
+  },
+  "classical_fp_concentration.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-calibration-independent-20261106/classical_fp_concentration.csv",
+    "bytes": 415
+  },
+  "direction_endpoint_audit.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-calibration-independent-20261106/direction_endpoint_audit.json",
+    "bytes": 291
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "status": "frozen",
+  "frozen_at": "2026-11-24T02:57:05.372031+00:00",
+  "run_id": "paper3-m1-20261123T090709Z-g2-m1",
+  "method": "M1",
+  "base_run": "paper3-m0-prime-20261120T083542Z",
+  "snapshot_sha256": "ae47e79a7b90b56d58f2af28eba7e67a8c817688d09e052ece696de13da9904d",
+  "split_plan_sha256": "e4cfa2e1916a0e14a090639e3df5ec4b0811711d8dde393207c4478e43bb213d",
+  "model_run": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z",
+  "source_sha256": {
+    "run_target_recalibration.py": "475afb3e3834b31e133733dfa46e01b825eb320ae77b6a985f6a64dc8423154b",
+    "unlabeled_mixture_calibrator.py": "0f6a1166cb607a90f2ea14ec74f900883049edb58d9c858eaed43d4676fe26c1"
+  },
+  "prevalences": [
+    0.001,
+    0.005,
+    0.01,
+    0.05
+  ],
+  "fractions": [
+    0.05,
+    0.2,
+    0.5
+  ],
+  "minimums": [
+    200,
+    500,
+    1000
+  ],
+  "repetitions": 200,
+  "seed": 42,
+  "fixed_reference_split_seed": 42,
+  "evaluation_uses_only_frozen_development": true,
+  "target_mixture_unit": "complete ToP task",
+  "source_mixture_sampling": "matched endpoint with target/source Pure without replacement",
+  "sealed_inputs_used": false
+}

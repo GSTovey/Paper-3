@@ -1,0 +1,342 @@
+{
+  "verified_at": "2026-11-11T10:32:19+08:00",
+  "repair_deployed": true,
+  "capture_finished": false,
+  "handover_record": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/regions/metadata/scheduler_handover.json",
+  "tests": {
+    "regressions_passed": 28
+  },
+  "formal_valid_pcaps": 127960,
+  "formal_pcap_bytes": 35405417748,
+  "all_unique_valid_pcaps": 129352,
+  "all_valid_pcap_bytes": 36357112555,
+  "missing_successful_pcap_sets": [],
+  "failed_pcap_files_remaining": 0,
+  "groups": {
+    "regions/tokyo/c2-pure-w1": {
+      "successful_tasks": 6500,
+      "goal": 6616,
+      "state": "pending",
+      "unattempted_tasks": 0,
+      "deferred_tasks": 31,
+      "reason": null,
+      "updated_epoch": 1794363195.610551
+    },
+    "regions/tokyo/anchor-after": {
+      "successful_tasks": 80,
+      "goal": 80,
+      "state": "complete",
+      "unattempted_tasks": null,
+      "deferred_tasks": null,
+      "reason": null,
+      "updated_epoch": 1794020338.4429495
+    },
+    "regions/tokyo/anchor-before": {
+      "successful_tasks": 80,
+      "goal": 80,
+      "state": "complete",
+      "unattempted_tasks": null,
+      "deferred_tasks": null,
+      "reason": null,
+      "updated_epoch": 1793969136.253331
+    },
+    "regions/tokyo/c2-workload-stress": {
+      "successful_tasks": 783,
+      "goal": 1800,
+      "state": "pending",
+      "unattempted_tasks": 864,
+      "deferred_tasks": 0,
+      "reason": null,
+      "updated_epoch": 1794362007.7390563
+    },
+    "regions/tokyo/cross-region-reference": {
+      "successful_tasks": 480,
+      "goal": 480,
+      "state": "complete",
+      "unattempted_tasks": null,
+      "deferred_tasks": null,
+      "reason": null,
+      "updated_epoch": 1794037135.290153
+    },
+    "regions/tokyo/c4-steady-session": {
+      "successful_tasks": 35,
+      "goal": 200,
+      "state": "pending",
+      "unattempted_tasks": 160,
+      "deferred_tasks": 1,
+      "reason": null,
+      "updated_epoch": 1794362820.2496724
+    },
+    "regions/tokyo/c1-intervention": {
+      "successful_tasks": 1438,
+      "goal": 1440,
+      "state": "pending",
+      "unattempted_tasks": 0,
+      "deferred_tasks": 2,
+      "reason": null,
+      "updated_epoch": 1794354529.0367987
+    },
+    "regions/tokyo/c3-carrier-family": {
+      "successful_tasks": 670,
+      "goal": 4256,
+      "state": "running",
+      "unattempted_tasks": 3519,
+      "deferred_tasks": 5,
+      "reason": null,
+      "updated_epoch": 1794364314.923687
+    },
+    "regions/chicago/c2-pure-w1": {
+      "successful_tasks": 6502,
+      "goal": 6616,
+      "state": "pending",
+      "unattempted_tasks": 0,
+      "deferred_tasks": 28,
+      "reason": null,
+      "updated_epoch": 1794363205.1205568
+    },
+    "regions/chicago/anchor-after": {
+      "successful_tasks": 80,
+      "goal": 80,
+      "state": "complete",
+      "unattempted_tasks": null,
+      "deferred_tasks": null,
+      "reason": null,
+      "updated_epoch": 1794016208.3879242
+    },
+    "regions/chicago/anchor-before": {
+      "successful_tasks": 80,
+      "goal": 80,
+      "state": "complete",
+      "unattempted_tasks": null,
+      "deferred_tasks": null,
+      "reason": null,
+      "updated_epoch": 1793968394.3580563
+    },
+    "regions/chicago/c2-workload-stress": {
+      "successful_tasks": 180,
+      "goal": 1800,
+      "state": "pending",
+      "unattempted_tasks": 1556,
+      "deferred_tasks": 4,
+      "reason": null,
+      "updated_epoch": 1794361990.2621958
+    },
+    "regions/chicago/cross-region-reference": {
+      "successful_tasks": 480,
+      "goal": 480,
+      "state": "complete",
+      "unattempted_tasks": 0,
+      "deferred_tasks": 0,
+      "reason": null,
+      "updated_epoch": 1794284117.2303102
+    },
+    "regions/chicago/c4-steady-session": {
+      "successful_tasks": 34,
+      "goal": 200,
+      "state": "pending",
+      "unattempted_tasks": 160,
+      "deferred_tasks": 1,
+      "reason": null,
+      "updated_epoch": 1794362851.9135778
+    },
+    "regions/chicago/c1-intervention": {
+      "successful_tasks": 1440,
+      "goal": 1440,
+      "state": "complete",
+      "unattempted_tasks": 0,
+      "deferred_tasks": 0,
+      "reason": null,
+      "updated_epoch": 1794331278.3398788
+    },
+    "regions/chicago/c3-carrier-family": {
+      "successful_tasks": 3198,
+      "goal": 4256,
+      "state": "running",
+      "unattempted_tasks": 834,
+      "deferred_tasks": 22,
+      "reason": null,
+      "updated_epoch": 1794364327.6538925
+    },
+    "regions/singapore/c2-pure-w1": {
+      "successful_tasks": 6489,
+      "goal": 6616,
+      "state": "pending",
+      "unattempted_tasks": 0,
+      "deferred_tasks": 23,
+      "reason": null,
+      "updated_epoch": 1794363201.797506
+    },
+    "regions/singapore/anchor-after": {
+      "successful_tasks": 80,
+      "goal": 80,
+      "state": "complete",
+      "unattempted_tasks": null,
+      "deferred_tasks": null,
+      "reason": null,
+      "updated_epoch": 1794018179.469887
+    },
+    "regions/singapore/anchor-before": {
+      "successful_tasks": 14,
+      "goal": 80,
+      "state": "needs_attention",
+      "unattempted_tasks": null,
+      "deferred_tasks": null,
+      "reason": "preparation: C1 already started; missing prior-anchor slots cannot be reconstructed retrospectively",
+      "updated_epoch": 1794189943.7323952
+    },
+    "regions/singapore/c2-workload-stress": {
+      "successful_tasks": 727,
+      "goal": 1800,
+      "state": "pending",
+      "unattempted_tasks": 923,
+      "deferred_tasks": 0,
+      "reason": null,
+      "updated_epoch": 1794362005.4614706
+    },
+    "regions/singapore/cross-region-reference": {
+      "successful_tasks": 480,
+      "goal": 480,
+      "state": "complete",
+      "unattempted_tasks": 0,
+      "deferred_tasks": 0,
+      "reason": null,
+      "updated_epoch": 1794284112.9341106
+    },
+    "regions/singapore/c4-steady-session": {
+      "successful_tasks": 31,
+      "goal": 200,
+      "state": "pending",
+      "unattempted_tasks": 160,
+      "deferred_tasks": 1,
+      "reason": null,
+      "updated_epoch": 1794362766.800374
+    },
+    "regions/singapore/c1-intervention": {
+      "successful_tasks": 1439,
+      "goal": 1440,
+      "state": "pending",
+      "unattempted_tasks": 0,
+      "deferred_tasks": 1,
+      "reason": null,
+      "updated_epoch": 1794359621.9743788
+    },
+    "regions/singapore/c3-carrier-family": {
+      "successful_tasks": 670,
+      "goal": 4256,
+      "state": "running",
+      "unattempted_tasks": 3514,
+      "deferred_tasks": 3,
+      "reason": null,
+      "updated_epoch": 1794364336.4977005
+    }
+  },
+  "new_success_since_repair": {
+    "regions/tokyo/c3-carrier-family": {
+      "count": 20,
+      "latest": {
+        "attempt_id": "tokyo-c3-carrier-family-i00737-tuic-pure-a01",
+        "status": 200,
+        "all_quality_checks": true,
+        "pcaps": 4,
+        "control_ssh_port": 22,
+        "collector_sha256": "ddd2784aa8bcbafcc15a81c403e4c686537a144a66da28f87142feadac410d3e"
+      }
+    },
+    "regions/chicago/c3-carrier-family": {
+      "count": 15,
+      "latest": {
+        "attempt_id": "chicago-c3-carrier-family-i03422-vless-reality-top-a01",
+        "status": 200,
+        "all_quality_checks": true,
+        "pcaps": 4,
+        "control_ssh_port": 22,
+        "collector_sha256": "ddd2784aa8bcbafcc15a81c403e4c686537a144a66da28f87142feadac410d3e"
+      }
+    },
+    "regions/singapore/c3-carrier-family": {
+      "count": 22,
+      "latest": {
+        "attempt_id": "singapore-c3-carrier-family-i00742-tuic-pure-a01",
+        "status": 200,
+        "all_quality_checks": true,
+        "pcaps": 4,
+        "control_ssh_port": 2222,
+        "collector_sha256": "ddd2784aa8bcbafcc15a81c403e4c686537a144a66da28f87142feadac410d3e"
+      }
+    }
+  },
+  "storage": {
+    "checked_epoch": 1794364317.8381538,
+    "root": "/mnt/data/zcx/Tor_crawl",
+    "allocated_bytes": 43153711104,
+    "allocated_GB": 43.154,
+    "limit_bytes": 90000000000,
+    "remaining_GB": 46.846,
+    "blocked": false,
+    "requested_absolute_max_bytes": 100000000000
+  },
+  "source_versions": {
+    "paper3_capture_queue.py": {
+      "before_sha256": "bf3d4171e77e2219301fec09d3725475594b6bb127767cc6f1002dc00e78655b",
+      "baseline_path": "/mnt/data/zcx/Tor_crawl/reports/scheduler-regression/baseline/paper3_capture_queue.py",
+      "after_sha256": "bf3d4171e77e2219301fec09d3725475594b6bb127767cc6f1002dc00e78655b"
+    },
+    "paper3_multiregion_campaign.py": {
+      "before_sha256": "31755dd34070732d62ef3087e251893e30bbab4e46ac566969e6f6f8ee7b4e9f",
+      "baseline_path": "/mnt/data/zcx/Tor_crawl/reports/scheduler-regression/baseline/31755dd34070732d62ef3087e251893e30bbab4e46ac566969e6f6f8ee7b4e9f-paper3_multiregion_campaign.py",
+      "after_sha256": "1e237d90cd0f8582e9e22169a91c196229965b34343c5731192ad33f33ee524c"
+    },
+    "paper3_region_worker.py": {
+      "before_sha256": "e49f1bab1cd9d0f27c58a8ff7305678c8450c70c93f5db000c8b0a705496ec56",
+      "baseline_path": "/mnt/data/zcx/Tor_crawl/reports/scheduler-regression/baseline/e49f1bab1cd9d0f27c58a8ff7305678c8450c70c93f5db000c8b0a705496ec56-paper3_region_worker.py",
+      "after_sha256": "e49f1bab1cd9d0f27c58a8ff7305678c8450c70c93f5db000c8b0a705496ec56"
+    },
+    "paper3_regional_capture.py": {
+      "before_sha256": "77e65466ea24e2b2bb6718183905e748190853c8ffae7323b904ab4a5de71d28",
+      "baseline_path": "/mnt/data/zcx/Tor_crawl/reports/scheduler-regression/baseline/77e65466ea24e2b2bb6718183905e748190853c8ffae7323b904ab4a5de71d28-paper3_regional_capture.py",
+      "after_sha256": "ddd2784aa8bcbafcc15a81c403e4c686537a144a66da28f87142feadac410d3e"
+    },
+    "test_paper3_capture_queue.py": {
+      "before_sha256": "0f976049a401cf6ad1965c87aaf0f02df735875089de5f86b6bd128c0c001775",
+      "baseline_path": "/mnt/data/zcx/Tor_crawl/reports/scheduler-regression/baseline/0f976049a401cf6ad1965c87aaf0f02df735875089de5f86b6bd128c0c001775-test_paper3_capture_queue.py",
+      "after_sha256": "f9639ac8d5fe9b5062e6837edc401f18ce219e2766dd2572d18dc83dfe077356"
+    },
+    "test_paper3_control_retries.py": {
+      "before_sha256": "15617c6e665404bc78f9b27c95f96b3e881033b84af2e7ad26049f60ebecbb74",
+      "baseline_path": "/mnt/data/zcx/Tor_crawl/reports/scheduler-regression/baseline/15617c6e665404bc78f9b27c95f96b3e881033b84af2e7ad26049f60ebecbb74-test_paper3_control_retries.py",
+      "after_sha256": "15617c6e665404bc78f9b27c95f96b3e881033b84af2e7ad26049f60ebecbb74"
+    }
+  },
+  "historical_before_anchor_shortfall": 66,
+  "throughput_diagnosis": {
+    "baseline_window_start": "2026-11-10T17:00:00+08:00",
+    "baseline_window_end": "2026-11-11T10:11:37+08:00",
+    "network_outage_start": "2026-11-10T13:52:46+08:00",
+    "network_recovered": "2026-11-10T16:29:46+08:00",
+    "baseline_phase_wall_hours": {
+      "c3-carrier-family": 4.12,
+      "c2-workload-stress": 7.5,
+      "c4-steady-session": 3.72,
+      "c2-pure-w1": 1.71
+    },
+    "baseline_c3_attempts": 1632,
+    "baseline_c3_successes": 1499,
+    "chicago_W3_remote_mean_wait_seconds": 51.32,
+    "chicago_W3_remote_mean_transfer_seconds": 2.48,
+    "identified_causes": [
+      "old regional recovery stalls",
+      "gateway authentication expired",
+      "long-workload rotation dominated wall time",
+      "separate remote-view drain transactions"
+    ],
+    "implemented_repairs": [
+      "fresh C3 slots take priority",
+      "both remote PCAP views drain in one task-level exclusive window"
+    ],
+    "remaining_external_failures": [
+      "HTTP rejection",
+      "application timeouts",
+      "W2 pages with no usable same-origin resources"
+    ]
+  }
+}

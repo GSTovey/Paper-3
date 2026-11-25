@@ -1,0 +1,19 @@
+{
+  "status": "complete",
+  "completed_at": "2026-11-24T05:24:46.387615+00:00",
+  "contexts_per_phase": 144,
+  "phases": [
+    "primary",
+    "relative"
+  ],
+  "outputs_sha256": {
+    "metrics.csv": "7c39aeb2a00c2de28c213272727fb02cd0b0bfdb43d97087b9e267195e5dbdd1",
+    "comparison.csv": "c04fd07be5f13b4e29933a7e8a29bfd3b27e9e0a4d284cb19d45b519f71ef9f3",
+    "environment_comparison.csv": "5b70a9ad0cfe7bd93e1166964288d7c26f61685a138860adad7048c5dd82af37",
+    "selection_log.jsonl": "4520ec8949bbf539271d4e15ee70cb51e2dbc4b05cfd9a38bd7848d4d8515032",
+    "tail_trace.jsonl": "f0eb4a366472c7c87e2d00f1fbfef31df8539bd8a7dc959ab1257569df48413f",
+    "summary.json": "5717a8655bcf3693588881157f68da1cac444b3b3c40975e0ba291a12aabc837",
+    "handoff.md": "3a58a492f380e3a0d78f3215f4d6f62ab30edfde1b857d35008ef7531e9f4d27"
+  },
+  "sealed_inputs_used": false
+}

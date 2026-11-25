@@ -1,0 +1,1452 @@
+{
+  "verified_at": "2026-11-24T06:39:12.507718+00:00",
+  "remote_snapshot_at": "2026-11-24T06:33:31.047892+00:00",
+  "run_id": "paper3-m1-20261123T090709Z",
+  "files": 144,
+  "mapped_bytes": 39692345,
+  "all_file_sha256_match": true,
+  "compressed_sources_sha256_match": true,
+  "final_results": true,
+  "files_mapping": [
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/main-experiments/paper3-m1-20261123T090709Z/protocol.json",
+      "local_relative": "G1/protocol.json",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/protocol.json",
+      "remote_sha256": "49b6ee6d1046daad51c1705d6debe7785952966e37226b456f5cceeabd58b7c3",
+      "remote_bytes": 2971,
+      "mapped_sha256": "49b6ee6d1046daad51c1705d6debe7785952966e37226b456f5cceeabd58b7c3",
+      "mapped_bytes": 2971,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/main-experiments/paper3-m1-20261123T090709Z/recovery_protocol.json",
+      "local_relative": "G1/recovery_protocol.json",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/recovery_protocol.json",
+      "remote_sha256": "6dc72d2beaf970f90fb6ae1d90a80d8eb0f027a6ad6a7a223cb002ca7911bbc0",
+      "remote_bytes": 14593,
+      "mapped_sha256": "6dc72d2beaf970f90fb6ae1d90a80d8eb0f027a6ad6a7a223cb002ca7911bbc0",
+      "mapped_bytes": 14593,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/main-experiments/paper3-m1-20261123T090709Z/relative_protocol.json",
+      "local_relative": "G1/relative_protocol.json",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/relative_protocol.json",
+      "remote_sha256": "84e64d2c2d405b24cc194ac47d0fb63a7c2971c6e689d8a2b042330cf489508d",
+      "remote_bytes": 735,
+      "mapped_sha256": "84e64d2c2d405b24cc194ac47d0fb63a7c2971c6e689d8a2b042330cf489508d",
+      "mapped_bytes": 735,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/main-experiments/paper3-m1-20261123T090709Z/g1_primary_gate.json",
+      "local_relative": "G1/g1_primary_gate.json",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/g1_primary_gate.json",
+      "remote_sha256": "61b047901dc8675d9d74ad224e97fbdd740adcae2b574b19c5a7d749775d054d",
+      "remote_bytes": 2398,
+      "mapped_sha256": "61b047901dc8675d9d74ad224e97fbdd740adcae2b574b19c5a7d749775d054d",
+      "mapped_bytes": 2398,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/main-experiments/paper3-m1-20261123T090709Z/threshold_sensitivity.json",
+      "local_relative": "G1/threshold_sensitivity.json",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/threshold_sensitivity.json",
+      "remote_sha256": "ecda4e687292f1378e075c181ddf66afd8fee472d72a8d79edd71e97e4a4964a",
+      "remote_bytes": 5665,
+      "mapped_sha256": "ecda4e687292f1378e075c181ddf66afd8fee472d72a8d79edd71e97e4a4964a",
+      "mapped_bytes": 5665,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/main-experiments/paper3-m1-20261123T090709Z/threshold_sensitivity_by_environment.csv",
+      "local_relative": "G1/threshold_sensitivity_by_environment.csv",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/threshold_sensitivity_by_environment.csv",
+      "remote_sha256": "9557cb8e36369e47a8ee936acff482f0ba73692327dd965c0d628e38eebd6ad1",
+      "remote_bytes": 85545,
+      "mapped_sha256": "9557cb8e36369e47a8ee936acff482f0ba73692327dd965c0d628e38eebd6ad1",
+      "mapped_bytes": 85545,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/main-experiments/paper3-m1-20261123T090709Z/comparison-primary.csv",
+      "local_relative": "G1/comparison-primary.csv",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/comparison-primary.csv",
+      "remote_sha256": "a98b6b416048faa6f99ffd5ac30bd1c9dd64fb40ced88a0e74307627bb1364df",
+      "remote_bytes": 41548,
+      "mapped_sha256": "a98b6b416048faa6f99ffd5ac30bd1c9dd64fb40ced88a0e74307627bb1364df",
+      "mapped_bytes": 41548,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/main-experiments/paper3-m1-20261123T090709Z/environment_comparison-primary.csv",
+      "local_relative": "G1/environment_comparison-primary.csv",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/environment_comparison-primary.csv",
+      "remote_sha256": "ee26cac3015135613821cd04288984209539d016bb783b768c96bae92e1e1dee",
+      "remote_bytes": 934728,
+      "mapped_sha256": "ee26cac3015135613821cd04288984209539d016bb783b768c96bae92e1e1dee",
+      "mapped_bytes": 934728,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/main-experiments/paper3-m1-20261123T090709Z/summary-primary.json",
+      "local_relative": "G1/summary-primary.json",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/summary-primary.json",
+      "remote_sha256": "6b3b4bfff54b6a48db7cb8e51d7e56f8d93c4617bfc568ba8d0f8006ebb580d0",
+      "remote_bytes": 87235,
+      "mapped_sha256": "6b3b4bfff54b6a48db7cb8e51d7e56f8d93c4617bfc568ba8d0f8006ebb580d0",
+      "mapped_bytes": 87235,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/main-experiments/paper3-m1-20261123T090709Z/metrics-primary.jsonl.gz",
+      "local_relative": "G1/metrics-primary.jsonl.gz",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/metrics-primary.jsonl.gz",
+      "remote_sha256": "0b32bfd3a5b38aa43a28e76df882ad04b865dacb30da6ef67a05948274026283",
+      "remote_bytes": 9123441,
+      "mapped_sha256": "0b32bfd3a5b38aa43a28e76df882ad04b865dacb30da6ef67a05948274026283",
+      "mapped_bytes": 9123441,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/main-experiments/paper3-m1-20261123T090709Z/selection-primary.jsonl.gz",
+      "local_relative": "G1/selection-primary.jsonl.gz",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/selection-primary.jsonl.gz",
+      "remote_sha256": "0881f87a5a34d0dae6c3657573aa6763876109d0addd8cc5b0e3c90248e7f5bd",
+      "remote_bytes": 300697,
+      "mapped_sha256": "0881f87a5a34d0dae6c3657573aa6763876109d0addd8cc5b0e3c90248e7f5bd",
+      "mapped_bytes": 300697,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/main-experiments/paper3-m1-20261123T090709Z/tail-trace-primary.jsonl.gz",
+      "local_relative": "G1/tail-trace-primary.jsonl.gz",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/tail-trace-primary.jsonl.gz",
+      "remote_sha256": "219e89826033f6a10d58e8c54e672f162624ed33d4da4b988db946e67334be2c",
+      "remote_bytes": 1268075,
+      "mapped_sha256": "219e89826033f6a10d58e8c54e672f162624ed33d4da4b988db946e67334be2c",
+      "mapped_bytes": 1268075,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/main-experiments/paper3-m1-20261123T090709Z/primary_counts_receipt.json",
+      "local_relative": "G1/primary_counts_receipt.json",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/primary_counts_receipt.json",
+      "remote_sha256": "f17a1bf8a43d44462222e556f510fbcf5eefd904bf440ddff64f7433b168b88b",
+      "remote_bytes": 987,
+      "mapped_sha256": "f17a1bf8a43d44462222e556f510fbcf5eefd904bf440ddff64f7433b168b88b",
+      "mapped_bytes": 987,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/main-experiments/paper3-m1-20261123T090709Z/integrity_audit.json",
+      "local_relative": "G1/integrity_audit.json",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/integrity_audit.json",
+      "remote_sha256": "02c608cc188a58a98df8721f13545ac5f720c2a603e173872575a3c178d9bb0c",
+      "remote_bytes": 335,
+      "mapped_sha256": "02c608cc188a58a98df8721f13545ac5f720c2a603e173872575a3c178d9bb0c",
+      "mapped_bytes": 335,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/main-experiments/paper3-m1-20261123T090709Z/completion_audit.json",
+      "local_relative": "G1/completion_audit.json",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/completion_audit.json",
+      "remote_sha256": "a452cc2c5a4027526973936448b09899130600a4edc756ed207ca4793b276446",
+      "remote_bytes": 5130,
+      "mapped_sha256": "a452cc2c5a4027526973936448b09899130600a4edc756ed207ca4793b276446",
+      "mapped_bytes": 5130,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/main-experiments/paper3-m1-20261123T090709Z/method_coverage.csv",
+      "local_relative": "G1/method_coverage.csv",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/method_coverage.csv",
+      "remote_sha256": "8b200692ce32bb357d69f4251007a371ee5b3313c84bea246a23eafcd4313502",
+      "remote_bytes": 7884,
+      "mapped_sha256": "8b200692ce32bb357d69f4251007a371ee5b3313c84bea246a23eafcd4313502",
+      "mapped_bytes": 7884,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/main-experiments/paper3-m1-20261123T090709Z/cpu_results_audit.json",
+      "local_relative": "G1/cpu_results_audit.json",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/cpu_results_audit.json",
+      "remote_sha256": "cee5342ee7dd9048dfd0824533d0d79a50f23dbeb136a1a529fbb5ae3ede35f9",
+      "remote_bytes": 3777,
+      "mapped_sha256": "cee5342ee7dd9048dfd0824533d0d79a50f23dbeb136a1a529fbb5ae3ede35f9",
+      "mapped_bytes": 3777,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/main-experiments/paper3-m1-20261123T090709Z/all_workstreams_complete.json",
+      "local_relative": "G1/all_workstreams_complete.json",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/all_workstreams_complete.json",
+      "remote_sha256": "d679373eccd3d0ec99a17a4dd1af3b847e095c83e06e24698d26deb7be4fe37a",
+      "remote_bytes": 4621,
+      "mapped_sha256": "d679373eccd3d0ec99a17a4dd1af3b847e095c83e06e24698d26deb7be4fe37a",
+      "mapped_bytes": 4621,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/main-experiments/paper3-m1-20261123T090709Z/metrics.csv.gz",
+      "local_relative": "G1/metrics.csv.gz",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/metrics.csv",
+      "remote_sha256": "7c39aeb2a00c2de28c213272727fb02cd0b0bfdb43d97087b9e267195e5dbdd1",
+      "remote_bytes": 53011442,
+      "mapped_sha256": "5cbd7ae3db6a1af3e7c4464726520a3a0b2070250312d1277dd032e9f18f7055",
+      "mapped_bytes": 4724673,
+      "encoding": "gzip"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/main-experiments/paper3-m1-20261123T090709Z/comparison.csv",
+      "local_relative": "G1/comparison.csv",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/comparison.csv",
+      "remote_sha256": "c04fd07be5f13b4e29933a7e8a29bfd3b27e9e0a4d284cb19d45b519f71ef9f3",
+      "remote_bytes": 71272,
+      "mapped_sha256": "c04fd07be5f13b4e29933a7e8a29bfd3b27e9e0a4d284cb19d45b519f71ef9f3",
+      "mapped_bytes": 71272,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/main-experiments/paper3-m1-20261123T090709Z/environment_comparison.csv",
+      "local_relative": "G1/environment_comparison.csv",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/environment_comparison.csv",
+      "remote_sha256": "5b70a9ad0cfe7bd93e1166964288d7c26f61685a138860adad7048c5dd82af37",
+      "remote_bytes": 1445583,
+      "mapped_sha256": "5b70a9ad0cfe7bd93e1166964288d7c26f61685a138860adad7048c5dd82af37",
+      "mapped_bytes": 1445583,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/main-experiments/paper3-m1-20261123T090709Z/summary.json",
+      "local_relative": "G1/summary.json",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/summary.json",
+      "remote_sha256": "5717a8655bcf3693588881157f68da1cac444b3b3c40975e0ba291a12aabc837",
+      "remote_bytes": 190924,
+      "mapped_sha256": "5717a8655bcf3693588881157f68da1cac444b3b3c40975e0ba291a12aabc837",
+      "mapped_bytes": 190924,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/main-experiments/paper3-m1-20261123T090709Z/selection_log.jsonl.gz",
+      "local_relative": "G1/selection_log.jsonl.gz",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/selection_log.jsonl",
+      "remote_sha256": "4520ec8949bbf539271d4e15ee70cb51e2dbc4b05cfd9a38bd7848d4d8515032",
+      "remote_bytes": 9663778,
+      "mapped_sha256": "c7e4efd29656a9508ddc98a499ff21601b13e45605228c2407b55abdcab3c25f",
+      "mapped_bytes": 466503,
+      "encoding": "gzip"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/main-experiments/paper3-m1-20261123T090709Z/tail_trace.jsonl.gz",
+      "local_relative": "G1/tail_trace.jsonl.gz",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/tail_trace.jsonl",
+      "remote_sha256": "f0eb4a366472c7c87e2d00f1fbfef31df8539bd8a7dc959ab1257569df48413f",
+      "remote_bytes": 18683138,
+      "mapped_sha256": "198dfc4ea6b639ae21473cab3462d07a81b7c0c214a3300fd5c6f46d54c9386f",
+      "mapped_bytes": 2164001,
+      "encoding": "gzip"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/main-experiments/paper3-m1-20261123T090709Z/handoff.md",
+      "local_relative": "G1/handoff.md",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/handoff.md",
+      "remote_sha256": "3a58a492f380e3a0d78f3215f4d6f62ab30edfde1b857d35008ef7531e9f4d27",
+      "remote_bytes": 1279,
+      "mapped_sha256": "3a58a492f380e3a0d78f3215f4d6f62ab30edfde1b857d35008ef7531e9f4d27",
+      "mapped_bytes": 1279,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/main-experiments/paper3-m1-20261123T090709Z/complete.json",
+      "local_relative": "G1/complete.json",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/complete.json",
+      "remote_sha256": "aa3c1582b23a7defa30ae597030d16345fe77aa14aef9b6a91d4aac0f9122e95",
+      "remote_bytes": 856,
+      "mapped_sha256": "aa3c1582b23a7defa30ae597030d16345fe77aa14aef9b6a91d4aac0f9122e95",
+      "mapped_bytes": 856,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/source/evaluation/paper3_frozen_checkpoint.py",
+      "local_relative": "source/source/evaluation/paper3_frozen_checkpoint.py",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/source/evaluation/paper3_frozen_checkpoint.py",
+      "remote_sha256": "236be2d87c04b7e453c8360989b6ad29f7c2aad80dbd609de1234c0454ad26df",
+      "remote_bytes": 7328,
+      "mapped_sha256": "236be2d87c04b7e453c8360989b6ad29f7c2aad80dbd609de1234c0454ad26df",
+      "mapped_bytes": 7328,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/source/evaluation/paper3_m0_prime_capture_qa.py",
+      "local_relative": "source/source/evaluation/paper3_m0_prime_capture_qa.py",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/source/evaluation/paper3_m0_prime_capture_qa.py",
+      "remote_sha256": "277ea0252d834bd0a0996f6e69267bafab0e0eb9a65bdaf4f8ac23e9cfcb4869",
+      "remote_bytes": 10673,
+      "mapped_sha256": "277ea0252d834bd0a0996f6e69267bafab0e0eb9a65bdaf4f8ac23e9cfcb4869",
+      "mapped_bytes": 10673,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/source/evaluation/paper3_m0_prime_data.py",
+      "local_relative": "source/source/evaluation/paper3_m0_prime_data.py",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/source/evaluation/paper3_m0_prime_data.py",
+      "remote_sha256": "4daa13c4b5d4846122621b95079b6e9aebfbc21d20a43fb8091bfc122a7e04a2",
+      "remote_bytes": 24447,
+      "mapped_sha256": "4daa13c4b5d4846122621b95079b6e9aebfbc21d20a43fb8091bfc122a7e04a2",
+      "mapped_bytes": 24447,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/source/evaluation/paper3_m0_prime_preflight.py",
+      "local_relative": "source/source/evaluation/paper3_m0_prime_preflight.py",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/source/evaluation/paper3_m0_prime_preflight.py",
+      "remote_sha256": "f2a89ede121991961eb8a173264171c896ba9af69fe576104c229df18b1516b3",
+      "remote_bytes": 5559,
+      "mapped_sha256": "f2a89ede121991961eb8a173264171c896ba9af69fe576104c229df18b1516b3",
+      "mapped_bytes": 5559,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/source/evaluation/paper3_m0_prime_protocol.py",
+      "local_relative": "source/source/evaluation/paper3_m0_prime_protocol.py",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/source/evaluation/paper3_m0_prime_protocol.py",
+      "remote_sha256": "edf8cbe6969d7695c8de62d0cc9cf459528e08158cef75b042bd471381a49217",
+      "remote_bytes": 6432,
+      "mapped_sha256": "edf8cbe6969d7695c8de62d0cc9cf459528e08158cef75b042bd471381a49217",
+      "mapped_bytes": 6432,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/source/evaluation/paper3_m1_threshold_audit.py",
+      "local_relative": "source/source/evaluation/paper3_m1_threshold_audit.py",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/source/evaluation/paper3_m1_threshold_audit.py",
+      "remote_sha256": "aca17ffd8e929c9fd4d6562942794574f578293295f782c371f6e39491e5b109",
+      "remote_bytes": 7322,
+      "mapped_sha256": "aca17ffd8e929c9fd4d6562942794574f578293295f782c371f6e39491e5b109",
+      "mapped_bytes": 7322,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/source/evaluation/paper3_supplement_sites.py",
+      "local_relative": "source/source/evaluation/paper3_supplement_sites.py",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/source/evaluation/paper3_supplement_sites.py",
+      "remote_sha256": "c8de2a367c2a16ae622acd0ba7d74ad71d56c16a6c1a0b43b5885ee1a5350a97",
+      "remote_bytes": 4994,
+      "mapped_sha256": "c8de2a367c2a16ae622acd0ba7d74ad71d56c16a6c1a0b43b5885ee1a5350a97",
+      "mapped_bytes": 4994,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/source/evaluation/run_m0_baselines.py",
+      "local_relative": "source/source/evaluation/run_m0_baselines.py",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/source/evaluation/run_m0_baselines.py",
+      "remote_sha256": "d8b609ca674f7462917589b07d69cf62110e376697398f91a92d1d4b9143e57c",
+      "remote_bytes": 20947,
+      "mapped_sha256": "d8b609ca674f7462917589b07d69cf62110e376697398f91a92d1d4b9143e57c",
+      "mapped_bytes": 20947,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/source/evaluation/run_m0_prime.py",
+      "local_relative": "source/source/evaluation/run_m0_prime.py",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/source/evaluation/run_m0_prime.py",
+      "remote_sha256": "e2f3edb1ee7d83cca1c1065096082d58f9d2a19411cb44edcd32a69dfbc7fb6a",
+      "remote_bytes": 18639,
+      "mapped_sha256": "e2f3edb1ee7d83cca1c1065096082d58f9d2a19411cb44edcd32a69dfbc7fb6a",
+      "mapped_bytes": 18639,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/source/evaluation/run_m1_protocol.py",
+      "local_relative": "source/source/evaluation/run_m1_protocol.py",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/source/evaluation/run_m1_protocol.py",
+      "remote_sha256": "98b3b960007b277a124c0a14f7f97441624e855b90a6ff862b855074f350c07e",
+      "remote_bytes": 16493,
+      "mapped_sha256": "98b3b960007b277a124c0a14f7f97441624e855b90a6ff862b855074f350c07e",
+      "mapped_bytes": 16493,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/source/evaluation/summarize_m0_prime.py",
+      "local_relative": "source/source/evaluation/summarize_m0_prime.py",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/source/evaluation/summarize_m0_prime.py",
+      "remote_sha256": "4f2630f273e418583ef39f8442619cdaa62ecbc599ac2e0c11cce5b694820c86",
+      "remote_bytes": 11209,
+      "mapped_sha256": "4f2630f273e418583ef39f8442619cdaa62ecbc599ac2e0c11cce5b694820c86",
+      "mapped_bytes": 11209,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/source/evaluation/test_m1_stratified_tail.py",
+      "local_relative": "source/source/evaluation/test_m1_stratified_tail.py",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/source/evaluation/test_m1_stratified_tail.py",
+      "remote_sha256": "48abab904a52552ae626be462dc10b376cd3c7d279251ec7c98acad323c5a344",
+      "remote_bytes": 2614,
+      "mapped_sha256": "48abab904a52552ae626be462dc10b376cd3c7d279251ec7c98acad323c5a344",
+      "mapped_bytes": 2614,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/source/evaluation/ws0_physical_data.py",
+      "local_relative": "source/source/evaluation/ws0_physical_data.py",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/source/evaluation/ws0_physical_data.py",
+      "remote_sha256": "b6acdc4066d6baa5a4b33a0498a81ee6a8e4eb0c62a304c7cb14cb5c21f31612",
+      "remote_bytes": 14945,
+      "mapped_sha256": "b6acdc4066d6baa5a4b33a0498a81ee6a8e4eb0c62a304c7cb14cb5c21f31612",
+      "mapped_bytes": 14945,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/source/models/m1_environment_tail.py",
+      "local_relative": "source/source/models/m1_environment_tail.py",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/source/models/m1_environment_tail.py",
+      "remote_sha256": "44e448e27eb0a92d35b92d567d25fc24f819cab8bc79c04481ab54090937fc40",
+      "remote_bytes": 5707,
+      "mapped_sha256": "44e448e27eb0a92d35b92d567d25fc24f819cab8bc79c04481ab54090937fc40",
+      "mapped_bytes": 5707,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/source/models/outer_gate_models.py",
+      "local_relative": "source/source/models/outer_gate_models.py",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/source/models/outer_gate_models.py",
+      "remote_sha256": "28bdbee6e40a797c6a6d450fb1b941e3c640db4404303ff8254c800b020a56ee",
+      "remote_bytes": 3559,
+      "mapped_sha256": "28bdbee6e40a797c6a6d450fb1b941e3c640db4404303ff8254c800b020a56ee",
+      "mapped_bytes": 3559,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/cpu-source/run_rq2_observer.py",
+      "local_relative": "source/cpu-source/run_rq2_observer.py",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/cpu-source/run_rq2_observer.py",
+      "remote_sha256": "04206d5c242b96bd71d62a243c8df485d82e3c40fcf55d22a5e56643c1af65a5",
+      "remote_bytes": 16711,
+      "mapped_sha256": "04206d5c242b96bd71d62a243c8df485d82e3c40fcf55d22a5e56643c1af65a5",
+      "mapped_bytes": 16711,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/cpu-source/run_rq2_observer_r1.py",
+      "local_relative": "source/cpu-source/run_rq2_observer_r1.py",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/cpu-source/run_rq2_observer_r1.py",
+      "remote_sha256": "ffda198a3fce21f5691d2f3f9277c9fbf59129a185eee5a75f9808c169499691",
+      "remote_bytes": 16727,
+      "mapped_sha256": "ffda198a3fce21f5691d2f3f9277c9fbf59129a185eee5a75f9808c169499691",
+      "mapped_bytes": 16727,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/cpu-source/run_target_recalibration.py",
+      "local_relative": "source/cpu-source/run_target_recalibration.py",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/cpu-source/run_target_recalibration.py",
+      "remote_sha256": "475afb3e3834b31e133733dfa46e01b825eb320ae77b6a985f6a64dc8423154b",
+      "remote_bytes": 20873,
+      "mapped_sha256": "475afb3e3834b31e133733dfa46e01b825eb320ae77b6a985f6a64dc8423154b",
+      "mapped_bytes": 20873,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/cpu-source/unlabeled_mixture_calibrator.py",
+      "local_relative": "source/cpu-source/unlabeled_mixture_calibrator.py",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/cpu-source/unlabeled_mixture_calibrator.py",
+      "remote_sha256": "0f6a1166cb607a90f2ea14ec74f900883049edb58d9c858eaed43d4676fe26c1",
+      "remote_bytes": 3115,
+      "mapped_sha256": "0f6a1166cb607a90f2ea14ec74f900883049edb58d9c858eaed43d4676fe26c1",
+      "mapped_bytes": 3115,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/recovery-source/audit_m1_completed_run.py",
+      "local_relative": "source/recovery-source/audit_m1_completed_run.py",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/recovery-source/audit_m1_completed_run.py",
+      "remote_sha256": "e08863dd8dbfd2857e3d98550e3d1fac235db9533454aced2fce986888e8886d",
+      "remote_bytes": 4779,
+      "mapped_sha256": "e08863dd8dbfd2857e3d98550e3d1fac235db9533454aced2fce986888e8886d",
+      "mapped_bytes": 4779,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/recovery-source/audit_m1_cpu_results.py",
+      "local_relative": "source/recovery-source/audit_m1_cpu_results.py",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/recovery-source/audit_m1_cpu_results.py",
+      "remote_sha256": "ffe0159bfd93a262c4ef121b3789703e193442e6fc8e5ffb78f0bee121d23189",
+      "remote_bytes": 10130,
+      "mapped_sha256": "ffe0159bfd93a262c4ef121b3789703e193442e6fc8e5ffb78f0bee121d23189",
+      "mapped_bytes": 10130,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/recovery-source/collect_m1_workstream_results.py",
+      "local_relative": "source/recovery-source/collect_m1_workstream_results.py",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/recovery-source/collect_m1_workstream_results.py",
+      "remote_sha256": "b27e0afa57b6ef1cb62e5d02621a54bdfbb8a2f9fb776f276618a2e477ddd835",
+      "remote_bytes": 7410,
+      "mapped_sha256": "b27e0afa57b6ef1cb62e5d02621a54bdfbb8a2f9fb776f276618a2e477ddd835",
+      "mapped_bytes": 7410,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/recovery-source/complete_m1_workstreams.py",
+      "local_relative": "source/recovery-source/complete_m1_workstreams.py",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/recovery-source/complete_m1_workstreams.py",
+      "remote_sha256": "b7098e1de1465742c05db2cadb9c1af8b98246f5de44b0e0936f77e70032b833",
+      "remote_bytes": 4692,
+      "mapped_sha256": "b7098e1de1465742c05db2cadb9c1af8b98246f5de44b0e0936f77e70032b833",
+      "mapped_bytes": 4692,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/recovery-source/export_m1_primary_counts.py",
+      "local_relative": "source/recovery-source/export_m1_primary_counts.py",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/recovery-source/export_m1_primary_counts.py",
+      "remote_sha256": "2b44b9c1f3fa109a38efde36a2445ec1e90b94c1708abe30cd28b2ed5472e4d3",
+      "remote_bytes": 2715,
+      "mapped_sha256": "2b44b9c1f3fa109a38efde36a2445ec1e90b94c1708abe30cd28b2ed5472e4d3",
+      "mapped_bytes": 2715,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/recovery-source/m1_supported_tail.py",
+      "local_relative": "source/recovery-source/m1_supported_tail.py",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/recovery-source/m1_supported_tail.py",
+      "remote_sha256": "35828e4347e9ff695886cc2e99b6f244ae446e4874a755978a3ff276b212936d",
+      "remote_bytes": 702,
+      "mapped_sha256": "35828e4347e9ff695886cc2e99b6f244ae446e4874a755978a3ff276b212936d",
+      "mapped_bytes": 702,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/recovery-source/open_sealed.py",
+      "local_relative": "source/recovery-source/open_sealed.py",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/recovery-source/open_sealed.py",
+      "remote_sha256": "eb88f85d8ca71bed43e0f4f691faeb622baade4dfc78f9bb9f2ae8a023ae314d",
+      "remote_bytes": 13957,
+      "mapped_sha256": "eb88f85d8ca71bed43e0f4f691faeb622baade4dfc78f9bb9f2ae8a023ae314d",
+      "mapped_bytes": 13957,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/recovery-source/run_m1_recovery.py",
+      "local_relative": "source/recovery-source/run_m1_recovery.py",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/recovery-source/run_m1_recovery.py",
+      "remote_sha256": "da13be9c2e937597a2a4553c4e501379d0f74f1e4d4cc664c0cd18bb1e94098b",
+      "remote_bytes": 17106,
+      "mapped_sha256": "da13be9c2e937597a2a4553c4e501379d0f74f1e4d4cc664c0cd18bb1e94098b",
+      "mapped_bytes": 17106,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/recovery-source/run_sealed_rehearsal.py",
+      "local_relative": "source/recovery-source/run_sealed_rehearsal.py",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/recovery-source/run_sealed_rehearsal.py",
+      "remote_sha256": "e6007b2f4739435d3d66a6cd5fe21c8a0fd471e4b713dbbe82b827ed7e8ceaa8",
+      "remote_bytes": 7571,
+      "mapped_sha256": "e6007b2f4739435d3d66a6cd5fe21c8a0fd471e4b713dbbe82b827ed7e8ceaa8",
+      "mapped_bytes": 7571,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/recovery-source/summarize_m1_cpu_diagnostics.py",
+      "local_relative": "source/recovery-source/summarize_m1_cpu_diagnostics.py",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/recovery-source/summarize_m1_cpu_diagnostics.py",
+      "remote_sha256": "d844266ea929f78242c395997df8e5dd3480bd3ecce3cbfcdb2f29b06797e78b",
+      "remote_bytes": 5869,
+      "mapped_sha256": "d844266ea929f78242c395997df8e5dd3480bd3ecce3cbfcdb2f29b06797e78b",
+      "mapped_bytes": 5869,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/recovery-source/summarize_m1_primary_snapshot.py",
+      "local_relative": "source/recovery-source/summarize_m1_primary_snapshot.py",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/recovery-source/summarize_m1_primary_snapshot.py",
+      "remote_sha256": "609fcff6dd37314e9694475cd76340766b6cec9512f497838b0411f1e31bc228",
+      "remote_bytes": 17075,
+      "mapped_sha256": "609fcff6dd37314e9694475cd76340766b6cec9512f497838b0411f1e31bc228",
+      "mapped_bytes": 17075,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/recovery-source/summarize_m1_workstreams.py",
+      "local_relative": "source/recovery-source/summarize_m1_workstreams.py",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/recovery-source/summarize_m1_workstreams.py",
+      "remote_sha256": "7c255c69742b94e1783ca149816100acbce35f7c16b16b053709676dbdd467a8",
+      "remote_bytes": 18452,
+      "mapped_sha256": "7c255c69742b94e1783ca149816100acbce35f7c16b16b053709676dbdd467a8",
+      "mapped_bytes": 18452,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/recovery-source/test_m1_supported_tail.py",
+      "local_relative": "source/recovery-source/test_m1_supported_tail.py",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/recovery-source/test_m1_supported_tail.py",
+      "remote_sha256": "8aebba9b06e10e9fd2b5f871a381b866ed050eec25f65cd9e76a9421b6933b36",
+      "remote_bytes": 891,
+      "mapped_sha256": "8aebba9b06e10e9fd2b5f871a381b866ed050eec25f65cd9e76a9421b6933b36",
+      "mapped_bytes": 891,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/opening-source/crash-recovery/open_sealed.py",
+      "local_relative": "source/opening-source/crash-recovery/open_sealed.py",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/opening-source/crash-recovery/open_sealed.py",
+      "remote_sha256": "c53388905300e9dc3ea2783cdc6f6aca66511121b11b3641163d2e53eff3400c",
+      "remote_bytes": 15506,
+      "mapped_sha256": "c53388905300e9dc3ea2783cdc6f6aca66511121b11b3641163d2e53eff3400c",
+      "mapped_bytes": 15506,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/opening-source/crash-recovery/run_sealed_rehearsal.py",
+      "local_relative": "source/opening-source/crash-recovery/run_sealed_rehearsal.py",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/opening-source/crash-recovery/run_sealed_rehearsal.py",
+      "remote_sha256": "242f6cd7f06cae8a12f07a5851efe4ea081cac3c48483f945af7331b5eccf22c",
+      "remote_bytes": 7854,
+      "mapped_sha256": "242f6cd7f06cae8a12f07a5851efe4ea081cac3c48483f945af7331b5eccf22c",
+      "mapped_bytes": 7854,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/opening-source/crash-recovery/sealed_stage_runtime.py",
+      "local_relative": "source/opening-source/crash-recovery/sealed_stage_runtime.py",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/opening-source/crash-recovery/sealed_stage_runtime.py",
+      "remote_sha256": "02faf3531f17689366935b8591491c92237ccd5deeb0970299dc3b9f3f9a6708",
+      "remote_bytes": 5312,
+      "mapped_sha256": "02faf3531f17689366935b8591491c92237ccd5deeb0970299dc3b9f3f9a6708",
+      "mapped_bytes": 5312,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/opening-source/crash-recovery/validate_sealed_crash_recovery.py",
+      "local_relative": "source/opening-source/crash-recovery/validate_sealed_crash_recovery.py",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/opening-source/crash-recovery/validate_sealed_crash_recovery.py",
+      "remote_sha256": "110e58b1bb721503e258169134f9ed3da1c68e4de9469413dfcb234399bec2ff",
+      "remote_bytes": 10350,
+      "mapped_sha256": "110e58b1bb721503e258169134f9ed3da1c68e4de9469413dfcb234399bec2ff",
+      "mapped_bytes": 10350,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/opening-source/nonexecuted_altered_source.py",
+      "local_relative": "source/opening-source/nonexecuted_altered_source.py",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/opening-source/nonexecuted_altered_source.py",
+      "remote_sha256": "04eddafaca5c1b860368c82fa6ef0c5ffd18312bc7ad0ebfb1b5db0028ff3ce4",
+      "remote_bytes": 14820,
+      "mapped_sha256": "04eddafaca5c1b860368c82fa6ef0c5ffd18312bc7ad0ebfb1b5db0028ff3ce4",
+      "mapped_bytes": 14820,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/opening-source/open_sealed.py",
+      "local_relative": "source/opening-source/open_sealed.py",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/opening-source/open_sealed.py",
+      "remote_sha256": "9d318d1ed6ed5c615c3cb5fd7f944607d4d265265659186eb4e9f0b17f255422",
+      "remote_bytes": 14794,
+      "mapped_sha256": "9d318d1ed6ed5c615c3cb5fd7f944607d4d265265659186eb4e9f0b17f255422",
+      "mapped_bytes": 14794,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/opening-source/run_sealed_rehearsal.py",
+      "local_relative": "source/opening-source/run_sealed_rehearsal.py",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/opening-source/run_sealed_rehearsal.py",
+      "remote_sha256": "4a766cf9ab8020c0902c150cf5513102c16ec23d80681bc7b9af80988aa4a9c1",
+      "remote_bytes": 7806,
+      "mapped_sha256": "4a766cf9ab8020c0902c150cf5513102c16ec23d80681bc7b9af80988aa4a9c1",
+      "mapped_bytes": 7806,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/opening-source/sealed_output_tables.py",
+      "local_relative": "source/opening-source/sealed_output_tables.py",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/opening-source/sealed_output_tables.py",
+      "remote_sha256": "90778557a416016624e23410a9b55f75a5ff4943a8f18164fa6157e8e92ff635",
+      "remote_bytes": 4660,
+      "mapped_sha256": "90778557a416016624e23410a9b55f75a5ff4943a8f18164fa6157e8e92ff635",
+      "mapped_bytes": 4660,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/opening-source/validate_sealed_output_tables.py",
+      "local_relative": "source/opening-source/validate_sealed_output_tables.py",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/opening-source/validate_sealed_output_tables.py",
+      "remote_sha256": "9f434fa148f7806bedb9f7a6ac2b5abeabe1121738943378d8781723d236c915",
+      "remote_bytes": 7792,
+      "mapped_sha256": "9f434fa148f7806bedb9f7a6ac2b5abeabe1121738943378d8781723d236c915",
+      "mapped_bytes": 7792,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/launchers/acceptance.sh",
+      "local_relative": "source/launchers/acceptance.sh",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/acceptance.sh",
+      "remote_sha256": "947d368b7d7eb3112d67ecea61bc7aa40564cfe92a12617afc9d079dcf5f65ee",
+      "remote_bytes": 1898,
+      "mapped_sha256": "947d368b7d7eb3112d67ecea61bc7aa40564cfe92a12617afc9d079dcf5f65ee",
+      "mapped_bytes": 1898,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/launchers/closeout.sh",
+      "local_relative": "source/launchers/closeout.sh",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/closeout.sh",
+      "remote_sha256": "8660471ded95f5a897585e10ac7d2d4709d3af6b443c4a63857b8ac332b1de6b",
+      "remote_bytes": 1796,
+      "mapped_sha256": "8660471ded95f5a897585e10ac7d2d4709d3af6b443c4a63857b8ac332b1de6b",
+      "mapped_bytes": 1796,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/launchers/cpu-summary.sh",
+      "local_relative": "source/launchers/cpu-summary.sh",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/cpu-summary.sh",
+      "remote_sha256": "a047f565ed65a277cd8b8cf892faea0d3dbe2e3c5d276cd687c67b6a223fc429",
+      "remote_bytes": 1151,
+      "mapped_sha256": "a047f565ed65a277cd8b8cf892faea0d3dbe2e3c5d276cd687c67b6a223fc429",
+      "mapped_bytes": 1151,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/launchers/g2-m1.sh",
+      "local_relative": "source/launchers/g2-m1.sh",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/g2-m1.sh",
+      "remote_sha256": "c0211cb7cdc034c0ee2782c3c2b0230687655cee21ebe647a86ffaa0ae265932",
+      "remote_bytes": 1120,
+      "mapped_sha256": "c0211cb7cdc034c0ee2782c3c2b0230687655cee21ebe647a86ffaa0ae265932",
+      "mapped_bytes": 1120,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/launchers/g2.sh",
+      "local_relative": "source/launchers/g2.sh",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/g2.sh",
+      "remote_sha256": "87b917a40810028c943d0e2c707b481275d4d78ea6f2c4522d53d7b993324d0d",
+      "remote_bytes": 896,
+      "mapped_sha256": "87b917a40810028c943d0e2c707b481275d4d78ea6f2c4522d53d7b993324d0d",
+      "mapped_bytes": 896,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/launchers/g3-m1.sh",
+      "local_relative": "source/launchers/g3-m1.sh",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/g3-m1.sh",
+      "remote_sha256": "ff38e3977f81338b716fe1a6509ab37ae728f9d42b0151ccb2ccb4eaf25f0e83",
+      "remote_bytes": 1115,
+      "mapped_sha256": "ff38e3977f81338b716fe1a6509ab37ae728f9d42b0151ccb2ccb4eaf25f0e83",
+      "mapped_bytes": 1115,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/launchers/g3-r1.sh",
+      "local_relative": "source/launchers/g3-r1.sh",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/g3-r1.sh",
+      "remote_sha256": "835c135f539bc9781d30e33198bfe70697690192c04c59eb1d55e34ee7432cf4",
+      "remote_bytes": 898,
+      "mapped_sha256": "835c135f539bc9781d30e33198bfe70697690192c04c59eb1d55e34ee7432cf4",
+      "mapped_bytes": 898,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/launchers/g3.sh",
+      "local_relative": "source/launchers/g3.sh",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/g3.sh",
+      "remote_sha256": "52e4ad2406758a52290f95cf0677b959eb137099c65877a4e2c1ad545ce8c5e7",
+      "remote_bytes": 880,
+      "mapped_sha256": "52e4ad2406758a52290f95cf0677b959eb137099c65877a4e2c1ad545ce8c5e7",
+      "mapped_bytes": 880,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/launchers/g4-recovery.sh",
+      "local_relative": "source/launchers/g4-recovery.sh",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/g4-recovery.sh",
+      "remote_sha256": "5a4b27d0ec63fe440aeaa6d59499d07d92c492dd0de79b7b6ff5daa73587615b",
+      "remote_bytes": 1188,
+      "mapped_sha256": "5a4b27d0ec63fe440aeaa6d59499d07d92c492dd0de79b7b6ff5daa73587615b",
+      "mapped_bytes": 1188,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/launchers/g4-tables.sh",
+      "local_relative": "source/launchers/g4-tables.sh",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/g4-tables.sh",
+      "remote_sha256": "90d5717acc7347b619e17a6e44e9f2d7023f5f0e0e35440af81bfebbceaad1a1",
+      "remote_bytes": 1149,
+      "mapped_sha256": "90d5717acc7347b619e17a6e44e9f2d7023f5f0e0e35440af81bfebbceaad1a1",
+      "mapped_bytes": 1149,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/launchers/g4.sh",
+      "local_relative": "source/launchers/g4.sh",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/g4.sh",
+      "remote_sha256": "0370df5b89bacc38d646aee52f371f54f45955393189ad3086ba129a34ed5ca7",
+      "remote_bytes": 1133,
+      "mapped_sha256": "0370df5b89bacc38d646aee52f371f54f45955393189ad3086ba129a34ed5ca7",
+      "mapped_bytes": 1133,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/launchers/mapping-refresh.sh",
+      "local_relative": "source/launchers/mapping-refresh.sh",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/mapping-refresh.sh",
+      "remote_sha256": "661c03757fbf438d42d66db7ba14a2aaa17e9af18482a534f643bfc966120c5d",
+      "remote_bytes": 1336,
+      "mapped_sha256": "661c03757fbf438d42d66db7ba14a2aaa17e9af18482a534f643bfc966120c5d",
+      "mapped_bytes": 1336,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/launchers/relative.sh",
+      "local_relative": "source/launchers/relative.sh",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/relative.sh",
+      "remote_sha256": "daf14968146bccaf92872bf1fe6a540eae2828142add3aefd66e071f007d536f",
+      "remote_bytes": 1059,
+      "mapped_sha256": "daf14968146bccaf92872bf1fe6a540eae2828142add3aefd66e071f007d536f",
+      "mapped_bytes": 1059,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/launchers/summary-final.sh",
+      "local_relative": "source/launchers/summary-final.sh",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/summary-final.sh",
+      "remote_sha256": "dc2eb037cae097669b9700548493570b42da798bf7304aa9289f588264adffda",
+      "remote_bytes": 1309,
+      "mapped_sha256": "dc2eb037cae097669b9700548493570b42da798bf7304aa9289f588264adffda",
+      "mapped_bytes": 1309,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/launchers/summary-primary.sh",
+      "local_relative": "source/launchers/summary-primary.sh",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/summary-primary.sh",
+      "remote_sha256": "20b35dbbb39599ea94a67d32d888338239308ffbdaac68e2b8410c696d60a5b5",
+      "remote_bytes": 1066,
+      "mapped_sha256": "20b35dbbb39599ea94a67d32d888338239308ffbdaac68e2b8410c696d60a5b5",
+      "mapped_bytes": 1066,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/launchers/threshold.sh",
+      "local_relative": "source/launchers/threshold.sh",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/threshold.sh",
+      "remote_sha256": "d33d74f2540c36bfb4c8f7c5dd49e5e9bc138da46660b8a17696aa5d9d731e12",
+      "remote_bytes": 664,
+      "mapped_sha256": "d33d74f2540c36bfb4c8f7c5dd49e5e9bc138da46660b8a17696aa5d9d731e12",
+      "mapped_bytes": 664,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/launchers/train-recovery.sh",
+      "local_relative": "source/launchers/train-recovery.sh",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/train-recovery.sh",
+      "remote_sha256": "4a5c0c51cd6ca8a148726af4342f314b67cb3c84d39df2eb1781b3ac3879aa84",
+      "remote_bytes": 1070,
+      "mapped_sha256": "4a5c0c51cd6ca8a148726af4342f314b67cb3c84d39df2eb1781b3ac3879aa84",
+      "mapped_bytes": 1070,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/code/evaluation/paper3-m1-workstreams/launchers/train.sh",
+      "local_relative": "source/launchers/train.sh",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/train.sh",
+      "remote_sha256": "e14a81321960b8ab884febdd865258c303c38c19213f8520084c23ba9f3292fe",
+      "remote_bytes": 695,
+      "mapped_sha256": "e14a81321960b8ab884febdd865258c303c38c19213f8520084c23ba9f3292fe",
+      "mapped_bytes": 695,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g2-m0-prime/protocol.json",
+      "local_relative": "G2_M0/protocol.json",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g2-m0-prime/protocol.json",
+      "remote_sha256": "48738d9bcd39330c1c6b148f448a5f11035bdc17b90c74d3cd0bfb21ee98f509",
+      "remote_bytes": 1176,
+      "mapped_sha256": "48738d9bcd39330c1c6b148f448a5f11035bdc17b90c74d3cd0bfb21ee98f509",
+      "mapped_bytes": 1176,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g2-m0-prime/complete.json",
+      "local_relative": "G2_M0/complete.json",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g2-m0-prime/complete.json",
+      "remote_sha256": "816c8011c5325e29c88b737f4c6575a094bc9e56c1e8e089670e23bea4bf82bd",
+      "remote_bytes": 23853,
+      "mapped_sha256": "816c8011c5325e29c88b737f4c6575a094bc9e56c1e8e089670e23bea4bf82bd",
+      "mapped_bytes": 23853,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g2-m0-prime/handoff.md",
+      "local_relative": "G2_M0/handoff.md",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g2-m0-prime/handoff.md",
+      "remote_sha256": "126059b326aec3ef40ed8eb56ce1237cf1e043d39793801c4153c37a1db01296",
+      "remote_bytes": 203,
+      "mapped_sha256": "126059b326aec3ef40ed8eb56ce1237cf1e043d39793801c4153c37a1db01296",
+      "mapped_bytes": 203,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g2-m0-prime/deployment_decision.json",
+      "local_relative": "G2_M0/deployment_decision.json",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g2-m0-prime/deployment_decision.json",
+      "remote_sha256": "25fe00e60c06097e00038a047527203b696124f095c5ce345fc20656e6c04daf",
+      "remote_bytes": 20090,
+      "mapped_sha256": "25fe00e60c06097e00038a047527203b696124f095c5ce345fc20656e6c04daf",
+      "mapped_bytes": 20090,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g2-m0-prime/recalibration_metrics.csv.gz",
+      "local_relative": "G2_M0/recalibration_metrics.csv.gz",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g2-m0-prime/recalibration_metrics.csv",
+      "remote_sha256": "5c90d640ad00a524bdc56a74d2515023634d20d27018e8d9ee08cb0e00c1a87f",
+      "remote_bytes": 114204610,
+      "mapped_sha256": "57b17708f8a673168a1f19ecfbdede032003de9988ccfee603f2a28a29e5456b",
+      "mapped_bytes": 1939985,
+      "encoding": "gzip"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g2-m0-prime/c2_comparison.csv.gz",
+      "local_relative": "G2_M0/c2_comparison.csv.gz",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g2-m0-prime/c2_comparison.csv",
+      "remote_sha256": "01b50dc8f5dee08c1cbfa39cee3ecb6a72729949f2801484e67372a9b7b13585",
+      "remote_bytes": 16694676,
+      "mapped_sha256": "c194babfbd661c9f3b07e18096353352debf17bde8f741f8abdd077f1df73649",
+      "mapped_bytes": 725300,
+      "encoding": "gzip"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g2-m0-prime/comparison_receipt.json",
+      "local_relative": "G2_M0/comparison_receipt.json",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g2-m0-prime/comparison_receipt.json",
+      "remote_sha256": "17a3aecaa5569840ed879c549cd4722d8e85044010c4461fc47aba7083fa3d24",
+      "remote_bytes": 415,
+      "mapped_sha256": "17a3aecaa5569840ed879c549cd4722d8e85044010c4461fc47aba7083fa3d24",
+      "mapped_bytes": 415,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g2-m1/protocol.json",
+      "local_relative": "G2_M1/protocol.json",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g2-m1/protocol.json",
+      "remote_sha256": "180518c12db582cbd0fea0f08231f2addc8e5ebb28f10189f8b9aa05364b59c5",
+      "remote_bytes": 1158,
+      "mapped_sha256": "180518c12db582cbd0fea0f08231f2addc8e5ebb28f10189f8b9aa05364b59c5",
+      "mapped_bytes": 1158,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g2-m1/complete.json",
+      "local_relative": "G2_M1/complete.json",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g2-m1/complete.json",
+      "remote_sha256": "2c6ffdb21786d3d70f60fe366dde8b6897f30ba1e90a36945fa42dae64179649",
+      "remote_bytes": 23813,
+      "mapped_sha256": "2c6ffdb21786d3d70f60fe366dde8b6897f30ba1e90a36945fa42dae64179649",
+      "mapped_bytes": 23813,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g2-m1/handoff.md",
+      "local_relative": "G2_M1/handoff.md",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g2-m1/handoff.md",
+      "remote_sha256": "d2675f508f0676e849cca20fde1c1102828ef54e15bdeed8216fe58549d955df",
+      "remote_bytes": 197,
+      "mapped_sha256": "d2675f508f0676e849cca20fde1c1102828ef54e15bdeed8216fe58549d955df",
+      "mapped_bytes": 197,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g2-m1/deployment_decision.json",
+      "local_relative": "G2_M1/deployment_decision.json",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g2-m1/deployment_decision.json",
+      "remote_sha256": "1acd7f7bd47910acf807faf498550db29d3896938e34420afc3f2b971399743e",
+      "remote_bytes": 20048,
+      "mapped_sha256": "1acd7f7bd47910acf807faf498550db29d3896938e34420afc3f2b971399743e",
+      "mapped_bytes": 20048,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g2-m1/recalibration_metrics.csv.gz",
+      "local_relative": "G2_M1/recalibration_metrics.csv.gz",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g2-m1/recalibration_metrics.csv",
+      "remote_sha256": "1ec89e8fc446aa31d2d345b9c3e478d71a337ca3266a83d7ddd2a0351e794c7d",
+      "remote_bytes": 56315572,
+      "mapped_sha256": "36578996e378f24b8d07d450886be418ee56e8ea02fe3d2483a27da1ff92ade8",
+      "mapped_bytes": 934608,
+      "encoding": "gzip"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g3-r1-m0-prime/protocol.json",
+      "local_relative": "G3_M0/protocol.json",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g3-r1-m0-prime/protocol.json",
+      "remote_sha256": "618b7587417245966b09dd5c199d91334917a86f2a4d558939f8570f704d625d",
+      "remote_bytes": 1139,
+      "mapped_sha256": "618b7587417245966b09dd5c199d91334917a86f2a4d558939f8570f704d625d",
+      "mapped_bytes": 1139,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g3-r1-m0-prime/complete.json",
+      "local_relative": "G3_M0/complete.json",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g3-r1-m0-prime/complete.json",
+      "remote_sha256": "3e48f3fd86ed10ca59a0e1ee82038f2b65885759c767a0e4b5fddf97652e3428",
+      "remote_bytes": 647,
+      "mapped_sha256": "3e48f3fd86ed10ca59a0e1ee82038f2b65885759c767a0e4b5fddf97652e3428",
+      "mapped_bytes": 647,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g3-r1-m0-prime/handoff.md",
+      "local_relative": "G3_M0/handoff.md",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g3-r1-m0-prime/handoff.md",
+      "remote_sha256": "e48ff09ff96a26fbf50c3d42aaf9eac6232242073e8df3cb6347eb56c886aaca",
+      "remote_bytes": 515,
+      "mapped_sha256": "e48ff09ff96a26fbf50c3d42aaf9eac6232242073e8df3cb6347eb56c886aaca",
+      "mapped_bytes": 515,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g3-r1-m0-prime/rq2_metrics.csv.gz",
+      "local_relative": "G3_M0/rq2_metrics.csv.gz",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g3-r1-m0-prime/rq2_metrics.csv",
+      "remote_sha256": "6cc6c51c0d9fafc2ff5fbf27fc5d3526dcbd44ecce68af563e4e1086dbe80fe5",
+      "remote_bytes": 3412373,
+      "mapped_sha256": "3960fc280f65d3af64c58d603dc0ed80f48a954e5ef7432a7f33dd36c17fd519",
+      "mapped_bytes": 276400,
+      "encoding": "gzip"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g3-r1-m0-prime/limited_recall.csv.gz",
+      "local_relative": "G3_M0/limited_recall.csv.gz",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g3-r1-m0-prime/limited_recall.csv",
+      "remote_sha256": "05600c29138138fad209db45b3d7a6f8c244d4e1bb9da47dd7cad794de3bc31c",
+      "remote_bytes": 3723681,
+      "mapped_sha256": "bc7cf049a4d953b7211e3730ed018e3050ea4bf938e19928c54e7e5678df3cb6",
+      "mapped_bytes": 173470,
+      "encoding": "gzip"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g3-r1-m0-prime/session_delays.csv.gz",
+      "local_relative": "G3_M0/session_delays.csv.gz",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g3-r1-m0-prime/session_delays.csv.gz",
+      "remote_sha256": "b97931dfa7ec90c76174626e33c0824ac0b95ea9f3b722e497902fe049c53018",
+      "remote_bytes": 5295459,
+      "mapped_sha256": "b97931dfa7ec90c76174626e33c0824ac0b95ea9f3b722e497902fe049c53018",
+      "mapped_bytes": 5295459,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g3-r1-m0-prime/main_session_metrics.csv",
+      "local_relative": "G3_M0/main_session_metrics.csv",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g3-r1-m0-prime/main_session_metrics.csv",
+      "remote_sha256": "44f4aee514dcd61ebb81fe15f59d2eab31bad6643ee5cd9c2fdae73a1ed1afa4",
+      "remote_bytes": 37926,
+      "mapped_sha256": "44f4aee514dcd61ebb81fe15f59d2eab31bad6643ee5cd9c2fdae73a1ed1afa4",
+      "mapped_bytes": 37926,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g3-r1-m0-prime/main_flow_metrics.csv",
+      "local_relative": "G3_M0/main_flow_metrics.csv",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g3-r1-m0-prime/main_flow_metrics.csv",
+      "remote_sha256": "107852bc8cb25f237bbc116d2c6c96c7439b4fe0a61c7ccafd61ea9cefe53fb2",
+      "remote_bytes": 42244,
+      "mapped_sha256": "107852bc8cb25f237bbc116d2c6c96c7439b4fe0a61c7ccafd61ea9cefe53fb2",
+      "mapped_bytes": 42244,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g3-r1-m0-prime/main_limited_recall.csv",
+      "local_relative": "G3_M0/main_limited_recall.csv",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g3-r1-m0-prime/main_limited_recall.csv",
+      "remote_sha256": "927e8fe3302adbe9cd8793d2b130fe39e81f2b87876abdae8fb176ecaf6a210c",
+      "remote_bytes": 87209,
+      "mapped_sha256": "927e8fe3302adbe9cd8793d2b130fe39e81f2b87876abdae8fb176ecaf6a210c",
+      "mapped_bytes": 87209,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g3-r1-m0-prime/main_session_delays.csv.gz",
+      "local_relative": "G3_M0/main_session_delays.csv.gz",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g3-r1-m0-prime/main_session_delays.csv.gz",
+      "remote_sha256": "d934b560a30d1c6c902eaf3785f720456feb9c87cb776e6e777e4bd1cb4f026b",
+      "remote_bytes": 139824,
+      "mapped_sha256": "d934b560a30d1c6c902eaf3785f720456feb9c87cb776e6e777e4bd1cb4f026b",
+      "mapped_bytes": 139824,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g3-m1/protocol.json",
+      "local_relative": "G3_M1/protocol.json",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g3-m1/protocol.json",
+      "remote_sha256": "f2e205a44e5fc745ccc6377ce92d53ef5f647e317de6cab7e865c607ddc0baf5",
+      "remote_bytes": 1120,
+      "mapped_sha256": "f2e205a44e5fc745ccc6377ce92d53ef5f647e317de6cab7e865c607ddc0baf5",
+      "mapped_bytes": 1120,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g3-m1/complete.json",
+      "local_relative": "G3_M1/complete.json",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g3-m1/complete.json",
+      "remote_sha256": "f451bd26bef0c12ea60c8c0f0ec84c6cd24535a5549fb64bafd7a2768aaea4f7",
+      "remote_bytes": 485,
+      "mapped_sha256": "f451bd26bef0c12ea60c8c0f0ec84c6cd24535a5549fb64bafd7a2768aaea4f7",
+      "mapped_bytes": 485,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g3-m1/handoff.md",
+      "local_relative": "G3_M1/handoff.md",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g3-m1/handoff.md",
+      "remote_sha256": "d8319b88dcffb0dea922a7c368bfbb4d4cfa9c964d748e7068a554e1aa65204d",
+      "remote_bytes": 381,
+      "mapped_sha256": "d8319b88dcffb0dea922a7c368bfbb4d4cfa9c964d748e7068a554e1aa65204d",
+      "mapped_bytes": 381,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g3-m1/rq2_metrics.csv",
+      "local_relative": "G3_M1/rq2_metrics.csv",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g3-m1/rq2_metrics.csv",
+      "remote_sha256": "8b34c5966e584e119cd050cf97ee367a282f19e87d4fdbb6c1678e5124cc0559",
+      "remote_bytes": 1286073,
+      "mapped_sha256": "8b34c5966e584e119cd050cf97ee367a282f19e87d4fdbb6c1678e5124cc0559",
+      "mapped_bytes": 1286073,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g3-m1/limited_recall.csv",
+      "local_relative": "G3_M1/limited_recall.csv",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g3-m1/limited_recall.csv",
+      "remote_sha256": "468c6bf7d21046f5a9508418ecd05a81142a0a0097aa529a5239b251b5f02871",
+      "remote_bytes": 1375169,
+      "mapped_sha256": "468c6bf7d21046f5a9508418ecd05a81142a0a0097aa529a5239b251b5f02871",
+      "mapped_bytes": 1375169,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g3-m1/session_delays.csv.gz",
+      "local_relative": "G3_M1/session_delays.csv.gz",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g3-m1/session_delays.csv.gz",
+      "remote_sha256": "9662b0be668bf1bdd21549c20dd8fd59c1c710173a20af227a06e2af6a5559df",
+      "remote_bytes": 2130239,
+      "mapped_sha256": "9662b0be668bf1bdd21549c20dd8fd59c1c710173a20af227a06e2af6a5559df",
+      "mapped_bytes": 2130239,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g3-m1/main_session_metrics.csv",
+      "local_relative": "G3_M1/main_session_metrics.csv",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g3-m1/main_session_metrics.csv",
+      "remote_sha256": "2f53055939d13ff8703f0d771e0389e5ee54177d1a3fb5a832eed00c67af774b",
+      "remote_bytes": 14166,
+      "mapped_sha256": "2f53055939d13ff8703f0d771e0389e5ee54177d1a3fb5a832eed00c67af774b",
+      "mapped_bytes": 14166,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g3-m1/main_flow_metrics.csv",
+      "local_relative": "G3_M1/main_flow_metrics.csv",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g3-m1/main_flow_metrics.csv",
+      "remote_sha256": "f79d73732e728e467f17f23e1668413d02da6c4eaeaedf18f6081d935fdafc4a",
+      "remote_bytes": 15840,
+      "mapped_sha256": "f79d73732e728e467f17f23e1668413d02da6c4eaeaedf18f6081d935fdafc4a",
+      "mapped_bytes": 15840,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g3-m1/main_limited_recall.csv",
+      "local_relative": "G3_M1/main_limited_recall.csv",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g3-m1/main_limited_recall.csv",
+      "remote_sha256": "ba76c69e2d03a11313f42cf4b4d0793b91e50a2d295234ca5ae1a00fcc596a26",
+      "remote_bytes": 31868,
+      "mapped_sha256": "ba76c69e2d03a11313f42cf4b4d0793b91e50a2d295234ca5ae1a00fcc596a26",
+      "mapped_bytes": 31868,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g3-m1/main_session_delays.csv.gz",
+      "local_relative": "G3_M1/main_session_delays.csv.gz",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g3-m1/main_session_delays.csv.gz",
+      "remote_sha256": "fb4cca13625fb665b16fcf4c37a8893ca75937dcbd7129984d27cc8e7a5d40ca",
+      "remote_bytes": 55115,
+      "mapped_sha256": "fb4cca13625fb665b16fcf4c37a8893ca75937dcbd7129984d27cc8e7a5d40ca",
+      "mapped_bytes": 55115,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/protocol.json",
+      "local_relative": "G4/protocol.json",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/protocol.json",
+      "remote_sha256": "c442879a9293c601bc53951f258775a473a2bbeffee56f6e246190e1e427284e",
+      "remote_bytes": 2506,
+      "mapped_sha256": "c442879a9293c601bc53951f258775a473a2bbeffee56f6e246190e1e427284e",
+      "mapped_bytes": 2506,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/complete.json",
+      "local_relative": "G4/complete.json",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/complete.json",
+      "remote_sha256": "bc829e60eeab5195c3ae868469e5a0a749adb8752dc25073cf84c9dff555591b",
+      "remote_bytes": 863,
+      "mapped_sha256": "bc829e60eeab5195c3ae868469e5a0a749adb8752dc25073cf84c9dff555591b",
+      "mapped_bytes": 863,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/handoff.md",
+      "local_relative": "G4/handoff.md",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/handoff.md",
+      "remote_sha256": "28404b1f2be45c8e148664f53436fa25e7d8863dac188e8dba342c42fed2da11",
+      "remote_bytes": 389,
+      "mapped_sha256": "28404b1f2be45c8e148664f53436fa25e7d8863dac188e8dba342c42fed2da11",
+      "mapped_bytes": 389,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/negative_tests.json",
+      "local_relative": "G4/negative_tests.json",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/negative_tests.json",
+      "remote_sha256": "01cf6a8c7eaa40f5ab8a099b1e89b32228b11283dcb7619fad159f6bd80c9191",
+      "remote_bytes": 460,
+      "mapped_sha256": "01cf6a8c7eaa40f5ab8a099b1e89b32228b11283dcb7619fad159f6bd80c9191",
+      "mapped_bytes": 460,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/method_freeze.template.json",
+      "local_relative": "G4/method_freeze.template.json",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/method_freeze.template.json",
+      "remote_sha256": "56ba32465d2cc611869496555fc32c38ab4d46ec0293ab9fac15345b4f43b204",
+      "remote_bytes": 3711,
+      "mapped_sha256": "56ba32465d2cc611869496555fc32c38ab4d46ec0293ab9fac15345b4f43b204",
+      "mapped_bytes": 3711,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/output_tables_validation.json",
+      "local_relative": "G4/output_tables_validation.json",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/output_tables_validation.json",
+      "remote_sha256": "f9234628a711630ba87c6a84035d8f15f17cbd4ea506c2b9fff8927016ae82aa",
+      "remote_bytes": 1697,
+      "mapped_sha256": "f9234628a711630ba87c6a84035d8f15f17cbd4ea506c2b9fff8927016ae82aa",
+      "mapped_bytes": 1697,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/opening_source_manifest.json",
+      "local_relative": "G4/opening_source_manifest.json",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/opening_source_manifest.json",
+      "remote_sha256": "6f58ff22444ef05bd461c505a062d220e5a5294651a2e013dfd349bc9d488127",
+      "remote_bytes": 3755,
+      "mapped_sha256": "6f58ff22444ef05bd461c505a062d220e5a5294651a2e013dfd349bc9d488127",
+      "mapped_bytes": 3755,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/crash_recovery_validation.json",
+      "local_relative": "G4/crash_recovery_validation.json",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/crash_recovery_validation.json",
+      "remote_sha256": "5a057226aa3aabf7c041f42d152778cd25ba9b1ea4870cccc67928d0dbe25369",
+      "remote_bytes": 1697,
+      "mapped_sha256": "5a057226aa3aabf7c041f42d152778cd25ba9b1ea4870cccc67928d0dbe25369",
+      "mapped_bytes": 1697,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/rehearsal/opening_receipt.json.gz",
+      "local_relative": "G4/rehearsal/opening_receipt.json.gz",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/rehearsal/opening_receipt.json",
+      "remote_sha256": "6c60d837c2d354b58c5591d7f08be284c6881dcdc6c50bd65ed9c48a1cf93828",
+      "remote_bytes": 3025964,
+      "mapped_sha256": "a27e35aa09f3afff1320e5e494cae159a4d32e110f04d6a00d7ce413861a61f7",
+      "mapped_bytes": 1113939,
+      "encoding": "gzip"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/rehearsal/regression.json",
+      "local_relative": "G4/rehearsal/regression.json",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/rehearsal/regression.json",
+      "remote_sha256": "c05614d56b4571c308159c76322893bf4549b578035f98241a480d59d2744335",
+      "remote_bytes": 161,
+      "mapped_sha256": "c05614d56b4571c308159c76322893bf4549b578035f98241a480d59d2744335",
+      "mapped_bytes": 161,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/rehearsal/extraction_regression.json",
+      "local_relative": "G4/rehearsal/extraction_regression.json",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/rehearsal/extraction_regression.json",
+      "remote_sha256": "0fd8dbd89c9a81dcc16d35631530592f2c01c268ffdea301d1ecd5ee9c194ddd",
+      "remote_bytes": 109,
+      "mapped_sha256": "0fd8dbd89c9a81dcc16d35631530592f2c01c268ffdea301d1ecd5ee9c194ddd",
+      "mapped_bytes": 109,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/rehearsal/summary.json",
+      "local_relative": "G4/rehearsal/summary.json",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/rehearsal/summary.json",
+      "remote_sha256": "e899731d53750ad4fbeed9993825e6795e2db113cd126836a1e10f89b2465bb7",
+      "remote_bytes": 4828,
+      "mapped_sha256": "e899731d53750ad4fbeed9993825e6795e2db113cd126836a1e10f89b2465bb7",
+      "mapped_bytes": 4828,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/rehearsal/macro_worst_metrics.csv",
+      "local_relative": "G4/rehearsal/macro_worst_metrics.csv",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/rehearsal/macro_worst_metrics.csv",
+      "remote_sha256": "61370c79e38d902dc1edb0290d453fa7e8fe4d5e49c4e46f1e0c009528ac98cd",
+      "remote_bytes": 1734,
+      "mapped_sha256": "61370c79e38d902dc1edb0290d453fa7e8fe4d5e49c4e46f1e0c009528ac98cd",
+      "mapped_bytes": 1734,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/rehearsal/sealed_metrics.csv",
+      "local_relative": "G4/rehearsal/sealed_metrics.csv",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/rehearsal/sealed_metrics.csv",
+      "remote_sha256": "34a5a3ffeb565da21dc8de640de5905fb294a38ce09b688dccd22a7d66f03ae7",
+      "remote_bytes": 83871,
+      "mapped_sha256": "34a5a3ffeb565da21dc8de640de5905fb294a38ce09b688dccd22a7d66f03ae7",
+      "mapped_bytes": 83871,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/reporting-regression/regression.json",
+      "local_relative": "G4/reporting-regression/regression.json",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/reporting-regression/regression.json",
+      "remote_sha256": "c05614d56b4571c308159c76322893bf4549b578035f98241a480d59d2744335",
+      "remote_bytes": 161,
+      "mapped_sha256": "c05614d56b4571c308159c76322893bf4549b578035f98241a480d59d2744335",
+      "mapped_bytes": 161,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/reporting-regression/summary.json",
+      "local_relative": "G4/reporting-regression/summary.json",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/reporting-regression/summary.json",
+      "remote_sha256": "e899731d53750ad4fbeed9993825e6795e2db113cd126836a1e10f89b2465bb7",
+      "remote_bytes": 4828,
+      "mapped_sha256": "e899731d53750ad4fbeed9993825e6795e2db113cd126836a1e10f89b2465bb7",
+      "mapped_bytes": 4828,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/reporting-regression/macro_worst_metrics.csv",
+      "local_relative": "G4/reporting-regression/macro_worst_metrics.csv",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/reporting-regression/macro_worst_metrics.csv",
+      "remote_sha256": "61370c79e38d902dc1edb0290d453fa7e8fe4d5e49c4e46f1e0c009528ac98cd",
+      "remote_bytes": 1734,
+      "mapped_sha256": "61370c79e38d902dc1edb0290d453fa7e8fe4d5e49c4e46f1e0c009528ac98cd",
+      "mapped_bytes": 1734,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/reporting-regression/site_metrics.csv",
+      "local_relative": "G4/reporting-regression/site_metrics.csv",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/reporting-regression/site_metrics.csv",
+      "remote_sha256": "b72727c5430229f22d4593707ef3b24b0666d4d6e8f88207e6813395d106e68f",
+      "remote_bytes": 1427191,
+      "mapped_sha256": "b72727c5430229f22d4593707ef3b24b0666d4d6e8f88207e6813395d106e68f",
+      "mapped_bytes": 1427191,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/reporting-regression/confirmation_carrier_metrics.csv",
+      "local_relative": "G4/reporting-regression/confirmation_carrier_metrics.csv",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/reporting-regression/confirmation_carrier_metrics.csv",
+      "remote_sha256": "d84b1c241e630b1a0466580d206735b8f514cf03f8dcbdee47fa7c9b3d7ebcea",
+      "remote_bytes": 105553,
+      "mapped_sha256": "d84b1c241e630b1a0466580d206735b8f514cf03f8dcbdee47fa7c9b3d7ebcea",
+      "mapped_bytes": 105553,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/reporting-regression/confirmation_vs_development.csv",
+      "local_relative": "G4/reporting-regression/confirmation_vs_development.csv",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/reporting-regression/confirmation_vs_development.csv",
+      "remote_sha256": "aaa9a79dad6dee0889c4f9daa3648aa8112898c03521507cfe52c0f23a36d37f",
+      "remote_bytes": 116340,
+      "mapped_sha256": "aaa9a79dad6dee0889c4f9daa3648aa8112898c03521507cfe52c0f23a36d37f",
+      "mapped_bytes": 116340,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/reporting-regression/method_freeze.json",
+      "local_relative": "G4/reporting-regression/method_freeze.json",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/reporting-regression/method_freeze.json",
+      "remote_sha256": "e1526e2d21b6027529b9503475497381834c86bfc779b94a77d915ad2c2f5204",
+      "remote_bytes": 759237,
+      "mapped_sha256": "e1526e2d21b6027529b9503475497381834c86bfc779b94a77d915ad2c2f5204",
+      "mapped_bytes": 759237,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/recovery-validation/regression.json",
+      "local_relative": "G4/recovery-validation/regression.json",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/recovery-validation/regression.json",
+      "remote_sha256": "c05614d56b4571c308159c76322893bf4549b578035f98241a480d59d2744335",
+      "remote_bytes": 161,
+      "mapped_sha256": "c05614d56b4571c308159c76322893bf4549b578035f98241a480d59d2744335",
+      "mapped_bytes": 161,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/recovery-validation/summary.json",
+      "local_relative": "G4/recovery-validation/summary.json",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/recovery-validation/summary.json",
+      "remote_sha256": "e899731d53750ad4fbeed9993825e6795e2db113cd126836a1e10f89b2465bb7",
+      "remote_bytes": 4828,
+      "mapped_sha256": "e899731d53750ad4fbeed9993825e6795e2db113cd126836a1e10f89b2465bb7",
+      "mapped_bytes": 4828,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/recovery-validation/stage_3.json",
+      "local_relative": "G4/recovery-validation/stage_3.json",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/recovery-validation/stage_3.json",
+      "remote_sha256": "45e0374fac84e01ae2202992ce7244f194f583abddedad9afb5863c9c803068c",
+      "remote_bytes": 502,
+      "mapped_sha256": "45e0374fac84e01ae2202992ce7244f194f583abddedad9afb5863c9c803068c",
+      "mapped_bytes": 502,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/recovery-validation/stage_4.json",
+      "local_relative": "G4/recovery-validation/stage_4.json",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/recovery-validation/stage_4.json",
+      "remote_sha256": "d345fe2dba87d3671b20d5c561a4407f02e110246f6490d424a96bab50075075",
+      "remote_bytes": 594,
+      "mapped_sha256": "d345fe2dba87d3671b20d5c561a4407f02e110246f6490d424a96bab50075075",
+      "mapped_bytes": 594,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/recovery-validation/stage_5.json",
+      "local_relative": "G4/recovery-validation/stage_5.json",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/recovery-validation/stage_5.json",
+      "remote_sha256": "ee3d7f26db22497a0efcefd3eeb901638adfd5203d259942ddcce1cb92466e6b",
+      "remote_bytes": 284,
+      "mapped_sha256": "ee3d7f26db22497a0efcefd3eeb901638adfd5203d259942ddcce1cb92466e6b",
+      "mapped_bytes": 284,
+      "encoding": "identity"
+    },
+    {
+      "local_path": "/Users/tovey/Desktop/Paper#3/code-results/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/recovery-validation/opening_receipt.json",
+      "local_relative": "G4/recovery-validation/opening_receipt.json",
+      "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-m1-20261123T090709Z-g4-rehearsal/recovery-validation/opening_receipt.json",
+      "remote_sha256": "97a8865d2ce71dc4a605c3cc5e925150f559184f30dea54817a6a69a4f746d1e",
+      "remote_bytes": 661,
+      "mapped_sha256": "97a8865d2ce71dc4a605c3cc5e925150f559184f30dea54817a6a69a4f746d1e",
+      "mapped_bytes": 661,
+      "encoding": "identity"
+    }
+  ]
+}

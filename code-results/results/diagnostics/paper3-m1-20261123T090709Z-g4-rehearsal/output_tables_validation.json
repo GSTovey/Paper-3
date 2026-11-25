@@ -1,0 +1,53 @@
+{
+  "status": "pass",
+  "completed_at": "2026-11-24T03:24:45.767864+00:00",
+  "source_sha256": {
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/opening-source/open_sealed.py": "9d318d1ed6ed5c615c3cb5fd7f944607d4d265265659186eb4e9f0b17f255422",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/opening-source/sealed_output_tables.py": "90778557a416016624e23410a9b55f75a5ff4943a8f18164fa6157e8e92ff635",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m1-20261123T090709Z/opening-source/validate_sealed_output_tables.py": "9f434fa148f7806bedb9f7a6ac2b5abeabe1121738943378d8781723d236c915"
+  },
+  "reused_extraction_receipt_sha256": "45e0374fac84e01ae2202992ce7244f194f583abddedad9afb5863c9c803068c",
+  "extraction_function_unchanged": true,
+  "metrics_regression": {
+    "status": "pass",
+    "cells": 336,
+    "exact_fields": [
+      "fp",
+      "negative",
+      "tp",
+      "positive",
+      "scored_negative",
+      "scored_positive"
+    ]
+  },
+  "engineering_checks": [
+    "W7 site integer counts",
+    "W7 conditional support strata",
+    "S0/S1 seen-new carrier strata",
+    "confirmation versus frozen development",
+    "W6 session clustering"
+  ],
+  "negative_tests": [
+    {
+      "test": "missing_freeze",
+      "status": "pass",
+      "rejected_at_stage": 1
+    },
+    {
+      "test": "changed_source",
+      "status": "pass",
+      "rejected_at_stage": 1
+    },
+    {
+      "test": "pcap_hash_mismatch",
+      "status": "pass",
+      "rejected_at_stage": 2
+    },
+    {
+      "test": "existing_receipt",
+      "status": "pass",
+      "rejected_at_stage": 1
+    }
+  ],
+  "sealed_inputs_used": false
+}

@@ -1,0 +1,22 @@
+{
+  "status": "diagnostic_proxy_only",
+  "source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-gate-s0-20261105",
+  "cell_bytes": 514,
+  "offset_search": [
+    0,
+    128
+  ],
+  "length_tolerance": 8,
+  "max_payload": 1399,
+  "periods": [
+    31,
+    100
+  ],
+  "period_rule": "Report both candidates; encrypted packet boundaries do not identify cells or SENDME events",
+  "interpretation": "Length residues and byte-grid timing are proxies. Wrapper overhead is not known and has not been subtracted. Fitted offsets cannot establish protocol mechanism.",
+  "sources": [
+    "https://spec.torproject.org/tor-spec/cell-packet-format.html",
+    "https://spec.torproject.org/proposals/324-rtt-congestion-control.html"
+  ],
+  "decision": "Do not implement transport marginalization until protocol structure is independently established"
+}

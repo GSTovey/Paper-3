@@ -1,0 +1,25 @@
+{
+  "heldout": "entire_observable_family",
+  "site_folds": 5,
+  "train_and_calibration_exclude_heldout_family": true,
+  "methods": [
+    "bce_gru",
+    "generative_gru",
+    "tandem_order1_gru",
+    "causal_statistics_lr"
+  ],
+  "hidden_grid": [
+    32,
+    64,
+    128
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "epochs": 12,
+  "source_recipe": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-m0-20261112/protocol.json",
+  "model_output_for_absent_family": "undecided",
+  "raw_scores": "diagnostic only, before family gating"
+}

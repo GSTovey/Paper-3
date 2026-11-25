@@ -1,0 +1,24 @@
+{
+  "status": "pass",
+  "verified_at": "2026-11-25T02:44:15.680508+00:00",
+  "run_id": "paper3-g2-a4-20261124T083506Z",
+  "source_sha256": "a2b7551d802a6ce8923f5baf5f87bae68e5d486d6e0f889ed5240e64fd182238",
+  "metric_rows": 427788,
+  "source_reference_not_fitted": true,
+  "disjoint_target_reference_evaluation_cases": 380,
+  "row_activation_status": {
+    "active": 171840,
+    "inactive": 207444,
+    "partial": 48504
+  },
+  "primary_carrier_activation_status": {
+    "inactive": 34572,
+    "partial": 5856,
+    "active": 49224
+  },
+  "comparable_group_global_rows": 42456,
+  "differing_group_global_rows": 25453,
+  "counts_and_rates_consistent": true,
+  "development_complete_sha256": "5f6792e2d1f96f0d81ee9e183122d368db3b5691247a3f2efa02e38737db3699",
+  "sealed_inputs_used": false
+}

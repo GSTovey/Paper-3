@@ -1,0 +1,60 @@
+{
+  "created_utc": "2026-11-06T06:31:09.101245+00:00",
+  "status": "frozen_before_zero_training_probe",
+  "source_models": "paper3-final-models-full-20261106",
+  "input": "full retained client_outer data; confirmation excluded before packet loading",
+  "views": [
+    "start",
+    "request",
+    "request_offset32"
+  ],
+  "directions": [
+    "physical up",
+    "physical down"
+  ],
+  "methods": [
+    "bce_gru",
+    "generative_gru"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "event_cap": 256,
+  "phi_variants": [
+    "source",
+    "target_all",
+    "target_lengths",
+    "target_iat"
+  ],
+  "primary_phi_pool": "actual target-wrapper unlabeled composition, no ToP removal",
+  "evaluation_schemes": [
+    "original calibration sites -> original train sites",
+    "five-fold site cross-fitting of all development sites"
+  ],
+  "crossfit_seed": 42,
+  "crossfit_unit": "site; every task and connection remains within its site fold",
+  "target_oracle": "target Pure labels on reference sites only, empirical 1% threshold; diagnostic reference, not an adaptation upper bound",
+  "source_threshold": "frozen original source Pure threshold; no recalibration for the adaptation primary",
+  "primary_gate": {
+    "view": "request_offset32",
+    "wrappers": [
+      "anytls",
+      "hysteria2"
+    ],
+    "condition": "For each direction and method, both difficult wrappers must have negative FPR-difference upper site CI, nonnegative mean recall change, and no per-seed recall loss before conditional-model training."
+  },
+  "protection_grid": [
+    0.001,
+    0.01,
+    0.05
+  ],
+  "scarcity_rule": "No duplicated flows to manufacture rare prevalence. Unrepresentable positive fractions flagged; achieved fraction and unique reference count retained.",
+  "confirmation_evaluated": false,
+  "gradient_updates": false,
+  "normalization_space": "first three log1p input features; flags unscaled; std floor .1",
+  "model_has_BatchNorm": false,
+  "attribution_limit": "packet statistics and trigger-event likelihood accounting cannot identify padding or QUIC effects causally",
+  "code_revision": "target-moments-zero-training-20261106"
+}

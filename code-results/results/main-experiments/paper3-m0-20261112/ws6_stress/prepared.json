@@ -1,0 +1,20 @@
+{
+  "status": "complete",
+  "evaluation_snapshot": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-workstreams-20261111/ws0-physical-input",
+  "task_count": 1807,
+  "flow_count": 5088,
+  "by_workload": {
+    "W4": 976,
+    "W2": 1544,
+    "W3": 338,
+    "W5": 959,
+    "steady": 1271
+  },
+  "observer_unresolved_flows": 0,
+  "c4_observer_visit_index": 6,
+  "input_offset": 32,
+  "event_budget": 256,
+  "first_iat": 0,
+  "capture_time_is_not_independent_arrival_time": true,
+  "confirmation_used": false
+}

@@ -1,0 +1,52 @@
+{
+  "status": "frozen",
+  "source_hashes": {
+    "source/evaluation/paper3_m0_prime_data.py": "4daa13c4b5d4846122621b95079b6e9aebfbc21d20a43fb8091bfc122a7e04a2",
+    "source/evaluation/paper3_supplement_sites.py": "c8de2a367c2a16ae622acd0ba7d74ad71d56c16a6c1a0b43b5885ee1a5350a97",
+    "source/evaluation/ws0_physical_data.py": "b6acdc4066d6baa5a4b33a0498a81ee6a8e4eb0c62a304c7cb14cb5c21f31612",
+    "source/evaluation/paper3_m0_prime_capture_qa.py": "277ea0252d834bd0a0996f6e69267bafab0e0eb9a65bdaf4f8ac23e9cfcb4869",
+    "source/evaluation/paper3_m0_prime_preflight.py": "f2a89ede121991961eb8a173264171c896ba9af69fe576104c229df18b1516b3",
+    "source/evaluation/run_m0_baselines.py": "d8b609ca674f7462917589b07d69cf62110e376697398f91a92d1d4b9143e57c",
+    "source/evaluation/summarize_m0_prime.py": "4f2630f273e418583ef39f8442619cdaa62ecbc599ac2e0c11cce5b694820c86",
+    "source/evaluation/paper3_m0_prime_protocol.py": "edf8cbe6969d7695c8de62d0cc9cf459528e08158cef75b042bd471381a49217",
+    "source/evaluation/run_m0_prime.py": "e2f3edb1ee7d83cca1c1065096082d58f9d2a19411cb44edcd32a69dfbc7fb6a",
+    "source/evaluation/launch_m0_prime.sh": "53e13133e764dda4114c4a25f6aae1cdd076fc81e76defb558c6c2dfc5767355",
+    "source/models/outer_gate_models.py": "28bdbee6e40a797c6a6d450fb1b941e3c640db4404303ff8254c800b020a56ee"
+  },
+  "snapshot_sha256": "ae47e79a7b90b56d58f2af28eba7e67a8c817688d09e052ece696de13da9904d",
+  "split_plan_sha256": "e4cfa2e1916a0e14a090639e3df5ec4b0811711d8dde393207c4478e43bb213d",
+  "context_count": 144,
+  "framework": {
+    "python": "3.11.14 | packaged by conda-forge | (main, Oct 22 2025, 22:46:25) [GCC 14.3.0]",
+    "torch": "2.9.1+cu128",
+    "cuda": "12.8",
+    "device": "NVIDIA GeForce RTX 4090"
+  },
+  "backbone": "bce_gru",
+  "hidden_grid": [
+    32,
+    64,
+    128
+  ],
+  "training_seeds": [
+    42,
+    43,
+    44
+  ],
+  "match_seed": 42,
+  "epochs": 12,
+  "batch_size": 256,
+  "beta": 0.01,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "mask_view": "request_offset32",
+  "max_events": 256,
+  "online_policy": "ever_alert",
+  "prefix_control_events": 16,
+  "shape_units": "observed-prefix span and event count only",
+  "public_site_calibration": "W1 common when allowed; full-source Pure threshold sensitivity",
+  "fixed_target_fold": 0,
+  "stress_seeds_and_folds": "separate repeated model specifications",
+  "bootstraps": 300,
+  "heldout_C6_S0_S1_used": false
+}

@@ -1,0 +1,1 @@
+{"python": "3.13.5 (main, May  5 2026, 21:05:52) [GCC 14.2.0]", "platform": "Linux-6.12.35+deb13-amd64-x86_64-with-glibc2.41", "torch": "2.15.0+cpu", "numpy": "2.5.4", "sklearn": "1.9.1", "scipy": "1.18.1"}

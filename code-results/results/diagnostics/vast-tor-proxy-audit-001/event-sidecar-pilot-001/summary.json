@@ -1,0 +1,10 @@
+{
+  "pairs": 751,
+  "tasks": 1502,
+  "event_count": 361334,
+  "candidate_ids_with_events": 11781,
+  "failures": [],
+  "event_order": "capture_time_order",
+  "arrival_order_available": false,
+  "part_count": 4
+}

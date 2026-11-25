@@ -1,0 +1,86 @@
+{
+  "Tor_over_Proxy/anytls": {
+    "pcaps": 10,
+    "single_tuple": 0,
+    "tuple_median": 4.0,
+    "payload_median": 27.0
+  },
+  "Tor_over_Proxy/hysteria2": {
+    "pcaps": 10,
+    "single_tuple": 0,
+    "tuple_median": 4.0,
+    "payload_median": 36.5
+  },
+  "Tor_over_Proxy/mieru": {
+    "pcaps": 10,
+    "single_tuple": 0,
+    "tuple_median": 4.0,
+    "payload_median": 21.0
+  },
+  "Tor_over_Proxy/ss": {
+    "pcaps": 10,
+    "single_tuple": 0,
+    "tuple_median": 6.0,
+    "payload_median": 28.5
+  },
+  "Tor_over_Proxy/trojan": {
+    "pcaps": 10,
+    "single_tuple": 0,
+    "tuple_median": 98.0,
+    "payload_median": 46.5
+  },
+  "Tor_over_Proxy/vless": {
+    "pcaps": 10,
+    "single_tuple": 0,
+    "tuple_median": 4.0,
+    "payload_median": 33.5
+  },
+  "Tor_over_Proxy/vmess": {
+    "pcaps": 10,
+    "single_tuple": 0,
+    "tuple_median": 4.0,
+    "payload_median": 37.0
+  },
+  "Pure_Proxy/anytls": {
+    "pcaps": 10,
+    "single_tuple": 0,
+    "tuple_median": 3.0,
+    "payload_median": 18.5
+  },
+  "Pure_Proxy/hysteria2": {
+    "pcaps": 10,
+    "single_tuple": 0,
+    "tuple_median": 4.0,
+    "payload_median": 20.0
+  },
+  "Pure_Proxy/mieru": {
+    "pcaps": 10,
+    "single_tuple": 0,
+    "tuple_median": 4.0,
+    "payload_median": 19.5
+  },
+  "Pure_Proxy/ss": {
+    "pcaps": 10,
+    "single_tuple": 0,
+    "tuple_median": 4.0,
+    "payload_median": 15.0
+  },
+  "Pure_Proxy/trojan": {
+    "pcaps": 10,
+    "single_tuple": 0,
+    "tuple_median": 2.0,
+    "payload_median": 10.0
+  },
+  "Pure_Proxy/vless": {
+    "pcaps": 10,
+    "single_tuple": 0,
+    "tuple_median": 4.0,
+    "payload_median": 20.0
+  },
+  "Pure_Proxy/vmess": {
+    "pcaps": 10,
+    "single_tuple": 0,
+    "tuple_median": 2.0,
+    "payload_median": 13.0
+  }
+}

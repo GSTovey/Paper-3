@@ -1,0 +1,86 @@
+{
+  "protocol.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-target-input-adaptation-20261106/protocol.json",
+    "bytes": 2130
+  },
+  "run_manifest.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-target-input-adaptation-20261106/run_manifest.json",
+    "bytes": 1665
+  },
+  "summary.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-target-input-adaptation-20261106/summary.json",
+    "bytes": 606
+  },
+  "decision.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-target-input-adaptation-20261106/decision.json",
+    "bytes": 3965
+  },
+  "validation.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-target-input-adaptation-20261106/validation.json",
+    "bytes": 361
+  },
+  "test_results.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-target-input-adaptation-20261106/test_results.json",
+    "bytes": 198
+  },
+  "metrics.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-target-input-adaptation-20261106/metrics.csv",
+    "bytes": 429953
+  },
+  "macro_metrics.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-target-input-adaptation-20261106/macro_metrics.csv",
+    "bytes": 17803
+  },
+  "paired_changes.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-target-input-adaptation-20261106/paired_changes.csv",
+    "bytes": 195544
+  },
+  "fold_metrics.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-target-input-adaptation-20261106/fold_metrics.csv",
+    "bytes": 1655721
+  },
+  "target_moments.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-target-input-adaptation-20261106/target_moments.json",
+    "bytes": 582837
+  },
+  "false_alert_events.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-target-input-adaptation-20261106/false_alert_events.csv",
+    "bytes": 38579
+  },
+  "pure_event_distributions.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-target-input-adaptation-20261106/pure_event_distributions.json",
+    "bytes": 61530
+  },
+  "event_distribution_summary.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-target-input-adaptation-20261106/event_distribution_summary.csv",
+    "bytes": 8651
+  },
+  "protection_pi_grid.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-target-input-adaptation-20261106/protection_pi_grid.csv",
+    "bytes": 168429
+  },
+  "protection_pi_grid_folds.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-target-input-adaptation-20261106/protection_pi_grid_folds.csv",
+    "bytes": 2612941
+  },
+  "protection_pi_summary.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-target-input-adaptation-20261106/protection_pi_summary.csv",
+    "bytes": 6155
+  },
+  "pi_grid_feasibility.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-target-input-adaptation-20261106/pi_grid_feasibility.csv",
+    "bytes": 274
+  },
+  "site_folds.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-target-input-adaptation-20261106/site_folds.json",
+    "bytes": 2181
+  },
+  "configuration_evidence.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-target-input-adaptation-20261106/configuration_evidence.json",
+    "bytes": 407
+  },
+  "method_identity.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-target-input-adaptation-20261106/method_identity.json",
+    "bytes": 569
+  }
+}

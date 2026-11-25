@@ -1,0 +1,4 @@
+direction,train_rows,test_rows,wrapper_accuracy,wrapper_macro_f1,classes,group
+up,79778,19928,0.32707747892412686,0.2557136078428457,"['anytls', 'hysteria2', 'mieru', 'ss', 'trojan', 'vless']",site
+down,79766,19927,0.26652280825011293,0.2409865463803127,"['anytls', 'hysteria2', 'mieru', 'ss', 'trojan', 'vless']",site
+bidirectional,79780,19930,0.30110386352232815,0.26294068936753073,"['anytls', 'hysteria2', 'mieru', 'ss', 'trojan', 'vless']",site

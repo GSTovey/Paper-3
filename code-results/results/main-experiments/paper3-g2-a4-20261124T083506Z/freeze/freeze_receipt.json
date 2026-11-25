@@ -1,0 +1,16 @@
+{
+  "status": "frozen",
+  "frozen_at": "2026-11-25T03:12:17.088545+00:00",
+  "method_freeze_sha256": "dca474789579845711e35e25a6da1f161dcbbc122905b0233d8440b7dfbe709a",
+  "task_manifest_sha256": "ada1d741fd767ec1d0bf2d712d22e0bc693c1c3b2312ae25c9f716485bacfddd",
+  "tasks": 12565,
+  "by_workload": {
+    "W1": 10212,
+    "W7": 1168,
+    "W6": 1185
+  },
+  "groups_guaranteed_insufficient": 96,
+  "groups_needing_postfreeze_support_check": 54,
+  "pcap_content_read_before_freeze": false,
+  "model_features_read_before_freeze": false
+}

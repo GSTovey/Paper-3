@@ -1,0 +1,42 @@
+{
+  "status": "A_B_completed_new_mechanism_not_started",
+  "created_utc": "2026-11-05T09:15:08.096501+00:00",
+  "completed": [
+    "A additive LLR output decomposition",
+    "A first32 versus later events",
+    "A true-class residual dependence and tails",
+    "A frozen-state contribution accounting with source recalibration",
+    "A rare-flag training and calibration fit audit",
+    "B AUROC/AUPRC versus source-threshold transfer",
+    "B Pure score tail and median shift",
+    "B fixed reachable cohorts and full observed-slice end replay"
+  ],
+  "reused_checkpoints": 324,
+  "additional_training_runs": 0,
+  "original_prediction_policy_mismatches": 0,
+  "training_fit": {
+    "generative_models": 108,
+    "models_with_loss_still_decreasing_last3_epochs": 106,
+    "observation": "On offset32 ToP training inputs FIN/RST observed rate is 0 but average true-class predicted probability remains about 0.406-0.449. This is a current density-head fit problem, before target-domain shift."
+  },
+  "findings": [
+    "Offset32 generative ranking AUROC 0.950 up and 0.970 down; BCE 0.968 up and 0.981 down. Uplink operating-point improvement is not evidence of improved ranking.",
+    "AnyTLS offset32 down has AUROC about 0.955 but 16% macro seed-mean FPR; Pure bulk median barely moves while tail moves.",
+    "Hysteria2 offset32 up has AUROC about 0.817 and 26.7% seed-mean FPR: both ranking and threshold transfer degrade.",
+    "Frame/payload true-class standardized residual correlations remain high. This motivates checking redundant likelihood accounting before declaring nuisance invariance.",
+    "Flag evidence opposes ToP in later downlink events, but deleting flag contributions with source recalibration does not restore the recall gap.",
+    "Full observed-slice extension scarcely changes ever-alert errors; no general long-flow conclusion from the few flows beyond 256 events."
+  ],
+  "next_priority": [
+    "Audit convergence and basic density-head fit using the existing GRU and source-only development partitions before interpreting the estimated LLR as calibrated evidence.",
+    "Then run controlled transforms and the causal-normalization comparison as discriminating tests; retain absolute-feature baselines because the current length contributions carry signal.",
+    "Keep S0 and S1 confirmation tasks isolated; S1 flow mapping and training belong to the later planned stage."
+  ],
+  "not_executed": [
+    "C/D controlled one-factor transforms and additional offsets",
+    "new causal environment-state model",
+    "S1 retraining",
+    "new RQ3 stopping algorithm"
+  ],
+  "scientific_status": "development diagnostics; no proof of causality, invariance, or 1% FPR guarantee"
+}

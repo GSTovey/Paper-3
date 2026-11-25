@@ -1,0 +1,27 @@
+{
+  "status": "complete",
+  "contexts": [
+    "site-up-f0",
+    "site-up-f2",
+    "site-up-f3",
+    "site-up-f4"
+  ],
+  "skipped": [
+    "site-down-f0",
+    "site-up-f1",
+    "site-down-f1",
+    "site-down-f2",
+    "site-down-f3",
+    "site-down-f4"
+  ],
+  "metrics": 5835,
+  "main": {
+    "up": {
+      "fpr": 0.015503875968992248,
+      "recall": 1.0,
+      "coverage": 0.9952830188679246,
+      "false_alerts_per_hour": 0.5689224093824105
+    }
+  },
+  "sealed_inputs_used": false
+}

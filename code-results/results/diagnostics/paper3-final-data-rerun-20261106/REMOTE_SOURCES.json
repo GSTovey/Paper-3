@@ -1,0 +1,62 @@
+{
+  "manifest_summary.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-final-eligible-manifest-20261106/manifest_summary.json",
+    "bytes": 617
+  },
+  "final_eligible_manifest.jsonl": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-final-eligible-manifest-20261106/final_eligible_manifest.jsonl",
+    "bytes": 911298
+  },
+  "flow_selection.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-final-flow-extraction-parallel-20261106/selection.json",
+    "bytes": 455
+  },
+  "mapping_summary.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-final-mapping-parallel-2-20261106/mapping_summary.json",
+    "bytes": 1163
+  },
+  "pilot_selection.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-final-pilot-2-20261106/pilot_selection.json",
+    "bytes": 175453
+  },
+  "final_macro_metrics.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-final-models-parallel-6-20261106/macro_metrics.csv",
+    "bytes": 114761
+  },
+  "final_model_summary.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-final-models-parallel-6-20261106/summary.json",
+    "bytes": 24522
+  },
+  "final_paired_site_bootstrap.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-final-models-parallel-6-20261106/paired_site_bootstrap.json",
+    "bytes": 7183
+  },
+  "final_full_macro_metrics.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-final-models-full-20261106/macro_metrics.csv",
+    "bytes": 114633
+  },
+  "final_full_model_summary.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-final-models-full-20261106/summary.json",
+    "bytes": 24453
+  },
+  "final_full_paired_site_bootstrap.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-final-models-full-20261106/paired_site_bootstrap.json",
+    "bytes": 7198
+  },
+  "s0_final_comparison.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-final-comparison-20261106/s0_final_comparison.csv",
+    "bytes": 1473
+  },
+  "comparison_summary.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-final-comparison-20261106/comparison_summary.json",
+    "bytes": 4528
+  },
+  "s0_final_full_comparison.csv": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-final-full-comparison-20261106/s0_final_full_comparison.csv",
+    "bytes": 1508
+  },
+  "full_comparison_summary.json": {
+    "remote_source": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-final-full-comparison-20261106/full_comparison_summary.json",
+    "bytes": 4869
+  }
+}

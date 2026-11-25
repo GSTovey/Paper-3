@@ -1,0 +1,17 @@
+{
+  "torch": "2.9.1+cu128",
+  "numpy": "2.3.5",
+  "python": "3.11.14 | packaged by conda-forge | (main, Oct 22 2025, 22:46:25) [GCC 14.3.0]",
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "command": [
+    "/mnt/data/zcx/paper3/code/evaluation/run_m0_baselines.py",
+    "--device",
+    "cuda:0",
+    "--epochs",
+    "12",
+    "--batch-size",
+    "256"
+  ],
+  "started": "2026-11-12T03:49:11.238410+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "status": "complete",
+  "completed_at": "2026-11-25T04:17:55.116423+00:00",
+  "opening_receipt_sha256": "300896d263923b0a19607d7c559153e9ffb03a1345b583eec18dac2cd1c123db",
+  "method_freeze_sha256": "dca474789579845711e35e25a6da1f161dcbbc122905b0233d8440b7dfbe709a",
+  "input_scores_reused": true,
+  "new_model_inference": false,
+  "reference_support_rows": 900,
+  "metadata_projection_violations": 0,
+  "whole_population": "Each evaluation candidate appears once per seed; source and calibrated counts use identical candidates.",
+  "auroc": "Computed within each frozen model specification; pooled logits from different models are not used for the reported AUROC.",
+  "uncertainty": "Reference-mixture intervals and 300 cluster bootstrap intervals remain separate in frozen opening outputs; three seeds are not independent datasets.",
+  "output_sha256": {
+    "actual_reference_support.csv": "dd5f44373713fc27f281b8e7c8f31fec89882d5efb6ffecb04599052a67e75f0",
+    "unique_candidate_metrics.csv": "10aba6f9d7808f8ab6ac951c5e72d94e3ac9e33d56cff45bd4de8d3aa546c00b",
+    "primary_population_summary.csv": "0b6e25596f832de5a36033defaf823585d99fc5a7b70934829b837d2aee065d2"
+  }
+}

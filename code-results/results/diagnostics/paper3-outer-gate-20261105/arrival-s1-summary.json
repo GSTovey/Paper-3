@@ -1,0 +1,17 @@
+{
+  "status": "frozen_data_snapshot_model_evaluation_pending",
+  "created_utc": "2026-11-05T08:22:19.273730+00:00",
+  "previous_manifest": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-gate-s0-20261105/s0_success_manifest.jsonl",
+  "site_partition": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-gate-s0-20261105/site_partition.json",
+  "counts": {
+    "cumulative_manifest": 2181,
+    "arrival_manifest": 548,
+    "cumulative_train": 1358,
+    "cumulative_calibration": 447,
+    "frozen_confirmation": 304,
+    "arrival_confirmation": 72
+  },
+  "unassigned_domains": [],
+  "skipped": {},
+  "incremental_contract": "Retrain from scratch with unchanged configuration on cumulative_train; recalibrate using cumulative_calibration; evaluate frozen_confirmation and arrival_confirmation separately. Do not fit on either confirmation set. Never compare changing test cohorts as a learning curve."
+}

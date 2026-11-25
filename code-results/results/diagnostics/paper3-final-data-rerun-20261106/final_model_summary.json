@@ -1,0 +1,948 @@
+{
+  "status": "complete_development_diagnostic",
+  "completed_utc": "2026-11-05T19:17:26.985617+00:00",
+  "folds": 36,
+  "metric_rows": 4248,
+  "neural_runs": 324,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "epochs": 12,
+  "hidden": 32,
+  "max_events": 256,
+  "device": "cpu",
+  "confirmation_used": false,
+  "checks": {
+    "bce_gru": {
+      "future_append_max_error": 1.4901161193847656e-08,
+      "gradient_update": true,
+      "stream_step_max_error": 2.9802322387695312e-08,
+      "parameters": 3777
+    },
+    "generative_gru": {
+      "future_append_max_error": 0.0,
+      "gradient_update": true,
+      "stream_step_max_error": 0.0,
+      "parameters": 4272
+    },
+    "tandem_order1_gru": {
+      "future_append_max_error": 0.0,
+      "gradient_update": true,
+      "stream_step_max_error": 5.960464477539063e-08,
+      "parameters": 3777
+    },
+    "threshold_ties": "passed"
+  },
+  "primary_summary": [
+    {
+      "view": "request",
+      "direction": "down",
+      "method": "bce_gru",
+      "policy": "ever_alert",
+      "budget": 256,
+      "wrappers": 6,
+      "recall": 0.8312899680599591,
+      "fpr": 0.16996691680787537,
+      "coverage": 0.007011667901067518,
+      "seed_values": [
+        {
+          "seed": 42,
+          "recall": 0.8217770586705896,
+          "fpr": 0.17058823529411762,
+          "coverage": 0.007011667901067518
+        },
+        {
+          "seed": 43,
+          "recall": 0.8577644939167851,
+          "fpr": 0.17068506414911644,
+          "coverage": 0.007011667901067518
+        },
+        {
+          "seed": 44,
+          "recall": 0.8143283515925025,
+          "fpr": 0.16862745098039214,
+          "coverage": 0.007011667901067518
+        }
+      ]
+    },
+    {
+      "view": "request",
+      "direction": "down",
+      "method": "causal_statistics_lr",
+      "policy": "ever_alert",
+      "budget": 256,
+      "wrappers": 6,
+      "recall": 0.5261551354206341,
+      "fpr": 0.16666666666666666,
+      "coverage": 0.007011667901067518,
+      "seed_values": [
+        {
+          "seed": 0,
+          "recall": 0.5261551354206341,
+          "fpr": 0.16666666666666666,
+          "coverage": 0.007011667901067518
+        }
+      ]
+    },
+    {
+      "view": "request",
+      "direction": "down",
+      "method": "generative_gru",
+      "policy": "ever_alert",
+      "budget": 256,
+      "wrappers": 6,
+      "recall": 0.7782960909835984,
+      "fpr": 0.12424633936261843,
+      "coverage": 0.007011667901067518,
+      "seed_values": [
+        {
+          "seed": 42,
+          "recall": 0.7437349374607666,
+          "fpr": 0.12698412698412698,
+          "coverage": 0.007011667901067518
+        },
+        {
+          "seed": 43,
+          "recall": 0.808767043372399,
+          "fpr": 0.13067552602436325,
+          "coverage": 0.007011667901067518
+        },
+        {
+          "seed": 44,
+          "recall": 0.7823862921176293,
+          "fpr": 0.11507936507936507,
+          "coverage": 0.007011667901067518
+        }
+      ]
+    },
+    {
+      "view": "request",
+      "direction": "down",
+      "method": "linear_conditional_llr",
+      "policy": "ever_alert",
+      "budget": 256,
+      "wrappers": 6,
+      "recall": 0.18164972319284986,
+      "fpr": 0.17857142857142858,
+      "coverage": 0.007011667901067518,
+      "seed_values": [
+        {
+          "seed": 0,
+          "recall": 0.18164972319284986,
+          "fpr": 0.17857142857142858,
+          "coverage": 0.007011667901067518
+        }
+      ]
+    },
+    {
+      "view": "request",
+      "direction": "down",
+      "method": "marginal_llr",
+      "policy": "ever_alert",
+      "budget": 256,
+      "wrappers": 6,
+      "recall": 0.0513027754545978,
+      "fpr": 0.015780730897009966,
+      "coverage": 0.007011667901067518,
+      "seed_values": [
+        {
+          "seed": 0,
+          "recall": 0.0513027754545978,
+          "fpr": 0.015780730897009966,
+          "coverage": 0.007011667901067518
+        }
+      ]
+    },
+    {
+      "view": "request",
+      "direction": "down",
+      "method": "tandem_order1_gru",
+      "policy": "ever_alert",
+      "budget": 256,
+      "wrappers": 6,
+      "recall": 0.8951982578667216,
+      "fpr": 0.11879398877852454,
+      "coverage": 0.007011667901067518,
+      "seed_values": [
+        {
+          "seed": 42,
+          "recall": 0.8951982578667216,
+          "fpr": 0.017464660282717738,
+          "coverage": 0.007011667901067518
+        },
+        {
+          "seed": 43,
+          "recall": 0.8951982578667216,
+          "fpr": 0.1704390451832907,
+          "coverage": 0.007011667901067518
+        },
+        {
+          "seed": 44,
+          "recall": 0.8951982578667216,
+          "fpr": 0.16847826086956522,
+          "coverage": 0.007011667901067518
+        }
+      ]
+    },
+    {
+      "view": "request",
+      "direction": "up",
+      "method": "bce_gru",
+      "policy": "ever_alert",
+      "budget": 256,
+      "wrappers": 6,
+      "recall": 0.702873267492491,
+      "fpr": 0.01167125273840536,
+      "coverage": 0.03179927827101271,
+      "seed_values": [
+        {
+          "seed": 42,
+          "recall": 0.8092065466728539,
+          "fpr": 0.007648347508872103,
+          "coverage": 0.03179927827101271
+        },
+        {
+          "seed": 43,
+          "recall": 0.5551719269506098,
+          "fpr": 0.013634290925672594,
+          "coverage": 0.03179927827101271
+        },
+        {
+          "seed": 44,
+          "recall": 0.7442413288540091,
+          "fpr": 0.013731119780671383,
+          "coverage": 0.03179927827101271
+        }
+      ]
+    },
+    {
+      "view": "request",
+      "direction": "up",
+      "method": "causal_statistics_lr",
+      "policy": "ever_alert",
+      "budget": 256,
+      "wrappers": 6,
+      "recall": 0.0034241788958770092,
+      "fpr": 0.005733162830349531,
+      "coverage": 0.03179927827101271,
+      "seed_values": [
+        {
+          "seed": 0,
+          "recall": 0.0034241788958770092,
+          "fpr": 0.005733162830349531,
+          "coverage": 0.03179927827101271
+        }
+      ]
+    },
+    {
+      "view": "request",
+      "direction": "up",
+      "method": "generative_gru",
+      "policy": "ever_alert",
+      "budget": 256,
+      "wrappers": 6,
+      "recall": 0.6627812754043271,
+      "fpr": 0.03639227003194593,
+      "coverage": 0.03179927827101271,
+      "seed_values": [
+        {
+          "seed": 42,
+          "recall": 0.5555500628408749,
+          "fpr": 0.028640332047449812,
+          "coverage": 0.03179927827101271
+        },
+        {
+          "seed": 43,
+          "recall": 0.7365227139207567,
+          "fpr": 0.040268239024194,
+          "coverage": 0.03179927827101271
+        },
+        {
+          "seed": 44,
+          "recall": 0.6962710494513494,
+          "fpr": 0.040268239024194,
+          "coverage": 0.03179927827101271
+        }
+      ]
+    },
+    {
+      "view": "request",
+      "direction": "up",
+      "method": "linear_conditional_llr",
+      "policy": "ever_alert",
+      "budget": 256,
+      "wrappers": 6,
+      "recall": 0.23379888305764318,
+      "fpr": 0.19047619047619047,
+      "coverage": 0.03179927827101271,
+      "seed_values": [
+        {
+          "seed": 0,
+          "recall": 0.23379888305764318,
+          "fpr": 0.19047619047619047,
+          "coverage": 0.03179927827101271
+        }
+      ]
+    },
+    {
+      "view": "request",
+      "direction": "up",
+      "method": "marginal_llr",
+      "policy": "ever_alert",
+      "budget": 256,
+      "wrappers": 6,
+      "recall": 0.06713012226606509,
+      "fpr": 0.023809523809523808,
+      "coverage": 0.03179927827101271,
+      "seed_values": [
+        {
+          "seed": 0,
+          "recall": 0.06713012226606509,
+          "fpr": 0.023809523809523808,
+          "coverage": 0.03179927827101271
+        }
+      ]
+    },
+    {
+      "view": "request",
+      "direction": "up",
+      "method": "tandem_order1_gru",
+      "policy": "ever_alert",
+      "budget": 256,
+      "wrappers": 6,
+      "recall": 0.8945128982527905,
+      "fpr": 0.019364822537136287,
+      "coverage": 0.03179927827101271,
+      "seed_values": [
+        {
+          "seed": 42,
+          "recall": 0.8934445221844144,
+          "fpr": 0.023236661127644956,
+          "coverage": 0.03179927827101271
+        },
+        {
+          "seed": 43,
+          "recall": 0.8950470862869785,
+          "fpr": 0.015542713983569934,
+          "coverage": 0.03179927827101271
+        },
+        {
+          "seed": 44,
+          "recall": 0.8950470862869785,
+          "fpr": 0.019315092500193975,
+          "coverage": 0.03179927827101271
+        }
+      ]
+    },
+    {
+      "view": "request_offset32",
+      "direction": "down",
+      "method": "bce_gru",
+      "policy": "ever_alert",
+      "budget": 256,
+      "wrappers": 6,
+      "recall": 0.405113242147892,
+      "fpr": 0.04958779377384028,
+      "coverage": 0.0039974562136220314,
+      "seed_values": [
+        {
+          "seed": 42,
+          "recall": 0.39644719096113684,
+          "fpr": 0.039313399778516056,
+          "coverage": 0.0039974562136220314
+        },
+        {
+          "seed": 43,
+          "recall": 0.40351503543962236,
+          "fpr": 0.04309708379475821,
+          "coverage": 0.0039974562136220314
+        },
+        {
+          "seed": 44,
+          "recall": 0.41537750004291674,
+          "fpr": 0.06635289774824658,
+          "coverage": 0.0039974562136220314
+        }
+      ]
+    },
+    {
+      "view": "request_offset32",
+      "direction": "down",
+      "method": "causal_statistics_lr",
+      "policy": "ever_alert",
+      "budget": 256,
+      "wrappers": 6,
+      "recall": 0.5085151341728747,
+      "fpr": 0.07050572166851236,
+      "coverage": 0.0039974562136220314,
+      "seed_values": [
+        {
+          "seed": 0,
+          "recall": 0.5085151341728747,
+          "fpr": 0.07050572166851236,
+          "coverage": 0.0039974562136220314
+        }
+      ]
+    },
+    {
+      "view": "request_offset32",
+      "direction": "down",
+      "method": "generative_gru",
+      "policy": "ever_alert",
+      "budget": 256,
+      "wrappers": 6,
+      "recall": 0.543453435711434,
+      "fpr": 0.058662483081087735,
+      "coverage": 0.0039974562136220314,
+      "seed_values": [
+        {
+          "seed": 42,
+          "recall": 0.5303384604509649,
+          "fpr": 0.043004798818752306,
+          "coverage": 0.0039974562136220314
+        },
+        {
+          "seed": 43,
+          "recall": 0.5651655000316081,
+          "fpr": 0.07013658176448874,
+          "coverage": 0.0039974562136220314
+        },
+        {
+          "seed": 44,
+          "recall": 0.5348563466517292,
+          "fpr": 0.06284606866002214,
+          "coverage": 0.0039974562136220314
+        }
+      ]
+    },
+    {
+      "view": "request_offset32",
+      "direction": "down",
+      "method": "linear_conditional_llr",
+      "policy": "ever_alert",
+      "budget": 256,
+      "wrappers": 6,
+      "recall": 0.5016045644590705,
+      "fpr": 0.08591731266149871,
+      "coverage": 0.0039974562136220314,
+      "seed_values": [
+        {
+          "seed": 0,
+          "recall": 0.5016045644590705,
+          "fpr": 0.08591731266149871,
+          "coverage": 0.0039974562136220314
+        }
+      ]
+    },
+    {
+      "view": "request_offset32",
+      "direction": "down",
+      "method": "marginal_llr",
+      "policy": "ever_alert",
+      "budget": 256,
+      "wrappers": 6,
+      "recall": 0.43556435247370445,
+      "fpr": 0.06598375784422296,
+      "coverage": 0.0039974562136220314,
+      "seed_values": [
+        {
+          "seed": 0,
+          "recall": 0.43556435247370445,
+          "fpr": 0.06598375784422296,
+          "coverage": 0.0039974562136220314
+        }
+      ]
+    },
+    {
+      "view": "request_offset32",
+      "direction": "down",
+      "method": "tandem_order1_gru",
+      "policy": "ever_alert",
+      "budget": 256,
+      "wrappers": 6,
+      "recall": 0.2917422744984368,
+      "fpr": 0.06976744186046512,
+      "coverage": 0.0039974562136220314,
+      "seed_values": [
+        {
+          "seed": 42,
+          "recall": 0.2627742669477698,
+          "fpr": 0.06976744186046512,
+          "coverage": 0.0039974562136220314
+        },
+        {
+          "seed": 43,
+          "recall": 0.3120343048533603,
+          "fpr": 0.06976744186046512,
+          "coverage": 0.0039974562136220314
+        },
+        {
+          "seed": 44,
+          "recall": 0.3004182516941804,
+          "fpr": 0.06976744186046512,
+          "coverage": 0.0039974562136220314
+        }
+      ]
+    },
+    {
+      "view": "request_offset32",
+      "direction": "up",
+      "method": "bce_gru",
+      "policy": "ever_alert",
+      "budget": 256,
+      "wrappers": 6,
+      "recall": 0.5267180089624326,
+      "fpr": 0.04761904761904762,
+      "coverage": 0.01690609598826601,
+      "seed_values": [
+        {
+          "seed": 42,
+          "recall": 0.5239553306982699,
+          "fpr": 0.03968253968253968,
+          "coverage": 0.01690609598826601
+        },
+        {
+          "seed": 43,
+          "recall": 0.5391787366224844,
+          "fpr": 0.05158730158730159,
+          "coverage": 0.01690609598826601
+        },
+        {
+          "seed": 44,
+          "recall": 0.5170199595665435,
+          "fpr": 0.05158730158730159,
+          "coverage": 0.01690609598826601
+        }
+      ]
+    },
+    {
+      "view": "request_offset32",
+      "direction": "up",
+      "method": "causal_statistics_lr",
+      "policy": "ever_alert",
+      "budget": 256,
+      "wrappers": 6,
+      "recall": 0.6490777199847867,
+      "fpr": 0.05933923957179771,
+      "coverage": 0.01690609598826601,
+      "seed_values": [
+        {
+          "seed": 0,
+          "recall": 0.6490777199847867,
+          "fpr": 0.05933923957179771,
+          "coverage": 0.01690609598826601
+        }
+      ]
+    },
+    {
+      "view": "request_offset32",
+      "direction": "up",
+      "method": "generative_gru",
+      "policy": "ever_alert",
+      "budget": 256,
+      "wrappers": 6,
+      "recall": 0.4556617560250515,
+      "fpr": 0.02479512471387039,
+      "coverage": 0.01690609598826601,
+      "seed_values": [
+        {
+          "seed": 42,
+          "recall": 0.44692787956733815,
+          "fpr": 0.024764363055201754,
+          "coverage": 0.01690609598826601
+        },
+        {
+          "seed": 43,
+          "recall": 0.47707751267314147,
+          "fpr": 0.024856648031207657,
+          "coverage": 0.01690609598826601
+        },
+        {
+          "seed": 44,
+          "recall": 0.44297987583467485,
+          "fpr": 0.024764363055201754,
+          "coverage": 0.01690609598826601
+        }
+      ]
+    },
+    {
+      "view": "request_offset32",
+      "direction": "up",
+      "method": "linear_conditional_llr",
+      "policy": "ever_alert",
+      "budget": 256,
+      "wrappers": 6,
+      "recall": 0.5298348649822341,
+      "fpr": 0.04355850867478774,
+      "coverage": 0.01690609598826601,
+      "seed_values": [
+        {
+          "seed": 0,
+          "recall": 0.5298348649822341,
+          "fpr": 0.04355850867478774,
+          "coverage": 0.01690609598826601
+        }
+      ]
+    },
+    {
+      "view": "request_offset32",
+      "direction": "up",
+      "method": "marginal_llr",
+      "policy": "ever_alert",
+      "budget": 256,
+      "wrappers": 6,
+      "recall": 0.4915030320734646,
+      "fpr": 0.03571428571428571,
+      "coverage": 0.01690609598826601,
+      "seed_values": [
+        {
+          "seed": 0,
+          "recall": 0.4915030320734646,
+          "fpr": 0.03571428571428571,
+          "coverage": 0.01690609598826601
+        }
+      ]
+    },
+    {
+      "view": "request_offset32",
+      "direction": "up",
+      "method": "tandem_order1_gru",
+      "policy": "ever_alert",
+      "budget": 256,
+      "wrappers": 6,
+      "recall": 0.4761505010753029,
+      "fpr": 0.03968253968253968,
+      "coverage": 0.01690609598826601,
+      "seed_values": [
+        {
+          "seed": 42,
+          "recall": 0.4721043708386965,
+          "fpr": 0.03968253968253968,
+          "coverage": 0.01690609598826601
+        },
+        {
+          "seed": 43,
+          "recall": 0.4773232260575517,
+          "fpr": 0.03968253968253968,
+          "coverage": 0.01690609598826601
+        },
+        {
+          "seed": 44,
+          "recall": 0.47902390632966046,
+          "fpr": 0.03968253968253968,
+          "coverage": 0.01690609598826601
+        }
+      ]
+    },
+    {
+      "view": "start",
+      "direction": "down",
+      "method": "bce_gru",
+      "policy": "ever_alert",
+      "budget": 256,
+      "wrappers": 6,
+      "recall": 0.8822753259186324,
+      "fpr": 0.17125739184562713,
+      "coverage": 0.013918339327275549,
+      "seed_values": [
+        {
+          "seed": 42,
+          "recall": 0.8777277130376863,
+          "fpr": 0.16862745098039214,
+          "coverage": 0.013918339327275549
+        },
+        {
+          "seed": 43,
+          "recall": 0.8861516964616695,
+          "fpr": 0.17651727357609712,
+          "coverage": 0.013918339327275549
+        },
+        {
+          "seed": 44,
+          "recall": 0.8829465682565414,
+          "fpr": 0.16862745098039214,
+          "coverage": 0.013918339327275549
+        }
+      ]
+    },
+    {
+      "view": "start",
+      "direction": "down",
+      "method": "causal_statistics_lr",
+      "policy": "ever_alert",
+      "budget": 256,
+      "wrappers": 6,
+      "recall": 0.8375532237055148,
+      "fpr": 0.17436061381074172,
+      "coverage": 0.013918339327275549,
+      "seed_values": [
+        {
+          "seed": 0,
+          "recall": 0.8375532237055148,
+          "fpr": 0.17436061381074172,
+          "coverage": 0.013918339327275549
+        }
+      ]
+    },
+    {
+      "view": "start",
+      "direction": "down",
+      "method": "generative_gru",
+      "policy": "ever_alert",
+      "budget": 256,
+      "wrappers": 6,
+      "recall": 0.9109075241673196,
+      "fpr": 0.12163159837578441,
+      "coverage": 0.013918339327275549,
+      "seed_values": [
+        {
+          "seed": 42,
+          "recall": 0.9034478290762715,
+          "fpr": 0.1111111111111111,
+          "coverage": 0.013918339327275549
+        },
+        {
+          "seed": 43,
+          "recall": 0.9120749421288504,
+          "fpr": 0.11904761904761905,
+          "coverage": 0.013918339327275549
+        },
+        {
+          "seed": 44,
+          "recall": 0.9171998012968364,
+          "fpr": 0.1347360649686231,
+          "coverage": 0.013918339327275549
+        }
+      ]
+    },
+    {
+      "view": "start",
+      "direction": "down",
+      "method": "linear_conditional_llr",
+      "policy": "ever_alert",
+      "budget": 256,
+      "wrappers": 6,
+      "recall": 0.3682564978870499,
+      "fpr": 0.043650793650793655,
+      "coverage": 0.013918339327275549,
+      "seed_values": [
+        {
+          "seed": 0,
+          "recall": 0.3682564978870499,
+          "fpr": 0.043650793650793655,
+          "coverage": 0.013918339327275549
+        }
+      ]
+    },
+    {
+      "view": "start",
+      "direction": "down",
+      "method": "marginal_llr",
+      "policy": "ever_alert",
+      "budget": 256,
+      "wrappers": 6,
+      "recall": 0.5862736931133158,
+      "fpr": 0.005779848171152519,
+      "coverage": 0.013918339327275549,
+      "seed_values": [
+        {
+          "seed": 0,
+          "recall": 0.5862736931133158,
+          "fpr": 0.005779848171152519,
+          "coverage": 0.013918339327275549
+        }
+      ]
+    },
+    {
+      "view": "start",
+      "direction": "down",
+      "method": "tandem_order1_gru",
+      "policy": "ever_alert",
+      "budget": 256,
+      "wrappers": 6,
+      "recall": 0.9095118780091825,
+      "fpr": 0.16666666666666666,
+      "coverage": 0.013918339327275549,
+      "seed_values": [
+        {
+          "seed": 42,
+          "recall": 0.9089776899749945,
+          "fpr": 0.16666666666666666,
+          "coverage": 0.013918339327275549
+        },
+        {
+          "seed": 43,
+          "recall": 0.9089776899749945,
+          "fpr": 0.16666666666666666,
+          "coverage": 0.013918339327275549
+        },
+        {
+          "seed": 44,
+          "recall": 0.9105802540775586,
+          "fpr": 0.16666666666666666,
+          "coverage": 0.013918339327275549
+        }
+      ]
+    },
+    {
+      "view": "start",
+      "direction": "up",
+      "method": "bce_gru",
+      "policy": "ever_alert",
+      "budget": 256,
+      "wrappers": 6,
+      "recall": 0.8786125264141984,
+      "fpr": 0.01097595271074347,
+      "coverage": 0.05611753540547096,
+      "seed_values": [
+        {
+          "seed": 42,
+          "recall": 0.8763027282451871,
+          "fpr": 0.01160983985650084,
+          "coverage": 0.05611753540547096
+        },
+        {
+          "seed": 43,
+          "recall": 0.8853131220381893,
+          "fpr": 0.013577385790851562,
+          "coverage": 0.05611753540547096
+        },
+        {
+          "seed": 44,
+          "recall": 0.8742217289592187,
+          "fpr": 0.007740632484878009,
+          "coverage": 0.05611753540547096
+        }
+      ]
+    },
+    {
+      "view": "start",
+      "direction": "up",
+      "method": "causal_statistics_lr",
+      "policy": "ever_alert",
+      "budget": 256,
+      "wrappers": 6,
+      "recall": 0.011602994689248058,
+      "fpr": 0.005733162830349531,
+      "coverage": 0.05611753540547096,
+      "seed_values": [
+        {
+          "seed": 0,
+          "recall": 0.011602994689248058,
+          "fpr": 0.005733162830349531,
+          "coverage": 0.05611753540547096
+        }
+      ]
+    },
+    {
+      "view": "start",
+      "direction": "up",
+      "method": "generative_gru",
+      "policy": "ever_alert",
+      "budget": 256,
+      "wrappers": 6,
+      "recall": 0.9076573016702514,
+      "fpr": 0.020238488901075834,
+      "coverage": 0.05611753540547096,
+      "seed_values": [
+        {
+          "seed": 42,
+          "recall": 0.9068086712628491,
+          "fpr": 0.016557128412537918,
+          "coverage": 0.05611753540547096
+        },
+        {
+          "seed": 43,
+          "recall": 0.9324019085137684,
+          "fpr": 0.021672171596172202,
+          "coverage": 0.05611753540547096
+        },
+        {
+          "seed": 44,
+          "recall": 0.8837613252341368,
+          "fpr": 0.022486166694517376,
+          "coverage": 0.05611753540547096
+        }
+      ]
+    },
+    {
+      "view": "start",
+      "direction": "up",
+      "method": "linear_conditional_llr",
+      "policy": "ever_alert",
+      "budget": 256,
+      "wrappers": 6,
+      "recall": 0.3792352843800166,
+      "fpr": 0.03156146179401993,
+      "coverage": 0.05611753540547096,
+      "seed_values": [
+        {
+          "seed": 0,
+          "recall": 0.3792352843800166,
+          "fpr": 0.03156146179401993,
+          "coverage": 0.05611753540547096
+        }
+      ]
+    },
+    {
+      "view": "start",
+      "direction": "up",
+      "method": "marginal_llr",
+      "policy": "ever_alert",
+      "budget": 256,
+      "wrappers": 6,
+      "recall": 0.3265701787719249,
+      "fpr": 0.023809523809523808,
+      "coverage": 0.05611753540547096,
+      "seed_values": [
+        {
+          "seed": 0,
+          "recall": 0.3265701787719249,
+          "fpr": 0.023809523809523808,
+          "coverage": 0.05611753540547096
+        }
+      ]
+    },
+    {
+      "view": "start",
+      "direction": "up",
+      "method": "tandem_order1_gru",
+      "policy": "ever_alert",
+      "budget": 256,
+      "wrappers": 6,
+      "recall": 0.9144305484040434,
+      "fpr": 0.012921159800723893,
+      "coverage": 0.05611753540547096,
+      "seed_values": [
+        {
+          "seed": 42,
+          "recall": 0.9138132644534261,
+          "fpr": 0.013525024535023411,
+          "coverage": 0.05611753540547096
+        },
+        {
+          "seed": 43,
+          "recall": 0.9172676804078419,
+          "fpr": 0.013525024535023411,
+          "coverage": 0.05611753540547096
+        },
+        {
+          "seed": 44,
+          "recall": 0.912210700350862,
+          "fpr": 0.011713430332124861,
+          "coverage": 0.05611753540547096
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "A bounded 30-pair-per-wrapper pilot, not a formal low-FPR guarantee",
+    "S0 confirmation sites excluded from every model and calibration fit",
+    "Three seeds are repetitions, not additional negative flows",
+    "TANDEM is an explicitly named N=1 GRU adaptation, not original TF/LSTM reproduction",
+    "No transport-marginalized model has been implemented or tested",
+    "Request-window and offset fragments do not establish performance on persistent warm Tor circuits"
+  ]
+}
