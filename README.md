@@ -4,6 +4,10 @@
 
 ## 当前状态（2026-11-30）
 
+承载变换研究已完成 Stage 1–3。Stage 2 按 SS、Trojan、VMess 和 VLESS 分别整类留出，真实 pre/client_outer 配对在四种承载上的条件预测误差均低于同条件置换。Stage 3 的真实配对增强与置换配对增强在 289 次留出访问上的分类决定完全一致，当前增强构造已结项。C4 常驻会话的外层分组复核中，冻结读出漏掉了全部 60 个 ToP 会话。[研究指南](./docs/ideas/2026-11-30-paper3-carrier-transformation-research-guideline.md) · [Stage 1 报告](./docs/summaries/2026-11-30-paper3-carrier-transformation-stage1-report.md) · [Stage 2 报告](./docs/summaries/2026-11-30-paper3-carrier-transformation-stage2-report.md) · [Stage 3 报告](./docs/summaries/2026-11-30-paper3-carrier-transformation-stage3-report.md)
+
+## 历史阶段 · 单向单流路线结项（2026-11-30）
+
 **现有单向、单流、低误报任务的方法搜索已结项，模型实验暂停。** 下一轮从 ToP 存在性与复杂承载出发重新立项，首选论证多视角观测的信息保留与损失。待验证的方向、旧路线证据和数据用途见 [研究档案](./docs/history/README.md)。受保护数据继续封存。
 
 ## 历史阶段 · 干扰推断探索（2026-11-30）

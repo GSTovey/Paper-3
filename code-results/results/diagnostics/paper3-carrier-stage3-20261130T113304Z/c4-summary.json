@@ -1,0 +1,575 @@
+{
+  "by_carrier": {
+    "ss": {
+      "by_class": {
+        "pure": 23,
+        "top": 13
+      },
+      "groups_crossing_start7": 4,
+      "groups_matching_no_logged_request": 327,
+      "groups_spanning_multiple_logged_requests": 0,
+      "scored": 36,
+      "scored_by_class": {
+        "pure": 23,
+        "top": 13
+      },
+      "selected_groups": 1061,
+      "sessions": 36,
+      "status_counts": {
+        "scored": 36
+      },
+      "tabulation": {
+        "A": {
+          "auroc": 0.11036789297658862,
+          "balanced_log_loss": 6.285342011809668,
+          "balanced_threshold": {
+            "fn": 13,
+            "fp": 0,
+            "fpr": 0.0,
+            "negative": 23,
+            "positive": 13,
+            "tn": 23,
+            "tp": 0,
+            "tpr": 0.0
+          },
+          "ber": 0.5,
+          "macro_f1": 0.3898305084745763,
+          "source5_threshold": {
+            "fn": 13,
+            "fp": 0,
+            "fpr": 0.0,
+            "negative": 23,
+            "positive": 13,
+            "tn": 23,
+            "tp": 0,
+            "tpr": 0.0
+          }
+        },
+        "B": {
+          "auroc": 0.12709030100334448,
+          "balanced_log_loss": 6.20136615236773,
+          "balanced_threshold": {
+            "fn": 13,
+            "fp": 0,
+            "fpr": 0.0,
+            "negative": 23,
+            "positive": 13,
+            "tn": 23,
+            "tp": 0,
+            "tpr": 0.0
+          },
+          "ber": 0.5,
+          "macro_f1": 0.3898305084745763,
+          "source5_threshold": {
+            "fn": 13,
+            "fp": 0,
+            "fpr": 0.0,
+            "negative": 23,
+            "positive": 13,
+            "tn": 23,
+            "tp": 0,
+            "tpr": 0.0
+          }
+        },
+        "C": {
+          "auroc": 0.12709030100334448,
+          "balanced_log_loss": 6.265753271306039,
+          "balanced_threshold": {
+            "fn": 13,
+            "fp": 0,
+            "fpr": 0.0,
+            "negative": 23,
+            "positive": 13,
+            "tn": 23,
+            "tp": 0,
+            "tpr": 0.0
+          },
+          "ber": 0.5,
+          "macro_f1": 0.3898305084745763,
+          "source5_threshold": {
+            "fn": 13,
+            "fp": 0,
+            "fpr": 0.0,
+            "negative": 23,
+            "positive": 13,
+            "tn": 23,
+            "tp": 0,
+            "tpr": 0.0
+          }
+        },
+        "D": {
+          "auroc": 0.12709030100334448,
+          "balanced_log_loss": 6.221131442315283,
+          "balanced_threshold": {
+            "fn": 13,
+            "fp": 0,
+            "fpr": 0.0,
+            "negative": 23,
+            "positive": 13,
+            "tn": 23,
+            "tp": 0,
+            "tpr": 0.0
+          },
+          "ber": 0.5,
+          "macro_f1": 0.3898305084745763,
+          "source5_threshold": {
+            "fn": 13,
+            "fp": 0,
+            "fpr": 0.0,
+            "negative": 23,
+            "positive": 13,
+            "tn": 23,
+            "tp": 0,
+            "tpr": 0.0
+          }
+        }
+      }
+    },
+    "trojan": {
+      "by_class": {
+        "pure": 18,
+        "top": 13
+      },
+      "groups_crossing_start7": 1,
+      "groups_matching_no_logged_request": 328,
+      "groups_spanning_multiple_logged_requests": 0,
+      "scored": 31,
+      "scored_by_class": {
+        "pure": 18,
+        "top": 13
+      },
+      "selected_groups": 1001,
+      "sessions": 31,
+      "status_counts": {
+        "scored": 31
+      },
+      "tabulation": {
+        "A": {
+          "auroc": 0.01282051282051282,
+          "balanced_log_loss": 5.403914791344369,
+          "balanced_threshold": {
+            "fn": 13,
+            "fp": 0,
+            "fpr": 0.0,
+            "negative": 18,
+            "positive": 13,
+            "tn": 18,
+            "tp": 0,
+            "tpr": 0.0
+          },
+          "ber": 0.5,
+          "macro_f1": 0.3673469387755102,
+          "source5_threshold": {
+            "fn": 13,
+            "fp": 0,
+            "fpr": 0.0,
+            "negative": 18,
+            "positive": 13,
+            "tn": 18,
+            "tp": 0,
+            "tpr": 0.0
+          }
+        },
+        "B": {
+          "auroc": 0.01282051282051282,
+          "balanced_log_loss": 5.200518397120067,
+          "balanced_threshold": {
+            "fn": 13,
+            "fp": 0,
+            "fpr": 0.0,
+            "negative": 18,
+            "positive": 13,
+            "tn": 18,
+            "tp": 0,
+            "tpr": 0.0
+          },
+          "ber": 0.5,
+          "macro_f1": 0.3673469387755102,
+          "source5_threshold": {
+            "fn": 13,
+            "fp": 0,
+            "fpr": 0.0,
+            "negative": 18,
+            "positive": 13,
+            "tn": 18,
+            "tp": 0,
+            "tpr": 0.0
+          }
+        },
+        "C": {
+          "auroc": 0.01282051282051282,
+          "balanced_log_loss": 5.302840641604903,
+          "balanced_threshold": {
+            "fn": 13,
+            "fp": 0,
+            "fpr": 0.0,
+            "negative": 18,
+            "positive": 13,
+            "tn": 18,
+            "tp": 0,
+            "tpr": 0.0
+          },
+          "ber": 0.5,
+          "macro_f1": 0.3673469387755102,
+          "source5_threshold": {
+            "fn": 13,
+            "fp": 0,
+            "fpr": 0.0,
+            "negative": 18,
+            "positive": 13,
+            "tn": 18,
+            "tp": 0,
+            "tpr": 0.0
+          }
+        },
+        "D": {
+          "auroc": 0.01282051282051282,
+          "balanced_log_loss": 5.294022663019239,
+          "balanced_threshold": {
+            "fn": 13,
+            "fp": 0,
+            "fpr": 0.0,
+            "negative": 18,
+            "positive": 13,
+            "tn": 18,
+            "tp": 0,
+            "tpr": 0.0
+          },
+          "ber": 0.5,
+          "macro_f1": 0.3673469387755102,
+          "source5_threshold": {
+            "fn": 13,
+            "fp": 0,
+            "fpr": 0.0,
+            "negative": 18,
+            "positive": 13,
+            "tn": 18,
+            "tp": 0,
+            "tpr": 0.0
+          }
+        }
+      }
+    },
+    "vless": {
+      "by_class": {
+        "pure": 32,
+        "top": 17
+      },
+      "groups_crossing_start7": 3,
+      "groups_matching_no_logged_request": 427,
+      "groups_spanning_multiple_logged_requests": 0,
+      "scored": 49,
+      "scored_by_class": {
+        "pure": 32,
+        "top": 17
+      },
+      "selected_groups": 1453,
+      "sessions": 49,
+      "status_counts": {
+        "scored": 49
+      },
+      "tabulation": {
+        "A": {
+          "auroc": 0.0,
+          "balanced_log_loss": 5.451560124113059,
+          "balanced_threshold": {
+            "fn": 17,
+            "fp": 0,
+            "fpr": 0.0,
+            "negative": 32,
+            "positive": 17,
+            "tn": 32,
+            "tp": 0,
+            "tpr": 0.0
+          },
+          "ber": 0.5,
+          "macro_f1": 0.3950617283950617,
+          "source5_threshold": {
+            "fn": 17,
+            "fp": 0,
+            "fpr": 0.0,
+            "negative": 32,
+            "positive": 17,
+            "tn": 32,
+            "tp": 0,
+            "tpr": 0.0
+          }
+        },
+        "B": {
+          "auroc": 0.02022058823529412,
+          "balanced_log_loss": 5.102029005788669,
+          "balanced_threshold": {
+            "fn": 17,
+            "fp": 0,
+            "fpr": 0.0,
+            "negative": 32,
+            "positive": 17,
+            "tn": 32,
+            "tp": 0,
+            "tpr": 0.0
+          },
+          "ber": 0.5,
+          "macro_f1": 0.3950617283950617,
+          "source5_threshold": {
+            "fn": 17,
+            "fp": 0,
+            "fpr": 0.0,
+            "negative": 32,
+            "positive": 17,
+            "tn": 32,
+            "tp": 0,
+            "tpr": 0.0
+          }
+        },
+        "C": {
+          "auroc": 0.01838235294117647,
+          "balanced_log_loss": 5.248234861104368,
+          "balanced_threshold": {
+            "fn": 17,
+            "fp": 0,
+            "fpr": 0.0,
+            "negative": 32,
+            "positive": 17,
+            "tn": 32,
+            "tp": 0,
+            "tpr": 0.0
+          },
+          "ber": 0.5,
+          "macro_f1": 0.3950617283950617,
+          "source5_threshold": {
+            "fn": 17,
+            "fp": 0,
+            "fpr": 0.0,
+            "negative": 32,
+            "positive": 17,
+            "tn": 32,
+            "tp": 0,
+            "tpr": 0.0
+          }
+        },
+        "D": {
+          "auroc": 0.02022058823529412,
+          "balanced_log_loss": 5.162397448568427,
+          "balanced_threshold": {
+            "fn": 17,
+            "fp": 0,
+            "fpr": 0.0,
+            "negative": 32,
+            "positive": 17,
+            "tn": 32,
+            "tp": 0,
+            "tpr": 0.0
+          },
+          "ber": 0.5,
+          "macro_f1": 0.3950617283950617,
+          "source5_threshold": {
+            "fn": 17,
+            "fp": 0,
+            "fpr": 0.0,
+            "negative": 32,
+            "positive": 17,
+            "tn": 32,
+            "tp": 0,
+            "tpr": 0.0
+          }
+        }
+      }
+    },
+    "vmess": {
+      "by_class": {
+        "pure": 24,
+        "top": 17
+      },
+      "groups_crossing_start7": 3,
+      "groups_matching_no_logged_request": 479,
+      "groups_spanning_multiple_logged_requests": 0,
+      "scored": 41,
+      "scored_by_class": {
+        "pure": 24,
+        "top": 17
+      },
+      "selected_groups": 1469,
+      "sessions": 41,
+      "status_counts": {
+        "scored": 41
+      },
+      "tabulation": {
+        "A": {
+          "auroc": 0.02696078431372549,
+          "balanced_log_loss": 5.643329349227292,
+          "balanced_threshold": {
+            "fn": 17,
+            "fp": 0,
+            "fpr": 0.0,
+            "negative": 24,
+            "positive": 17,
+            "tn": 24,
+            "tp": 0,
+            "tpr": 0.0
+          },
+          "ber": 0.5,
+          "macro_f1": 0.36923076923076925,
+          "source5_threshold": {
+            "fn": 17,
+            "fp": 0,
+            "fpr": 0.0,
+            "negative": 24,
+            "positive": 17,
+            "tn": 24,
+            "tp": 0,
+            "tpr": 0.0
+          }
+        },
+        "B": {
+          "auroc": 0.029411764705882353,
+          "balanced_log_loss": 5.652157835242245,
+          "balanced_threshold": {
+            "fn": 17,
+            "fp": 0,
+            "fpr": 0.0,
+            "negative": 24,
+            "positive": 17,
+            "tn": 24,
+            "tp": 0,
+            "tpr": 0.0
+          },
+          "ber": 0.5,
+          "macro_f1": 0.36923076923076925,
+          "source5_threshold": {
+            "fn": 17,
+            "fp": 0,
+            "fpr": 0.0,
+            "negative": 24,
+            "positive": 17,
+            "tn": 24,
+            "tp": 0,
+            "tpr": 0.0
+          }
+        },
+        "C": {
+          "auroc": 0.0,
+          "balanced_log_loss": 5.805982015660305,
+          "balanced_threshold": {
+            "fn": 17,
+            "fp": 0,
+            "fpr": 0.0,
+            "negative": 24,
+            "positive": 17,
+            "tn": 24,
+            "tp": 0,
+            "tpr": 0.0
+          },
+          "ber": 0.5,
+          "macro_f1": 0.36923076923076925,
+          "source5_threshold": {
+            "fn": 17,
+            "fp": 0,
+            "fpr": 0.0,
+            "negative": 24,
+            "positive": 17,
+            "tn": 24,
+            "tp": 0,
+            "tpr": 0.0
+          }
+        },
+        "D": {
+          "auroc": 0.029411764705882353,
+          "balanced_log_loss": 5.6590459309633525,
+          "balanced_threshold": {
+            "fn": 17,
+            "fp": 0,
+            "fpr": 0.0,
+            "negative": 24,
+            "positive": 17,
+            "tn": 24,
+            "tp": 0,
+            "tpr": 0.0
+          },
+          "ber": 0.5,
+          "macro_f1": 0.36923076923076925,
+          "source5_threshold": {
+            "fn": 17,
+            "fp": 0,
+            "fpr": 0.0,
+            "negative": 24,
+            "positive": 17,
+            "tn": 24,
+            "tp": 0,
+            "tpr": 0.0
+          }
+        }
+      }
+    }
+  },
+  "code_sha256": "de1b17923fe8279971d5c0bf619758fa33c622e9bddbae5bc54e60ed0e766364",
+  "finished_utc": "2026-11-30T11:37:16.769100+00:00",
+  "grouping": {
+    "idle_quantile": 0.99,
+    "request_log_for_selection_only": 7,
+    "session_score": "median_of_complete_group_logits"
+  },
+  "input_sha256": {
+    "allowlist": "8b190b22ede64a6c9cb44d98345642ac964c7c07b88ce7e125f3ff6c42f13fc4",
+    "prototype_summary": "a02f72bd240096a692f0ef929735123b42fa55abf115020978de04092ee3b0f9",
+    "snapshot_task_manifest": "31c84def3afd7c4f94a14c85e50039d76c343048302e7fa4c4c804beaae17406"
+  },
+  "run_id": "paper3-carrier-stage3-20261130T113304Z",
+  "sessions": 157,
+  "source_errors": [],
+  "source_thresholds": {
+    "ss": {
+      "gap_attempt_sha256": "d7c0964151aacc951c1226104b1042fc3c223eaedf2d6569d289561c8d7e51d1",
+      "positive_gaps": 135571,
+      "source_attempt_sha256": "d7c0964151aacc951c1226104b1042fc3c223eaedf2d6569d289561c8d7e51d1",
+      "source_carriers": [
+        "trojan",
+        "vless",
+        "vmess"
+      ],
+      "source_visits": 859,
+      "source_visits_with_gaps": 859,
+      "tau_seconds": 0.42532992362976074
+    },
+    "trojan": {
+      "gap_attempt_sha256": "a44796fb0f4c6b7d2d9231b727444809ab46832e673f704f61194b4038132cd0",
+      "positive_gaps": 131158,
+      "source_attempt_sha256": "a44796fb0f4c6b7d2d9231b727444809ab46832e673f704f61194b4038132cd0",
+      "source_carriers": [
+        "ss",
+        "vless",
+        "vmess"
+      ],
+      "source_visits": 861,
+      "source_visits_with_gaps": 861,
+      "tau_seconds": 0.4259819984436035
+    },
+    "vless": {
+      "gap_attempt_sha256": "4b6cbf593f39af32f176e650aa9bd940419513a1f957aa43f27f52eae19450fb",
+      "positive_gaps": 132112,
+      "source_attempt_sha256": "4b6cbf593f39af32f176e650aa9bd940419513a1f957aa43f27f52eae19450fb",
+      "source_carriers": [
+        "ss",
+        "trojan",
+        "vmess"
+      ],
+      "source_visits": 853,
+      "source_visits_with_gaps": 853,
+      "tau_seconds": 0.4199559688568115
+    },
+    "vmess": {
+      "gap_attempt_sha256": "5ce3324f3a79be13cb7b15e03d8f6181cb9c217cd4658faaff9f4b8097b81755",
+      "positive_gaps": 131295,
+      "source_attempt_sha256": "5ce3324f3a79be13cb7b15e03d8f6181cb9c217cd4658faaff9f4b8097b81755",
+      "source_carriers": [
+        "ss",
+        "trojan",
+        "vless"
+      ],
+      "source_visits": 862,
+      "source_visits_with_gaps": 862,
+      "tau_seconds": 0.42932915687561035
+    }
+  },
+  "started_utc": "2026-11-30T11:35:47.186812+00:00",
+  "status": "completed_development_application_check"
+}
