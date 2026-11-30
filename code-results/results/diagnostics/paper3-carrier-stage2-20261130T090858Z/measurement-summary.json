@@ -1,0 +1,37 @@
+{
+  "approved_visits": 1584,
+  "candidate_visits": 1626,
+  "collection_commit": "8908366cfc298763ed9ca388970da20d5864e00d",
+  "collection_seed": 42,
+  "finished_utc": "2026-11-30T09:12:18.896232+00:00",
+  "input_sha256": {
+    "campaign_manifest": "2ae4c1df599bc6c5c5e0da9ecfcacbfef8b8d7c3e7cfe495388e8a9af1253b7f",
+    "measure_code": "beb0571069ed9e3a9544eacf2d9732186ae276c354f7079f2f04e8616d57abdf",
+    "measurements": "9d081e10d47be60a7d23840a22b83a76263dd53d4b342dae9ef074e01ce86964",
+    "scope": "ab4327de0d1071edc791cd4d60a2a7c42720009afd744c0c6c01be61d8119307",
+    "stage1_code": "36f794a938cf2bf780090684189489cc23b42ea70eacfb0c0d17c94050178f54",
+    "stage1_index": "c121da506e447f028fe99dad2febe527c7dd03ee4b4a58d568380be949c73483",
+    "stage1_pilot": "7ac98a613f74ef6dd23e5b916807acb16512992594cd29f2b5e3cad49ce96e14"
+  },
+  "pcap_verified_and_parsed": 3168,
+  "run_id": "paper3-carrier-stage2-20261130T090858Z",
+  "scopes": {
+    "excluded_confirmation_redirect": 30,
+    "excluded_effective_site_unknown": 12,
+    "heldout_site": 289,
+    "measurement_only": 150,
+    "source_train": 1145
+  },
+  "source_run": "paper3-carrier-stage1-20261130T072156Z",
+  "stage1_parity": {
+    "directional_checks": 512,
+    "discrepancies": [],
+    "visits": 64
+  },
+  "started_utc": "2026-11-30T09:09:00.235898+00:00",
+  "status": "completed",
+  "tshark_version": "TShark (Wireshark) 4.0.17 (Git v4.0.17 packaged as 4.0.17-0+deb12u3).",
+  "usable_visits": 1584,
+  "visit_failures": [],
+  "workers": 4
+}
