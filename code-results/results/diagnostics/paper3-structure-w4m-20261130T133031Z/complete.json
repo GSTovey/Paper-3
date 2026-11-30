@@ -1,0 +1,11 @@
+{
+  "files_sha256": {
+    "protocol.json": "e688dc46cb6ea9ee525b6a348ea99e7fbf3961d15be952981551a4277f1d9da9",
+    "scope.jsonl.gz": "1f7f4cb2e353f263131b8e0aa683a4e6d4b4d29b666ec4c273008ab20d1b0a7e",
+    "scores.jsonl.gz": "d81d7a24bbf62c342df2b93760cd811874253abf43ef51a88e4c0b277500c988",
+    "summary.json": "f0fc5780523a22d4db9899de8876f1869fc0d6fa6b2dfc96c1ec4c1cd99ff06e"
+  },
+  "finished_utc": "2026-11-30T13:34:00.346484+00:00",
+  "run_id": "paper3-structure-w4m-20261130T133031Z",
+  "status": "completed_development_feasibility"
+}

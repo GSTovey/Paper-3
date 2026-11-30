@@ -1,5 +1,7 @@
 # Paper#3 Stage 2 · 低维承载变换与真实配对检验
 
+> 2026-11-30 归档状态为 `completed_evidence`。历史记录的术语和结果按原协议解释。[研究方向转换记录](../2026-11-30-paper3-direction-transition-record.md)
+
 2026-11-30。**SS、Trojan、VMess、VLESS 四种整类留出验证均通过预登记标准，进入最小方法原型的条件已经达到。** 在同一批源训练访问与目标评价访问上，真实 pre/client_outer 配对对四种未参与拟合的承载均带来正向条件预测增益。完整捕获口径下，相对同条件置换的 MAE 改善为 0.0161–0.0379，各承载的 95% 区间下界均高于零。证据覆盖芝加哥 W1 的受控访问级连接组。[Stage 1 研究报告](2026-11-30-paper3-carrier-transformation-stage1-report.md)
 
 ## 1. 数据与非重叠阶段测量
@@ -10,7 +12,7 @@
 
 按观测点内 TCP 流和方向去重，将每个新增序列字节按首次观测时间归入请求前、请求中或请求后。两个视角使用同次访问的请求起止时间。逐访问、逐视角、逐方向的三段之和都与完整捕获一致。64 次 Stage 1 抽检访问的请求窗和完整捕获共 512 项方向字节值全部复算一致。
 
-pre 和 client_outer 分别有 1,304 和 1,312 次访问在请求窗内涉及多个携带新增字节的流，支持继续使用访问内连接组。两视角纳入的 TCP 帧均无截断或无法按端点判断方向的问题。外层 3,291 条流中有 25 条未见客户端初始 SYN，保留既有端点与归因信息。[测量摘要](../../code-results/results/diagnostics/paper3-carrier-stage2-20261130T090858Z/measurement-summary.json) · [访问测量表](../../code-results/results/diagnostics/paper3-carrier-stage2-20261130T090858Z/measurements.jsonl.gz) · [候选与拆分记录](../../code-results/results/diagnostics/paper3-carrier-stage2-20261130T090858Z/scope.jsonl.gz)
+pre 和 client_outer 分别有 1,304 和 1,312 次访问在请求窗内涉及多个携带新增字节的流，支持继续使用访问内连接组。两视角纳入的 TCP 帧均无截断或无法按端点判断方向的问题。外层 3,291 条流中有 25 条未见客户端初始 SYN，保留既有端点与归因信息。[测量摘要](../../../code-results/results/diagnostics/paper3-carrier-stage2-20261130T090858Z/measurement-summary.json) · [访问测量表](../../../code-results/results/diagnostics/paper3-carrier-stage2-20261130T090858Z/measurements.jsonl.gz) · [候选与拆分记录](../../../code-results/results/diagnostics/paper3-carrier-stage2-20261130T090858Z/scope.jsonl.gz)
 
 ## 2. H1 · 阶段差异与采集边界
 
@@ -25,7 +27,7 @@ pre 和 client_outer 分别有 1,304 和 1,312 次访问在请求窗内涉及多
 
 Trojan、VMess 与 VLESS 的请求中类别间距缩小在留出站点复现。三者完整捕获的点估计转正，正向变化主要来自请求前。Trojan 和 VMess 的留出侧完整捕获区间仍跨零。SS 的请求中与完整捕获均为正。
 
-采集就绪至请求开始的中位时间，Pure 为 0.201 秒，ToP 为 4.675 秒。ToP 的 Tor 启动至 bootstrap 中位时长为 4.473 秒。请求结束至开始清理，两类中位时间约为 2 秒。ToP 窗外字节占比的中位数在 pre 为 24.9%、在外层为 27.8%，Pure 两处均为 0。请求前在两类中具有不同的采集流程和活动内容，观察到的窗外变化需结合代理初始化与 Tor 启动解释。[逐对阶段差值](../../code-results/results/diagnostics/paper3-carrier-stage2-20261130T090858Z/stage-pair-effects.jsonl.gz)
+采集就绪至请求开始的中位时间，Pure 为 0.201 秒，ToP 为 4.675 秒。ToP 的 Tor 启动至 bootstrap 中位时长为 4.473 秒。请求结束至开始清理，两类中位时间约为 2 秒。ToP 窗外字节占比的中位数在 pre 为 24.9%、在外层为 27.8%，Pure 两处均为 0。请求前在两类中具有不同的采集流程和活动内容，观察到的窗外变化需结合代理初始化与 Tor 启动解释。[逐对阶段差值](../../../code-results/results/diagnostics/paper3-carrier-stage2-20261130T090858Z/stage-pair-effects.jsonl.gz)
 
 ## 3. 低维条件模型与共同支持
 
@@ -35,7 +37,7 @@ Trojan、VMess 与 VLESS 的请求中类别间距缩小在留出站点复现。�
 
 - **ToP/Pure 类间支持。** 完整捕获在冻结判据下未找到类间共同支持，训练侧为 0/1,145，留出侧为 0/289。三个阶段共有 215/867 个留出阶段记录具备类间支持，其中请求后 207 个、请求中 8 个、请求前 0 个。类别条件模型在可同时拟合与评分的 208 个留出阶段记录上将 MAE 从 0.6631 降至 0.5045，证据集中于请求后。完整捕获的类别条件差异在本数据口径下不可识别。
 - **源承载与目标承载同类支持。** 最终三模型比较的四个整类留出目标共覆盖 276/289 次访问。每个目标覆盖 20 或 21 个有效留出站点。这个覆盖支持在各自类别的训练尺度内比较跨承载条件预测。
-- **阶段与承载条件对误差的影响。** 在四种已进入拟合的承载的 848 个同类支持留出阶段记录上，含阶段、类别、承载的模型 MAE 为 0.1933。去掉阶段后为 0.2549，去掉承载后为 0.2215。各方向残差和逐承载、逐阶段分母见结果摘要。[共同支持与条件模型](../../code-results/results/diagnostics/paper3-carrier-stage2-20261130T090858Z/analysis-summary.json)
+- **阶段与承载条件对误差的影响。** 在四种已进入拟合的承载的 848 个同类支持留出阶段记录上，含阶段、类别、承载的模型 MAE 为 0.1933。去掉阶段后为 0.2549，去掉承载后为 0.2215。各方向残差和逐承载、逐阶段分母见结果摘要。[共同支持与条件模型](../../../code-results/results/diagnostics/paper3-carrier-stage2-20261130T090858Z/analysis-summary.json)
 
 ## 4. H2/H3 · 严格三模型比较
 
@@ -61,7 +63,7 @@ Trojan、VMess 与 VLESS 的请求中类别间距缩小在留出站点复现。�
 | VMess | 471 | 346 | 258 | 516／862（59.9%） | 260／516（50.4%） | 244 |
 | VLESS | 470 | 329 | 262 | 524／853（61.4%） | 262／524（50.0%） | 250 |
 
-按作为训练来源的承载统计，SS 的可置换覆盖为 160/286，Trojan 为 176/284，VMess 为 188/283，VLESS 为 180/292。四个目标共 796 次置换，每次均有完整捕获字节向量发生改变。逐轮记录保存实际改配比例、各阶段向量变化及各源承载分母。[置换逐轮记录](../../code-results/results/diagnostics/paper3-carrier-stage2-20261130T090858Z/permutation-draws.jsonl.gz)
+按作为训练来源的承载统计，SS 的可置换覆盖为 160/286，Trojan 为 176/284，VMess 为 188/283，VLESS 为 180/292。四个目标共 796 次置换，每次均有完整捕获字节向量发生改变。逐轮记录保存实际改配比例、各阶段向量变化及各源承载分母。[置换逐轮记录](../../../code-results/results/diagnostics/paper3-carrier-stage2-20261130T090858Z/permutation-draws.jsonl.gz)
 
 ## 5. 原型去留与应用条件
 
@@ -73,4 +75,4 @@ Trojan、VMess 与 VLESS 的请求中类别间距缩小在留出站点复现。�
 
 ## 6. 运行复核
 
-Linux 运行标识为 paper3-carrier-stage2-20261130T090858Z。北京时间 17:09:00–17:12:18 完成测量，17:15:02–17:15:14 完成统计分析。采集种子为 42，分析基准种子为 20261130，四个目标的置换种子按 SS、Trojan、VMess、VLESS 顺序递增。两段运行通过退出状态与结果校验。局部结果文件解压后的 SHA-256 均与 Linux 生成物一致，两个执行脚本与远端运行版本一致。[测量代码](../../code-results/code/data-processing/paper3_carrier_stage2_measure.py) · [分析代码](../../code-results/code/evaluation/paper3_carrier_stage2_analysis.py) · [运行与统计摘要](../../code-results/results/diagnostics/paper3-carrier-stage2-20261130T090858Z/analysis-summary.json)
+Linux 运行标识为 paper3-carrier-stage2-20261130T090858Z。北京时间 17:09:00–17:12:18 完成测量，17:15:02–17:15:14 完成统计分析。采集种子为 42，分析基准种子为 20261130，四个目标的置换种子按 SS、Trojan、VMess、VLESS 顺序递增。两段运行通过退出状态与结果校验。局部结果文件解压后的 SHA-256 均与 Linux 生成物一致，两个执行脚本与远端运行版本一致。[测量代码](../../../code-results/code/data-processing/paper3_carrier_stage2_measure.py) · [分析代码](../../../code-results/code/evaluation/paper3_carrier_stage2_analysis.py) · [运行与统计摘要](../../../code-results/results/diagnostics/paper3-carrier-stage2-20261130T090858Z/analysis-summary.json)

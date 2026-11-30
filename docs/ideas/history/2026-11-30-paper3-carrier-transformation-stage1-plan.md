@@ -1,10 +1,12 @@
 # Paper#3 承载变换 Stage 1 执行计划
 
+> 2026-11-30 归档状态为 `completed_evidence`。历史记录的术语和结果按原协议解释。[研究方向转换记录](../../summaries/2026-11-30-paper3-direction-transition-record.md)
+
 2026-11-30。本轮研究 pre 与 client_outer 的真实观测关系。数据构造、数学对象探索和专项查新并行推进，随后汇总为一份研究报告和最多三个待讨论的构想。[研究方向指南](2026-11-30-paper3-carrier-transformation-research-guideline.md)
 
 ## 1. 数据构造与核验
 
-以芝加哥 W1 受控核心库最终合格清单为入口。历史交接记录为 3,000 次访问、12,000 份物理 PCAP、1,287 个实际类别对。首先核对清单、逐次结果、既有外层归因表和两视角文件的覆盖，再开展小批 PCAP 检查。优先分析 SS、Trojan、VMess 与 VLESS 的开发访问，AnyTLS 和 Hysteria2 仅可进入核心清单的覆盖盘点。数据用途继承既有记录。原始 PCAP 和权威派生数据留在 Linux，保护数据及旧终评数据不进入本轮输入。[数据构造交接](../summaries/history/2026-11-11-paper3-capture-data-handoff.md) · [采集与归因规格](history/2026-10-27-third-paper-controlled-observation-capture-spec.md)
+以芝加哥 W1 受控核心库最终合格清单为入口。历史交接记录为 3,000 次访问、12,000 份物理 PCAP、1,287 个实际类别对。首先核对清单、逐次结果、既有外层归因表和两视角文件的覆盖，再开展小批 PCAP 检查。优先分析 SS、Trojan、VMess 与 VLESS 的开发访问，AnyTLS 和 Hysteria2 仅可进入核心清单的覆盖盘点。数据用途继承既有记录。原始 PCAP 和权威派生数据留在 Linux，保护数据及旧终评数据不进入本轮输入。[数据构造交接](../../summaries/history/2026-11-11-paper3-capture-data-handoff.md) · [采集与归因规格](2026-10-27-third-paper-controlled-observation-capture-spec.md)
 
 | 层级 | 核验及记录 |
 | --- | --- |
@@ -62,4 +64,4 @@ $$
 
 以有物理含义且有可审计样本支持的一至两项观测量作为下一轮输入。覆盖或归因不够的比较应明确待证条件。报告中的本轮观察属于探索性开发证据，范围限于核心库构造、少量现有 PCAP 复核和定向查新。Stage 2–4 留待报告讨论后决定。本轮使用既有数据、不采集新流量、不启动模型训练。
 
-[Stage 1 首轮研究报告](../summaries/2026-11-30-paper3-carrier-transformation-stage1-report.md)
+[Stage 1 首轮研究报告](../../summaries/history/2026-11-30-paper3-carrier-transformation-stage1-report.md)

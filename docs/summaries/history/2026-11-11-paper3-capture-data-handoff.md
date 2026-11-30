@@ -91,7 +91,7 @@ W2/W4 和 C5 为开发训练用途，W3 固定下载、W5 Range 流及 C4 常驻
 1. **生成任务表。** 从对应验收清单起步，关联 `eligible=true`、`pcap_retained=true`、`result.json` 和四份可读 PCAP。保留 `source_dataset/campaign_id/region/attempt_id/pair_id`。复用引用按物理文件和原始 `attempt_id` 去重；历史库使用自己的标签索引。
 2. **提取外层候选。** 历史库的五元组和序列可通过 `Vast_World_Traffic_Dataset/Tools/darkflow/` 提取。受控库可从 `paper3/code/evaluation/parallel_formal_flow_extractor.py` 和 `ws0_physical_data.py` 接续，按地区端点、实际监听配置和 `capture_snaplen` 读取 `client_outer`。正式 W3/W5 的外层及 VPS 视角为 256 字节截取；帧长与捕获长度分别处理。
 3. **核验连接归因。** 用 TCP 序列号或 UDP 包签名对齐入口视角，结合阶段时间、代理日志和 Tor 控制事件核对出口角色。核心的现有映射入口为 `paper3/code/evaluation/parallel_final_outer_mapping.py`。保存候选及 `resolved/ambiguous/unresolved`；任务标签用于已归因的目标连接。
-4. **写出方向和事件。** 物理上行是 Linux → VPS，物理下行相反；首个客户端 SYN 或数据报可用于校验。2026-11-06 核心旧事件曾以 VPS 为本地端，复用旧表时用[方向勘误](/Users/tovey/Desktop/Paper#3/docs/summaries/2026-11-06-paper3-final-direction-erratum.md)转换并保留来源。事件保留 PCAP 顺序及时间来源，候选、流和事件由 `candidate_id` 和 `attempt_id` 关联。
+4. **写出方向和事件。** 物理上行是 Linux → VPS，物理下行相反；首个客户端 SYN 或数据报可用于校验。2026-11-06 核心旧事件曾以 VPS 为本地端，复用旧表时用[方向勘误](2026-11-06-paper3-final-direction-erratum.md)转换并保留来源。事件保留 PCAP 顺序及时间来源，候选、流和事件由 `candidate_id` 和 `attempt_id` 关联。
 5. **构造实验输入。** 在新的派生输出目录写出任务表、候选及归因表、事件序列和站点划分。按实际注册域分组，同一配对或 C4 会话留在同一划分。模型特征来自允许的方向序列，封存数据从输入入口隔离。
 
 既有历史 Darkflow 与流／事件产物位于 `paper3/data/darkflow/`、`paper3/data/flow-manifest/`、`paper3/data/events/`；核心已生成的外层归因位于 `paper3/data/results/diagnostics/paper3-final-mapping-parallel-2-20261106/`。本次结项的权威数据单位为 **PCAP、已验收访问或会话及其清单**。

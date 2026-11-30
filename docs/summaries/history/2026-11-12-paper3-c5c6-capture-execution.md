@@ -49,4 +49,4 @@ Linux 客户端经芝加哥（`216.128.147.81`）、东京（`167.179.76.55`）�
 
 C6 的 WebSocket 和 RSS/Atom 均为整类留出，沿用 S0/S1 的封存规则，在主干、对照与阈值规则冻结后统一开封。Pilot 和站点验证作为技术来源单列。
 
-统计来源：`/mnt/data/zcx/Tor_crawl/reports/capture-finalization-20261120T074724672495Z/as_captured.json`。早期归档、核心受控库和其他补充批次见[数据构造交接](/Users/tovey/Desktop/Paper#3/docs/summaries/2026-11-11-paper3-capture-data-handoff.md)。
+统计来源：`/mnt/data/zcx/Tor_crawl/reports/capture-finalization-20261120T074724672495Z/as_captured.json`。早期归档、核心受控库和其他补充批次见[数据构造交接](2026-11-11-paper3-capture-data-handoff.md)。

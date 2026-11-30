@@ -1,6 +1,8 @@
 # Paper#3 Stage 1 · 承载变换首轮研究报告
 
-2026-11-30。首轮收敛到**按观测阶段定义的双向 TCP 载荷字节变换**。芝加哥 W1 核心库有 1,006 个通过实际配对核验的开发对照，其中 672 对来自首选的四种 TCP 承载。抽检显示，同一承载在请求窗口和完整捕获期间可能呈现不同的类别间距变化；观测阶段应进入数学模型。首选构想是用同次观测估计承载条件下的字节变换，再检验该关系能否改善只用外层的表示。[研究方向指南](../ideas/2026-11-30-paper3-carrier-transformation-research-guideline.md) · [执行计划](../ideas/2026-11-30-paper3-carrier-transformation-stage1-plan.md)
+> 2026-11-30 归档状态为 `completed_evidence`。历史记录的术语和结果按原协议解释。[研究方向转换记录](../2026-11-30-paper3-direction-transition-record.md)
+
+2026-11-30。首轮收敛到**按观测阶段定义的双向 TCP 载荷字节变换**。芝加哥 W1 核心库有 1,006 个通过实际配对核验的开发对照，其中 672 对来自首选的四种 TCP 承载。抽检显示，同一承载在请求窗口和完整捕获期间可能呈现不同的类别间距变化；观测阶段应进入数学模型。首选构想是用同次观测估计承载条件下的字节变换，再检验该关系能否改善只用外层的表示。[研究方向指南](../../ideas/history/2026-11-30-paper3-carrier-transformation-research-guideline.md) · [执行计划](../../ideas/history/2026-11-30-paper3-carrier-transformation-stage1-plan.md)
 
 ## 1. 跨视角数据可用性
 
@@ -22,7 +24,7 @@ Linux 核心库验收清单有 3,000 次访问。依据冻结的站点分区，�
 
 四种 TCP 承载各抽 8 个类别对。以种子 20261130 生成确定性排序，优先从不同实际注册域轮取，合计覆盖 27 个实际注册域。128 份 pre/client_outer PCAP 均与采集时保存的 SHA-256 一致，均通过 TShark 读取。64 次访问的两个视角均有请求窗内的有效载荷，纳入的 TCP 帧无截断，方向均可由端点确定。pre 和 client_outer 分别有 55 次与 54 次访问在请求窗内涉及多个携带新增载荷的流。外层共 136 个 TCP 流，其中两个缺少可见的客户端初始 SYN，按已登记代理端点判断方向。抽检支持**访问内端点连接组**的比较。跨视角逐连接映射和访问内请求的逐包对应仍需独立证据。
 
-索引保留逐次来源、历史验收、实际注册域、冻结分区、时间窗、文件标识、归因计数及配对状态。外层归因结果按当前连接号和客户端端点复核。64 次访问中有 60 次的请求窗外层新增字节全部落在既有 resolved 连接中。其余访问仍提供端点组测量，其中 SS 和 VMess 的个别访问的归因覆盖偏低。[访问索引](../../code-results/results/diagnostics/paper3-carrier-stage1-20261130T072156Z/sample-index.jsonl.gz) · [覆盖与运行摘要](../../code-results/results/diagnostics/paper3-carrier-stage1-20261130T072156Z/summary.json) · [PCAP 逐次抽检](../../code-results/results/diagnostics/paper3-carrier-stage1-20261130T072156Z/pilot-visits.jsonl)
+索引保留逐次来源、历史验收、实际注册域、冻结分区、时间窗、文件标识、归因计数及配对状态。外层归因结果按当前连接号和客户端端点复核。64 次访问中有 60 次的请求窗外层新增字节全部落在既有 resolved 连接中。其余访问仍提供端点组测量，其中 SS 和 VMess 的个别访问的归因覆盖偏低。[访问索引](../../../code-results/results/diagnostics/paper3-carrier-stage1-20261130T072156Z/sample-index.jsonl.gz) · [覆盖与运行摘要](../../../code-results/results/diagnostics/paper3-carrier-stage1-20261130T072156Z/summary.json) · [PCAP 逐次抽检](../../../code-results/results/diagnostics/paper3-carrier-stage1-20261130T072156Z/pilot-visits.jsonl)
 
 ## 2. 数学对象与首批观测
 
@@ -45,7 +47,7 @@ $$
 | VMess | 8 | −2,530.5 | −3,899 | −6,429.5 | +3,832.5 |
 | VLESS | 8 | −2,367 | −4,222 | −6,810 | +2,352 |
 
-请求窗内 32 对的 ToP 双向字节均高于对应 Pure，两个视角的类别间距方向一致。Trojan、VMess 和 VLESS 的每个样本对在请求窗内都表现为间距缩小；SS 的 8 个样本对的间距均增大，单对变化从 392 到 105,861 字节。28 对在两次访问中均有完整的请求窗外层归因覆盖，其分承载中位数方向与表中一致。完整捕获覆盖额外阶段。ToP 请求窗载荷占完整载荷的比例中位数在 pre 为 76.3%、在外层为 71.5%；Pure 两处的中位数均为 100%。两种时间口径对应不同的通信活动，支持显式建模观测阶段。每种承载只抽了八对，各承载的站点也并非完全重合，承载间的总体效应与判别风险仍待分层复核。[逐对测量](../../code-results/results/diagnostics/paper3-carrier-stage1-20261130T072156Z/pilot-pairs.jsonl)
+请求窗内 32 对的 ToP 双向字节均高于对应 Pure，两个视角的类别间距方向一致。Trojan、VMess 和 VLESS 的每个样本对在请求窗内都表现为间距缩小；SS 的 8 个样本对的间距均增大，单对变化从 392 到 105,861 字节。28 对在两次访问中均有完整的请求窗外层归因覆盖，其分承载中位数方向与表中一致。完整捕获覆盖额外阶段。ToP 请求窗载荷占完整载荷的比例中位数在 pre 为 76.3%、在外层为 71.5%；Pure 两处的中位数均为 100%。两种时间口径对应不同的通信活动，支持显式建模观测阶段。每种承载只抽了八对，各承载的站点也并非完全重合，承载间的总体效应与判别风险仍待分层复核。[逐对测量](../../../code-results/results/diagnostics/paper3-carrier-stage1-20261130T072156Z/pilot-pairs.jsonl)
 
 ### 观测量优先级
 
@@ -89,4 +91,4 @@ $$
 
 ## 5. 复核入口
 
-运行标识为 paper3-carrier-stage1-20261130T072156Z，Linux 运行时间为北京时间 15:21:57 至 15:22:20。采集提交为 8908366cfc298763ed9ca388970da20d5864e00d，采集种子为 42，抽样种子为 20261130。采集清单、冻结分区、已归因外层候选、PSL 与代码的 SHA-256 保存在运行摘要。远程原始证据根为 /mnt/data/zcx，本轮运行保存在 paper3/data/results/diagnostics 下的同名目录。索引在本地以 gzip 保存，解压后与 Linux 版本逐字节一致；其余三个结果文件也通过了哈希核对。[分析入口](../../code-results/code/data-processing/paper3_carrier_stage1_audit.py) · [运行摘要](../../code-results/results/diagnostics/paper3-carrier-stage1-20261130T072156Z/summary.json)
+运行标识为 paper3-carrier-stage1-20261130T072156Z，Linux 运行时间为北京时间 15:21:57 至 15:22:20。采集提交为 8908366cfc298763ed9ca388970da20d5864e00d，采集种子为 42，抽样种子为 20261130。采集清单、冻结分区、已归因外层候选、PSL 与代码的 SHA-256 保存在运行摘要。远程原始证据根为 /mnt/data/zcx，本轮运行保存在 paper3/data/results/diagnostics 下的同名目录。索引在本地以 gzip 保存，解压后与 Linux 版本逐字节一致；其余三个结果文件也通过了哈希核对。[分析入口](../../../code-results/code/data-processing/paper3_carrier_stage1_audit.py) · [运行摘要](../../../code-results/results/diagnostics/paper3-carrier-stage1-20261130T072156Z/summary.json)

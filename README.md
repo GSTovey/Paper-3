@@ -4,11 +4,28 @@
 
 ## 当前状态（2026-11-30）
 
-承载变换研究已完成 Stage 1–3。Stage 2 按 SS、Trojan、VMess 和 VLESS 分别整类留出，真实 pre/client_outer 配对在四种承载上的条件预测误差均低于同条件置换。Stage 3 的真实配对增强与置换配对增强在 289 次留出访问上的分类决定完全一致，当前增强构造已结项。C4 常驻会话的外层分组复核中，冻结读出漏掉了全部 60 个 ToP 会话。[研究指南](./docs/ideas/2026-11-30-paper3-carrier-transformation-research-guideline.md) · [Stage 1 报告](./docs/summaries/2026-11-30-paper3-carrier-transformation-stage1-report.md) · [Stage 2 报告](./docs/summaries/2026-11-30-paper3-carrier-transformation-stage2-report.md) · [Stage 3 报告](./docs/summaries/2026-11-30-paper3-carrier-transformation-stage3-report.md)
+**Paper#3 当前研究方向为复杂承载环境下的低成本识别知识迁移。**
+
+研究聚焦通信环境变化后既有 ToP 识别知识的有效复用，探索在有限目标监督条件下降低模型适应成本、提高迁移性能并控制负迁移的方法。
+
+当前处于迁移问题成立性验证阶段。首先在统一外层双向观测、模型和数据划分条件下，核实跨环境性能缺口、目标充分监督的经验参考性能，以及常规有限监督适应能够达到的效果。具体方法及数学机制由后续实验证据和专项查新决定。
+
+此前单向序贯检测、承载变换增强及通信结构保持的具体方法路线均已结项，相关实验、代码和科学证据继续保留于研究档案。数据采集已结项。已开封的评价记录沿用原用途，仍处于保护状态的数据继续封存。
+
+- [当前研究方向指南](./docs/ideas/2026-11-30-paper3-budgeted-transfer-research-guideline.md)
+- [研究方向转换记录](./docs/summaries/2026-11-30-paper3-direction-transition-record.md)
+- [研究档案与历史证据](./docs/history/README.md)
+- [数据构造交接](./docs/summaries/history/2026-11-11-paper3-capture-data-handoff.md)
+
+## 历史阶段 · 承载变换与通信结构保持（2026-11-30）
+
+承载变换研究已完成 Stage 1–3。Stage 2 按 SS、Trojan、VMess 和 VLESS 分别整类留出，真实 pre/client_outer 配对在四种承载上的条件预测误差均低于同条件置换。Stage 3 的真实配对增强与置换配对增强在 289 次留出访问上的分类决定完全一致，当前增强构造已结项。C4 常驻会话的外层分组复核中，冻结读出漏掉了全部 60 个 ToP 会话。[研究指南](./docs/ideas/history/2026-11-30-paper3-carrier-transformation-research-guideline.md) · [Stage 1 报告](./docs/summaries/history/2026-11-30-paper3-carrier-transformation-stage1-report.md) · [Stage 2 报告](./docs/summaries/history/2026-11-30-paper3-carrier-transformation-stage2-report.md) · [Stage 3 报告](./docs/summaries/history/2026-11-30-paper3-carrier-transformation-stage3-report.md)
+
+通信结构保持在 C5 W4m 的 397 个类别对上完成可行性验证。连接内关系未达到预设去留门槛，跨连接关系的配对支持不足。[通信结构保持结项报告](./docs/summaries/history/2026-11-30-paper3-communication-structure-feasibility-report.md)
 
 ## 历史阶段 · 单向单流路线结项（2026-11-30）
 
-**现有单向、单流、低误报任务的方法搜索已结项，模型实验暂停。** 下一轮从 ToP 存在性与复杂承载出发重新立项，首选论证多视角观测的信息保留与损失。待验证的方向、旧路线证据和数据用途见 [研究档案](./docs/history/README.md)。受保护数据继续封存。
+**单向、单流、低误报任务的方法搜索于该阶段结项。** 当时的立项讨论优先考虑多视角观测的信息保留与损失，并由此进入承载变换研究。[旧路线证据与历史立项讨论](./docs/history/README.md)
 
 ## 历史阶段 · 干扰推断探索（2026-11-30）
 

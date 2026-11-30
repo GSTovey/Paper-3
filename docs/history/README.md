@@ -1,6 +1,8 @@
 # Paper #3 研究档案
 
-**归档日期：2026-11-30（北京时间）。旧任务已结项。** 结束严格物理单向、单条外层连接、低误报约束同时成立的 ToP 方法搜索，当前暂停模型实验。归档文档中的状态、指标和执行命令保留各自记录时点的语义。本页记录现在的去留决定和证据用途。
+**2026-11-30 方向转换归档。** 复杂承载环境下的低成本识别知识迁移登记为 `active_candidate`，处于问题成立性验证阶段。归档文档中的状态、指标和执行命令保留各自记录时点的语义。[当前研究方向指南](../ideas/2026-11-30-paper3-budgeted-transfer-research-guideline.md) · [研究方向转换记录](../summaries/2026-11-30-paper3-direction-transition-record.md)
+
+`completed_evidence` 标记已完成且按原口径保留的证据。`closed` 标记已结项的方法构想或验证任务。`historical_evaluation` 标记沿用旧协议解释的评价结果。具体方向状态与证据边界见[转换记录的研究状态](../summaries/2026-11-30-paper3-direction-transition-record.md#研究状态)。
 
 ## 旧任务保留的证据
 
@@ -14,6 +16,10 @@
 | 分布归因 | W2 的召回损失主要集中在严格误报区，跨模型类别归因受共同参考尺度限制。W4 的经验分解受重合样本和尾部支持限制。 | [Stage 3B 结项](../summaries/history/2026-11-30-paper3-stage3b-distribution-attribution.md) |
 | 序贯证据 | 在冻结 M0′ 的首 16 事件分数轨迹上，重复支持和正向顺序贡献均未通过立项门槛。全候选与共同可达分母采用各自的整数误报预算。 | [E1 执行报告](../summaries/history/2026-11-30-paper3-e1-trajectory-evidence.md) |
 | 二阶路径表示 | 归一化二阶反对称项未显示相对一阶端点的增量。与线性读出组合时，W2 和 W4 复核折等 1% FPR 召回分别为 10.16% 和 0.09%，同期冻结 M0′ 为 72.95% 和 28.43%。W2 固定源阈值下较低的 FPR 伴随大量召回损失。 | [表示实验结项](../summaries/history/2026-11-30-paper3-path-representation-closeout.md) |
+| 承载变换 Stage 1–2 | `completed_evidence`。芝加哥 W1 受控访问中，真实配对改善了四种整类留承载的条件预测。 | [Stage 1](../summaries/history/2026-11-30-paper3-carrier-transformation-stage1-report.md) · [Stage 2](../summaries/history/2026-11-30-paper3-carrier-transformation-stage2-report.md) |
+| 真实配对增强 Stage 3 | `closed`。真实配对增强相对同条件置换未建立独立分类收益。 | [增强原型结项](../summaries/history/2026-11-30-paper3-carrier-transformation-stage3-report.md) |
+| 通信结构保持 | `closed`。主窗口的连接内变向贡献减少 52.7%，排序差值未达到门槛。跨连接关系支持不足，运行状态对照按条件跳过。 | [可行性验证结项](../summaries/history/2026-11-30-paper3-communication-structure-feasibility-report.md) |
+| 常驻会话 | `historical_evaluation`。G3 与 Stage 3 的评分单位和规则不同，各自在历史协议下解释。 | [G3 会话评价](../summaries/history/2026-11-24-paper3-g1-g4-execution-handoff.md#g3中途观察与首次告警) · [Stage 3 C4 复核](../summaries/history/2026-11-30-paper3-carrier-transformation-stage3-report.md) |
 
 ## 可复用数据资产与评价边界
 
@@ -21,15 +27,15 @@
 - **来源与用途。** Linux 保留原始 PCAP、清单和正式运行来源，GitHub 归档的是研究文档、分析代码与小型诊断证据。Vast 库沿用历史开发诊断用途。 [数据构造交接](../summaries/history/2026-11-11-paper3-capture-data-handoff.md) · [重抓库审计](../summaries/history/2026-11-01-paper3-recapture-dataset-audit.md)
 - **保护与独立终评。** C6 与 S0/S1 已按旧协议在方法冻结后一次性开封，保留原评价用途。其余保护数据继续封存。C4 的 261 个受保护会话的独立评价资格仍待核实。已多轮复用的开发折归为开发证据。 [开封记录](../summaries/history/2026-11-25-paper3-g2-a4-execution-handoff.md) · [C4 使用记录](../summaries/history/2026-11-24-paper3-g1-g4-execution-handoff.md#g3中途观察与首次告警)
 
-## 重新立项的已确认边界
+## 前次重新立项讨论（历史记录）
 
-保留 ToP 存在性和复杂承载环境。解除严格物理单向的硬限制，允许重新选择连接或会话作为分析单位。有限前缀作为研究变量，低误报和未见环境泛化保留为评价目标。
+当时保留 ToP 存在性和复杂承载环境，解除严格物理单向的硬限制，允许重新选择连接或会话作为分析单位。有限前缀作为研究变量，低误报和未见环境泛化保留为评价目标。
 
-下一轮首先论证**多视角观测中的信息保留与损失**，次选复杂承载下的结构变换，备选会话级通信结构。三者均为待验证的研究构想。重新立项时要核实采集关系、独立查新、与 NestTor 和 TorVerse 的科学递进、独立终评来源。历史的论文关系讨论保留原设定。 [与 NestTor、TorVerse 的历史关系](../summaries/history/2026-10-26-third-paper-relation-to-nesttor-torverse.md)
+讨论优先论证多视角观测中的信息保留与损失，其余候选包括复杂承载下的结构变换和会话级通信结构。后续承载变换与通信结构保持的实测进展见上表。原讨论涉及采集关系、专项查新、论文递进及独立终评来源。[与 NestTor、TorVerse 的历史关系](../summaries/history/2026-10-26-third-paper-relation-to-nesttor-torverse.md)
 
 ## 文档目录
 
-### 构想与协议（27 份）
+### 构想与协议（30 份）
 
 | 日期 | 档案 | 用途标记 |
 | --- | --- | --- |
@@ -60,8 +66,11 @@
 | 2026-11-30 | [Paper #3 二阶路径表示可行性登记](../ideas/history/2026-11-30-paper3-path-representation-registration.md) | 旧任务构想或协议 |
 | 2026-11-30 | [Paper #3 序贯局部证据实验登记](../ideas/history/2026-11-30-paper3-sequential-local-evidence-registration.md) | 旧任务构想或协议 |
 | 2026-11-30 | [Paper #3 Stage 3B 事前登记](../ideas/history/2026-11-30-paper3-stage3b-preregistration.md) | 旧任务构想或协议 |
+| 2026-11-30 | [承载变换研究指南](../ideas/history/2026-11-30-paper3-carrier-transformation-research-guideline.md) | `closed` |
+| 2026-11-30 | [承载变换 Stage 1 计划](../ideas/history/2026-11-30-paper3-carrier-transformation-stage1-plan.md) | 已执行协议 |
+| 2026-11-30 | [通信结构保持可行性验证计划](../ideas/history/2026-11-30-paper3-communication-structure-feasibility-plan.md) | `closed`，按批准方案和冻结协议补档 |
 
-### 总结与证据（53 份）
+### 总结与证据（57 份）
 
 | 日期 | 档案 | 用途标记 |
 | --- | --- | --- |
@@ -118,3 +127,7 @@
 | 2026-11-30 | [Paper#3 干扰推断探索执行记录](../summaries/history/2026-11-30-paper3-nuisance-inference-execution.md) | 旧路线结项证据 |
 | 2026-11-30 | [Paper #3 二阶路径表示实验结项](../summaries/history/2026-11-30-paper3-path-representation-closeout.md) | 旧路线结项证据 |
 | 2026-11-30 | [Paper #3 Stage 3B 执行与去留](../summaries/history/2026-11-30-paper3-stage3b-distribution-attribution.md) | 旧路线结项证据 |
+| 2026-11-30 | [承载变换 Stage 1 研究报告](../summaries/history/2026-11-30-paper3-carrier-transformation-stage1-report.md) | `completed_evidence` |
+| 2026-11-30 | [承载变换 Stage 2 研究报告](../summaries/history/2026-11-30-paper3-carrier-transformation-stage2-report.md) | `completed_evidence` |
+| 2026-11-30 | [真实配对增强 Stage 3 结项报告](../summaries/history/2026-11-30-paper3-carrier-transformation-stage3-report.md) | `closed`，含 C4 历史复核 |
+| 2026-11-30 | [通信结构保持可行性验证报告](../summaries/history/2026-11-30-paper3-communication-structure-feasibility-report.md) | `closed`，含样本支持记录 |

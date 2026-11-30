@@ -1,6 +1,8 @@
 # IEEE Transactions bilingual manuscript scaffold
 
-This is the temporary bilingual drafting mode for Paper #3. The supplied IEEE Transactions class remains the document class, while `bilingual-draft.sty` adds Chinese typesetting and visible bilingual review boxes.
+**Historical manuscript.** The introduction and related work describe the one-way, single-flow detection task and its associated low-FPR claims. These sections were marked inactive on 2026-11-30. [Research direction transition](../../docs/summaries/2026-11-30-paper3-direction-transition-record.md)
+
+The historical draft uses the supplied IEEE Transactions class. `bilingual-draft.sty` adds Chinese typesetting and visible bilingual review boxes.
 
 Compile this mode with **XeLaTeX**. The package uses `xeCJK` and selects `PingFang SC` when it is available, with `Hiragino Sans GB` as a fallback.
 

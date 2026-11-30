@@ -1,0 +1,88 @@
+{
+  "aggregations": [
+    "median",
+    "max",
+    "event-count-weighted mean"
+  ],
+  "bootstrap": {
+    "all_arms_share_draws": true,
+    "draws": 2000,
+    "seed": 20261130,
+    "unit": "site within fold"
+  },
+  "campaign": "C5 W4/multi_site dev_train",
+  "candidate_sessions": 796,
+  "candidate_support": {
+    "carriers": 2,
+    "folds_per_carrier": 3,
+    "pairs_per_carrier": 20,
+    "pairs_per_fold": 5
+  },
+  "carriers": [
+    "ss",
+    "trojan",
+    "vmess",
+    "vless"
+  ],
+  "coverage_end": "last attributable outer endpoint TCP frame",
+  "decision": {
+    "ci95_lower_positive": true,
+    "primary_auroc_deltas": 0.02,
+    "same_direction_carriers": 2,
+    "shift_and_offset": "positive direction only"
+  },
+  "events": "new TCP sequence bytes; order by capture epoch, then frame number; deduplicate before windowing",
+  "frozen_utc": "2026-11-30T13:32:55.387296+00:00",
+  "git_parent": "ef22ac854fee7e2b5b0064b8bc02df24014e0e73",
+  "idle_gap_ns": 500000000,
+  "perturbation": {
+    "bounds": "start - first <= delta < end - last",
+    "seed": 20261130,
+    "session_draws": 20
+  },
+  "readout": {
+    "C": 1,
+    "fit_on": "other frozen site folds, main whole window",
+    "max_iter": 1000,
+    "seed": 42
+  },
+  "recording_manifest": "/mnt/data/zcx/Tor_crawl/data/recapture-v3/c5-workload-train/metadata/accepted_capture_manifest.json",
+  "recording_manifest_sha256": "45ff9f33a83439a55a6083ca4dbf96da45bda1dff5f91855778e3955e718c5d1",
+  "relation_cut": {
+    "cross": "sum of within-group overlap durations / original pair union; fixed whole-window connection pairs",
+    "switch_rate": "group-local direction changes / original adjacent pairs",
+    "switch_timing": "sum of retained log1p(gap_ms) / original valid direction changes; retained mean null if empty"
+  },
+  "run_id": "paper3-structure-w4m-20261130T133031Z",
+  "runtime": {
+    "numpy": "2.3.5",
+    "python": "3.11.14",
+    "sklearn": "1.7.2",
+    "tshark": "TShark (Wireshark) 4.0.17 (Git v4.0.17 packaged as 4.0.17-0+deb12u3).",
+    "workers": 4
+  },
+  "site_resolution_sha256": {
+    "Tor_crawl/code/paper3_supplement_sites.py": "c8de2a367c2a16ae622acd0ba7d74ad71d56c16a6c1a0b43b5885ee1a5350a97",
+    "Tor_crawl/data/recapture-v3/registry/site_sources/public_suffix_list.dat": "019fcc1daca33416846853ee1f3b99ea6cc6f03388ecd4ce3e5317039bcfd004"
+  },
+  "source_sha256": {
+    "paper3_carrier_stage1_audit.py": "36f794a938cf2bf780090684189489cc23b42ea70eacfb0c0d17c94050178f54",
+    "paper3_carrier_stage2_analysis.py": "b990f8083a6c5d0f461befdb4895c3dcf1121227d11cc5c47bc4f976530347fa",
+    "paper3_carrier_stage3_c4.py": "de1b17923fe8279971d5c0bf619758fa33c622e9bddbae5bc54e60ed0e766364",
+    "paper3_carrier_stage3_prototype.py": "cbea121da72dd5ee0f8f16e7e1eb4854b39da34b60e4d0e91e68c1e0aead1f6a",
+    "paper3_structure_feasibility.py": "4fafd6bc234c14d2fd0481dde25f4c0fe2f4f9d36821058b408e12a90a2c83be",
+    "paper3_w4m_structure_events.py": "e4b29a7aec336b9afa9b7b252e9319e2d26a7c9d8f279afbcc65960ff55e0868"
+  },
+  "time_zero": "first attributable outer endpoint TCP frame",
+  "view": "client_outer",
+  "windows_ns": {
+    "main": [
+      10000000000,
+      40000000000
+    ],
+    "offset": [
+      15000000000,
+      45000000000
+    ]
+  }
+}

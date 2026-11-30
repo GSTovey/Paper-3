@@ -14,7 +14,7 @@ statistics_snapshot: "/mnt/data/zcx/Tor_crawl/reports/capture-data-actuals-20261
 
 C2 既有数据含 W1 网站访问和 W2–W5 多负载访问。C2 W2 共享站点清单含 710 个合格访问，其中 614 个为新采、96 个引用既有文件，共 355 个 Pure/ToP 配对。模型输入按实际目的注册域和冻结开发折归类，复用行保留原始 PCAP 路径。验收清单为 `recapture-v3/c2-w2-site-coverage/metadata/accepted_w2_cohort.json`。
 
-C5 包含多站点交互 W4m 及四种新增承载上的 W2，供开发训练。C6 封存 2,353 个 W6 WebSocket 与 W7 RSS/Atom 访问，共 9,412 份 PCAP。两类 C6 数据的实际来源分别为纽约自建 WebSocket 服务和 S0/S1 网站订阅接口。[C2 W2、C5 与 C6 实采记录](/Users/tovey/Desktop/Paper#3/docs/summaries/2026-11-12-paper3-c5c6-capture-execution.md)按负载和代理地区列出数量、协议及原始文件入口。
+C5 包含多站点交互 W4m 及四种新增承载上的 W2，供开发训练。C6 封存 2,353 个 W6 WebSocket 与 W7 RSS/Atom 访问，共 9,412 份 PCAP。两类 C6 数据的实际来源分别为纽约自建 WebSocket 服务和 S0/S1 网站订阅接口。[C2 W2、C5 与 C6 实采记录](2026-11-12-paper3-c5c6-capture-execution.md)按负载和代理地区列出数量、协议及原始文件入口。
 
 用途以 `recapture-v3/registry/protocol_amendments.json` 为准：W2/W4 和 C5 属于开发训练，W3/W5/C4 用于压力评估，C6 与 S0/S1 按统一规则封存。C3 的 A4 样本来自实际开发站点，保留地区、承载、Pure/ToP 及供体来源字段。
 
@@ -492,4 +492,4 @@ python3 '/Users/tovey/Desktop/Paper#3/code-results/code/data-processing/paper3_c
 
 本地参考文档包括历史重抓审计、最终核心重跑报告、方向勘误和补采执行记录。各报告中的统计按其生成时点解释。本文第 2 节及对应机器快照提供本次交接数量。
 
-[历史重抓审计](/Users/tovey/Desktop/Paper#3/docs/summaries/2026-11-01-paper3-recapture-dataset-audit.md) · [最终核心数据报告](/Users/tovey/Desktop/Paper#3/docs/summaries/2026-11-06-paper3-final-data-rerun-report.md) · [方向勘误](/Users/tovey/Desktop/Paper#3/docs/summaries/2026-11-06-paper3-final-direction-erratum.md) · [四 VPS 执行记录](/Users/tovey/Desktop/Paper#3/docs/summaries/2026-11-06-paper3-four-vps-capture-execution.md)
+[历史重抓审计](2026-11-01-paper3-recapture-dataset-audit.md) · [最终核心数据报告](2026-11-06-paper3-final-data-rerun-report.md) · [方向勘误](2026-11-06-paper3-final-direction-erratum.md) · [四 VPS 执行记录](2026-11-06-paper3-four-vps-capture-execution.md)
