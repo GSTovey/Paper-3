@@ -1,6 +1,6 @@
 # Paper#3 单向中段与条件证据最小验证
 
-[阶段报告](../../../../docs/summaries/2026-11-05-paper3-outer-gate-execution-report.md)
+[阶段报告](../../../../docs/summaries/history/2026-11-05-paper3-outer-gate-execution-report.md)
 
 远程主结果：`/mnt/data/zcx/paper3/data/results/diagnostics/paper3-outer-gate-parallel-s0-20261105/`。
 

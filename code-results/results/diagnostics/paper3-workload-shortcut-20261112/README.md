@@ -13,4 +13,4 @@
 
 形态联合基线使用两个预先固定为 1 的系数，W1 Pure 校准尺度和阈值只使用对应源校准折。统计特征限于同方向事件计数和 IAT，组件对照为计数单项、观察时长单项。
 
-结果解释见 [独立 handoff](../../../../docs/summaries/2026-11-12-paper3-workload-shortcut-handoff.md)，分析代码副本为 [analyze_w4_shortcut.py](../../../code/evaluation/analyze_w4_shortcut.py)。
+结果解释见 [独立 handoff](../../../../docs/summaries/history/2026-11-12-paper3-workload-shortcut-handoff.md)，分析代码副本为 [analyze_w4_shortcut.py](../../../code/evaluation/analyze_w4_shortcut.py)。

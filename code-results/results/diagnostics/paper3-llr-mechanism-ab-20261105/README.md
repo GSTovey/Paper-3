@@ -1,6 +1,6 @@
 # Paper#3 条件事件证据 A/B 诊断
 
-[诊断报告](../../../../docs/summaries/2026-11-05-paper3-llr-mechanism-ab-report.md)
+[诊断报告](../../../../docs/summaries/history/2026-11-05-paper3-llr-mechanism-ab-report.md)
 
 远程结果：/mnt/data/zcx/paper3/data/results/diagnostics/paper3-llr-mechanism-ab-20261105/
 

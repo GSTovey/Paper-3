@@ -25,4 +25,4 @@ WS6 对应冻结的 1,807 个 evaluation-only 任务、5,088 条流，其中 C4 
 
 M1 已完成代码与三项单元测试，训练和评估折运行数均为 0。后续研究方向由用户结合本次完整结果确定。
 
-研究交接入口为 [M0 handoff](../../../../docs/summaries/2026-11-12-paper3-m0-handoff.md)。
+研究交接入口为 [M0 handoff](../../../../docs/summaries/history/2026-11-12-paper3-m0-handoff.md)。

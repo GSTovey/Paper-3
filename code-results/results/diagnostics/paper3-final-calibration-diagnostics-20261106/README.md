@@ -1,7 +1,7 @@
 # 最终承载校准与无对齐诊断
 
-[执行报告](../../../../docs/summaries/2026-11-06-paper3-calibration-diagnostics.md)
-[方向勘误](../../../../docs/summaries/2026-11-06-paper3-final-direction-erratum.md)
+[执行报告](../../../../docs/summaries/history/2026-11-06-paper3-calibration-diagnostics.md)
+[方向勘误](../../../../docs/summaries/history/2026-11-06-paper3-final-direction-erratum.md)
 
 远程主结果位于 /mnt/data/zcx/paper3/data/results/diagnostics/paper3-calibration-independent-20261106/。
 

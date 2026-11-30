@@ -1,6 +1,6 @@
 # 目标承载输入统计适配探针
 
-[执行报告](../../../../docs/summaries/2026-11-06-paper3-target-input-adaptation-probe.md)
+[执行报告](../../../../docs/summaries/history/2026-11-06-paper3-target-input-adaptation-probe.md)
 
 远程结果位于 /mnt/data/zcx/paper3/data/results/diagnostics/paper3-target-input-adaptation-20261106/。
 

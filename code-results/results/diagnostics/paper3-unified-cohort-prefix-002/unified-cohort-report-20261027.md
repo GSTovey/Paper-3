@@ -64,4 +64,4 @@
 - 统一指标：[unified_cohort_metrics.csv](./unified_cohort_metrics.csv)
 - 同流轨迹：[unified_score_trajectories.csv](./unified_score_trajectories.csv)
 - 汇总：[unified_cohort_summary.json](./unified_cohort_summary.json)
-- 受控采集规格：[controlled observation specification](../../../../docs/ideas/2026-10-27-third-paper-controlled-observation-capture-spec.md)
+- 受控采集规格：[controlled observation specification](../../../../docs/ideas/history/2026-10-27-third-paper-controlled-observation-capture-spec.md)

@@ -1,0 +1,533 @@
+{
+  "status": "development_diagnostic",
+  "scenarios": {
+    "W2": {
+      "exploration": {
+        "all_candidates": {
+          "points": {
+            "statistics": {
+              "oracle_tpr": 0.2271735617323853,
+              "oracle_actual_fpr": 0.008867171329827004,
+              "fixed_tpr": 0.024705074337427278,
+              "fixed_fpr": 0.0012667387614038578,
+              "auroc": 0.9475783868561183,
+              "partial_auroc": 0.5139678782090118
+            },
+            "endpoint": {
+              "oracle_tpr": 0.23115303813833227,
+              "oracle_actual_fpr": 0.008867171329827004,
+              "fixed_tpr": 0.013453458306399484,
+              "fixed_fpr": 0.0031728637120660274,
+              "auroc": 0.9440297579546806,
+              "partial_auroc": 0.504901806726711
+            },
+            "antisymmetric": {
+              "oracle_tpr": 0.1686227375565611,
+              "oracle_actual_fpr": 0.008867171329827004,
+              "fixed_tpr": 0.02241233031674208,
+              "fixed_fpr": 0.0012667387614038578,
+              "auroc": 0.9529099589116417,
+              "partial_auroc": 0.5073451649693215
+            },
+            "m0prime": {
+              "oracle_tpr": 0.6894628043525102,
+              "oracle_actual_fpr": 0.008444925076025718,
+              "fixed_tpr": 0.8943317711700066,
+              "fixed_fpr": 0.05946050887760046,
+              "auroc": 0.9791406924570843,
+              "partial_auroc": 0.6967639980907286
+            }
+          },
+          "paired_differences": {
+            "statistics": {
+              "estimate": -0.05855082417582419,
+              "ci95": [
+                -0.1581265580082753,
+                0.09525163220977444
+              ],
+              "valid_bootstraps": 1000
+            },
+            "endpoint": {
+              "estimate": -0.06253030058177117,
+              "ci95": [
+                -0.1867257222086647,
+                0.02686140455973522
+              ],
+              "valid_bootstraps": 1000
+            },
+            "m0prime": {
+              "estimate": -0.5208400667959491,
+              "ci95": [
+                -0.6243867919020584,
+                -0.19700128286801635
+              ],
+              "valid_bootstraps": 1000
+            }
+          }
+        },
+        "joint_scorable": {
+          "points": {
+            "statistics": {
+              "oracle_tpr": 0.0552721515806403,
+              "oracle_actual_fpr": 0.007915675498318432,
+              "fixed_tpr": 0.02754184047846409,
+              "fixed_fpr": 0.0032093347551472398,
+              "auroc": 0.9475783868561183,
+              "partial_auroc": 0.5139678782090118
+            },
+            "endpoint": {
+              "oracle_tpr": 0.042958737498115296,
+              "oracle_actual_fpr": 0.006203346731195144,
+              "fixed_tpr": 0.014977132230989596,
+              "fixed_fpr": 0.008130998277417766,
+              "auroc": 0.9440297579546806,
+              "partial_auroc": 0.504901806726711
+            },
+            "antisymmetric": {
+              "oracle_tpr": 0.02747901693722672,
+              "oracle_actual_fpr": 0.004706340743171192,
+              "fixed_tpr": 0.024940945871236873,
+              "fixed_fpr": 0.0032093347551472398,
+              "auroc": 0.9529099589116417,
+              "partial_auroc": 0.5073451649693215
+            },
+            "m0prime": {
+              "oracle_tpr": 0.4966661640783368,
+              "oracle_actual_fpr": 0.007915675498318432,
+              "fixed_tpr": 0.9974619289340101,
+              "fixed_fpr": 0.1494750225576245,
+              "auroc": 0.9791406924570843,
+              "partial_auroc": 0.6967639980907286
+            }
+          },
+          "paired_differences": {
+            "statistics": {
+              "estimate": -0.02779313464341358,
+              "ci95": [
+                -0.11632696887011637,
+                0.048044796259335665
+              ],
+              "valid_bootstraps": 1000
+            },
+            "endpoint": {
+              "estimate": -0.015479720560888578,
+              "ci95": [
+                -0.09914008818914676,
+                0.023346897361659857
+              ],
+              "valid_bootstraps": 1000
+            },
+            "m0prime": {
+              "estimate": -0.4691871471411101,
+              "ci95": [
+                -0.608495843720113,
+                -0.26758837464888335
+              ],
+              "valid_bootstraps": 1000
+            }
+          }
+        }
+      },
+      "review": {
+        "all_candidates": {
+          "points": {
+            "statistics": {
+              "oracle_tpr": 0.1550037474816236,
+              "oracle_actual_fpr": 0.009675421890054268,
+              "fixed_tpr": 0.025103198997004306,
+              "fixed_fpr": 0.002205753521090957,
+              "auroc": 0.9369932529077937,
+              "partial_auroc": 0.5112207833585425
+            },
+            "endpoint": {
+              "oracle_tpr": 0.13250567852337766,
+              "oracle_actual_fpr": 0.009235668152147495,
+              "fixed_tpr": 0.013203512318556565,
+              "fixed_fpr": 0.0030887534126830493,
+              "auroc": 0.9220030239648217,
+              "partial_auroc": 0.501898375858452
+            },
+            "antisymmetric": {
+              "oracle_tpr": 0.10157967237613257,
+              "oracle_actual_fpr": 0.009235668152147495,
+              "fixed_tpr": 0.019042592936398244,
+              "fixed_fpr": 0.006146914739464444,
+              "auroc": 0.9317844508546126,
+              "partial_auroc": 0.5011747757948685
+            },
+            "m0prime": {
+              "oracle_tpr": 0.7295365728994048,
+              "oracle_actual_fpr": 0.009225470790180277,
+              "fixed_tpr": 0.8587449260015632,
+              "fixed_fpr": 0.04114554048692715,
+              "auroc": 0.9839513187630633,
+              "partial_auroc": 0.8000830822537792
+            }
+          },
+          "paired_differences": {
+            "statistics": {
+              "estimate": -0.053424075105491034,
+              "ci95": [
+                -0.20478339913191893,
+                0.019443557367735325
+              ],
+              "valid_bootstraps": 1000
+            },
+            "endpoint": {
+              "estimate": -0.030926006147245097,
+              "ci95": [
+                -0.08921399576595235,
+                0.0249900145759921
+              ],
+              "valid_bootstraps": 1000
+            },
+            "m0prime": {
+              "estimate": -0.6279569005232722,
+              "ci95": [
+                -0.7512919077815383,
+                -0.48942497547138075
+              ],
+              "valid_bootstraps": 1000
+            }
+          }
+        },
+        "joint_scorable": {
+          "points": {
+            "statistics": {
+              "oracle_tpr": 0.05281302154829256,
+              "oracle_actual_fpr": 0.00701140964298859,
+              "fixed_tpr": 0.028848315572588944,
+              "fixed_fpr": 0.00600130863288758,
+              "auroc": 0.9369932529077937,
+              "partial_auroc": 0.5112207833585425
+            },
+            "endpoint": {
+              "oracle_tpr": 0.011850899674937382,
+              "oracle_actual_fpr": 0.00600130863288758,
+              "fixed_tpr": 0.015359671604761942,
+              "fixed_fpr": 0.008360937308305729,
+              "auroc": 0.9220030239648217,
+              "partial_auroc": 0.501898375858452
+            },
+            "antisymmetric": {
+              "oracle_tpr": 0.011850899674937382,
+              "oracle_actual_fpr": 0.006273258904837852,
+              "fixed_tpr": 0.022114308838582206,
+              "fixed_fpr": 0.01685887212203002,
+              "auroc": 0.9317844508546126,
+              "partial_auroc": 0.5011747757948685
+            },
+            "m0prime": {
+              "oracle_tpr": 0.6538419016030956,
+              "oracle_actual_fpr": 0.007956760588339535,
+              "fixed_tpr": 0.9907392860260104,
+              "fixed_fpr": 0.11113701113701113,
+              "auroc": 0.9839513187630633,
+              "partial_auroc": 0.8000830822537792
+            }
+          },
+          "paired_differences": {
+            "statistics": {
+              "estimate": -0.04096212187335518,
+              "ci95": [
+                -0.07744537813690017,
+                0.00496785696714676
+              ],
+              "valid_bootstraps": 1000
+            },
+            "endpoint": {
+              "estimate": 0.0,
+              "ci95": [
+                -0.02916443981448162,
+                0.027449218821855064
+              ],
+              "valid_bootstraps": 1000
+            },
+            "m0prime": {
+              "estimate": -0.6419910019281583,
+              "ci95": [
+                -0.7631839775221879,
+                -0.5421434737089622
+              ],
+              "valid_bootstraps": 1000
+            }
+          }
+        }
+      }
+    },
+    "W4": {
+      "exploration": {
+        "all_candidates": {
+          "points": {
+            "statistics": {
+              "oracle_tpr": 0.08433345169053537,
+              "oracle_actual_fpr": 0.009322950465065975,
+              "fixed_tpr": 0.2375784116463487,
+              "fixed_fpr": 0.046928401470906336,
+              "auroc": 0.7670083662132015,
+              "partial_auroc": 0.5438330078496119
+            },
+            "endpoint": {
+              "oracle_tpr": 0.023904209571152402,
+              "oracle_actual_fpr": 0.009322950465065975,
+              "fixed_tpr": 0.022472087426519904,
+              "fixed_fpr": 0.0118105126541207,
+              "auroc": 0.7538762148746867,
+              "partial_auroc": 0.5018874695936186
+            },
+            "antisymmetric": {
+              "oracle_tpr": 0.06037400875843295,
+              "oracle_actual_fpr": 0.009322950465065975,
+              "fixed_tpr": 0.040750384660906615,
+              "fixed_fpr": 0.009322950465065975,
+              "auroc": 0.7113816374489015,
+              "partial_auroc": 0.49858121453036325
+            },
+            "m0prime": {
+              "oracle_tpr": 0.3016083428676635,
+              "oracle_actual_fpr": 0.008493763068714398,
+              "fixed_tpr": 0.7022764035191541,
+              "fixed_fpr": 0.7755894440839283,
+              "auroc": 0.8301831765156026,
+              "partial_auroc": 0.6632877693211333
+            }
+          },
+          "paired_differences": {
+            "statistics": {
+              "estimate": -0.02395944293210242,
+              "ci95": [
+                -0.21887176215917956,
+                0.00843996958975615
+              ],
+              "valid_bootstraps": 1000
+            },
+            "endpoint": {
+              "estimate": 0.03646979918728055,
+              "ci95": [
+                -0.025311028116442116,
+                0.060882152301622645
+              ],
+              "valid_bootstraps": 1000
+            },
+            "m0prime": {
+              "estimate": -0.24123433410923056,
+              "ci95": [
+                -0.36545902017859666,
+                -0.164399307338926
+              ],
+              "valid_bootstraps": 1000
+            }
+          }
+        },
+        "joint_scorable": {
+          "points": {
+            "statistics": {
+              "oracle_tpr": 0.11467417635658915,
+              "oracle_actual_fpr": 0.007565797953238987,
+              "fixed_tpr": 0.32838238856589147,
+              "fixed_fpr": 0.05067924625576779,
+              "auroc": 0.7670083662132015,
+              "partial_auroc": 0.5438330078496119
+            },
+            "endpoint": {
+              "oracle_tpr": 0.011703609496124031,
+              "oracle_actual_fpr": 0.007565797953238987,
+              "fixed_tpr": 0.031128875968992248,
+              "fixed_fpr": 0.012644033717423247,
+              "auroc": 0.7538762148746867,
+              "partial_auroc": 0.5018874695936186
+            },
+            "antisymmetric": {
+              "oracle_tpr": 0.046875,
+              "oracle_actual_fpr": 0.004975124378109453,
+              "fixed_tpr": 0.05638323643410853,
+              "fixed_fpr": 0.01015647152836852,
+              "auroc": 0.7113816374489015,
+              "partial_auroc": 0.49858121453036325
+            },
+            "m0prime": {
+              "oracle_tpr": 0.3709272044573644,
+              "oracle_actual_fpr": 0.005873052698510899,
+              "fixed_tpr": 0.9727319525193798,
+              "fixed_fpr": 0.8412986879076122,
+              "auroc": 0.8301831765156026,
+              "partial_auroc": 0.6632877693211333
+            }
+          },
+          "paired_differences": {
+            "statistics": {
+              "estimate": -0.06779917635658915,
+              "ci95": [
+                -0.28750473688776756,
+                0.010897721854369746
+              ],
+              "valid_bootstraps": 1000
+            },
+            "endpoint": {
+              "estimate": 0.035171390503875966,
+              "ci95": [
+                -0.033349331969186324,
+                0.0772441794850432
+              ],
+              "valid_bootstraps": 1000
+            },
+            "m0prime": {
+              "estimate": -0.3240522044573644,
+              "ci95": [
+                -0.5037753378946346,
+                -0.2251628676526971
+              ],
+              "valid_bootstraps": 1000
+            }
+          }
+        }
+      },
+      "review": {
+        "all_candidates": {
+          "points": {
+            "statistics": {
+              "oracle_tpr": 0.0519358849727579,
+              "oracle_actual_fpr": 0.006691876892881918,
+              "fixed_tpr": 0.26219029533003263,
+              "fixed_fpr": 0.13913168536284115,
+              "auroc": 0.6853562645614906,
+              "partial_auroc": 0.5319683151017972
+            },
+            "endpoint": {
+              "oracle_tpr": 0.006610373853608543,
+              "oracle_actual_fpr": 0.0016835016835016836,
+              "fixed_tpr": 0.04435730487795688,
+              "fixed_fpr": 0.038602524406544506,
+              "auroc": 0.7023132558867017,
+              "partial_auroc": 0.5020184527937768
+            },
+            "antisymmetric": {
+              "oracle_tpr": 0.0009389671361502348,
+              "oracle_actual_fpr": 0.0033333333333333335,
+              "fixed_tpr": 0.07823028055976307,
+              "fixed_fpr": 0.05702823883728406,
+              "auroc": 0.6341457450042025,
+              "partial_auroc": 0.49748743718592964
+            },
+            "m0prime": {
+              "oracle_tpr": 0.2843446948859197,
+              "oracle_actual_fpr": 0.006691876892881917,
+              "fixed_tpr": 0.6526663853281989,
+              "fixed_fpr": 0.8336676367245881,
+              "auroc": 0.8261929264585723,
+              "partial_auroc": 0.6847633948876388
+            }
+          },
+          "paired_differences": {
+            "statistics": {
+              "estimate": -0.05099691783660766,
+              "ci95": [
+                -0.10703815242989684,
+                0.0056797580410590884
+              ],
+              "valid_bootstraps": 1000
+            },
+            "endpoint": {
+              "estimate": -0.005671406717458308,
+              "ci95": [
+                -0.031139157467247894,
+                0.03406386242383089
+              ],
+              "valid_bootstraps": 1000
+            },
+            "m0prime": {
+              "estimate": -0.28340572774976946,
+              "ci95": [
+                -0.3499058125620332,
+                -0.2255578672530474
+              ],
+              "valid_bootstraps": 1000
+            }
+          }
+        },
+        "joint_scorable": {
+          "points": {
+            "statistics": {
+              "oracle_tpr": 0.07616342414776299,
+              "oracle_actual_fpr": 0.006700422586706799,
+              "fixed_tpr": 0.3811046373340448,
+              "fixed_fpr": 0.13940514756523734,
+              "auroc": 0.6853562645614906,
+              "partial_auroc": 0.5319683151017972
+            },
+            "endpoint": {
+              "oracle_tpr": 0.009682881444389979,
+              "oracle_actual_fpr": 0.001692047377326565,
+              "fixed_tpr": 0.06470566606019533,
+              "fixed_fpr": 0.03872216412009285,
+              "auroc": 0.7023132558867017,
+              "partial_auroc": 0.5020184527937768
+            },
+            "antisymmetric": {
+              "oracle_tpr": 0.0013717421124828533,
+              "oracle_actual_fpr": 0.0033333333333333335,
+              "fixed_tpr": 0.11388060994608402,
+              "fixed_fpr": 0.05717351563230705,
+              "auroc": 0.6341457450042025,
+              "partial_auroc": 0.49748743718592964
+            },
+            "m0prime": {
+              "oracle_tpr": 0.4148025199240428,
+              "oracle_actual_fpr": 0.0067004225867068,
+              "fixed_tpr": 0.9459765333816242,
+              "fixed_fpr": 0.8352884699867072,
+              "auroc": 0.8261929264585723,
+              "partial_auroc": 0.6847633948876388
+            }
+          },
+          "paired_differences": {
+            "statistics": {
+              "estimate": -0.07479168203528014,
+              "ci95": [
+                -0.1605969712778398,
+                0.008860776145703906
+              ],
+              "valid_bootstraps": 1000
+            },
+            "endpoint": {
+              "estimate": -0.008311139331907125,
+              "ci95": [
+                -0.04562410625742179,
+                0.049659728408605296
+              ],
+              "valid_bootstraps": 1000
+            },
+            "m0prime": {
+              "estimate": -0.41343077781155996,
+              "ci95": [
+                -0.5042543972802183,
+                -0.32648227503523464
+              ],
+              "valid_bootstraps": 1000
+            }
+          }
+        }
+      }
+    }
+  },
+  "gate": {
+    "passed": false,
+    "criteria": {
+      "w2_review_gain_at_least_5pp": false,
+      "w2_review_m0prime_interval_above_zero": false,
+      "w2_review_endpoint_interval_above_zero": false,
+      "w2_review_better_than_statistics": false,
+      "w2_exploration_same_positive_direction": false,
+      "w2_scorable_same_positive_direction": false,
+      "w4_review_decline_at_most_2pp": false
+    },
+    "workpoint": {
+      "empirical_pareto_improved": false,
+      "empirical_target_fpr_at_most_one_percent": true,
+      "candidate_fpr": 0.006146914739464444,
+      "candidate_tpr": 0.019042592936398244,
+      "fpr_difference": -0.03499862574746271,
+      "tpr_difference": -0.839702333065165
+    }
+  }
+}

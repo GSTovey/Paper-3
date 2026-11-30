@@ -1,6 +1,6 @@
 # Paper#3 最终 3,000 任务重跑
 
-[最终报告](../../../../docs/summaries/2026-11-06-paper3-final-data-rerun-report.md)
+[最终报告](../../../../docs/summaries/history/2026-11-06-paper3-final-data-rerun-report.md)
 
 远程结果目录：
 
