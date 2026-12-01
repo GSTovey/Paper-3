@@ -1,0 +1,16 @@
+\section{\paperheading{结论}{Conclusion}}
+\label{sec:conclusion}
+
+% Summarize the findings and the scope established by the completed comparisons.
+
+\begin{zhblock}{conclusion-evidence}
+% @zh-begin:conclusion-evidence
+代理外层可以保留 Tor 通信的可辨差异，但同一行为指向哪一类取决于它怎样产生。在多资源网页访问中，普通代理常为子资源另建连接。在同目标持续交互中，普通代理大多复用一条连接，ToP 却可经多条连接接入不同端点。两批访问的连接数呈现出方向相反的类别差异。改变 AnyTLS 填充配置也反转了上行相对短载荷的顺序，而其他通信量仍足以区分这批完整访问。即使代理承载相同，解释这些行为仍需要知道访问任务与代理配置。
+% @zh-end:conclusion-evidence
+\end{zhblock}
+
+\begin{zhblock}{conclusion-recognition}
+% @zh-begin:conclusion-recognition
+TorFacet 将一次双向观测中的基础统计、各方向可用的信息和相对分布纳入同一分类器。起始窗监督下，方向分布改善了中、后段的排序，但原阈值下的错误只在后段随之下降。训练已覆盖三个阶段时，基础统计上的树模型取得了更低的平均错误率。评价跨条件识别能力，既要说明源训练看到了哪些通信阶段，也要在同一批目标样本上同时检验分数顺序和阈值判决。
+% @zh-end:conclusion-recognition
+\end{zhblock}

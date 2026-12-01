@@ -1,0 +1,30 @@
+\section{\paperheading{引言}{Introduction}}
+\label{sec:introduction}
+
+% Establish the same-carrier ToP/Pure task and the client-side observation setting.
+% Motivate the study with behavioral evidence that changes across conditions.
+% Workload counts and connection paths: docs/summaries/history/2026-12-01-paper3-connection-composition-review.md.
+
+\begin{zhblock}{intro-observer}
+% @zh-begin:intro-observer
+浏览器可以通过加密代理直接访问网站，也可以先接入 Tor，再由同一代理把 Tor 客户端的连接转发到 Tor 接入节点。前者称为普通代理访问（Pure），后者称为 Tor-over-Proxy（ToP）。两次访问的客户端都与代理服务器通信。从这一段链路判断哪一次使用了 Tor，需要在相同代理承载下辨认内层通信留在外层的行为差异。NestTor 将代理存在性和代理条件下的 Tor 存在性分别建模，在完整双向 TCP 流上检验了后一种判定~\cite{zhou2026nesttor}。一次网页访问可能涉及多条连接，这些连接的数量与分工还取决于应用怎样请求资源。
+% @zh-end:intro-observer
+\end{zhblock}
+
+\begin{zhblock}{intro-example}
+% @zh-begin:intro-example
+我们在两类网页任务上观察到了相反的现象。多资源网页任务先读取 HTML，再并发获取同源子资源。在 296 对 TCP 访问中，有 278 对是普通代理建立的有载荷外层连接更多。另一类任务持续访问同一目标，497 对中有 481 对的连接数以 ToP 为多。代理日志解释了两种连接来源。在多资源任务中，普通代理为不同子请求建立连接。在持续交互任务中，普通代理往往复用已有连接，ToP 则可以经同一代理接入多个 Tor 端点。于是，同一个外层计数在两个任务中指向了相反的类别。
+% @zh-end:intro-example
+\end{zhblock}
+
+\begin{zhblock}{intro-questions}
+% @zh-begin:intro-questions
+连接数的例子提出了三个问题。同一行为在什么条件下会改变判别方向（RQ1）？在事件稀少、连接数量不一的窗口中，哪些行为量可以共同构成 ToP 的表示（RQ2）？当训练只覆盖一种任务或一个访问阶段时，原模型对目标样本的排序以及在原阈值下的判决各会怎样变化（RQ3）？即使 ToP 仍倾向于排在 Pure 之前，目标样本的分数也可能全部落在原阈值的同一侧。
+% @zh-end:intro-questions
+\end{zhblock}
+
+\begin{zhblock}{intro-approach}
+% @zh-begin:intro-approach
+为回答这些问题，我们将同一任务下的 ToP 和普通代理访问配成对，在共有的站点与承载上比较行为，并用客户端和代理服务器两端的记录追溯连接。由此得到的条件证据矩阵描述每种行为在哪些条件下偏向哪一类，以及这一判断有多少访问支持。识别方法 TorFacet 则对一次单独的观测评分。它保留双向通信量和连接内时序，再加入各方向的事件支持情况以及相对时间、载荷长度分布。我们在完整访问和同一次访问的三个等长窗口上检验这一表示，分别报告增加分布信息带来的收益、源阈值的误差，以及代理配置变化对单项行为和整体判决的影响。
+% @zh-end:intro-approach
+\end{zhblock}

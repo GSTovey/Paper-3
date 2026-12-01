@@ -1,0 +1,35 @@
+\section{\paperheading{相关工作}{Related Work}}
+\label{sec:related-work}
+
+\subsection{\paperheading{代理承载下的 Tor 识别}{Tor and Tor-over-Proxy Detection}}
+% Compare detection targets, observation points, and sample units.
+
+\begin{zhblock}{related-tunnels}
+% @zh-begin:related-tunnels
+隧道封装后，内部协议仍可能改变外层报文的长度和收发次序。Xue 等发现，封装的 TLS 握手会在部分混淆代理的外层留下可重复的序列，并据此识别代理流量~\cite{xue2024fingerprinting}。DecETT 面向隧道内的应用识别，在训练中引入具有应用语义的 TLS 流量，学习同一应用在隧道封装前后的联系~\cite{gu2025decett}。这两类工作的判断对象分别是代理和应用，本文固定两侧使用的代理，比较同一应用任务经 Tor 接入与直接经代理访问时留下的差异。
+% @zh-end:related-tunnels
+\end{zhblock}
+
+\begin{zhblock}{related-nested}
+% @zh-begin:related-nested
+SETTDM 将聚合流切分为滑动子窗，把时序统计与残差网络提取的空间特征相结合，识别经过二次加密的 Tor 流量~\cite{li2024settDM}。NestTor 单独估计代理条件下的 Tor 得分，使普通代理成为直接参照，并以单条外层 TCP 流作为判决单位~\cite{zhou2026nesttor}。本文的标签对应一次访问或其中已核实活动的时间窗。同一次访问可以含有应用请求、Tor 引导和多条通往不同端点的连接，因此比较的基本量是两次配对访问在相同观察范围内的行为差。
+% @zh-end:related-nested
+\end{zhblock}
+
+\subsection{\paperheading{加密流量的表示与观测粒度}{Encrypted Traffic Representations}}
+% Cover flow- and trace-level encoding, including learned representations.
+
+\begin{zhblock}{related-representations}
+% @zh-begin:related-representations
+ET-BERT 从未标注流量中学习数据报字节的上下文表示~\cite{lin2022bert}。YaTC 把包内字节和流内包组织成多层次流量矩阵，通过掩码重建学习表示~\cite{zhao2023yet}。NetMamba 采用单向状态空间模型编码流量序列~\cite{wang2024netmamba}。三者均可为流量分类提供特征。访问级标签还要求界定哪些流属于同一次观察，以及怎样合并这些流。Tracegram 将流作为实例，通过感知时间的聚合模块学习整段轨迹的表示~\cite{qu2026tracegram}。TorFacet 直接按访问或窗口汇总可见事件，因而可以逐项考察连接数、两个方向各自的事件时间分布和载荷长度分布各自的判别作用。
+% @zh-end:related-representations
+\end{zhblock}
+
+\subsection{\paperheading{条件变化与识别依据}{Traffic Classification Across Conditions}}
+% Relate transfer across stages, workloads, and carrier configurations to prior settings.
+
+\begin{zhblock}{related-shift}
+% @zh-begin:related-shift
+加密流量分类的评价对采样单位和输入字段都很敏感。Wickramasinghe 等通过改变流量粒度、输入字段和切分方式，比较分类器对上下文与采集时间的依赖~\cite{wickramasinghe2025sok}。Zhao 等对照按包和按流切分的实验，说明同一条流的包进入训练集和测试集会抬高分类结果~\cite{zhao2025sweet}。BiasSeeker 在多个数据集上用字段与类别的统计关联筛查依赖环境的特征~\cite{wang2026bias}。对 ToP 而言，还可以直接比较固定行为的方向。给定同一承载和站点，分别以 ToP 和普通代理执行同一任务，先比较两次访问的行为值，再检验两者的顺序能否在另一条件下保持。这个量保留了两次访问之间的配对关系。
+% @zh-end:related-shift
+\end{zhblock}

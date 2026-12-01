@@ -1,0 +1,92 @@
+\section{\paperheading{实验设计}{Experiments}}
+\label{sec:experiments}
+
+\subsection{\paperheading{采集任务与配对样本}{Datasets}}
+\label{sec:datasets}
+% Define the visits and closed windows, cohort support, and site-grouped splits.
+
+\begin{zhblock}{exp-tasks}
+% @zh-begin:exp-tasks
+实验使用芝加哥、东京和新加坡三地的代理服务器。核心比较涵盖六种实采配置。五种 TCP 承载分别为 Shadowsocks、Trojan、VMess 加 TLS、VLESS 加 TLS 和 VLESS 加 REALITY。REALITY 配置中关闭了 Vision。第六种是使用 UDP/QUIC 的 Hysteria~2。每个类别对包含同一承载、同一任务条件下的两次受控访问。多资源网页任务（W2）读取 HTML，并发获取同源子资源。同目标持续交互任务（W4m）在持久 HTTP 会话中反复请求同一目标。完整访问覆盖首个至末个可归属的代理外层帧，保留两侧均有双向有效载荷的类别对。行为证据矩阵还纳入单文档任务 W1 的 1{,}267 个 TCP 访问对。这批记录完整覆盖连接计数，其他行为量按各自的有效样本计入。
+% @zh-end:exp-tasks
+\end{zhblock}
+
+% @zh-begin:exp-cohort-table
+% Sources: paper3-unified-framework-20261201T113020Z/migration-ranking.csv
+% and paper3-direction-a-mechanism-20261201T084155Z/coverage.json.
+\begin{table}[t]
+\caption{用于分类实验的 ToP/Pure 配对样本}
+\label{tab:cohorts}
+\centering
+\begin{tabular}{@{}lrrl@{}}
+\toprule
+观测 & 访问对 & 注册域 & 任务或对照 \\
+\midrule
+W2 完整访问   & 355   & 61  & 网页及同源资源 \\
+W4m 完整访问  & 596   & 100 & 同目标持续交互 \\
+W4m 三个定长窗 & 587   & 100 & 同次访问的阶段比较 \\
+C1 同配置访问  & 2{,}157 & 38  & 单文档配置干预 \\
+\bottomrule
+\end{tabular}
+\end{table}
+% @zh-end:exp-cohort-table
+
+\begin{zhblock}{exp-windows}
+% @zh-begin:exp-windows
+表~\ref{tab:cohorts} 中的 587 对定长窗样本取自 596 对 W4m 完整访问。以核实的外层起始帧为时间原点，从每次访问截取 $[0,10)$、$[30,40)$ 和 $[50,60)$ 秒，分别记为起始窗 E、中段窗 M 和后段窗 L。9 对 Hysteria~2 访问因起始帧条件不满足而退出三窗比较。余下 1{,}174 次访问共得到 3{,}522 个窗口，每个位置均有 587 对。ToP 起始窗覆盖 Tor 引导和应用活动，中、后窗都在引导完成且应用开始之后。
+% @zh-end:exp-windows
+\end{zhblock}
+
+\begin{zhblock}{exp-config}
+% @zh-begin:exp-config
+配置干预（C1）使用新启进程的单文档访问。AnyTLS 分别采用默认填充、关闭写入填充和调整填充长度三种配置。Hysteria~2 以基础配置为参照，分别启用 Salamander 混淆，以及同时切换为 Brutal 拥塞控制和 10~Mbit/s 带宽设置。六种配置共得到 4{,}317 次双向访问，组成 2{,}157 个同配置类别对，另有 3 次缺少配对侧。跨配置对照要求同一匹配块在基准和干预两侧都有完整类别对，每项保留 359 或 360 个块。AnyTLS 的连接统计排除已标识的预热连接。
+% @zh-end:exp-config
+\end{zhblock}
+
+\subsection{\paperheading{对照方法}{Baselines}}
+\label{sec:baselines}
+% Record each method's native input and the adaptation used to score visits or windows.
+
+\begin{zhblock}{exp-internal-baselines}
+% @zh-begin:exp-internal-baselines
+内部对照逐步改变输入和分类器。以 13 维基础统计为起点，先加入六个可用性指示量，再加入八个方向分布量。每组分别拟合条件交互逻辑回归和 LightGBM~\cite{ke2017lightgbm}，使用相同的输入、训练访问权重和折划分。树模型使用 160 轮提升，学习率 0.05，每棵树最多 15 个叶节点。对比同一列特征上的两种分类器，可以区分增加信息带来的变化与分类器形式带来的变化。
+% @zh-end:exp-internal-baselines
+\end{zhblock}
+
+\begin{zhblock}{exp-external-baselines}
+% @zh-begin:exp-external-baselines
+外部对照的设计保留各模型原有的输入形式，并将取样范围限定在同一次访问或同一个窗口内。NestTor 的条件 Tor 分支对单条双向 TCP 流评分。TFE-GNN 分别从报头与载荷构图~\cite{zhang2023tfegnn}，其原生输入同样限定在 TCP 观测中。字节表示对照包括 ET-BERT、YaTC、NetMamba 和 TrafficFormer~\cite{lin2022bert,zhao2023yet,wang2024netmamba,zhou2025trafficformer}。对其中的 ET-BERT，我们固定预训练编码器，取每条流的 768 维表示，在窗口内等权平均，再用源窗口标签拟合逻辑回归。这样，学习所用的标签与最终评分都落在窗口上。覆盖率同时报告可评分窗口数和窗口总数，无可编码流的窗口保留在分母中。
+% @zh-end:exp-external-baselines
+\end{zhblock}
+
+\subsection{\paperheading{训练、划分与迁移}{Experimental Settings}}
+\label{sec:experimental-settings}
+% Specify within-condition evaluation, E/M/L transfer, and bidirectional W2/W4m transfer.
+% Define shared target samples, source supervision, operating points, and input budgets.
+
+\begin{zhblock}{exp-splits}
+% @zh-begin:exp-splits
+采用按实际注册域分组的五折划分。一个类别对的两侧、同次访问的多个窗口以及重复登记的同一物理录制归入同一折。两种完整负载共 951 对，已重复登记的录制只读取一次。窗口联合训练中，每次访问的三个窗口合计权重为 1。模型参数和标准化量均由源条件的训练站点估计。测试折保持相同，使不同模型可以在相同目标访问上逐对比较。
+% @zh-end:exp-splits
+\end{zhblock}
+
+\begin{zhblock}{exp-transfer}
+% @zh-begin:exp-transfer
+同条件评价将两种负载的完整访问联合训练、分负载报告，定长窗则在三窗联合训练后分别评价。阶段迁移另用 E、M、L 各自单独训练的模型评分三个目标窗。负载迁移分别以 W2 和 W4m 为唯一训练负载，到另一负载上测试。配置实验在基准配置的源站点上训练，在相同留出块中评分基准与干预访问。对于这些迁移实验，在源外折的训练站点内再作分组验证，选择使源验证平衡错误率最低的阈值，平局时取最接近零的值。模型和阈值随后一起固定到目标条件。零分阈值另用于同条件比较与表示消融。
+% @zh-end:exp-transfer
+\end{zhblock}
+
+\subsection{\paperheading{排序与阈值判决指标}{Evaluation Metrics}}
+\label{sec:metrics}
+% Define Macro-F1, precision, recall, FPR, AUROC, BER, paired ranking, and efficiency.
+
+\begin{zhblock}{exp-metrics}
+% @zh-begin:exp-metrics
+AUROC 衡量从目标条件各取一例 ToP 与 Pure 时，ToP 得分较高的概率，同分计半。配对排序率使用式~\eqref{eq:evidence}，将行为值替换为同一任务对两侧的模型得分。前者比较两类分数的总体顺序，后者保留站点和任务的对应关系。固定阈值下的平衡错误率为
+\begin{equation}
+  \mathrm{BER}=\tfrac12\bigl(\mathrm{FPR}+\mathrm{FNR}\bigr),
+  \label{eq:ber}
+\end{equation}
+其中 FPR 是 Pure 被判为 ToP 的比例，FNR 是 ToP 被判为 Pure 的比例。各表以百分数报告，模型间差值以百分点计。核心阶段和负载结果在各承载内计算后等权平均，汇总三个阶段时各阶段也等权。差值的 95\% 区间按实际注册域成组重采样，比较双方共用抽到的站点。
+% @zh-end:exp-metrics
+\end{zhblock}

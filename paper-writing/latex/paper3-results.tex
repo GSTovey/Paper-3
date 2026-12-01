@@ -1,0 +1,201 @@
+\section{\paperheading{结果与分析}{Results and Analysis}}
+\label{sec:results}
+
+\subsection{\paperheading{训练覆盖目标条件时的识别结果}{Overall Detection Performance}}
+\label{sec:overall-performance}
+% Compare W2 and W4m complete visits and pooled W4m windows.
+
+\begin{zhblock}{res-overall}
+% @zh-begin:res-overall
+训练中同时覆盖两类网页任务时，TorFacet 对两种负载的所有完整访问对都给出了正确的分数顺序。表~\ref{tab:overall} 的 BER 同时表明，按零分阈值逐次访问判决仍会产生错误。完整访问中的多数差异已能由基础统计捕捉。将观察范围缩到十秒并联合训练三个时段后，基础统计上的 LightGBM 得到 1.24\% 的宏平均 BER，低于 TorFacet 的 1.89\%。
+% @zh-end:res-overall
+\end{zhblock}
+
+% @zh-begin:res-overall-table
+% Source: paper3-direction-a-mechanism-20261201T084155Z/strong-baselines.csv
+% mode=outer, carrier=macro; full/full or window/joint/all/all. Zero threshold.
+\begin{table}[t]
+\caption{站点留出的同条件识别结果（\%）。完整访问按负载报告，三窗结果对阶段和承载等权。}
+\label{tab:overall}
+\centering
+\footnotesize
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+目标观测 & 分类器 & AUROC & 配对排序 & BER \\
+\midrule
+W2 全程  & TorFacet     & 100.00 & 100.00 & 0.14 \\
+         & 基础统计+树  &  99.98 & 100.00 & 0.28 \\
+W4m 全程 & TorFacet     & 100.00 & 100.00 & 0.18 \\
+         & 基础统计+树  &  99.92 &  99.92 & 0.26 \\
+三个阶段 & TorFacet     &  99.08 &  99.56 & 1.89 \\
+         & 基础统计+树  &  99.63 &  99.74 & 1.24 \\
+\bottomrule
+\end{tabular}
+\end{table}
+% @zh-end:res-overall-table
+
+\subsection{\paperheading{跨阶段与跨负载迁移}{Cross-condition Generalization}}
+\label{sec:cross-condition}
+% Report cross-stage and cross-workload results by transfer direction and carrier.
+
+\begin{zhblock}{res-stage}
+% @zh-begin:res-stage
+在同一批 587 对访问中，固定源模型后改变目标窗口，所得误差明显依赖迁移方向（表~\ref{tab:stage}）。起始窗训练的模型在中段的 BER 为 40.31\%，中段训练的模型回到起始窗则为 8.67\%。中、后段之间相互迁移时，两方向的 BER 均低于 4\%。起始窗与后两个窗口的通信状态也不同。E 覆盖 Tor 引导活动，M 和 L 都位于引导完成后的应用阶段。
+% @zh-end:res-stage
+\end{zhblock}
+
+% @zh-begin:res-stage-table
+% Source: paper3-unified-framework-20261201T113020Z/migration-{ranking,ber}.csv
+% suite=stage, carrier=macro, V2+mask/interaction, threshold_source_cv.
+\begin{table}[t]
+\caption{TorFacet 的跨阶段迁移。各格依次为 AUROC 和源侧阈值下的 BER（\%），每个目标窗使用相同的 587 对访问。}
+\label{tab:stage}
+\centering
+\footnotesize
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+训练阶段 & 测试 E & 测试 M & 测试 L \\
+\midrule
+E        & 100.00 / 0.00 & 85.04 / 40.31 & 89.12 / 20.48 \\
+M        &  99.99 / 8.67 & 98.51 / 2.95  & 98.19 / 3.77  \\
+L        &  99.60 / 8.67 & 98.75 / 2.69  & 98.57 / 2.72  \\
+三窗联合 & 100.00 / 0.08 & 98.78 / 2.08  & 98.46 / 3.24  \\
+\bottomrule
+\end{tabular}
+\end{table}
+% @zh-end:res-stage-table
+
+\begin{zhblock}{res-tree-threshold}
+% @zh-begin:res-tree-threshold
+同样只用 E 训练，输入相同 27 个特征的 LightGBM 在 M 和 L 上仍有 85.22\% 和 88.65\% 的 AUROC。它却把两个时段的全部窗口都判为 Pure，零分阈值和源侧选定阈值下的 BER 均为 50\%。两类目标分数仍有可利用的顺序，但它们都落在源阈值的同一侧。TorFacet 在这两个目标窗保留了部分 ToP 判决，其中后段的误差低于中段。
+% @zh-end:res-tree-threshold
+\end{zhblock}
+
+\begin{zhblock}{res-workload}
+% @zh-begin:res-workload
+完整访问的负载迁移也有方向差异（表~\ref{tab:workload}）。以多资源网页训练、到持续交互任务测试时，13 维基础统计上的 LightGBM 在排序和源阈值判决上均优于 TorFacet。反向迁移时，树模型的 AUROC 仍较高，TorFacet 的 BER 低了 3.85 个百分点。两个方向都使用源数据选择阈值，目标任务的标签只用于计分。
+% @zh-end:res-workload
+\end{zhblock}
+
+% @zh-begin:res-workload-table
+% Source: paper3-unified-framework-20261201T113020Z/migration-{ranking,ber}.csv
+% suite=workload, carrier=macro, threshold_source_cv.
+\begin{table}[t]
+\caption{完整访问的双向负载迁移。各格为 AUROC / 源侧阈值 BER（\%）。}
+\label{tab:workload}
+\centering
+\footnotesize
+\begin{tabular}{@{}lrr@{}}
+\toprule
+输入及分类器 & W2 $\to$ W4m & W4m $\to$ W2 \\
+\midrule
+13 维条件交互 & 96.09 / 49.17 & 76.65 / 40.68 \\
+TorFacet      & 84.87 / 37.60 & 88.76 / 18.55 \\
+13 维 LightGBM & 99.99 / 11.90 & 95.17 / 22.40 \\
+\bottomrule
+\end{tabular}
+\end{table}
+% @zh-end:res-workload-table
+
+\subsection{\paperheading{哪些行为改变了判别方向}{Behavioral Evidence Analysis}}
+\label{sec:evidence-analysis}
+% Report matched workload and configuration effects and their observed provenance.
+
+\begin{zhblock}{res-evidence-coverage}
+% @zh-begin:res-evidence-coverage
+证据矩阵涵盖 43 种实采条件。39 个行为量包括访问时长、连接与事件计数、方向内时序和长度统计、窗口内分布及连接间的分配。共有 1{,}494 个单元可由配对访问估计，另有 183 个缺少该项观测。在两侧都有可比样本的 1{,}187 项条件对照中，有 251 项的配对胜率跨过 $0.5$，其中 115 项两侧的置信区间也分别落在 $0.5$ 的两边。其中多项比较涉及同一次访问，同一方向上前、后半窗的事件比例也互为补数。连接组成和代理填充提供了两组可以追溯来源的反转实例。
+% @zh-end:res-evidence-coverage
+\end{zhblock}
+
+\begin{zhblock}{res-connection}
+% @zh-begin:res-connection
+有载荷的外层 TCP 连接数在单文档任务中常常相同。W1 的 1{,}267 对访问中有 634 对计数相等，ToP 的配对胜率为 59.19\%。W2 有 296 对满足 TCP 条件，ToP 更多、相等、Pure 更多的对数分别为 3、15、278。W4m 的 497 对分别为 481、9、7。为检验反转是否来自站点或承载构成，取两个负载共有的 42 个地区、承载与注册域组合，覆盖 21 个注册域。各组合等权后，ToP 的胜率在 W2 为 3.57\%，在 W4m 为 96.43\%。两类任务分批采集，匹配消除了这些组合占比的差异，负载和采集批次的各自作用仍无法分开估计。
+% @zh-end:res-connection
+\end{zhblock}
+
+\begin{zhblock}{res-paths}
+% @zh-begin:res-paths
+四个位置的记录把计数差异对应到具体连接。在持续交互任务的 497 对 TCP 访问中，Pure 和 ToP 各有 486 次访问的全部请求复用了同一应用侧套接字。Pure 的外层连接大多也被复用，ToP 的多条外层连接则可追踪到不同的 Tor 接入端点。两类访问在应用侧的复用情况相近，差异出现在代理外层。逐连接记录能确认接入端点，具体网页请求在这些 Tor 连接之间如何分配仍缺少逐请求标注。Hysteria~2 的观测粒度又不同，在中、后段的 90 个基础配置类别对中，两侧每窗都只有一个可见 UDP 会话。
+% @zh-end:res-paths
+\end{zhblock}
+
+\begin{zhblock}{res-padding}
+% @zh-begin:res-padding
+同一任务下改变配置也能使行为反向。以上行载荷长度低于该次访问上行均值的事件比例为例，关闭 AnyTLS 写入填充后，Pure 的这一比例平均增加 25.52 个百分点，ToP 只增加 5.04 个百分点。在 360 个匹配块中，有 263 个从 ToP 严格较高变为 Pure 严格较高，三个地区均出现了方向翻转。表~\ref{tab:config} 给出四项配置对照。调整填充长度的影响较小，上行相对短载荷仍倾向 ToP。Hysteria~2 的两项变化则以观察前半段收到的下行事件比例衡量。
+% @zh-end:res-padding
+\end{zhblock}
+
+% @zh-begin:res-config-table
+% Source: paper3-direction-a-mechanism-20261201T084155Z/c1-behavior-responses.csv
+% up_relative_short_mass (AnyTLS), down_early_time_mass (Hy2).
+\begin{table}[t]
+\caption{配置改变前后的 ToP 配对胜率（\%）。AnyTLS 衡量上行相对短载荷占比，Hysteria~2 衡量下行前半段事件占比。}
+\label{tab:config}
+\centering
+\footnotesize
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+配置变化 & 匹配块 & 基准 & 改变后 \\
+\midrule
+AnyTLS 关闭填充        & 360 & 97.22 & 24.44 \\
+AnyTLS 调整填充长度    & 359 & 97.21 & 87.60 \\
+Hysteria~2 启用 Salamander & 359 & 70.75 & 76.04 \\
+Hysteria~2 切换 Brutal 和带宽 & 359 & 70.75 & 73.82 \\
+\bottomrule
+\end{tabular}
+\end{table}
+% @zh-end:res-config-table
+
+\begin{zhblock}{res-config-decision}
+% @zh-begin:res-config-decision
+关闭填充引起的配对胜率差为 $-72.78$ 个百分点，95\% 区间为 $[-79.17,-66.39]$。同一组配置对照中，所有匹配对的 ToP 上行总字节数仍高于 Pure。按全程观测评分，四项固定源配置迁移中的五种表示与分类器组合均达到 100\% AUROC 和 0\% BER，其中包括只用 13 维基础统计的逻辑模型。一个行为已经反向，其他行为仍然可以把两类完整访问分开。
+% @zh-end:res-config-decision
+\end{zhblock}
+
+\subsection{\paperheading{表示与条件交互的消融}{Ablation Study}}
+\label{sec:ablation}
+% Relate component removal to changes in ranking and decisions at the source operating point.
+
+\begin{zhblock}{res-ablation}
+% @zh-begin:res-ablation
+只用起始窗训练时，先把六个可用性指示量加入 13 维逻辑模型，E 到 M 的 AUROC 从 68.37\% 升至 74.17\%，E 到 L 从 80.78\% 升至 83.90\%。保持这六项以及分类器不变，再加入八个方向分布量，两个目标窗的 AUROC 分别增加 10.87 个百分点（95\% 区间 7.88 至 13.70）和 5.22 个百分点（3.25 至 6.83）。同样的信息对树模型带来的 AUROC 变化分别为 $+0.28$ 和 $-0.25$ 个百分点，两项区间均跨零。这组消融中，线性分类器从相对分布获得的排序增益更大。
+% @zh-end:res-ablation
+\end{zhblock}
+
+\begin{zhblock}{res-ablation-decisions}
+% @zh-begin:res-ablation-decisions
+在零分阈值下，加入分布量使中段 BER 从 36.86\% 升至 40.31\%，后段则从 24.89\% 降至 20.48\%。中段的 AUROC 上升了，按原阈值判决时，保留可用性指示量的 19 维逻辑模型错误更少。进一步加入时间格与长度格的联合频率残差，两个目标窗的 AUROC 分别下降 2.68 和 2.49 个百分点。在只有一条可见连接的方向上，连接之间的分配统计也没有可比较的对象。因此 TorFacet 保留两个单独的边际分布，并显式编码各方向的支持情况。
+% @zh-end:res-ablation-decisions
+\end{zhblock}
+
+\begin{zhblock}{res-masked}
+% @zh-begin:res-masked
+我们还用训练站点的配对胜率选择阶段交互项，再与保留同样数量交互项的对照比较。对照按全交互模型中阶段系数的幅度选项，两者共享 27 维输入并重新拟合。五折中每折保留 6 至 10 个阶段坐标。证据引导选择相对同容量对照的宏平均 AUROC 变动为 $+0.044$ 个百分点（95\% 区间 $[-0.009,0.103]$），BER 增加 0.176 个百分点（$[0.056,0.338]$）。单个特征在两阶段反向，足以定位值得检查的行为，却不足以决定哪些交互项能改善联合分类。
+% @zh-end:res-masked
+\end{zhblock}
+
+\subsection{\paperheading{数值特征的评分开销}{Computational Efficiency}}
+\label{sec:efficiency}
+% Source: paper3-direction-a-mechanism-20261201T084155Z/inference-timing.csv; numerical input to logit.
+
+\begin{zhblock}{res-efficiency}
+% @zh-begin:res-efficiency
+在单核 Intel Xeon Gold 6330 上，对已在内存中的数值特征计时，从标准化和掩码处理开始，到输出模型分数为止。TorFacet 同时计算各特征组的分数贡献。对五折模型分别取运行时间中位数，再取五折的中位数。单条调用时，TorFacet 用时 $98.97\,\mu\mathrm{s}$，相同 27 维输入的 LightGBM 为 $54.21\,\mu\mathrm{s}$。每次批量评分 64 条时，两者的每条耗时分别为 $2.06$ 和 $2.89\,\mu\mathrm{s}$。两种模型的耗时顺序随批量大小改变。抓包解析和事件编码发生在这段计时之前。
+% @zh-end:res-efficiency
+\end{zhblock}
+
+\subsection{\paperheading{观测范围与适用条件}{Discussion}}
+\label{sec:discussion}
+% Discuss applicability, cohort support, and independent evaluation status.
+
+\begin{zhblock}{res-discussion}
+% @zh-begin:res-discussion
+完整访问和十秒窗口保留了不同的信息。配置干预中，各配置下 ToP 全程观测时长的中位数为 10.10 至 10.48 秒，Pure 为 2.18 至 2.97 秒，整段计数包含任务持续时间带来的差异。固定十秒的窗口统一了观察长度，又使稀疏方向和可见连接数量随阶段变化。实际观察若从任意时刻开始，距访问起点的时间也可能未知，使用阶段交互项所需的信息随之改变。
+% @zh-end:res-discussion
+\end{zhblock}
+
+\begin{zhblock}{res-validity}
+% @zh-begin:res-validity
+本文的站点留出结果来自参与现象发现和表示选择的受控采集。它们衡量同一采集设计内对留出站点的判别，以及固定源模型跨任务、阶段和配置时的误差。新采集批次上的表现，以及在相同观测单位上与外部识别方法的相对性能，仍有待独立评价。
+% @zh-end:res-validity
+\end{zhblock}
