@@ -1,0 +1,156 @@
+{
+  "frozen_utc": "2026-12-01T11:30:25.151562+00:00",
+  "git_parent": "0e7e761494046d734d6097dc9c1715a60f1046e8",
+  "inputs_sha256": {
+    "a1": "5de6dcb7b43151d64de033640e446a697fa178c2bafeb184f0c9ff86f0657952",
+    "c1": "1e94c12554e03013686292cd6c50e724eb7925cfdf74a257b4e26b7e96c7b84d",
+    "old_c1_scores": "0bc6995b09f14af2d1316c8a2fceef93b5b9858aabcc73c850ad8878cf7e36f0",
+    "old_development_identities": "6bfed325aa6ffcdd8f761e6e826a5005a3652e0cfa03738f4158048ceb7514e2",
+    "old_development_scores": "1056b912545844f1975b61880196a2cb48a00735cf7fb698f77784080b848b9f",
+    "ordinary": "2e99a239dd930683d2fc2e653ae338a968f01d0100295945b6b381b2aa9c3dff",
+    "rq1_metrics": "a8e24ab7a69d9f9d79fbcb3709ff7257c0f4107a97854e1a8c404d2df2462ba6",
+    "w1_manifest": "1b0f4d9b4bb2872184df56084759a3a7d04cc67aed43c60bb68fefa9dac494ba",
+    "w1_stats": "02f82171ebee5cec31abaa0f3d4a9c6403b32ff406354715d193a6c6503ea075"
+  },
+  "plan_sha256": "d88379cb36ea6d7c806fcf512b7eb2ed513d36ce50074cad0bf999fff6f6a991",
+  "reused_bank_receipt_sha256": "7ea62162ceebe574ccb54d27fae036cfface043317d561688949d030d2b06678",
+  "reused_bank_run": "paper3-unified-framework-20261201T112538Z",
+  "run_id": "paper3-unified-framework-20261201T113020Z",
+  "settings": {
+    "bins": 2,
+    "bootstrap_seed": 20261201,
+    "c1_comparisons": [
+      [
+        "anytls-pad-default",
+        "anytls-pad-off"
+      ],
+      [
+        "anytls-pad-default",
+        "anytls-pad-shift"
+      ],
+      [
+        "hy2-base",
+        "hy2-salamander"
+      ],
+      [
+        "hy2-base",
+        "hy2-cc-alt"
+      ]
+    ],
+    "c1_heads": [
+      [
+        "V0",
+        "logistic"
+      ],
+      [
+        "V1",
+        "logistic"
+      ],
+      [
+        "V2+mask",
+        "interaction"
+      ],
+      [
+        "V0",
+        "lightgbm"
+      ],
+      [
+        "V2+mask",
+        "lightgbm"
+      ]
+    ],
+    "context_fields": [
+      "observed transport",
+      "scheduled window start when present in two source levels"
+    ],
+    "evidence_bootstrap": 2000,
+    "lightgbm_rounds": 160,
+    "ordinary_heads": [
+      [
+        "V0",
+        "interaction"
+      ],
+      [
+        "V0",
+        "lightgbm"
+      ],
+      [
+        "V1",
+        "interaction"
+      ],
+      [
+        "V1",
+        "lightgbm"
+      ],
+      [
+        "V2+mask",
+        "interaction"
+      ],
+      [
+        "V2+mask",
+        "lightgbm"
+      ]
+    ],
+    "source_workpoint": "inner site-held OOF minimum BER, ties nearest zero",
+    "stage_sources": [
+      "E",
+      "M",
+      "L",
+      "joint"
+    ],
+    "trees": {
+      "deterministic": true,
+      "force_col_wise": true,
+      "lambda_l2": 1.0,
+      "learning_rate": 0.05,
+      "min_data_in_bin": 1,
+      "min_data_in_leaf": 5,
+      "num_leaves": 15,
+      "num_threads": 1,
+      "objective": "binary",
+      "seed": 42,
+      "verbosity": -1
+    },
+    "workload_sources": [
+      "W2",
+      "W4m",
+      "joint"
+    ]
+  },
+  "source_runs": {
+    "a1": "paper3-a1-stage-dependence-20261130T172902Z",
+    "mechanism": "paper3-direction-a-mechanism-20261201T084155Z",
+    "prototype": "paper3-direction-a-prototype-20261201T075414Z",
+    "refinement": "paper3-direction-a-refinement-20261201T082221Z",
+    "rq1": "paper3-budgeted-transfer-rq1-20261130T155743Z"
+  },
+  "source_sha256": {
+    "paper3_a1_stage_data.py": "69bf669d642ae2e78da4ce8a3ba86dc0ea1be85784e05866f145dd1df9e69bc1",
+    "paper3_a1_stage_evaluate.py": "e8912f6b53d197372a937a543a01b9bd3129d860d815e952ad7e3263976cab96",
+    "paper3_budgeted_transfer_data.py": "bc05897098534de22e6e9862a53d5da343b78264ec29be80732d6b1daa0d86ba",
+    "paper3_carrier_stage1_audit.py": "36f794a938cf2bf780090684189489cc23b42ea70eacfb0c0d17c94050178f54",
+    "paper3_carrier_stage2_analysis.py": "b990f8083a6c5d0f461befdb4895c3dcf1121227d11cc5c47bc4f976530347fa",
+    "paper3_carrier_stage3_c4.py": "de1b17923fe8279971d5c0bf619758fa33c622e9bddbae5bc54e60ed0e766364",
+    "paper3_carrier_stage3_prototype.py": "cbea121da72dd5ee0f8f16e7e1eb4854b39da34b60e4d0e91e68c1e0aead1f6a",
+    "paper3_direction_a_data.py": "36ca453b02aef8453d9bfeb52ee144b75c6490ee1e44b737bfa3f5e236560953",
+    "paper3_direction_a_evaluate.py": "6655bc93616519e5f405ec64f3e33b8254baa4315d81bfbcac8c30c7a5b405d1",
+    "paper3_direction_a_features.py": "059e75bb42ca118564e4a4f2d19f73b95439a11ddc7a1e7a78fa27007eb93d76",
+    "paper3_direction_a_frozen_readouts.py": "608afa39b855bb38729636b59f57227cd525dddf70c1c3c82a77ad0a8428b35a",
+    "paper3_direction_a_mechanism_data.py": "88deca45398b275562f371c219eb5f1117be7c6e911f2cdeead2a14776d19252",
+    "paper3_direction_a_mechanism_evaluate.py": "9b1e92a3a83d46f2f5deb4d9ca73d2d0aeaaa7829e0d22cddbd6c2b33848850b",
+    "paper3_direction_a_method_audit.py": "f9b20d492320c445968bc2899c1df42f6818fabf430fbdf3e41277f0b936263f",
+    "paper3_direction_a_metrics.py": "46f694638c5dbd1dbe40defecc2848c87f6cde8e77c96809991c9b9edc3ae936",
+    "paper3_direction_a_readout.py": "94f7f47bdd3bab650abbb020a0c901588ba6d56b6754721e9a5aa1bcc5566391",
+    "paper3_direction_a_refinement_evaluate.py": "d29b5a4387c4763bafee9355b31c33b8d4f10d5ce00f499283a9096821fb9229",
+    "paper3_direction_a_refinement_features.py": "d5c4eb01ff029c2d5ab6e08ea2e01734b9c0861f113de6f5e83677e72561df39",
+    "paper3_structure_feasibility.py": "4fafd6bc234c14d2fd0481dde25f4c0fe2f4f9d36821058b408e12a90a2c83be",
+    "paper3_unified_evidence.py": "ebd21e0a40c0deda77904926d9a2650af393cb39defe44ffcb0f3a8f65627c3a",
+    "paper3_unified_framework.py": "8f2a012e289d98e86b4e415fdad8429be9e88e4b23c5fcff7d7e99be9aab23d8",
+    "paper3_unified_migration.py": "45f0b07decc84f7b1fe89b8e6b78a32d6ed563e4a472211af0db2b48e8b3f846",
+    "paper3_unified_recognition.py": "649d18e97ad86b02ac7854dfdf4015393206ecc041b9434805408343c5ccbea1",
+    "paper3_w4m_structure_events.py": "e4b29a7aec336b9afa9b7b252e9319e2d26a7c9d8f279afbcc65960ff55e0868",
+    "test_paper3_direction_a.py": "60a2ccfde83c86af45524d0542cfde1b4fe60b5875d88faee55112ff68dcde10",
+    "test_paper3_direction_a_refinement.py": "bbbc4c924849157f0e81aa99c1a332bf35de06e12a7d802eb58d3d717856d0df"
+  },
+  "status": "frozen_before_fit"
+}

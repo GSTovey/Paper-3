@@ -1,0 +1,623 @@
+{
+  "conditions": [
+    {
+      "axis": "configuration",
+      "carriers": [
+        "anytls-pad-default"
+      ],
+      "condition": "configuration/anytls-pad-default/full",
+      "pairs": 360,
+      "phase": "full",
+      "provenance_document": "docs/summaries/2026-12-01-paper3-direction-A-mechanism-validation-report.md",
+      "sites": 38,
+      "transport": "tcp",
+      "workload": "W1"
+    },
+    {
+      "axis": "configuration",
+      "carriers": [
+        "anytls-pad-off"
+      ],
+      "condition": "configuration/anytls-pad-off/full",
+      "pairs": 360,
+      "phase": "full",
+      "provenance_document": "docs/summaries/2026-12-01-paper3-direction-A-mechanism-validation-report.md",
+      "sites": 38,
+      "transport": "tcp",
+      "workload": "W1"
+    },
+    {
+      "axis": "configuration",
+      "carriers": [
+        "anytls-pad-shift"
+      ],
+      "condition": "configuration/anytls-pad-shift/full",
+      "pairs": 359,
+      "phase": "full",
+      "provenance_document": "docs/summaries/2026-12-01-paper3-direction-A-mechanism-validation-report.md",
+      "sites": 38,
+      "transport": "tcp",
+      "workload": "W1"
+    },
+    {
+      "axis": "configuration",
+      "carriers": [
+        "hy2-base"
+      ],
+      "condition": "configuration/hy2-base/full",
+      "pairs": 359,
+      "phase": "full",
+      "provenance_document": "docs/summaries/2026-12-01-paper3-direction-A-mechanism-validation-report.md",
+      "sites": 38,
+      "transport": "udp",
+      "workload": "W1"
+    },
+    {
+      "axis": "configuration",
+      "carriers": [
+        "hy2-cc-alt"
+      ],
+      "condition": "configuration/hy2-cc-alt/full",
+      "pairs": 359,
+      "phase": "full",
+      "provenance_document": "docs/summaries/2026-12-01-paper3-direction-A-mechanism-validation-report.md",
+      "sites": 38,
+      "transport": "udp",
+      "workload": "W1"
+    },
+    {
+      "axis": "configuration",
+      "carriers": [
+        "hy2-salamander"
+      ],
+      "condition": "configuration/hy2-salamander/full",
+      "pairs": 360,
+      "phase": "full",
+      "provenance_document": "docs/summaries/2026-12-01-paper3-direction-A-mechanism-validation-report.md",
+      "sites": 38,
+      "transport": "udp",
+      "workload": "W1"
+    },
+    {
+      "axis": "stage",
+      "carriers": [
+        "hysteria2"
+      ],
+      "condition": "stage/W4m/E/hysteria2",
+      "pairs": 90,
+      "phase": "E",
+      "provenance_document": "docs/summaries/history/2026-12-01-paper3-A1-stage-dependence-report.md",
+      "sites": 90,
+      "transport": "udp",
+      "workload": "W4m"
+    },
+    {
+      "axis": "stage",
+      "carriers": [
+        "ss"
+      ],
+      "condition": "stage/W4m/E/ss",
+      "pairs": 100,
+      "phase": "E",
+      "provenance_document": "docs/summaries/history/2026-12-01-paper3-A1-stage-dependence-report.md",
+      "sites": 100,
+      "transport": "tcp",
+      "workload": "W4m"
+    },
+    {
+      "axis": "stage",
+      "carriers": [
+        "trojan"
+      ],
+      "condition": "stage/W4m/E/trojan",
+      "pairs": 100,
+      "phase": "E",
+      "provenance_document": "docs/summaries/history/2026-12-01-paper3-A1-stage-dependence-report.md",
+      "sites": 100,
+      "transport": "tcp",
+      "workload": "W4m"
+    },
+    {
+      "axis": "stage",
+      "carriers": [
+        "vless"
+      ],
+      "condition": "stage/W4m/E/vless",
+      "pairs": 98,
+      "phase": "E",
+      "provenance_document": "docs/summaries/history/2026-12-01-paper3-A1-stage-dependence-report.md",
+      "sites": 98,
+      "transport": "tcp",
+      "workload": "W4m"
+    },
+    {
+      "axis": "stage",
+      "carriers": [
+        "vless-reality"
+      ],
+      "condition": "stage/W4m/E/vless-reality",
+      "pairs": 100,
+      "phase": "E",
+      "provenance_document": "docs/summaries/history/2026-12-01-paper3-A1-stage-dependence-report.md",
+      "sites": 100,
+      "transport": "tcp",
+      "workload": "W4m"
+    },
+    {
+      "axis": "stage",
+      "carriers": [
+        "vmess"
+      ],
+      "condition": "stage/W4m/E/vmess",
+      "pairs": 99,
+      "phase": "E",
+      "provenance_document": "docs/summaries/history/2026-12-01-paper3-A1-stage-dependence-report.md",
+      "sites": 99,
+      "transport": "tcp",
+      "workload": "W4m"
+    },
+    {
+      "axis": "stage",
+      "carriers": [
+        "hysteria2"
+      ],
+      "condition": "stage/W4m/L/hysteria2",
+      "pairs": 90,
+      "phase": "L",
+      "provenance_document": "docs/summaries/history/2026-12-01-paper3-A1-stage-dependence-report.md",
+      "sites": 90,
+      "transport": "udp",
+      "workload": "W4m"
+    },
+    {
+      "axis": "stage",
+      "carriers": [
+        "ss"
+      ],
+      "condition": "stage/W4m/L/ss",
+      "pairs": 100,
+      "phase": "L",
+      "provenance_document": "docs/summaries/history/2026-12-01-paper3-A1-stage-dependence-report.md",
+      "sites": 100,
+      "transport": "tcp",
+      "workload": "W4m"
+    },
+    {
+      "axis": "stage",
+      "carriers": [
+        "trojan"
+      ],
+      "condition": "stage/W4m/L/trojan",
+      "pairs": 100,
+      "phase": "L",
+      "provenance_document": "docs/summaries/history/2026-12-01-paper3-A1-stage-dependence-report.md",
+      "sites": 100,
+      "transport": "tcp",
+      "workload": "W4m"
+    },
+    {
+      "axis": "stage",
+      "carriers": [
+        "vless"
+      ],
+      "condition": "stage/W4m/L/vless",
+      "pairs": 98,
+      "phase": "L",
+      "provenance_document": "docs/summaries/history/2026-12-01-paper3-A1-stage-dependence-report.md",
+      "sites": 98,
+      "transport": "tcp",
+      "workload": "W4m"
+    },
+    {
+      "axis": "stage",
+      "carriers": [
+        "vless-reality"
+      ],
+      "condition": "stage/W4m/L/vless-reality",
+      "pairs": 100,
+      "phase": "L",
+      "provenance_document": "docs/summaries/history/2026-12-01-paper3-A1-stage-dependence-report.md",
+      "sites": 100,
+      "transport": "tcp",
+      "workload": "W4m"
+    },
+    {
+      "axis": "stage",
+      "carriers": [
+        "vmess"
+      ],
+      "condition": "stage/W4m/L/vmess",
+      "pairs": 99,
+      "phase": "L",
+      "provenance_document": "docs/summaries/history/2026-12-01-paper3-A1-stage-dependence-report.md",
+      "sites": 99,
+      "transport": "tcp",
+      "workload": "W4m"
+    },
+    {
+      "axis": "stage",
+      "carriers": [
+        "hysteria2"
+      ],
+      "condition": "stage/W4m/M/hysteria2",
+      "pairs": 90,
+      "phase": "M",
+      "provenance_document": "docs/summaries/history/2026-12-01-paper3-A1-stage-dependence-report.md",
+      "sites": 90,
+      "transport": "udp",
+      "workload": "W4m"
+    },
+    {
+      "axis": "stage",
+      "carriers": [
+        "ss"
+      ],
+      "condition": "stage/W4m/M/ss",
+      "pairs": 100,
+      "phase": "M",
+      "provenance_document": "docs/summaries/history/2026-12-01-paper3-A1-stage-dependence-report.md",
+      "sites": 100,
+      "transport": "tcp",
+      "workload": "W4m"
+    },
+    {
+      "axis": "stage",
+      "carriers": [
+        "trojan"
+      ],
+      "condition": "stage/W4m/M/trojan",
+      "pairs": 100,
+      "phase": "M",
+      "provenance_document": "docs/summaries/history/2026-12-01-paper3-A1-stage-dependence-report.md",
+      "sites": 100,
+      "transport": "tcp",
+      "workload": "W4m"
+    },
+    {
+      "axis": "stage",
+      "carriers": [
+        "vless"
+      ],
+      "condition": "stage/W4m/M/vless",
+      "pairs": 98,
+      "phase": "M",
+      "provenance_document": "docs/summaries/history/2026-12-01-paper3-A1-stage-dependence-report.md",
+      "sites": 98,
+      "transport": "tcp",
+      "workload": "W4m"
+    },
+    {
+      "axis": "stage",
+      "carriers": [
+        "vless-reality"
+      ],
+      "condition": "stage/W4m/M/vless-reality",
+      "pairs": 100,
+      "phase": "M",
+      "provenance_document": "docs/summaries/history/2026-12-01-paper3-A1-stage-dependence-report.md",
+      "sites": 100,
+      "transport": "tcp",
+      "workload": "W4m"
+    },
+    {
+      "axis": "stage",
+      "carriers": [
+        "vmess"
+      ],
+      "condition": "stage/W4m/M/vmess",
+      "pairs": 99,
+      "phase": "M",
+      "provenance_document": "docs/summaries/history/2026-12-01-paper3-A1-stage-dependence-report.md",
+      "sites": 99,
+      "transport": "tcp",
+      "workload": "W4m"
+    },
+    {
+      "axis": "workload",
+      "carriers": [
+        "ss"
+      ],
+      "condition": "workload/W1/full/ss",
+      "pairs": 329,
+      "phase": "full",
+      "provenance_document": "docs/summaries/history/2026-12-01-paper3-connection-composition-review.md",
+      "sites": 135,
+      "transport": "tcp",
+      "workload": "W1"
+    },
+    {
+      "axis": "workload",
+      "carriers": [
+        "ss",
+        "trojan",
+        "vless",
+        "vmess"
+      ],
+      "condition": "workload/W1/full/tcp",
+      "pairs": 1267,
+      "phase": "full",
+      "provenance_document": "docs/summaries/history/2026-12-01-paper3-connection-composition-review.md",
+      "sites": 222,
+      "transport": "tcp",
+      "workload": "W1"
+    },
+    {
+      "axis": "workload",
+      "carriers": [
+        "trojan"
+      ],
+      "condition": "workload/W1/full/trojan",
+      "pairs": 308,
+      "phase": "full",
+      "provenance_document": "docs/summaries/history/2026-12-01-paper3-connection-composition-review.md",
+      "sites": 128,
+      "transport": "tcp",
+      "workload": "W1"
+    },
+    {
+      "axis": "workload",
+      "carriers": [
+        "vless"
+      ],
+      "condition": "workload/W1/full/vless",
+      "pairs": 320,
+      "phase": "full",
+      "provenance_document": "docs/summaries/history/2026-12-01-paper3-connection-composition-review.md",
+      "sites": 131,
+      "transport": "tcp",
+      "workload": "W1"
+    },
+    {
+      "axis": "workload",
+      "carriers": [
+        "vmess"
+      ],
+      "condition": "workload/W1/full/vmess",
+      "pairs": 310,
+      "phase": "full",
+      "provenance_document": "docs/summaries/history/2026-12-01-paper3-connection-composition-review.md",
+      "sites": 131,
+      "transport": "tcp",
+      "workload": "W1"
+    },
+    {
+      "axis": "workload",
+      "carriers": [
+        "hysteria2"
+      ],
+      "condition": "workload/W2/full/hysteria2",
+      "pairs": 59,
+      "phase": "full",
+      "provenance_document": "docs/summaries/history/2026-12-01-paper3-connection-composition-review.md",
+      "sites": 59,
+      "transport": "udp",
+      "workload": "W2"
+    },
+    {
+      "axis": "workload",
+      "carriers": [
+        "ss"
+      ],
+      "condition": "workload/W2/full/ss",
+      "pairs": 59,
+      "phase": "full",
+      "provenance_document": "docs/summaries/history/2026-12-01-paper3-connection-composition-review.md",
+      "sites": 59,
+      "transport": "tcp",
+      "workload": "W2"
+    },
+    {
+      "axis": "workload",
+      "carriers": [
+        "ss",
+        "trojan",
+        "vless",
+        "vless-reality",
+        "vmess"
+      ],
+      "condition": "workload/W2/full/tcp",
+      "pairs": 296,
+      "phase": "full",
+      "provenance_document": "docs/summaries/history/2026-12-01-paper3-connection-composition-review.md",
+      "sites": 61,
+      "transport": "tcp",
+      "workload": "W2"
+    },
+    {
+      "axis": "workload",
+      "carriers": [
+        "trojan"
+      ],
+      "condition": "workload/W2/full/trojan",
+      "pairs": 59,
+      "phase": "full",
+      "provenance_document": "docs/summaries/history/2026-12-01-paper3-connection-composition-review.md",
+      "sites": 59,
+      "transport": "tcp",
+      "workload": "W2"
+    },
+    {
+      "axis": "workload",
+      "carriers": [
+        "vless"
+      ],
+      "condition": "workload/W2/full/vless",
+      "pairs": 60,
+      "phase": "full",
+      "provenance_document": "docs/summaries/history/2026-12-01-paper3-connection-composition-review.md",
+      "sites": 60,
+      "transport": "tcp",
+      "workload": "W2"
+    },
+    {
+      "axis": "workload",
+      "carriers": [
+        "vless-reality"
+      ],
+      "condition": "workload/W2/full/vless-reality",
+      "pairs": 60,
+      "phase": "full",
+      "provenance_document": "docs/summaries/history/2026-12-01-paper3-connection-composition-review.md",
+      "sites": 60,
+      "transport": "tcp",
+      "workload": "W2"
+    },
+    {
+      "axis": "workload",
+      "carriers": [
+        "vmess"
+      ],
+      "condition": "workload/W2/full/vmess",
+      "pairs": 58,
+      "phase": "full",
+      "provenance_document": "docs/summaries/history/2026-12-01-paper3-connection-composition-review.md",
+      "sites": 58,
+      "transport": "tcp",
+      "workload": "W2"
+    },
+    {
+      "axis": "workload",
+      "carriers": [
+        "hysteria2"
+      ],
+      "condition": "workload/W4m/full/hysteria2",
+      "pairs": 99,
+      "phase": "full",
+      "provenance_document": "docs/summaries/history/2026-12-01-paper3-connection-composition-review.md",
+      "sites": 99,
+      "transport": "udp",
+      "workload": "W4m"
+    },
+    {
+      "axis": "workload",
+      "carriers": [
+        "ss"
+      ],
+      "condition": "workload/W4m/full/ss",
+      "pairs": 100,
+      "phase": "full",
+      "provenance_document": "docs/summaries/history/2026-12-01-paper3-connection-composition-review.md",
+      "sites": 100,
+      "transport": "tcp",
+      "workload": "W4m"
+    },
+    {
+      "axis": "workload",
+      "carriers": [
+        "ss",
+        "trojan",
+        "vless",
+        "vless-reality",
+        "vmess"
+      ],
+      "condition": "workload/W4m/full/tcp",
+      "pairs": 497,
+      "phase": "full",
+      "provenance_document": "docs/summaries/history/2026-12-01-paper3-connection-composition-review.md",
+      "sites": 100,
+      "transport": "tcp",
+      "workload": "W4m"
+    },
+    {
+      "axis": "workload",
+      "carriers": [
+        "trojan"
+      ],
+      "condition": "workload/W4m/full/trojan",
+      "pairs": 100,
+      "phase": "full",
+      "provenance_document": "docs/summaries/history/2026-12-01-paper3-connection-composition-review.md",
+      "sites": 100,
+      "transport": "tcp",
+      "workload": "W4m"
+    },
+    {
+      "axis": "workload",
+      "carriers": [
+        "vless"
+      ],
+      "condition": "workload/W4m/full/vless",
+      "pairs": 98,
+      "phase": "full",
+      "provenance_document": "docs/summaries/history/2026-12-01-paper3-connection-composition-review.md",
+      "sites": 98,
+      "transport": "tcp",
+      "workload": "W4m"
+    },
+    {
+      "axis": "workload",
+      "carriers": [
+        "vless-reality"
+      ],
+      "condition": "workload/W4m/full/vless-reality",
+      "pairs": 100,
+      "phase": "full",
+      "provenance_document": "docs/summaries/history/2026-12-01-paper3-connection-composition-review.md",
+      "sites": 100,
+      "transport": "tcp",
+      "workload": "W4m"
+    },
+    {
+      "axis": "workload",
+      "carriers": [
+        "vmess"
+      ],
+      "condition": "workload/W4m/full/vmess",
+      "pairs": 99,
+      "phase": "full",
+      "provenance_document": "docs/summaries/history/2026-12-01-paper3-connection-composition-review.md",
+      "sites": 99,
+      "transport": "tcp",
+      "workload": "W4m"
+    }
+  ],
+  "features": [
+    "G1_down",
+    "G1_up",
+    "G2_down",
+    "G2_up",
+    "G3_down",
+    "G3_up",
+    "connections",
+    "down_G2_norm",
+    "down_G3_concentration",
+    "down_G3_deviation",
+    "down_bytes",
+    "down_early_time_complement",
+    "down_early_time_mass",
+    "down_events",
+    "down_log_gap_ms_mean",
+    "down_log_gap_ms_std",
+    "down_log_size_mean",
+    "down_log_size_std",
+    "down_relative_short_complement",
+    "down_relative_short_mass",
+    "log_connections",
+    "log_down_bytes",
+    "log_down_events",
+    "log_up_bytes",
+    "log_up_events",
+    "observed_duration_s",
+    "up_G2_norm",
+    "up_G3_concentration",
+    "up_G3_deviation",
+    "up_bytes",
+    "up_early_time_complement",
+    "up_early_time_mass",
+    "up_events",
+    "up_log_gap_ms_mean",
+    "up_log_gap_ms_std",
+    "up_log_size_mean",
+    "up_log_size_std",
+    "up_relative_short_complement",
+    "up_relative_short_mass"
+  ],
+  "origins": 8750,
+  "scope": "development",
+  "statistics": [
+    "direction",
+    "strength",
+    "support",
+    "uncertainty"
+  ]
+}
