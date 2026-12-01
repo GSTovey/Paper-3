@@ -1,0 +1,647 @@
+{
+  "files_sha256": {
+    "W1-ss-to-trojan-fold0-roles.json": "ed0a7d62bced7940525e16ed71632fc3732fa843b567a642c30e4921e93ce8bb",
+    "W1-ss-to-trojan-fold0-scores.jsonl.gz": "0b0b8aee71907260dcc5141ee3be6249dbc84e1487398dcaeab0fa69fb7764bf",
+    "W1-ss-to-trojan-fold1-roles.json": "46303a573e61c0afff055da13fba099b783750c6ea550519e9cf07cab4b29187",
+    "W1-ss-to-trojan-fold1-scores.jsonl.gz": "462cab1f8a67b097821e2e640dca9ad071f8042a94a7c17a1ab26c9508a614f4",
+    "W1-ss-to-trojan-fold2-roles.json": "331aad251446d952da813fc3421b641302b2a636e0e092c6c3ecf55e80b21e0e",
+    "W1-ss-to-trojan-fold2-scores.jsonl.gz": "255d6ef91b7e8c01191944563b4ce73ec24ed610c1de1d85dab4fb4c4d7e4102",
+    "W1-ss-to-trojan-fold3-roles.json": "ab7dd57188597a58efd665c86b34aef363429329454df64e86156fdeeaba577c",
+    "W1-ss-to-trojan-fold3-scores.jsonl.gz": "77abe22fbc307462d15cee62ad3bf209654a5d3e52bb04bd6e3c0a81a75e80f0",
+    "W1-ss-to-trojan-fold4-roles.json": "da9dd04e7ba3186bd03ef6e9d8bdaf5433c06214239938261f0fcea599815c4c",
+    "W1-ss-to-trojan-fold4-scores.jsonl.gz": "f0b52ecb8b83b1f31d0026dd1878847e0077bc7a6fdc73a5f38a219b3d356cc7",
+    "W1-ss-to-vless-fold0-roles.json": "455d7fc7716b000f74da13992707e4e2a955734dce4807f246abfa955304cfae",
+    "W1-ss-to-vless-fold0-scores.jsonl.gz": "e88d385dbc181f7f34c3e117cbf31512c9f5262a5e9b512bd1b773d0f2601ba3",
+    "W1-ss-to-vless-fold1-roles.json": "675357e41652b7f884d681a96028b4716a61b9069dda6ca287a90d31af13c857",
+    "W1-ss-to-vless-fold1-scores.jsonl.gz": "5e4e0ba9c5b1f3c8bfaad371793d3c1bb7f39ee18174aec5cf9190c0ab8ee675",
+    "W1-ss-to-vless-fold2-roles.json": "98d78e0a2d093930193a5a2e8811671a436f2ed1d4ea0267ff9961ed32d3786e",
+    "W1-ss-to-vless-fold2-scores.jsonl.gz": "b060295a88035ae6e820bed5be0bb8f28aedda4cadf2de49c386b6a52be1ba89",
+    "W1-ss-to-vless-fold3-roles.json": "f4b53436f814f8aea1df384a092537194f558b0e01fbfe76a1b84b0dc6c0dc0a",
+    "W1-ss-to-vless-fold3-scores.jsonl.gz": "85cf179c43a190b749720ca2918c9dadcb841e5c9a6e326199e3cae183c4b22d",
+    "W1-ss-to-vless-fold4-roles.json": "34bb5ccfd0451fb4e5b102d5da07f820901a31a7be5a3cdc892a610ab976558b",
+    "W1-ss-to-vless-fold4-scores.jsonl.gz": "3b6f585b91c42438191c0b28ef1ff45ec159dc1233b485e9976766673f6cdbb0",
+    "W1-ss-to-vmess-fold0-roles.json": "b5d4178e5b06953f70547231678a15f1f433352bf8afae642c2b8da640a5084a",
+    "W1-ss-to-vmess-fold0-scores.jsonl.gz": "86615bc8c953711a4be70d1cc8d5bc287a263bc4cd02cb978a666a48deda5ff7",
+    "W1-ss-to-vmess-fold1-roles.json": "e0d7a097349cefe71a1774c726c85a655ef399bd481df21c51dcba7be871a262",
+    "W1-ss-to-vmess-fold1-scores.jsonl.gz": "d65e3a1dbf124c58503ae1367d792cee162d804ccb18b84096e095787946a194",
+    "W1-ss-to-vmess-fold2-roles.json": "76f52bd2fbc3d79a714fbf343e91cc496e53a8343aa4b068cfde2644f56b5458",
+    "W1-ss-to-vmess-fold2-scores.jsonl.gz": "4cbbd6bd597863f6e3ceec4c5155cbb6138b10790ea859ec4a94a4acdf6076f1",
+    "W1-ss-to-vmess-fold3-roles.json": "919f43e92ca57a68fff2e75da75572123ff2f666af3cf3399c0525c1af455aa8",
+    "W1-ss-to-vmess-fold3-scores.jsonl.gz": "2e0f1a84ba3cf5344b92690f28cd871b229ebec3c173e07f40e40da7c733a9df",
+    "W1-ss-to-vmess-fold4-roles.json": "d2f1cdc3950324cc5d1b911aa7840b8f385f2d1f33a52f7bde94c289f3de243b",
+    "W1-ss-to-vmess-fold4-scores.jsonl.gz": "a08c1d68347804e2224974eed61483f82f9705d0411ce844ebe6efb6468b6a73",
+    "W1-trojan-to-ss-fold0-roles.json": "e0ae1161fc35ce771db5900df0ad9ca31babab253813d1646c555255c16a8570",
+    "W1-trojan-to-ss-fold0-scores.jsonl.gz": "071fca430d05ef3afc7d51e41adf67293eb37b9c0339db86fe27aba8157270fb",
+    "W1-trojan-to-ss-fold1-roles.json": "220aa723ea87b02e94d8aec4199debb67dd33f91f9bb0f102b3d0dc1fbef6220",
+    "W1-trojan-to-ss-fold1-scores.jsonl.gz": "ad52e00f183a584c6101fec15a9042fe28fbe48a9d5ee7f7719305c9a6fe01af",
+    "W1-trojan-to-ss-fold2-roles.json": "d2f9590a617e8fc1a12efd9c8512bdf010acfeffff20bcc9ecdc1a2bb7efc0ba",
+    "W1-trojan-to-ss-fold2-scores.jsonl.gz": "2bbe08bc0679cff4dc6990f9c2228df696b3e89a9e51417a7e673fb52be0af08",
+    "W1-trojan-to-ss-fold3-roles.json": "a3f5ab4c8e96a689ae4fea4cf4aa56ebdafea856c3911a3c94e6870ad9c35508",
+    "W1-trojan-to-ss-fold3-scores.jsonl.gz": "d78f78d79bc5df0348d1a5b1fe9d1107a7477c904d2d4d319d00524dd42c6d93",
+    "W1-trojan-to-ss-fold4-roles.json": "589ae12bd5b9c992572d46b7dec4c0fb21d9ec97f46b0254c322e334dcaedd03",
+    "W1-trojan-to-ss-fold4-scores.jsonl.gz": "9d3627562e32b1aee264ef924bbb8e7e7576433868dee01335ee462bd2abd366",
+    "W2-ss-fold0-roles.json": "9e7dd5d91c8a9b30bd5920c54dfac350994d634dc81a0228ae9dc25b15b68701",
+    "W2-ss-fold0-scores.jsonl.gz": "9095be9f6ae1c4d84789fc442160e9c39009b58c7b0027f1a86f50e27b2de34d",
+    "W2-ss-fold1-roles.json": "ee3dfbc45a03e724027e1c639ade8692ab26bb6288143539901f190f63a5e528",
+    "W2-ss-fold1-scores.jsonl.gz": "67bb235cae9fb823b735a793b727a7690824cc1536855f6a5c14efc120cb6efa",
+    "W2-ss-fold2-roles.json": "d205346405ef880292d017e6999c2ee378b7e90c772006f516b9d24d2f90fb8f",
+    "W2-ss-fold2-scores.jsonl.gz": "d6804e579277ae57b4661e4e20b1473e56a53202de34e63f5cb9db4bfccd7787",
+    "W2-ss-fold3-roles.json": "d5178e27f8dc19835408be7bb70b8d60ddc8ce2ecb7e906970d42c64c6b57a19",
+    "W2-ss-fold3-scores.jsonl.gz": "b34980109cb15fe055dbfd22678c4712291f6d0175470e4d9f3a223889619ad0",
+    "W2-ss-fold4-roles.json": "d77cf23d84e854ed5507a468078bfb9d86ea2516c4bd23e0c61b1ba4afc9f652",
+    "W2-ss-fold4-scores.jsonl.gz": "88aaa37b26ac171eb4322d21f945ca5a231653f69253f7f313963e4896ed5b1f",
+    "W2-trojan-fold0-roles.json": "99c52f814fb4d1565f470f99619e7f2fa1c94f4127438bdfe96da3d0bf6246b5",
+    "W2-trojan-fold0-scores.jsonl.gz": "fbfa292f46de5042c244fb26e07bbedf3e82d7437127b71347e5686eb37ce892",
+    "W2-trojan-fold1-roles.json": "308ab51305f6bf6ee735300413395c6249b98b06d086066ac0fd5cb1fdb760a4",
+    "W2-trojan-fold1-scores.jsonl.gz": "8f9e98a26cb28e3468490b0f8dc931956780f56303d9dbcfa8ba888cfcf6eac5",
+    "W2-trojan-fold2-roles.json": "243213f5e9a27ae2bf0723b0929e554a8b9ae3a279abb4a8a19d50d130c529c2",
+    "W2-trojan-fold2-scores.jsonl.gz": "6813fbb722473889a450c564a7ac4153872ca0a51252cbe61ab28c609e231612",
+    "W2-trojan-fold3-roles.json": "dccb2b2f50c207a1d42b71b1ef3eef92c939d0d4a5fb3e48237b092e65007a7e",
+    "W2-trojan-fold3-scores.jsonl.gz": "1617f3a6b66df3a00a3620186898a2b14c0a97f10ff706bc1c6dbb35489a516c",
+    "W2-trojan-fold4-roles.json": "2f28ba4fef93d31f2c8baf19e82ffccb0a72ce45677780327217cfb4554c019a",
+    "W2-trojan-fold4-scores.jsonl.gz": "453b0dcda8fb5800b73922f81c2c8d3a11169f61a5d77a83bd00a495877ee87a",
+    "W2-vless-fold0-roles.json": "9dd9c08f05f47287cb2ac1aed09424cb68a626abaf3b6041c9122cbe2614f16c",
+    "W2-vless-fold0-scores.jsonl.gz": "89402b8f87a6b3e5789da074ba71873f5d0fe59fb22974d6292f39206f3a16e7",
+    "W2-vless-fold1-roles.json": "f49e90d5c19cee895a19c0bbcfc15d31cf6777a74bd1c9462f00c62f724cd76c",
+    "W2-vless-fold1-scores.jsonl.gz": "7af1e836fb1ee0be0be74d9f7df5bd907598d0ba5cbfceb7cd24866d47a91d23",
+    "W2-vless-fold2-roles.json": "844dc0f645196ba73801e7bccf7d63552a3334d5e58265ffbcade00d98112d9c",
+    "W2-vless-fold2-scores.jsonl.gz": "c9dc26a8b23ed7d2935042e39fbfa8fb46c0e2b6563b0438a74800c00e3d84ec",
+    "W2-vless-fold3-roles.json": "99af359a0502b486f85f33e5b217aaa2f24af8084b5c64d0c3bdb4ee5f28e47d",
+    "W2-vless-fold3-scores.jsonl.gz": "db89e3e3ee273005c9cc363e542de53b4be8ef560a55bc57fd7c5f2721721a59",
+    "W2-vless-fold4-roles.json": "7e0fa9c2b050e28d8acbe9290d91d0ffb4829725a5014da94b4ef0d295522993",
+    "W2-vless-fold4-scores.jsonl.gz": "77da2ecb4cf0b14f1b516136950f29ec16b7374120db6108456b95168439999e",
+    "W2-vmess-fold0-roles.json": "42714f76aefeab588f62c237a8dc87c0bb86489f2adc259acfe5a21232cdddf9",
+    "W2-vmess-fold0-scores.jsonl.gz": "cea54ab7b6824c29e5884de3430e2d0a8e0ef3911de210aa0f1b0d0679173fb1",
+    "W2-vmess-fold1-roles.json": "d67d5f8583ed56349e6a9b4f0530c1429e1f114a9335fd16a13fad411a466fd1",
+    "W2-vmess-fold1-scores.jsonl.gz": "115d7cb22917bb7be0371fa2b5c37fd1bba3b4e924a05d161313c9dc61991a29",
+    "W2-vmess-fold2-roles.json": "3b5dfab42faff1b894ad34aa14dffc597492a6605e4792c16cdb2443f91ebb83",
+    "W2-vmess-fold2-scores.jsonl.gz": "6804a84bece68e8bc9de113d440f34090df92771931a3f1ba858bd337ff52e9e",
+    "W2-vmess-fold3-roles.json": "6d561b864e2fb524e0237dba61bacef049b66b0bded9c8c2a218da1a0601fc4a",
+    "W2-vmess-fold3-scores.jsonl.gz": "19c17f477bee99bdf017e68bc417a047bd0b65e8aecddc1670e28fdaea5f236e",
+    "W2-vmess-fold4-roles.json": "1f2d1908aadd9289e48b2df704b195c79ea9364512af89691cd0189991395cbe",
+    "W2-vmess-fold4-scores.jsonl.gz": "a9c1d5f82dadebd8f0b069b4da74b1930400b4ccfdb2d2d2ebf32c669b40eb6c",
+    "W4m-ss-fold0-roles.json": "3a4b8ae6b7af3ae67b3138210de80cfa2b80309a025ee3de6a056245cf3444b4",
+    "W4m-ss-fold0-scores.jsonl.gz": "83a344555cc2e71bafd84be089ca188d779a1f29842211c4bd0b19b83cba01ae",
+    "W4m-ss-fold1-roles.json": "7549ff180f6e760e84f789713db27c5d7c90aff1014875b314203fc062f78d31",
+    "W4m-ss-fold1-scores.jsonl.gz": "b3f422bfadede2b47ce78ec1866573b3bd53d5cf935bada2b441d9eceb94df7a",
+    "W4m-ss-fold2-roles.json": "f33ff23c1e0965fc5efbcc4fbc61459b1a1ff7e777cb0e2946bb4b5ff0fd7729",
+    "W4m-ss-fold2-scores.jsonl.gz": "f91b84f409be043ce3553ead39bed395fbdac23afcd25ac182a3327dd301984d",
+    "W4m-ss-fold3-roles.json": "2a175c92346e298f834318fd32cd8844928b5451ce9cc0c5aaebcc3655ede2a1",
+    "W4m-ss-fold3-scores.jsonl.gz": "02a99011334002a6439697362b6c9edb6ed6ec1c0a7a0512dd57b313b5a937cf",
+    "W4m-ss-fold4-roles.json": "7002262a5768a5424065a687fd0fd635672e0b49b92c2b3237feb5dbc98e788a",
+    "W4m-ss-fold4-scores.jsonl.gz": "fcc18c0712b9c44e6ccfc92d53d35985af65944382565df5fc6bda2e4d094afc",
+    "W4m-trojan-fold0-roles.json": "48d028b61caf9daafebe711534d4fbb36d6e5181ee3371d3a9305e6bdd2f02a0",
+    "W4m-trojan-fold0-scores.jsonl.gz": "5d499a54c25cc94edcf37f1f733c31d029baf1e57d138ae85e187092e12939f9",
+    "W4m-trojan-fold1-roles.json": "990d82ff63e72287defd6f77adde61d622fa32344f1e25966cec27b49e5b9dae",
+    "W4m-trojan-fold1-scores.jsonl.gz": "89e0082fafcc381c8535246b7797201bf503bef266bc1c6252e63fc5d3c353d5",
+    "W4m-trojan-fold2-roles.json": "ad18cfd1dbd8b6b2b671f9161fb4c1b5025e5246e81af88628c5c416ccd44e16",
+    "W4m-trojan-fold2-scores.jsonl.gz": "282ae4c1fbedc21e4114b699220523e7dbec019a9fe03aa84d6457725775a4c0",
+    "W4m-trojan-fold3-roles.json": "9d48c3881cb5d54e1c15df31f58e8c0b8f94a9c3c619b11231d59abc3724d478",
+    "W4m-trojan-fold3-scores.jsonl.gz": "9cd25a95c2748d9e8ce0db64d3841e272b04a1b091bbf7ab9e225af218c00d19",
+    "W4m-trojan-fold4-roles.json": "8a70dee264b5845e97768b78e36a0d860590ea7cf2743b28c3249e09f41681a1",
+    "W4m-trojan-fold4-scores.jsonl.gz": "b0eee027540d5de2409f16a9a9997a76f845a697aae539849e0b78de42827699",
+    "W4m-vless-fold0-roles.json": "ee1738b34b1af248989f68c8b379310710e19f92fe14d1ecb56aee52018a5d34",
+    "W4m-vless-fold0-scores.jsonl.gz": "cbebbabd048e8f9709d8a25ba44cf826cfdc0f9ab1a4562e2fda60b337f6d009",
+    "W4m-vless-fold1-roles.json": "bb3b53eaf5db4ecba433a92569fc19273b9440cee211547479950d2cf274f0de",
+    "W4m-vless-fold1-scores.jsonl.gz": "55009e229b2c48f11e39b61a4f21402e47dc5cfaf7eb065c67d9824492488a9e",
+    "W4m-vless-fold2-roles.json": "2bd2527e0cfff814e77878cf4cc817352d5d51724925d3a7078e70a64b41280a",
+    "W4m-vless-fold2-scores.jsonl.gz": "e768c3fba2645bd76ace9d15f55b08458b23460097bc59d65fab0649f36bdbc2",
+    "W4m-vless-fold3-roles.json": "f043f5d9a4253e3ffc604004b9f51a43ff4405815eaa75558bedfcc3c51ce6f6",
+    "W4m-vless-fold3-scores.jsonl.gz": "2f6c4632474d5b537a5e24631059d54103692e533934fb497a12d1fd25a56615",
+    "W4m-vless-fold4-roles.json": "229d60dea30f007976fb78ac12d8967b8b60380e79a2ce4963c1b6b955721bac",
+    "W4m-vless-fold4-scores.jsonl.gz": "fb1912259df9b40c0fc0c9811c7cb96f9d4ddae4a3cea9a8bfa89418f4970f28",
+    "W4m-vmess-fold0-roles.json": "9a5e7ddc148efac6da37a0ecee86a100bc84dae35c2cbd563341e25a3fcd75ce",
+    "W4m-vmess-fold0-scores.jsonl.gz": "670f0b0b22a8b21818b6dbaeb7ac99b1909ab39e8454288e2bffabcc342b1907",
+    "W4m-vmess-fold1-roles.json": "897480c8e5da7d48a14cce0bbe506bd28ffe66fbbb789edd759319e43c8dc23e",
+    "W4m-vmess-fold1-scores.jsonl.gz": "dd167a7fa2cf6a0b106f5cc41950fe0894cca4dcd5ceacf89d04f13c57ea83e4",
+    "W4m-vmess-fold2-roles.json": "a5df8904d2c9ff21e2eb672ffb019e6ff9f04f30ae52f1d44ce5993fb1a02c1c",
+    "W4m-vmess-fold2-scores.jsonl.gz": "1ddc344efbb74340d5205cb51e9e6cee1c42dd933e39dd4ec3992c994bfd1b72",
+    "W4m-vmess-fold3-roles.json": "7142ff59d49a466751c07a7d5dc74f0ec66f8db22713a57aad70157f86ed94be",
+    "W4m-vmess-fold3-scores.jsonl.gz": "ac414485acb113ee47ed95b666171be669450a644ddc071603e233761951ea61",
+    "W4m-vmess-fold4-roles.json": "6a6091ddcec25584fd7e2604734f94fc7feede4228126468fbeead67ff3768fd",
+    "W4m-vmess-fold4-scores.jsonl.gz": "20091309fc6dba8090a676477bb50833e9af949f999ddf270829dcd915f66b7d",
+    "joint-ss-to-trojan-fold0-roles.json": "1704734db967f9ba5698165aafb81e6329a78d5a1e09e9263e77c0aadef57bfa",
+    "joint-ss-to-trojan-fold0-scores.jsonl.gz": "ee2ddb8076463cf75fbf9ac500d4412d1db5d15cfbbc12217eb10c624fd61a20",
+    "joint-ss-to-trojan-fold1-roles.json": "9893c3d744935d687dd045981c520b327e5876d45a7afdee68c5157b9206fcfd",
+    "joint-ss-to-trojan-fold1-scores.jsonl.gz": "75c2756f14969b6431e1b0a0dba8b16ca1ce8344f1e8de9f443a5b462cc82146",
+    "joint-ss-to-trojan-fold2-roles.json": "2c420db3d9234f7e001401b52dc2b999489c776b31f7300d1d2851928ef64d88",
+    "joint-ss-to-trojan-fold2-scores.jsonl.gz": "8c204d7d6ff86abec98e87f4a3d15e710d9639b353aa1e567970d48f582725e6",
+    "joint-ss-to-trojan-fold3-roles.json": "f91a5f8a9c5fa3f6c9e68d7f16dc625108b02a976c5681628d98f7c8bf31efcc",
+    "joint-ss-to-trojan-fold3-scores.jsonl.gz": "fa59162b82343b27f54af0fbe8ee8f43c087fe8d60cca3dee80e9f4a2362713b",
+    "joint-ss-to-trojan-fold4-roles.json": "3387beab618f4cafb298dd2d4c8c265659cf6e1c1296d55c0f5681e1eb2022df",
+    "joint-ss-to-trojan-fold4-scores.jsonl.gz": "9dec912fd5a32e5f7ced40077c0e85ac534134e98c1125ffedb6d85314b01908",
+    "joint-trojan-to-ss-fold0-roles.json": "ef8c569ca1949511782dc208fc2f7a7432917de734a1ce6c26b5a2673d52eb7f",
+    "joint-trojan-to-ss-fold0-scores.jsonl.gz": "0f9c2eaba222afb8a40cedc338dd4e6420ad9ba2434c8181b536d56a9e6e0c52",
+    "joint-trojan-to-ss-fold1-roles.json": "a80118feb88e2433d1c5ef2214c0708912e31d5edc5bdeb4fa234040c4d683db",
+    "joint-trojan-to-ss-fold1-scores.jsonl.gz": "0aed6e79f8c12b35ebd34bbbdb8f1cff284b2db64b2d9e810def7cf7cc13a35a",
+    "joint-trojan-to-ss-fold2-roles.json": "d4bfda823d53bde848269bcd65f587a0dd47e959d957381d069f1ac59c50ffe7",
+    "joint-trojan-to-ss-fold2-scores.jsonl.gz": "d72474f28877a23b8ad6492bc5d1234677bbabd061a168556cdfa7f00c0190f3",
+    "joint-trojan-to-ss-fold3-roles.json": "e8e48edeb9fc60247f956ec6c9f97c6df3ecbe502fc8394b6ba9bcef8a4c6128",
+    "joint-trojan-to-ss-fold3-scores.jsonl.gz": "18be1f2517ed8ee59d9cf82b807671a760c163c4a693c2e312889f7ba2678907",
+    "joint-trojan-to-ss-fold4-roles.json": "7ab36d4539d2be99f5a3cdca985b6dd80107a61b2c4750e4f7420117c4d92b18",
+    "joint-trojan-to-ss-fold4-scores.jsonl.gz": "17b406a03525f188ffedd7e5d815f9649c33de6eb446da4451ea4b45f7e5c0be"
+  },
+  "finished_utc": "2026-11-30T16:15:22.408980+00:00",
+  "jobs": [
+    {
+      "fold": 0,
+      "model_fits": 204,
+      "scenario": "W4m-ss",
+      "score_vectors": 244,
+      "threshold_fits": 40
+    },
+    {
+      "fold": 1,
+      "model_fits": 204,
+      "scenario": "W4m-ss",
+      "score_vectors": 244,
+      "threshold_fits": 40
+    },
+    {
+      "fold": 2,
+      "model_fits": 204,
+      "scenario": "W4m-ss",
+      "score_vectors": 244,
+      "threshold_fits": 40
+    },
+    {
+      "fold": 3,
+      "model_fits": 204,
+      "scenario": "W4m-ss",
+      "score_vectors": 244,
+      "threshold_fits": 40
+    },
+    {
+      "fold": 4,
+      "model_fits": 204,
+      "scenario": "W4m-ss",
+      "score_vectors": 244,
+      "threshold_fits": 40
+    },
+    {
+      "fold": 0,
+      "model_fits": 204,
+      "scenario": "W4m-trojan",
+      "score_vectors": 244,
+      "threshold_fits": 40
+    },
+    {
+      "fold": 1,
+      "model_fits": 204,
+      "scenario": "W4m-trojan",
+      "score_vectors": 244,
+      "threshold_fits": 40
+    },
+    {
+      "fold": 2,
+      "model_fits": 204,
+      "scenario": "W4m-trojan",
+      "score_vectors": 244,
+      "threshold_fits": 40
+    },
+    {
+      "fold": 3,
+      "model_fits": 204,
+      "scenario": "W4m-trojan",
+      "score_vectors": 244,
+      "threshold_fits": 40
+    },
+    {
+      "fold": 4,
+      "model_fits": 204,
+      "scenario": "W4m-trojan",
+      "score_vectors": 244,
+      "threshold_fits": 40
+    },
+    {
+      "fold": 0,
+      "model_fits": 204,
+      "scenario": "W4m-vmess",
+      "score_vectors": 244,
+      "threshold_fits": 40
+    },
+    {
+      "fold": 1,
+      "model_fits": 204,
+      "scenario": "W4m-vmess",
+      "score_vectors": 244,
+      "threshold_fits": 40
+    },
+    {
+      "fold": 2,
+      "model_fits": 204,
+      "scenario": "W4m-vmess",
+      "score_vectors": 244,
+      "threshold_fits": 40
+    },
+    {
+      "fold": 3,
+      "model_fits": 204,
+      "scenario": "W4m-vmess",
+      "score_vectors": 244,
+      "threshold_fits": 40
+    },
+    {
+      "fold": 4,
+      "model_fits": 204,
+      "scenario": "W4m-vmess",
+      "score_vectors": 244,
+      "threshold_fits": 40
+    },
+    {
+      "fold": 0,
+      "model_fits": 204,
+      "scenario": "W4m-vless",
+      "score_vectors": 244,
+      "threshold_fits": 40
+    },
+    {
+      "fold": 1,
+      "model_fits": 204,
+      "scenario": "W4m-vless",
+      "score_vectors": 244,
+      "threshold_fits": 40
+    },
+    {
+      "fold": 2,
+      "model_fits": 204,
+      "scenario": "W4m-vless",
+      "score_vectors": 244,
+      "threshold_fits": 40
+    },
+    {
+      "fold": 3,
+      "model_fits": 204,
+      "scenario": "W4m-vless",
+      "score_vectors": 244,
+      "threshold_fits": 40
+    },
+    {
+      "fold": 4,
+      "model_fits": 204,
+      "scenario": "W4m-vless",
+      "score_vectors": 244,
+      "threshold_fits": 40
+    },
+    {
+      "fold": 0,
+      "model_fits": 154,
+      "scenario": "W2-ss",
+      "score_vectors": 184,
+      "threshold_fits": 30
+    },
+    {
+      "fold": 1,
+      "model_fits": 154,
+      "scenario": "W2-ss",
+      "score_vectors": 184,
+      "threshold_fits": 30
+    },
+    {
+      "fold": 2,
+      "model_fits": 154,
+      "scenario": "W2-ss",
+      "score_vectors": 184,
+      "threshold_fits": 30
+    },
+    {
+      "fold": 3,
+      "model_fits": 154,
+      "scenario": "W2-ss",
+      "score_vectors": 184,
+      "threshold_fits": 30
+    },
+    {
+      "fold": 4,
+      "model_fits": 154,
+      "scenario": "W2-ss",
+      "score_vectors": 184,
+      "threshold_fits": 30
+    },
+    {
+      "fold": 0,
+      "model_fits": 154,
+      "scenario": "W2-trojan",
+      "score_vectors": 184,
+      "threshold_fits": 30
+    },
+    {
+      "fold": 1,
+      "model_fits": 154,
+      "scenario": "W2-trojan",
+      "score_vectors": 184,
+      "threshold_fits": 30
+    },
+    {
+      "fold": 2,
+      "model_fits": 154,
+      "scenario": "W2-trojan",
+      "score_vectors": 184,
+      "threshold_fits": 30
+    },
+    {
+      "fold": 3,
+      "model_fits": 154,
+      "scenario": "W2-trojan",
+      "score_vectors": 184,
+      "threshold_fits": 30
+    },
+    {
+      "fold": 4,
+      "model_fits": 154,
+      "scenario": "W2-trojan",
+      "score_vectors": 184,
+      "threshold_fits": 30
+    },
+    {
+      "fold": 0,
+      "model_fits": 154,
+      "scenario": "W2-vmess",
+      "score_vectors": 184,
+      "threshold_fits": 30
+    },
+    {
+      "fold": 1,
+      "model_fits": 154,
+      "scenario": "W2-vmess",
+      "score_vectors": 184,
+      "threshold_fits": 30
+    },
+    {
+      "fold": 2,
+      "model_fits": 154,
+      "scenario": "W2-vmess",
+      "score_vectors": 184,
+      "threshold_fits": 30
+    },
+    {
+      "fold": 3,
+      "model_fits": 154,
+      "scenario": "W2-vmess",
+      "score_vectors": 184,
+      "threshold_fits": 30
+    },
+    {
+      "fold": 4,
+      "model_fits": 154,
+      "scenario": "W2-vmess",
+      "score_vectors": 184,
+      "threshold_fits": 30
+    },
+    {
+      "fold": 0,
+      "model_fits": 154,
+      "scenario": "W2-vless",
+      "score_vectors": 184,
+      "threshold_fits": 30
+    },
+    {
+      "fold": 1,
+      "model_fits": 154,
+      "scenario": "W2-vless",
+      "score_vectors": 184,
+      "threshold_fits": 30
+    },
+    {
+      "fold": 2,
+      "model_fits": 154,
+      "scenario": "W2-vless",
+      "score_vectors": 184,
+      "threshold_fits": 30
+    },
+    {
+      "fold": 3,
+      "model_fits": 154,
+      "scenario": "W2-vless",
+      "score_vectors": 184,
+      "threshold_fits": 30
+    },
+    {
+      "fold": 4,
+      "model_fits": 154,
+      "scenario": "W2-vless",
+      "score_vectors": 184,
+      "threshold_fits": 30
+    },
+    {
+      "fold": 0,
+      "model_fits": 254,
+      "scenario": "W1-ss-to-trojan",
+      "score_vectors": 304,
+      "threshold_fits": 50
+    },
+    {
+      "fold": 1,
+      "model_fits": 254,
+      "scenario": "W1-ss-to-trojan",
+      "score_vectors": 304,
+      "threshold_fits": 50
+    },
+    {
+      "fold": 2,
+      "model_fits": 254,
+      "scenario": "W1-ss-to-trojan",
+      "score_vectors": 304,
+      "threshold_fits": 50
+    },
+    {
+      "fold": 3,
+      "model_fits": 254,
+      "scenario": "W1-ss-to-trojan",
+      "score_vectors": 304,
+      "threshold_fits": 50
+    },
+    {
+      "fold": 4,
+      "model_fits": 254,
+      "scenario": "W1-ss-to-trojan",
+      "score_vectors": 304,
+      "threshold_fits": 50
+    },
+    {
+      "fold": 0,
+      "model_fits": 254,
+      "scenario": "W1-ss-to-vmess",
+      "score_vectors": 304,
+      "threshold_fits": 50
+    },
+    {
+      "fold": 1,
+      "model_fits": 254,
+      "scenario": "W1-ss-to-vmess",
+      "score_vectors": 304,
+      "threshold_fits": 50
+    },
+    {
+      "fold": 2,
+      "model_fits": 254,
+      "scenario": "W1-ss-to-vmess",
+      "score_vectors": 304,
+      "threshold_fits": 50
+    },
+    {
+      "fold": 3,
+      "model_fits": 254,
+      "scenario": "W1-ss-to-vmess",
+      "score_vectors": 304,
+      "threshold_fits": 50
+    },
+    {
+      "fold": 4,
+      "model_fits": 254,
+      "scenario": "W1-ss-to-vmess",
+      "score_vectors": 304,
+      "threshold_fits": 50
+    },
+    {
+      "fold": 0,
+      "model_fits": 254,
+      "scenario": "W1-ss-to-vless",
+      "score_vectors": 304,
+      "threshold_fits": 50
+    },
+    {
+      "fold": 1,
+      "model_fits": 254,
+      "scenario": "W1-ss-to-vless",
+      "score_vectors": 304,
+      "threshold_fits": 50
+    },
+    {
+      "fold": 2,
+      "model_fits": 254,
+      "scenario": "W1-ss-to-vless",
+      "score_vectors": 304,
+      "threshold_fits": 50
+    },
+    {
+      "fold": 3,
+      "model_fits": 254,
+      "scenario": "W1-ss-to-vless",
+      "score_vectors": 304,
+      "threshold_fits": 50
+    },
+    {
+      "fold": 4,
+      "model_fits": 254,
+      "scenario": "W1-ss-to-vless",
+      "score_vectors": 304,
+      "threshold_fits": 50
+    },
+    {
+      "fold": 0,
+      "model_fits": 254,
+      "scenario": "W1-trojan-to-ss",
+      "score_vectors": 304,
+      "threshold_fits": 50
+    },
+    {
+      "fold": 1,
+      "model_fits": 254,
+      "scenario": "W1-trojan-to-ss",
+      "score_vectors": 304,
+      "threshold_fits": 50
+    },
+    {
+      "fold": 2,
+      "model_fits": 254,
+      "scenario": "W1-trojan-to-ss",
+      "score_vectors": 304,
+      "threshold_fits": 50
+    },
+    {
+      "fold": 3,
+      "model_fits": 254,
+      "scenario": "W1-trojan-to-ss",
+      "score_vectors": 304,
+      "threshold_fits": 50
+    },
+    {
+      "fold": 4,
+      "model_fits": 254,
+      "scenario": "W1-trojan-to-ss",
+      "score_vectors": 304,
+      "threshold_fits": 50
+    },
+    {
+      "fold": 0,
+      "model_fits": 204,
+      "scenario": "joint-ss-to-trojan",
+      "score_vectors": 244,
+      "threshold_fits": 40
+    },
+    {
+      "fold": 1,
+      "model_fits": 204,
+      "scenario": "joint-ss-to-trojan",
+      "score_vectors": 244,
+      "threshold_fits": 40
+    },
+    {
+      "fold": 2,
+      "model_fits": 204,
+      "scenario": "joint-ss-to-trojan",
+      "score_vectors": 244,
+      "threshold_fits": 40
+    },
+    {
+      "fold": 3,
+      "model_fits": 204,
+      "scenario": "joint-ss-to-trojan",
+      "score_vectors": 244,
+      "threshold_fits": 40
+    },
+    {
+      "fold": 4,
+      "model_fits": 204,
+      "scenario": "joint-ss-to-trojan",
+      "score_vectors": 244,
+      "threshold_fits": 40
+    },
+    {
+      "fold": 0,
+      "model_fits": 204,
+      "scenario": "joint-trojan-to-ss",
+      "score_vectors": 244,
+      "threshold_fits": 40
+    },
+    {
+      "fold": 1,
+      "model_fits": 204,
+      "scenario": "joint-trojan-to-ss",
+      "score_vectors": 244,
+      "threshold_fits": 40
+    },
+    {
+      "fold": 2,
+      "model_fits": 204,
+      "scenario": "joint-trojan-to-ss",
+      "score_vectors": 244,
+      "threshold_fits": 40
+    },
+    {
+      "fold": 3,
+      "model_fits": 204,
+      "scenario": "joint-trojan-to-ss",
+      "score_vectors": 244,
+      "threshold_fits": 40
+    },
+    {
+      "fold": 4,
+      "model_fits": 204,
+      "scenario": "joint-trojan-to-ss",
+      "score_vectors": 244,
+      "threshold_fits": 40
+    }
+  ],
+  "lightgbm": "4.6.0",
+  "numpy": "2.5.1",
+  "protocol_sha256": "b33bdb772e3f2512643e311f681fade3e61a8e853540d84065a9a5a5566e3342",
+  "python": "3.13.5",
+  "run_id": "paper3-budgeted-transfer-rq1-20261130T155743Z",
+  "sklearn": "1.6.1",
+  "started_utc": "2026-11-30T16:14:12.008895+00:00",
+  "status": "completed_oof_scoring",
+  "torch": "2.9.1+cu128",
+  "workers": 20
+}

@@ -1,0 +1,104 @@
+{
+  "baseline_cells_reproduced": 18,
+  "baseline_max_abs_error": 0.0,
+  "bootstrap_draws": 2000,
+  "bootstrap_seed": 20261201,
+  "code_sha256": "a24c7be71a56eb8b773256b3d75abf6d97f3fd8f5fafdc63a99efda51f1f35bd",
+  "finished_utc": "2026-11-30T17:53:49.804431+00:00",
+  "fixed_fits": 360,
+  "fold_cells_checked": 450,
+  "groups": {
+    "connections_1": [
+      "log_connections"
+    ],
+    "explicit_5": [
+      "log_connections",
+      "log_up_bytes",
+      "log_down_bytes",
+      "log_up_events",
+      "log_down_events"
+    ],
+    "full_13": [
+      "log_up_bytes",
+      "log_down_bytes",
+      "log_up_events",
+      "log_down_events",
+      "log_connections",
+      "up_log_size_mean",
+      "up_log_size_std",
+      "down_log_size_mean",
+      "down_log_size_std",
+      "up_log_gap_ms_mean",
+      "up_log_gap_ms_std",
+      "down_log_gap_ms_mean",
+      "down_log_gap_ms_std"
+    ],
+    "size_timing_8": [
+      "up_log_size_mean",
+      "up_log_size_std",
+      "down_log_size_mean",
+      "down_log_size_std",
+      "up_log_gap_ms_mean",
+      "up_log_gap_ms_std",
+      "down_log_gap_ms_mean",
+      "down_log_gap_ms_std"
+    ],
+    "volume_4": [
+      "log_up_bytes",
+      "log_down_bytes",
+      "log_up_events",
+      "log_down_events"
+    ]
+  },
+  "inputs_sha256": {
+    "preflight/window-audit.jsonl.gz": "5de6dcb7b43151d64de033640e446a697fa178c2bafeb184f0c9ff86f0657952",
+    "protocol.json": "74b1ab9bb2b16c58bddab7ab5bcc1b06e77de9d243431071d0b98e082d9570b9",
+    "results/cross-stage-matrix.csv": "c0bf1ec1c475d685810805a7e02b408d2f4925c4c5a79d409e632dbb1779f29d",
+    "results/predictions.jsonl.gz": "94baa7e4839c7ca4dbdc54ed68cb3c82f6e528820621ade5f8aa6eef324f283f",
+    "results/receipt.json": "4db99ce26e2c08c004fda946d4580dc188e216209c918afa858ced2ed556a28a",
+    "source/paper3_a1_stage_data.py": "69bf669d642ae2e78da4ce8a3ba86dc0ea1be85784e05866f145dd1df9e69bc1",
+    "source/paper3_a1_stage_evaluate.py": "e8912f6b53d197372a937a543a01b9bd3129d860d815e952ad7e3263976cab96",
+    "source/paper3_budgeted_transfer_data.py": "bc05897098534de22e6e9862a53d5da343b78264ec29be80732d6b1daa0d86ba",
+    "source/paper3_carrier_stage1_audit.py": "36f794a938cf2bf780090684189489cc23b42ea70eacfb0c0d17c94050178f54",
+    "source/paper3_carrier_stage2_analysis.py": "b990f8083a6c5d0f461befdb4895c3dcf1121227d11cc5c47bc4f976530347fa",
+    "source/paper3_carrier_stage3_c4.py": "de1b17923fe8279971d5c0bf619758fa33c622e9bddbae5bc54e60ed0e766364",
+    "source/paper3_carrier_stage3_prototype.py": "cbea121da72dd5ee0f8f16e7e1eb4854b39da34b60e4d0e91e68c1e0aead1f6a",
+    "source/paper3_structure_feasibility.py": "4fafd6bc234c14d2fd0481dde25f4c0fe2f4f9d36821058b408e12a90a2c83be",
+    "source/paper3_w4m_structure_events.py": "e4b29a7aec336b9afa9b7b252e9319e2d26a7c9d8f279afbcc65960ff55e0868"
+  },
+  "logistic": {
+    "C": 1.0,
+    "max_iter": 1000,
+    "penalty": "l2",
+    "solver": "lbfgs",
+    "weighted_scaler": true
+  },
+  "matching": {
+    "connection_count": "equal",
+    "inclusive_integer_check": true,
+    "scale_ratio": [
+      0.5,
+      2
+    ],
+    "sites_per_fold_for_interval": 2
+  },
+  "model_seed": 42,
+  "pairs": 587,
+  "results_sha256": {
+    "conditional-pair-order.csv": "0a6617a4b1242791f247bf4d8e5073acee30be760bd3a983e83b9cae70710176",
+    "feature-group-metrics.csv": "5652458b0eeb054e3e17d96893a44aa1012efaf3ccc798e1acce610afc61d917",
+    "matched-support.csv": "97e75cf879d90026aae752751d28af1e9ea12fb7ea3bd037f3e7d867efdfc00e",
+    "raw-distributions.json": "06d23acc44a6a392411cf947cdc47665031e88ca079da243bc386bf670f08b9d"
+  },
+  "run_id": "paper3-a1-discriminative-evidence-review-20261130T175342Z",
+  "runs": 1174,
+  "source_root": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-a1-stage-dependence-20261130T172902Z",
+  "source_run": "paper3-a1-stage-dependence-20261130T172902Z",
+  "started_utc": "2026-11-30T17:53:47.365980+00:00",
+  "status": "completed_A1_evidence_review",
+  "versions": {
+    "numpy": "1.26.4",
+    "python": "3.10.13",
+    "sklearn": "1.5.2"
+  }
+}

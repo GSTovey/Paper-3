@@ -1,0 +1,78 @@
+{
+  "artifacts_sha256": {
+    "cross-stage-matrix.csv": "c0bf1ec1c475d685810805a7e02b408d2f4925c4c5a79d409e632dbb1779f29d",
+    "fit-layout.json": "66b2a1ec10fe5bd4f57e5c9ebd06821b2eef7a2d03881a45660f264e1191b2e2",
+    "fold-metrics.csv": "27f045cc15e24e12dffffa3993459f149e89c14f71c0ae792783ceca0e41adfb",
+    "phase-contrasts.csv": "7b3d3a16b0d6a742b070d6e52ca056a2e4ed0f2f02b882b816ccb88f33b6ee4b",
+    "predictions.jsonl.gz": "94baa7e4839c7ca4dbdc54ed68cb3c82f6e528820621ade5f8aa6eef324f283f"
+  },
+  "bootstrap_draws": 2000,
+  "bootstrap_seed": 20261201,
+  "data_sha256": "5de6dcb7b43151d64de033640e446a697fa178c2bafeb184f0c9ff86f0657952",
+  "finished_utc": "2026-11-30T17:33:05.671820+00:00",
+  "fit_seed": 42,
+  "fits": 240,
+  "fitted_runs": 1174,
+  "frozen_protocol_sha256": "74b1ab9bb2b16c58bddab7ab5bcc1b06e77de9d243431071d0b98e082d9570b9",
+  "input_sha256": {
+    "Tor_crawl/code/paper3_supplement_sites.py": "c8de2a367c2a16ae622acd0ba7d74ad71d56c16a6c1a0b43b5885ee1a5350a97",
+    "Tor_crawl/data/recapture-v3/c5-workload-train/metadata/accepted_capture_manifest.json": "45ff9f33a83439a55a6083ca4dbf96da45bda1dff5f91855778e3955e718c5d1",
+    "Tor_crawl/data/recapture-v3/c5-workload-train/registry/development_sites.json": "eb01e88ed8a3500c30357363d130441fb58d072c7670457dab9fde72abf2c21a",
+    "Tor_crawl/data/recapture-v3/registry/site_sources/public_suffix_list.dat": "019fcc1daca33416846853ee1f3b99ea6cc6f03388ecd4ce3e5317039bcfd004"
+  },
+  "lightgbm": "4.7.0",
+  "numpy": "1.26.4",
+  "plan_sha256": "eb51464c2b47f2e6bafe4c122d296ff2f8522db94c4e00ea5be44445fc4455e9",
+  "predictions": 28176,
+  "preflight_sha256": "c8d47d0e3751965353fc9c0b87ac16f17e2d099d90fcac8de6141bd336e3c999",
+  "python": "3.10.13",
+  "run_id": "paper3-a1-stage-dependence-20261130T172902Z",
+  "scope_decisions": {
+    "lightgbm": {
+      "joint_recovery": [
+        "TCP-AEAD",
+        "TCP-REALITY",
+        "TCP-TLS"
+      ],
+      "joint_remaining": [],
+      "stage_earlier_better": [],
+      "stage_later_better": [],
+      "transfer_gap": [
+        "TCP-AEAD",
+        "TCP-REALITY",
+        "TCP-TLS",
+        "UDP-QUIC"
+      ]
+    },
+    "logistic": {
+      "joint_recovery": [
+        "TCP-AEAD",
+        "TCP-REALITY",
+        "TCP-TLS"
+      ],
+      "joint_remaining": [],
+      "stage_earlier_better": [],
+      "stage_later_better": [],
+      "transfer_gap": [
+        "TCP-AEAD",
+        "TCP-REALITY",
+        "TCP-TLS",
+        "UDP-QUIC"
+      ]
+    }
+  },
+  "sklearn": "1.5.2",
+  "source_sha256": {
+    "paper3_a1_stage_data.py": "69bf669d642ae2e78da4ce8a3ba86dc0ea1be85784e05866f145dd1df9e69bc1",
+    "paper3_a1_stage_evaluate.py": "e8912f6b53d197372a937a543a01b9bd3129d860d815e952ad7e3263976cab96",
+    "paper3_budgeted_transfer_data.py": "bc05897098534de22e6e9862a53d5da343b78264ec29be80732d6b1daa0d86ba",
+    "paper3_carrier_stage1_audit.py": "36f794a938cf2bf780090684189489cc23b42ea70eacfb0c0d17c94050178f54",
+    "paper3_carrier_stage2_analysis.py": "b990f8083a6c5d0f461befdb4895c3dcf1121227d11cc5c47bc4f976530347fa",
+    "paper3_carrier_stage3_c4.py": "de1b17923fe8279971d5c0bf619758fa33c622e9bddbae5bc54e60ed0e766364",
+    "paper3_carrier_stage3_prototype.py": "cbea121da72dd5ee0f8f16e7e1eb4854b39da34b60e4d0e91e68c1e0aead1f6a",
+    "paper3_structure_feasibility.py": "4fafd6bc234c14d2fd0481dde25f4c0fe2f4f9d36821058b408e12a90a2c83be",
+    "paper3_w4m_structure_events.py": "e4b29a7aec336b9afa9b7b252e9319e2d26a7c9d8f279afbcc65960ff55e0868"
+  },
+  "started_utc": "2026-11-30T17:32:58.082076+00:00",
+  "status": "completed_registered_A1"
+}

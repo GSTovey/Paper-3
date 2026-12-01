@@ -1,0 +1,232 @@
+{
+  "accepted": 4317,
+  "actual_sites": 38,
+  "adopted_visits": 114,
+  "all_recorded_views": 4317,
+  "arms": [
+    {
+      "accepted": 720,
+      "arm": "anytls-pad-default",
+      "configurations": [
+        "4769a7c962300e7383b122c0bd1836f6d3ac888949b20853f6dd3d5752f510e5"
+      ],
+      "observable_families": {
+        "tcp_tls_visible": 720
+      },
+      "paired": 360,
+      "paired_visits": 720,
+      "region_pairs": {
+        "chicago": 120,
+        "singapore": 120,
+        "tokyo": 120
+      },
+      "statuses": {
+        "scorable": 720
+      }
+    },
+    {
+      "accepted": 720,
+      "arm": "anytls-pad-off",
+      "configurations": [
+        "1e1165e9816f337391a70619f66d5b7042ce660dea2a792e9b24a213365e17e7"
+      ],
+      "observable_families": {
+        "tcp_tls_visible": 720
+      },
+      "paired": 360,
+      "paired_visits": 720,
+      "region_pairs": {
+        "chicago": 120,
+        "singapore": 120,
+        "tokyo": 120
+      },
+      "statuses": {
+        "scorable": 720
+      }
+    },
+    {
+      "accepted": 719,
+      "arm": "anytls-pad-shift",
+      "configurations": [
+        "edd38ae19e64d02b856c003777a1f9a18bb434b023cc91fe2e027bb6d779c37f"
+      ],
+      "observable_families": {
+        "tcp_tls_visible": 719
+      },
+      "paired": 359,
+      "paired_visits": 718,
+      "region_pairs": {
+        "chicago": 120,
+        "singapore": 119,
+        "tokyo": 120
+      },
+      "statuses": {
+        "scorable": 719
+      }
+    },
+    {
+      "accepted": 719,
+      "arm": "hy2-base",
+      "configurations": [
+        "663b3018510d8424bf025f86afbebd783a808ae049f525c9ba5fb475aec3ceb5"
+      ],
+      "observable_families": {
+        "udp_quic_visible": 719
+      },
+      "paired": 359,
+      "paired_visits": 718,
+      "region_pairs": {
+        "chicago": 120,
+        "singapore": 120,
+        "tokyo": 119
+      },
+      "statuses": {
+        "scorable": 719
+      }
+    },
+    {
+      "accepted": 720,
+      "arm": "hy2-salamander",
+      "configurations": [
+        "eef3835247aeda464183bf4aa5debe761f68423bbd62daae5fa66faf774ba415"
+      ],
+      "observable_families": {
+        "udp_opaque": 720
+      },
+      "paired": 360,
+      "paired_visits": 720,
+      "region_pairs": {
+        "chicago": 120,
+        "singapore": 120,
+        "tokyo": 120
+      },
+      "statuses": {
+        "scorable": 720
+      }
+    },
+    {
+      "accepted": 719,
+      "arm": "hy2-cc-alt",
+      "configurations": [
+        "15b74369e461d7510155de1c701f1fb30cf0c630aa7a627be85480dd2f48e9fd"
+      ],
+      "observable_families": {
+        "udp_quic_visible": 719
+      },
+      "paired": 359,
+      "paired_visits": 718,
+      "region_pairs": {
+        "chicago": 120,
+        "singapore": 120,
+        "tokyo": 119
+      },
+      "statuses": {
+        "scorable": 719
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "folds": {
+        "0": 72,
+        "1": 72,
+        "2": 90,
+        "3": 63,
+        "4": 63
+      },
+      "matched_blocks": 360,
+      "median_block_start_span_s": 137.39739871025085,
+      "region_blocks": {
+        "chicago": 120,
+        "singapore": 120,
+        "tokyo": 120
+      },
+      "sites": 38,
+      "source": "anytls-pad-default",
+      "target": "anytls-pad-off"
+    },
+    {
+      "folds": {
+        "0": 71,
+        "1": 72,
+        "2": 90,
+        "3": 63,
+        "4": 63
+      },
+      "matched_blocks": 359,
+      "median_block_start_span_s": 148.65048241615295,
+      "region_blocks": {
+        "chicago": 120,
+        "singapore": 119,
+        "tokyo": 120
+      },
+      "sites": 38,
+      "source": "anytls-pad-default",
+      "target": "anytls-pad-shift"
+    },
+    {
+      "folds": {
+        "0": 71,
+        "1": 72,
+        "2": 90,
+        "3": 63,
+        "4": 63
+      },
+      "matched_blocks": 359,
+      "median_block_start_span_s": 76.69208526611328,
+      "region_blocks": {
+        "chicago": 120,
+        "singapore": 120,
+        "tokyo": 119
+      },
+      "sites": 38,
+      "source": "hy2-base",
+      "target": "hy2-salamander"
+    },
+    {
+      "folds": {
+        "0": 71,
+        "1": 72,
+        "2": 90,
+        "3": 63,
+        "4": 63
+      },
+      "matched_blocks": 359,
+      "median_block_start_span_s": 82.48862504959106,
+      "region_blocks": {
+        "chicago": 120,
+        "singapore": 120,
+        "tokyo": 119
+      },
+      "sites": 38,
+      "source": "hy2-base",
+      "target": "hy2-cc-alt"
+    }
+  ],
+  "data_sha256": "1e94c12554e03013686292cd6c50e724eb7925cfdf74a257b4e26b7e96c7b84d",
+  "finished_utc": "2026-12-01T08:44:22.321138+00:00",
+  "input_sha256": {
+    "Tor_crawl/code/paper3_supplement_sites.py": "c8de2a367c2a16ae622acd0ba7d74ad71d56c16a6c1a0b43b5885ee1a5350a97",
+    "Tor_crawl/data/recapture-v3/regions/chicago/c1-intervention/metadata/attempts.jsonl": "afba21d1c241ffa49be532b6092bca3906ed2749f3630b9c93cc0117607328e1",
+    "Tor_crawl/data/recapture-v3/regions/chicago/c1-intervention/metadata/collection_accepted_manifest.jsonl": "e362b476fbc38f7c6658e32cb947b25de1d2c76b62d7d827140aefdbc460b7bd",
+    "Tor_crawl/data/recapture-v3/regions/chicago/c1-intervention/metadata/legacy_adoption.json": "4fae0d0e75fee0dbf49bfecf43cf82bbabb1d9bd51b53f4df50e4e17d2b024fa",
+    "Tor_crawl/data/recapture-v3/regions/singapore/c1-intervention/metadata/attempts.jsonl": "daad1f271a64738e19a6e4e0085c313da02efdce31ba960ff4aaa4b56ca9f328",
+    "Tor_crawl/data/recapture-v3/regions/singapore/c1-intervention/metadata/collection_accepted_manifest.jsonl": "a146cfe30607ed5ea02f846c8fb0df2d99416218e5bd4d7d91370ea529789d35",
+    "Tor_crawl/data/recapture-v3/regions/tokyo/c1-intervention/metadata/attempts.jsonl": "ccd97f9f2b33ca8b48c158d71795c84bba96fb333daefcf4bf89972305ddd9f3",
+    "Tor_crawl/data/recapture-v3/regions/tokyo/c1-intervention/metadata/collection_accepted_manifest.jsonl": "74ada3a7cca9d0d71a7d73acca65a90c41900f57223deda99c32317e010f10c7",
+    "Tor_crawl/data/recapture-v3/registry/arm_registry_v3.json": "a1b9d5559d80ee20ae433f6f6290c051b1bf813925e2230f0a7a46faec58ce1d",
+    "Tor_crawl/data/recapture-v3/registry/c1_sites.json": "043c5a16eccafc93acd9fa69876be7aa939e0f42bb38d12e2704523b450069b8",
+    "Tor_crawl/data/recapture-v3/registry/site_sources/public_suffix_list.dat": "019fcc1daca33416846853ee1f3b99ea6cc6f03388ecd4ce3e5317039bcfd004",
+    "Tor_crawl/data/recapture-v3/reports/c1_intervention_acceptance.json": "0ca55bd37e82c7108a274e7c65b99e98a41ac9669d3fe36bd48adfb9497139ef",
+    "paper3/data/results/diagnostics/paper3-workstreams-20261111/ws1_scores_physical_fixed3.jsonl": "1630d7d04192ac2a67e5e46fca6984002008e51683ba86f09113c9a984355a0a"
+  },
+  "paired_visits": 4314,
+  "previously_scored_ws1": 4317,
+  "scheduled_sites": 40,
+  "scorable": 4317,
+  "source_sha256": "88deca45398b275562f371c219eb5f1117be7c6e911f2cdeead2a14776d19252",
+  "started_utc": "2026-12-01T08:41:58.461191+00:00",
+  "status": "extracted_c1_development",
+  "tshark": "TShark (Wireshark) 4.0.17 (Git v4.0.17 packaged as 4.0.17-0+deb12u3).",
+  "warmup_excluded_visits": 2159
+}

@@ -1,0 +1,1315 @@
+{
+  "data_sha256": "2e99a239dd930683d2fc2e653ae338a968f01d0100295945b6b381b2aa9c3dff",
+  "extraction_sha256": "329f3c0d7f6918167dd7a3683217f10e32a5baacb5b6ebcdfae9bbeaf8802d41",
+  "frozen_utc": "2026-12-01T08:02:41.895196+00:00",
+  "git_parent": "cb7e630143987c1339d2224df124f3d0b5014000",
+  "plan_sha256": "336f963d3b74c73316181b7ef6e60417b880124a6764f01a599cc3c4f186fedb",
+  "run_id": "paper3-direction-a-prototype-20261201T075414Z",
+  "settings": {
+    "bin_grids": [
+      2,
+      4
+    ],
+    "bootstrap_draws": 2000,
+    "bootstrap_seed": 20261201,
+    "conditional_l2": 4.0,
+    "contrasts": {
+      "A-II_on_conditional": {
+        "M1": -1,
+        "M3": 1
+      },
+      "A-II_on_shared": {
+        "M0": -1,
+        "M2": 1
+      },
+      "A-II_vs_LightGBM_flat": {
+        "LGBM_FLAT": -1,
+        "M2": 1
+      },
+      "A-II_vs_flat": {
+        "FLAT": -1,
+        "M2": 1
+      },
+      "A-I_on_statistics": {
+        "M0": -1,
+        "M1": 1
+      },
+      "A-I_on_structure": {
+        "M2": -1,
+        "M3": 1
+      },
+      "A-I_vs_ordinary_interactions": {
+        "INTERACTION13": -1,
+        "M1": 1
+      },
+      "M0_pair_loss": {
+        "M0": -1,
+        "M0_PAIR": 1
+      },
+      "M1_pair_loss": {
+        "M1": -1,
+        "M1_PAIR": 1
+      },
+      "M2_G2_contribution": {
+        "M2": 1,
+        "M2_NO_G2": -1
+      },
+      "M2_G3_contribution": {
+        "M2": 1,
+        "M2_NO_G3": -1
+      },
+      "M2_pair_loss": {
+        "M2": -1,
+        "M2_PAIR": 1
+      },
+      "M2_shuffle_both": {
+        "M2": -1,
+        "M2_SHUFFLE_BOTH": 1
+      },
+      "M2_shuffle_test": {
+        "M2": -1,
+        "M2_SHUFFLE_TEST": 1
+      },
+      "M3_G2_contribution": {
+        "M3": 1,
+        "M3_NO_G2": -1
+      },
+      "M3_G3_contribution": {
+        "M3": 1,
+        "M3_NO_G3": -1
+      },
+      "M3_pair_loss": {
+        "M3": -1,
+        "M3_PAIR": 1
+      },
+      "M3_shuffle_both": {
+        "M3": -1,
+        "M3_SHUFFLE_BOTH": 1
+      },
+      "M3_shuffle_test": {
+        "M3": -1,
+        "M3_SHUFFLE_TEST": 1
+      },
+      "interaction": {
+        "M0": 1,
+        "M1": -1,
+        "M2": -1,
+        "M3": 1
+      },
+      "joint_vs_LightGBM_flat": {
+        "LGBM_FLAT": -1,
+        "M3": 1
+      },
+      "joint_vs_M0": {
+        "M0": -1,
+        "M3": 1
+      },
+      "joint_vs_flat_conditioned": {
+        "FLAT_COND": -1,
+        "M3": 1
+      },
+      "joint_vs_ordinary_interactions": {
+        "INTERACTION_STRUCT": -1,
+        "M3": 1
+      }
+    },
+    "lightgbm": {
+      "deterministic": true,
+      "force_col_wise": true,
+      "lambda_l2": 1.0,
+      "learning_rate": 0.05,
+      "min_data_in_bin": 1,
+      "min_data_in_leaf": 5,
+      "num_leaves": 15,
+      "num_threads": 1,
+      "objective": "binary",
+      "seed": 42,
+      "verbosity": -1
+    },
+    "lightgbm_rounds": 160,
+    "min_relation_events": 4,
+    "model_seed": 42,
+    "observation_modes": {
+      "known": [
+        "observed_transport",
+        "externally_anchored_window_position_if_available",
+        "scheduled_workload"
+      ],
+      "outer": [
+        "observed_transport",
+        "externally_anchored_window_position_if_available"
+      ],
+      "window_known_equivalent_to_outer": "Only W4m is present in window trials"
+    },
+    "pair_strength": 1.0,
+    "permutation_seed": 20261201,
+    "relative_length_edges": {
+      "2": [
+        1.0
+      ],
+      "4": [
+        0.5,
+        1.0,
+        1.5
+      ]
+    },
+    "shared_l2": 1.0,
+    "trials": [
+      {
+        "bins": 2,
+        "dataset": "full",
+        "mode": "outer",
+        "specifications": [
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M0",
+            "pair_loss": false,
+            "representation": "stats",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": true,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M1",
+            "pair_loss": false,
+            "representation": "stats",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M2",
+            "pair_loss": false,
+            "representation": "structured",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": true,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M3",
+            "pair_loss": false,
+            "representation": "structured",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "SCALE4",
+            "pair_loss": false,
+            "representation": "scale",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": true,
+            "name": "LGBM13",
+            "pair_loss": false,
+            "representation": "stats",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": true,
+            "name": "LGBM_FLAT",
+            "pair_loss": false,
+            "representation": "flat",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "FLAT",
+            "pair_loss": false,
+            "representation": "flat",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": true,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "FLAT_COND",
+            "pair_loss": false,
+            "representation": "flat",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": true,
+            "delta_l2": 1.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "INTERACTION13",
+            "pair_loss": false,
+            "representation": "stats",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": true,
+            "delta_l2": 1.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "INTERACTION_STRUCT",
+            "pair_loss": false,
+            "representation": "structured",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M0_PAIR",
+            "pair_loss": true,
+            "representation": "stats",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": true,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M1_PAIR",
+            "pair_loss": true,
+            "representation": "stats",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M2_PAIR",
+            "pair_loss": true,
+            "representation": "structured",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": true,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M3_PAIR",
+            "pair_loss": true,
+            "representation": "structured",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [
+              "G2"
+            ],
+            "lightgbm": false,
+            "name": "M2_NO_G2",
+            "pair_loss": false,
+            "representation": "structured",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [
+              "G3"
+            ],
+            "lightgbm": false,
+            "name": "M2_NO_G3",
+            "pair_loss": false,
+            "representation": "structured",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M2_SHUFFLE_BOTH",
+            "pair_loss": false,
+            "representation": "structured",
+            "shuffle_testing": true,
+            "shuffle_training": true
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M2_SHUFFLE_TEST",
+            "pair_loss": false,
+            "representation": "structured",
+            "shuffle_testing": true,
+            "shuffle_training": false
+          },
+          {
+            "conditional": true,
+            "delta_l2": 4.0,
+            "dropped": [
+              "G2"
+            ],
+            "lightgbm": false,
+            "name": "M3_NO_G2",
+            "pair_loss": false,
+            "representation": "structured",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": true,
+            "delta_l2": 4.0,
+            "dropped": [
+              "G3"
+            ],
+            "lightgbm": false,
+            "name": "M3_NO_G3",
+            "pair_loss": false,
+            "representation": "structured",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": true,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M3_SHUFFLE_BOTH",
+            "pair_loss": false,
+            "representation": "structured",
+            "shuffle_testing": true,
+            "shuffle_training": true
+          },
+          {
+            "conditional": true,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M3_SHUFFLE_TEST",
+            "pair_loss": false,
+            "representation": "structured",
+            "shuffle_testing": true,
+            "shuffle_training": false
+          }
+        ],
+        "training": "full"
+      },
+      {
+        "bins": 4,
+        "dataset": "full",
+        "mode": "outer",
+        "specifications": [
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M0",
+            "pair_loss": false,
+            "representation": "stats",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": true,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M1",
+            "pair_loss": false,
+            "representation": "stats",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M2",
+            "pair_loss": false,
+            "representation": "structured",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": true,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M3",
+            "pair_loss": false,
+            "representation": "structured",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": true,
+            "name": "LGBM_FLAT",
+            "pair_loss": false,
+            "representation": "flat",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "FLAT",
+            "pair_loss": false,
+            "representation": "flat",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": true,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "FLAT_COND",
+            "pair_loss": false,
+            "representation": "flat",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          }
+        ],
+        "training": "full"
+      },
+      {
+        "bins": 2,
+        "dataset": "full",
+        "mode": "known",
+        "specifications": [
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M0",
+            "pair_loss": false,
+            "representation": "stats",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": true,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M1",
+            "pair_loss": false,
+            "representation": "stats",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M2",
+            "pair_loss": false,
+            "representation": "structured",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": true,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M3",
+            "pair_loss": false,
+            "representation": "structured",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "SCALE4",
+            "pair_loss": false,
+            "representation": "scale",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": true,
+            "name": "LGBM13",
+            "pair_loss": false,
+            "representation": "stats",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": true,
+            "name": "LGBM_FLAT",
+            "pair_loss": false,
+            "representation": "flat",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "FLAT",
+            "pair_loss": false,
+            "representation": "flat",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": true,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "FLAT_COND",
+            "pair_loss": false,
+            "representation": "flat",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": true,
+            "delta_l2": 1.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "INTERACTION13",
+            "pair_loss": false,
+            "representation": "stats",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": true,
+            "delta_l2": 1.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "INTERACTION_STRUCT",
+            "pair_loss": false,
+            "representation": "structured",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M0_PAIR",
+            "pair_loss": true,
+            "representation": "stats",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": true,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M1_PAIR",
+            "pair_loss": true,
+            "representation": "stats",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M2_PAIR",
+            "pair_loss": true,
+            "representation": "structured",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": true,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M3_PAIR",
+            "pair_loss": true,
+            "representation": "structured",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [
+              "G2"
+            ],
+            "lightgbm": false,
+            "name": "M2_NO_G2",
+            "pair_loss": false,
+            "representation": "structured",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [
+              "G3"
+            ],
+            "lightgbm": false,
+            "name": "M2_NO_G3",
+            "pair_loss": false,
+            "representation": "structured",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M2_SHUFFLE_BOTH",
+            "pair_loss": false,
+            "representation": "structured",
+            "shuffle_testing": true,
+            "shuffle_training": true
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M2_SHUFFLE_TEST",
+            "pair_loss": false,
+            "representation": "structured",
+            "shuffle_testing": true,
+            "shuffle_training": false
+          },
+          {
+            "conditional": true,
+            "delta_l2": 4.0,
+            "dropped": [
+              "G2"
+            ],
+            "lightgbm": false,
+            "name": "M3_NO_G2",
+            "pair_loss": false,
+            "representation": "structured",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": true,
+            "delta_l2": 4.0,
+            "dropped": [
+              "G3"
+            ],
+            "lightgbm": false,
+            "name": "M3_NO_G3",
+            "pair_loss": false,
+            "representation": "structured",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": true,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M3_SHUFFLE_BOTH",
+            "pair_loss": false,
+            "representation": "structured",
+            "shuffle_testing": true,
+            "shuffle_training": true
+          },
+          {
+            "conditional": true,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M3_SHUFFLE_TEST",
+            "pair_loss": false,
+            "representation": "structured",
+            "shuffle_testing": true,
+            "shuffle_training": false
+          }
+        ],
+        "training": "full"
+      },
+      {
+        "bins": 4,
+        "dataset": "full",
+        "mode": "known",
+        "specifications": [
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M0",
+            "pair_loss": false,
+            "representation": "stats",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": true,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M1",
+            "pair_loss": false,
+            "representation": "stats",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M2",
+            "pair_loss": false,
+            "representation": "structured",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": true,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M3",
+            "pair_loss": false,
+            "representation": "structured",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": true,
+            "name": "LGBM_FLAT",
+            "pair_loss": false,
+            "representation": "flat",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "FLAT",
+            "pair_loss": false,
+            "representation": "flat",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": true,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "FLAT_COND",
+            "pair_loss": false,
+            "representation": "flat",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          }
+        ],
+        "training": "full"
+      },
+      {
+        "bins": 2,
+        "dataset": "window",
+        "mode": "outer",
+        "specifications": [
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M0",
+            "pair_loss": false,
+            "representation": "stats",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": true,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M1",
+            "pair_loss": false,
+            "representation": "stats",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M2",
+            "pair_loss": false,
+            "representation": "structured",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": true,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M3",
+            "pair_loss": false,
+            "representation": "structured",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "SCALE4",
+            "pair_loss": false,
+            "representation": "scale",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": true,
+            "name": "LGBM13",
+            "pair_loss": false,
+            "representation": "stats",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": true,
+            "name": "LGBM_FLAT",
+            "pair_loss": false,
+            "representation": "flat",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "FLAT",
+            "pair_loss": false,
+            "representation": "flat",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": true,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "FLAT_COND",
+            "pair_loss": false,
+            "representation": "flat",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": true,
+            "delta_l2": 1.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "INTERACTION13",
+            "pair_loss": false,
+            "representation": "stats",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": true,
+            "delta_l2": 1.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "INTERACTION_STRUCT",
+            "pair_loss": false,
+            "representation": "structured",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M0_PAIR",
+            "pair_loss": true,
+            "representation": "stats",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": true,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M1_PAIR",
+            "pair_loss": true,
+            "representation": "stats",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M2_PAIR",
+            "pair_loss": true,
+            "representation": "structured",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": true,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M3_PAIR",
+            "pair_loss": true,
+            "representation": "structured",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [
+              "G2"
+            ],
+            "lightgbm": false,
+            "name": "M2_NO_G2",
+            "pair_loss": false,
+            "representation": "structured",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [
+              "G3"
+            ],
+            "lightgbm": false,
+            "name": "M2_NO_G3",
+            "pair_loss": false,
+            "representation": "structured",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M2_SHUFFLE_BOTH",
+            "pair_loss": false,
+            "representation": "structured",
+            "shuffle_testing": true,
+            "shuffle_training": true
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M2_SHUFFLE_TEST",
+            "pair_loss": false,
+            "representation": "structured",
+            "shuffle_testing": true,
+            "shuffle_training": false
+          },
+          {
+            "conditional": true,
+            "delta_l2": 4.0,
+            "dropped": [
+              "G2"
+            ],
+            "lightgbm": false,
+            "name": "M3_NO_G2",
+            "pair_loss": false,
+            "representation": "structured",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": true,
+            "delta_l2": 4.0,
+            "dropped": [
+              "G3"
+            ],
+            "lightgbm": false,
+            "name": "M3_NO_G3",
+            "pair_loss": false,
+            "representation": "structured",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": true,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M3_SHUFFLE_BOTH",
+            "pair_loss": false,
+            "representation": "structured",
+            "shuffle_testing": true,
+            "shuffle_training": true
+          },
+          {
+            "conditional": true,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M3_SHUFFLE_TEST",
+            "pair_loss": false,
+            "representation": "structured",
+            "shuffle_testing": true,
+            "shuffle_training": false
+          }
+        ],
+        "training": "joint"
+      },
+      {
+        "bins": 4,
+        "dataset": "window",
+        "mode": "outer",
+        "specifications": [
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M0",
+            "pair_loss": false,
+            "representation": "stats",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": true,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M1",
+            "pair_loss": false,
+            "representation": "stats",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M2",
+            "pair_loss": false,
+            "representation": "structured",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": true,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M3",
+            "pair_loss": false,
+            "representation": "structured",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": true,
+            "name": "LGBM_FLAT",
+            "pair_loss": false,
+            "representation": "flat",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "FLAT",
+            "pair_loss": false,
+            "representation": "flat",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": true,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "FLAT_COND",
+            "pair_loss": false,
+            "representation": "flat",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          }
+        ],
+        "training": "joint"
+      },
+      {
+        "bins": 2,
+        "dataset": "window",
+        "mode": "outer",
+        "specifications": [
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M0",
+            "pair_loss": false,
+            "representation": "stats",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": true,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M1",
+            "pair_loss": false,
+            "representation": "stats",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M2",
+            "pair_loss": false,
+            "representation": "structured",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": true,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "M3",
+            "pair_loss": false,
+            "representation": "structured",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": true,
+            "name": "LGBM13",
+            "pair_loss": false,
+            "representation": "stats",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          },
+          {
+            "conditional": false,
+            "delta_l2": 4.0,
+            "dropped": [],
+            "lightgbm": false,
+            "name": "FLAT",
+            "pair_loss": false,
+            "representation": "flat",
+            "shuffle_testing": false,
+            "shuffle_training": false
+          }
+        ],
+        "training": "E"
+      }
+    ],
+    "workpoint": 0.0
+  },
+  "source_sha256": {
+    "paper3_a1_stage_data.py": "69bf669d642ae2e78da4ce8a3ba86dc0ea1be85784e05866f145dd1df9e69bc1",
+    "paper3_a1_stage_evaluate.py": "e8912f6b53d197372a937a543a01b9bd3129d860d815e952ad7e3263976cab96",
+    "paper3_budgeted_transfer_data.py": "bc05897098534de22e6e9862a53d5da343b78264ec29be80732d6b1daa0d86ba",
+    "paper3_carrier_stage1_audit.py": "36f794a938cf2bf780090684189489cc23b42ea70eacfb0c0d17c94050178f54",
+    "paper3_carrier_stage2_analysis.py": "b990f8083a6c5d0f461befdb4895c3dcf1121227d11cc5c47bc4f976530347fa",
+    "paper3_carrier_stage3_c4.py": "de1b17923fe8279971d5c0bf619758fa33c622e9bddbae5bc54e60ed0e766364",
+    "paper3_carrier_stage3_prototype.py": "cbea121da72dd5ee0f8f16e7e1eb4854b39da34b60e4d0e91e68c1e0aead1f6a",
+    "paper3_direction_a_data.py": "36ca453b02aef8453d9bfeb52ee144b75c6490ee1e44b737bfa3f5e236560953",
+    "paper3_direction_a_evaluate.py": "6655bc93616519e5f405ec64f3e33b8254baa4315d81bfbcac8c30c7a5b405d1",
+    "paper3_direction_a_features.py": "059e75bb42ca118564e4a4f2d19f73b95439a11ddc7a1e7a78fa27007eb93d76",
+    "paper3_direction_a_metrics.py": "46f694638c5dbd1dbe40defecc2848c87f6cde8e77c96809991c9b9edc3ae936",
+    "paper3_direction_a_readout.py": "94f7f47bdd3bab650abbb020a0c901588ba6d56b6754721e9a5aa1bcc5566391",
+    "paper3_structure_feasibility.py": "4fafd6bc234c14d2fd0481dde25f4c0fe2f4f9d36821058b408e12a90a2c83be",
+    "paper3_w4m_structure_events.py": "e4b29a7aec336b9afa9b7b252e9319e2d26a7c9d8f279afbcc65960ff55e0868",
+    "test_paper3_direction_a.py": "60a2ccfde83c86af45524d0542cfde1b4fe60b5875d88faee55112ff68dcde10"
+  },
+  "status": "frozen_before_fit"
+}

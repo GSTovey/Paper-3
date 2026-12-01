@@ -1,0 +1,887 @@
+{
+  "code_sha256": {
+    "paper3_budgeted_transfer_baselines.py": "d7dfb5d1de84393fbf8bde2591510f720b8d6d4d790af842f480443ea4e94680",
+    "paper3_budgeted_transfer_data.py": "bc05897098534de22e6e9862a53d5da343b78264ec29be80732d6b1daa0d86ba",
+    "paper3_budgeted_transfer_evaluate.py": "960e7a2e5a208ae84ac7f314f08cad8ab8434dd00fa4de5f9f442bb0430c1111",
+    "paper3_budgeted_transfer_register.py": "f1a490addb9bf773199056ce5de576847d8ded6d86d9167fefa853d011a66de9",
+    "paper3_carrier_stage1_audit.py": "36f794a938cf2bf780090684189489cc23b42ea70eacfb0c0d17c94050178f54",
+    "paper3_carrier_stage2_analysis.py": "b990f8083a6c5d0f461befdb4895c3dcf1121227d11cc5c47bc4f976530347fa",
+    "paper3_carrier_stage3_c4.py": "de1b17923fe8279971d5c0bf619758fa33c622e9bddbae5bc54e60ed0e766364",
+    "paper3_carrier_stage3_prototype.py": "cbea121da72dd5ee0f8f16e7e1eb4854b39da34b60e4d0e91e68c1e0aead1f6a",
+    "paper3_structure_feasibility.py": "4fafd6bc234c14d2fd0481dde25f4c0fe2f4f9d36821058b408e12a90a2c83be",
+    "paper3_w4m_structure_events.py": "e4b29a7aec336b9afa9b7b252e9319e2d26a7c9d8f279afbcc65960ff55e0868"
+  },
+  "criteria": {
+    "bootstrap_draws": 2000,
+    "bootstrap_seed": 20261201,
+    "gate_budgets": [
+      16,
+      8
+    ],
+    "initial_gap": 0.05,
+    "minimum_target_sites": 20,
+    "minimum_target_sites_per_fold": 3,
+    "reference_ber_max": 0.2,
+    "replication_targets": 2,
+    "residual_margin": 0.03
+  },
+  "feature_summary_sha256": "4606cf52a7ee533c175bf61ef2762d75fa02bf2b961ccb97f13397e972afdb77",
+  "features_sha256": "02f82171ebee5cec31abaa0f3d4a9c6403b32ff406354715d193a6c6503ea075",
+  "frozen_utc": "2026-11-30T16:12:00.786363+00:00",
+  "git_parent": "80cb28d",
+  "input_sha256": {
+    "Tor_crawl/code/paper3_supplement_sites.py": "c8de2a367c2a16ae622acd0ba7d74ad71d56c16a6c1a0b43b5885ee1a5350a97",
+    "Tor_crawl/data/recapture-v3/c2-w2-site-coverage/metadata/accepted_w2_cohort.json": "3c1858c79dd6a26845cad936b3ae75c75daba03a7d631fc417308fce8cc5ec27",
+    "Tor_crawl/data/recapture-v3/c5-workload-train/metadata/accepted_capture_manifest.json": "45ff9f33a83439a55a6083ca4dbf96da45bda1dff5f91855778e3955e718c5d1",
+    "Tor_crawl/data/recapture-v3/c5-workload-train/registry/development_sites.json": "eb01e88ed8a3500c30357363d130441fb58d072c7670457dab9fde72abf2c21a",
+    "Tor_crawl/data/recapture-v3/registry/site_sources/public_suffix_list.dat": "019fcc1daca33416846853ee1f3b99ea6cc6f03388ecd4ce3e5317039bcfd004",
+    "paper3/data/results/main-experiments/paper3-m0-20261112/task_manifest.jsonl": "d5a031bfe8107ea5a8ab5247ab6fd09c42689047f286f000f90e016d2ca90370"
+  },
+  "observation": "full paired fresh run, bidirectional",
+  "region": "chicago",
+  "run_id": "paper3-budgeted-transfer-rq1-20261130T155743Z",
+  "scenarios": [
+    {
+      "axis": "workload",
+      "budgets": [
+        2,
+        4,
+        8,
+        16
+      ],
+      "id": "W4m-ss",
+      "match_sites": false,
+      "shared_sites_by_fold": [
+        2,
+        2,
+        2,
+        1,
+        0
+      ],
+      "source_cell": "chicago/ss/W1/c2-pure-w1",
+      "source_pairs_by_fold": [
+        13,
+        12,
+        11,
+        12,
+        5
+      ],
+      "source_sites_by_fold": [
+        12,
+        11,
+        10,
+        12,
+        5
+      ],
+      "target_cell": "chicago/ss/W4m/c5-workload-train",
+      "target_pairs_by_fold": [
+        7,
+        7,
+        6,
+        7,
+        7
+      ],
+      "target_sites_by_fold": [
+        7,
+        7,
+        6,
+        7,
+        7
+      ],
+      "target_train_pairs_by_fold": [
+        27,
+        27,
+        28,
+        27,
+        27
+      ]
+    },
+    {
+      "axis": "workload",
+      "budgets": [
+        2,
+        4,
+        8,
+        16
+      ],
+      "id": "W4m-trojan",
+      "match_sites": false,
+      "shared_sites_by_fold": [
+        2,
+        1,
+        0,
+        0,
+        1
+      ],
+      "source_cell": "chicago/trojan/W1/c2-pure-w1",
+      "source_pairs_by_fold": [
+        12,
+        11,
+        7,
+        7,
+        10
+      ],
+      "source_sites_by_fold": [
+        12,
+        11,
+        7,
+        7,
+        7
+      ],
+      "target_cell": "chicago/trojan/W4m/c5-workload-train",
+      "target_pairs_by_fold": [
+        6,
+        7,
+        7,
+        6,
+        7
+      ],
+      "target_sites_by_fold": [
+        6,
+        7,
+        7,
+        6,
+        7
+      ],
+      "target_train_pairs_by_fold": [
+        27,
+        26,
+        26,
+        27,
+        26
+      ]
+    },
+    {
+      "axis": "workload",
+      "budgets": [
+        2,
+        4,
+        8,
+        16
+      ],
+      "id": "W4m-vmess",
+      "match_sites": false,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        2,
+        0,
+        1
+      ],
+      "source_cell": "chicago/vmess/W1/c2-pure-w1",
+      "source_pairs_by_fold": [
+        11,
+        8,
+        16,
+        6,
+        11
+      ],
+      "source_sites_by_fold": [
+        9,
+        8,
+        16,
+        6,
+        11
+      ],
+      "target_cell": "chicago/vmess/W4m/c5-workload-train",
+      "target_pairs_by_fold": [
+        7,
+        7,
+        6,
+        7,
+        7
+      ],
+      "target_sites_by_fold": [
+        7,
+        7,
+        6,
+        7,
+        7
+      ],
+      "target_train_pairs_by_fold": [
+        27,
+        27,
+        28,
+        27,
+        27
+      ]
+    },
+    {
+      "axis": "workload",
+      "budgets": [
+        2,
+        4,
+        8,
+        16
+      ],
+      "id": "W4m-vless",
+      "match_sites": false,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "source_cell": "chicago/vless/W1/c2-pure-w1",
+      "source_pairs_by_fold": [
+        16,
+        8,
+        9,
+        8,
+        14
+      ],
+      "source_sites_by_fold": [
+        13,
+        8,
+        9,
+        7,
+        12
+      ],
+      "target_cell": "chicago/vless/W4m/c5-workload-train",
+      "target_pairs_by_fold": [
+        7,
+        6,
+        7,
+        7,
+        6
+      ],
+      "target_sites_by_fold": [
+        7,
+        6,
+        7,
+        7,
+        6
+      ],
+      "target_train_pairs_by_fold": [
+        26,
+        27,
+        26,
+        26,
+        27
+      ]
+    },
+    {
+      "axis": "workload",
+      "budgets": [
+        2,
+        4,
+        8
+      ],
+      "id": "W2-ss",
+      "match_sites": false,
+      "shared_sites_by_fold": [
+        2,
+        0,
+        2,
+        0,
+        0
+      ],
+      "source_cell": "chicago/ss/W1/c2-pure-w1",
+      "source_pairs_by_fold": [
+        13,
+        12,
+        11,
+        12,
+        5
+      ],
+      "source_sites_by_fold": [
+        12,
+        11,
+        10,
+        12,
+        5
+      ],
+      "target_cell": "chicago/ss/W2/c2-w2-site-coverage",
+      "target_pairs_by_fold": [
+        4,
+        4,
+        4,
+        5,
+        3
+      ],
+      "target_sites_by_fold": [
+        4,
+        4,
+        4,
+        5,
+        3
+      ],
+      "target_train_pairs_by_fold": [
+        16,
+        16,
+        16,
+        15,
+        17
+      ]
+    },
+    {
+      "axis": "workload",
+      "budgets": [
+        2,
+        4,
+        8
+      ],
+      "id": "W2-trojan",
+      "match_sites": false,
+      "shared_sites_by_fold": [
+        1,
+        2,
+        1,
+        1,
+        0
+      ],
+      "source_cell": "chicago/trojan/W1/c2-pure-w1",
+      "source_pairs_by_fold": [
+        12,
+        11,
+        7,
+        7,
+        10
+      ],
+      "source_sites_by_fold": [
+        12,
+        11,
+        7,
+        7,
+        7
+      ],
+      "target_cell": "chicago/trojan/W2/c2-w2-site-coverage",
+      "target_pairs_by_fold": [
+        4,
+        5,
+        3,
+        5,
+        3
+      ],
+      "target_sites_by_fold": [
+        4,
+        5,
+        3,
+        5,
+        3
+      ],
+      "target_train_pairs_by_fold": [
+        16,
+        15,
+        17,
+        15,
+        17
+      ]
+    },
+    {
+      "axis": "workload",
+      "budgets": [
+        2,
+        4,
+        8
+      ],
+      "id": "W2-vmess",
+      "match_sites": false,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        2,
+        0,
+        0
+      ],
+      "source_cell": "chicago/vmess/W1/c2-pure-w1",
+      "source_pairs_by_fold": [
+        11,
+        8,
+        16,
+        6,
+        11
+      ],
+      "source_sites_by_fold": [
+        9,
+        8,
+        16,
+        6,
+        11
+      ],
+      "target_cell": "chicago/vmess/W2/c2-w2-site-coverage",
+      "target_pairs_by_fold": [
+        5,
+        3,
+        4,
+        5,
+        3
+      ],
+      "target_sites_by_fold": [
+        5,
+        3,
+        4,
+        5,
+        3
+      ],
+      "target_train_pairs_by_fold": [
+        15,
+        17,
+        16,
+        15,
+        17
+      ]
+    },
+    {
+      "axis": "workload",
+      "budgets": [
+        2,
+        4,
+        8
+      ],
+      "id": "W2-vless",
+      "match_sites": false,
+      "shared_sites_by_fold": [
+        2,
+        1,
+        1,
+        1,
+        0
+      ],
+      "source_cell": "chicago/vless/W1/c2-pure-w1",
+      "source_pairs_by_fold": [
+        16,
+        8,
+        9,
+        8,
+        14
+      ],
+      "source_sites_by_fold": [
+        13,
+        8,
+        9,
+        7,
+        12
+      ],
+      "target_cell": "chicago/vless/W2/c2-w2-site-coverage",
+      "target_pairs_by_fold": [
+        4,
+        4,
+        5,
+        4,
+        3
+      ],
+      "target_sites_by_fold": [
+        4,
+        4,
+        5,
+        4,
+        3
+      ],
+      "target_train_pairs_by_fold": [
+        16,
+        16,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "axis": "carrier",
+      "budgets": [
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "id": "W1-ss-to-trojan",
+      "match_sites": true,
+      "shared_sites_by_fold": [
+        17,
+        18,
+        14,
+        16,
+        17
+      ],
+      "source_cell": "chicago/ss/W1/d1-formal-20261104",
+      "source_pairs_by_fold": [
+        36,
+        35,
+        29,
+        33,
+        29
+      ],
+      "source_sites_by_fold": [
+        17,
+        18,
+        14,
+        16,
+        17
+      ],
+      "target_cell": "chicago/trojan/W1/d1-formal-20261104",
+      "target_pairs_by_fold": [
+        35,
+        35,
+        31,
+        33,
+        30
+      ],
+      "target_sites_by_fold": [
+        17,
+        18,
+        14,
+        16,
+        17
+      ],
+      "target_train_pairs_by_fold": [
+        129,
+        129,
+        133,
+        131,
+        134
+      ]
+    },
+    {
+      "axis": "carrier",
+      "budgets": [
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "id": "W1-ss-to-vmess",
+      "match_sites": true,
+      "shared_sites_by_fold": [
+        16,
+        17,
+        14,
+        15,
+        17
+      ],
+      "source_cell": "chicago/ss/W1/d1-formal-20261104",
+      "source_pairs_by_fold": [
+        35,
+        33,
+        29,
+        31,
+        29
+      ],
+      "source_sites_by_fold": [
+        16,
+        17,
+        14,
+        15,
+        17
+      ],
+      "target_cell": "chicago/vmess/W1/d1-formal-20261104",
+      "target_pairs_by_fold": [
+        35,
+        33,
+        33,
+        26,
+        26
+      ],
+      "target_sites_by_fold": [
+        16,
+        17,
+        14,
+        15,
+        17
+      ],
+      "target_train_pairs_by_fold": [
+        118,
+        120,
+        120,
+        127,
+        127
+      ]
+    },
+    {
+      "axis": "carrier",
+      "budgets": [
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "id": "W1-ss-to-vless",
+      "match_sites": true,
+      "shared_sites_by_fold": [
+        16,
+        18,
+        14,
+        15,
+        18
+      ],
+      "source_cell": "chicago/ss/W1/d1-formal-20261104",
+      "source_pairs_by_fold": [
+        35,
+        35,
+        29,
+        32,
+        31
+      ],
+      "source_sites_by_fold": [
+        16,
+        18,
+        14,
+        15,
+        18
+      ],
+      "target_cell": "chicago/vless/W1/d1-formal-20261104",
+      "target_pairs_by_fold": [
+        35,
+        34,
+        31,
+        31,
+        27
+      ],
+      "target_sites_by_fold": [
+        16,
+        18,
+        14,
+        15,
+        18
+      ],
+      "target_train_pairs_by_fold": [
+        123,
+        124,
+        127,
+        127,
+        131
+      ]
+    },
+    {
+      "axis": "carrier",
+      "budgets": [
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "id": "W1-trojan-to-ss",
+      "match_sites": true,
+      "shared_sites_by_fold": [
+        17,
+        18,
+        14,
+        16,
+        17
+      ],
+      "source_cell": "chicago/trojan/W1/d1-formal-20261104",
+      "source_pairs_by_fold": [
+        35,
+        35,
+        31,
+        33,
+        30
+      ],
+      "source_sites_by_fold": [
+        17,
+        18,
+        14,
+        16,
+        17
+      ],
+      "target_cell": "chicago/ss/W1/d1-formal-20261104",
+      "target_pairs_by_fold": [
+        36,
+        35,
+        29,
+        33,
+        29
+      ],
+      "target_sites_by_fold": [
+        17,
+        18,
+        14,
+        16,
+        17
+      ],
+      "target_train_pairs_by_fold": [
+        126,
+        127,
+        133,
+        129,
+        133
+      ]
+    },
+    {
+      "axis": "joint",
+      "budgets": [
+        2,
+        4,
+        8,
+        16
+      ],
+      "id": "joint-ss-to-trojan",
+      "match_sites": false,
+      "shared_sites_by_fold": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "source_cell": "chicago/ss/W1/c2-pure-w1",
+      "source_pairs_by_fold": [
+        13,
+        12,
+        11,
+        12,
+        5
+      ],
+      "source_sites_by_fold": [
+        12,
+        11,
+        10,
+        12,
+        5
+      ],
+      "target_cell": "chicago/trojan/W4m/c5-workload-train",
+      "target_pairs_by_fold": [
+        6,
+        7,
+        7,
+        6,
+        7
+      ],
+      "target_sites_by_fold": [
+        6,
+        7,
+        7,
+        6,
+        7
+      ],
+      "target_train_pairs_by_fold": [
+        27,
+        26,
+        26,
+        27,
+        26
+      ]
+    },
+    {
+      "axis": "joint",
+      "budgets": [
+        2,
+        4,
+        8,
+        16
+      ],
+      "id": "joint-trojan-to-ss",
+      "match_sites": false,
+      "shared_sites_by_fold": [
+        1,
+        2,
+        1,
+        1,
+        0
+      ],
+      "source_cell": "chicago/trojan/W1/c2-pure-w1",
+      "source_pairs_by_fold": [
+        12,
+        11,
+        7,
+        7,
+        10
+      ],
+      "source_sites_by_fold": [
+        12,
+        11,
+        7,
+        7,
+        7
+      ],
+      "target_cell": "chicago/ss/W4m/c5-workload-train",
+      "target_pairs_by_fold": [
+        7,
+        7,
+        6,
+        7,
+        7
+      ],
+      "target_sites_by_fold": [
+        7,
+        7,
+        6,
+        7,
+        7
+      ],
+      "target_train_pairs_by_fold": [
+        27,
+        27,
+        28,
+        27,
+        27
+      ]
+    }
+  ],
+  "scope_summary_sha256": "d96cef521dc6a09ae493e3eb7dff13a07495cf494041b35d9dddd13a939be391",
+  "settings": {
+    "candidate_budgets": [
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "draw_seeds": [
+      202612010,
+      202612011,
+      202612012,
+      202612013,
+      202612014,
+      202612015,
+      202612016,
+      202612017,
+      202612018,
+      202612019
+    ],
+    "features": [
+      "log_up_bytes",
+      "log_down_bytes",
+      "log_up_events",
+      "log_down_events",
+      "log_connections",
+      "up_log_size_mean",
+      "up_log_size_std",
+      "down_log_size_mean",
+      "down_log_size_std",
+      "up_log_gap_ms_mean",
+      "up_log_gap_ms_std",
+      "down_log_gap_ms_mean",
+      "down_log_gap_ms_std"
+    ],
+    "fit_seed": 42,
+    "lightgbm": {
+      "params": {
+        "deterministic": true,
+        "force_col_wise": true,
+        "lambda_l2": 1.0,
+        "learning_rate": 0.05,
+        "min_data_in_bin": 1,
+        "min_data_in_leaf": 5,
+        "num_leaves": 15,
+        "num_threads": 1,
+        "objective": "binary",
+        "seed": 42,
+        "verbosity": -1
+      },
+      "rounds": 160
+    },
+    "mlp": {
+      "adapt_lr": 0.003,
+      "adapt_steps": 100,
+      "base_lr": 0.01,
+      "base_steps": 160,
+      "joint_source_weight": 0.5,
+      "joint_target_weight": 0.5,
+      "optimizer": "AdamW",
+      "threshold_logit": 0.0,
+      "weight_decay": 0.001,
+      "widths": [
+        64,
+        32
+      ]
+    }
+  },
+  "skipped_scenarios": [],
+  "status": "registered_before_fitting",
+  "view": "client_outer"
+}

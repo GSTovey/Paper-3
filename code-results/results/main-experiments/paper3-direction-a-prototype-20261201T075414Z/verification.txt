@@ -1,0 +1,12 @@
+test_available_context_only_and_unseen_levels (test_paper3_direction_a.ReadoutTests.test_available_context_only_and_unseen_levels) ... ok
+test_condition_slope_reversal_and_paired_supervision (test_paper3_direction_a.ReadoutTests.test_condition_slope_reversal_and_paired_supervision) ... ok
+test_shared_readout_matches_legacy_and_masks_unavailable_groups (test_paper3_direction_a.ReadoutTests.test_shared_readout_matches_legacy_and_masks_unavailable_groups) ... ok
+test_connection_relabeling_and_composition (test_paper3_direction_a.RepresentationTests.test_connection_relabeling_and_composition) ... ok
+test_empty_sparse_and_single_connection_support (test_paper3_direction_a.RepresentationTests.test_empty_sparse_and_single_connection_support) ... ok
+test_marginals_and_residual_reconstruction (test_paper3_direction_a.RepresentationTests.test_marginals_and_residual_reconstruction) ... ok
+test_shift_and_drop_change_only_the_intended_columns (test_paper3_direction_a.RepresentationTests.test_shift_and_drop_change_only_the_intended_columns) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.076s
+
+OK

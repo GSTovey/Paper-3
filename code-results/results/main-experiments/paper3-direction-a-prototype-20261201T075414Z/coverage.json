@@ -1,0 +1,742 @@
+{
+  "a1_ledger_sha256": "5de6dcb7b43151d64de033640e446a697fa178c2bafeb184f0c9ff86f0657952",
+  "approved_recordings": 1902,
+  "approved_w2_reuse": 80,
+  "c5_manifest_sha256": "45ff9f33a83439a55a6083ca4dbf96da45bda1dff5f91855778e3955e718c5d1",
+  "coverage": [
+    {
+      "candidates": 20,
+      "carrier": "hysteria2",
+      "paired": 20,
+      "phase": "full",
+      "region": "chicago",
+      "workload": "W2"
+    },
+    {
+      "candidates": 20,
+      "carrier": "hysteria2",
+      "paired": 20,
+      "phase": "full",
+      "region": "singapore",
+      "workload": "W2"
+    },
+    {
+      "candidates": 19,
+      "carrier": "hysteria2",
+      "paired": 19,
+      "phase": "full",
+      "region": "tokyo",
+      "workload": "W2"
+    },
+    {
+      "candidates": 20,
+      "carrier": "ss",
+      "paired": 20,
+      "phase": "full",
+      "region": "chicago",
+      "workload": "W2"
+    },
+    {
+      "candidates": 20,
+      "carrier": "ss",
+      "paired": 20,
+      "phase": "full",
+      "region": "singapore",
+      "workload": "W2"
+    },
+    {
+      "candidates": 19,
+      "carrier": "ss",
+      "paired": 19,
+      "phase": "full",
+      "region": "tokyo",
+      "workload": "W2"
+    },
+    {
+      "candidates": 20,
+      "carrier": "trojan",
+      "paired": 20,
+      "phase": "full",
+      "region": "chicago",
+      "workload": "W2"
+    },
+    {
+      "candidates": 20,
+      "carrier": "trojan",
+      "paired": 20,
+      "phase": "full",
+      "region": "singapore",
+      "workload": "W2"
+    },
+    {
+      "candidates": 19,
+      "carrier": "trojan",
+      "paired": 19,
+      "phase": "full",
+      "region": "tokyo",
+      "workload": "W2"
+    },
+    {
+      "candidates": 20,
+      "carrier": "vless",
+      "paired": 20,
+      "phase": "full",
+      "region": "chicago",
+      "workload": "W2"
+    },
+    {
+      "candidates": 20,
+      "carrier": "vless",
+      "paired": 20,
+      "phase": "full",
+      "region": "singapore",
+      "workload": "W2"
+    },
+    {
+      "candidates": 20,
+      "carrier": "vless",
+      "paired": 20,
+      "phase": "full",
+      "region": "tokyo",
+      "workload": "W2"
+    },
+    {
+      "candidates": 20,
+      "carrier": "vless-reality",
+      "paired": 20,
+      "phase": "full",
+      "region": "chicago",
+      "workload": "W2"
+    },
+    {
+      "candidates": 20,
+      "carrier": "vless-reality",
+      "paired": 20,
+      "phase": "full",
+      "region": "singapore",
+      "workload": "W2"
+    },
+    {
+      "candidates": 20,
+      "carrier": "vless-reality",
+      "paired": 20,
+      "phase": "full",
+      "region": "tokyo",
+      "workload": "W2"
+    },
+    {
+      "candidates": 20,
+      "carrier": "vmess",
+      "paired": 20,
+      "phase": "full",
+      "region": "chicago",
+      "workload": "W2"
+    },
+    {
+      "candidates": 20,
+      "carrier": "vmess",
+      "paired": 20,
+      "phase": "full",
+      "region": "singapore",
+      "workload": "W2"
+    },
+    {
+      "candidates": 18,
+      "carrier": "vmess",
+      "paired": 18,
+      "phase": "full",
+      "region": "tokyo",
+      "workload": "W2"
+    },
+    {
+      "candidates": 33,
+      "carrier": "hysteria2",
+      "paired": 28,
+      "phase": "E",
+      "region": "chicago",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "hysteria2",
+      "paired": 28,
+      "phase": "L",
+      "region": "chicago",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "hysteria2",
+      "paired": 28,
+      "phase": "M",
+      "region": "chicago",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "hysteria2",
+      "paired": 33,
+      "phase": "full",
+      "region": "chicago",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "hysteria2",
+      "paired": 32,
+      "phase": "E",
+      "region": "singapore",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "hysteria2",
+      "paired": 32,
+      "phase": "L",
+      "region": "singapore",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "hysteria2",
+      "paired": 32,
+      "phase": "M",
+      "region": "singapore",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "hysteria2",
+      "paired": 33,
+      "phase": "full",
+      "region": "singapore",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "hysteria2",
+      "paired": 30,
+      "phase": "E",
+      "region": "tokyo",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "hysteria2",
+      "paired": 30,
+      "phase": "L",
+      "region": "tokyo",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "hysteria2",
+      "paired": 30,
+      "phase": "M",
+      "region": "tokyo",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "hysteria2",
+      "paired": 33,
+      "phase": "full",
+      "region": "tokyo",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 34,
+      "carrier": "ss",
+      "paired": 34,
+      "phase": "E",
+      "region": "chicago",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 34,
+      "carrier": "ss",
+      "paired": 34,
+      "phase": "L",
+      "region": "chicago",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 34,
+      "carrier": "ss",
+      "paired": 34,
+      "phase": "M",
+      "region": "chicago",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 34,
+      "carrier": "ss",
+      "paired": 34,
+      "phase": "full",
+      "region": "chicago",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "ss",
+      "paired": 33,
+      "phase": "E",
+      "region": "singapore",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "ss",
+      "paired": 33,
+      "phase": "L",
+      "region": "singapore",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "ss",
+      "paired": 33,
+      "phase": "M",
+      "region": "singapore",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "ss",
+      "paired": 33,
+      "phase": "full",
+      "region": "singapore",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "ss",
+      "paired": 33,
+      "phase": "E",
+      "region": "tokyo",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "ss",
+      "paired": 33,
+      "phase": "L",
+      "region": "tokyo",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "ss",
+      "paired": 33,
+      "phase": "M",
+      "region": "tokyo",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "ss",
+      "paired": 33,
+      "phase": "full",
+      "region": "tokyo",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "trojan",
+      "paired": 33,
+      "phase": "E",
+      "region": "chicago",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "trojan",
+      "paired": 33,
+      "phase": "L",
+      "region": "chicago",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "trojan",
+      "paired": 33,
+      "phase": "M",
+      "region": "chicago",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "trojan",
+      "paired": 33,
+      "phase": "full",
+      "region": "chicago",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "trojan",
+      "paired": 33,
+      "phase": "E",
+      "region": "singapore",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "trojan",
+      "paired": 33,
+      "phase": "L",
+      "region": "singapore",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "trojan",
+      "paired": 33,
+      "phase": "M",
+      "region": "singapore",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "trojan",
+      "paired": 33,
+      "phase": "full",
+      "region": "singapore",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 34,
+      "carrier": "trojan",
+      "paired": 34,
+      "phase": "E",
+      "region": "tokyo",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 34,
+      "carrier": "trojan",
+      "paired": 34,
+      "phase": "L",
+      "region": "tokyo",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 34,
+      "carrier": "trojan",
+      "paired": 34,
+      "phase": "M",
+      "region": "tokyo",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 34,
+      "carrier": "trojan",
+      "paired": 34,
+      "phase": "full",
+      "region": "tokyo",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "vless",
+      "paired": 33,
+      "phase": "E",
+      "region": "chicago",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "vless",
+      "paired": 33,
+      "phase": "L",
+      "region": "chicago",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "vless",
+      "paired": 33,
+      "phase": "M",
+      "region": "chicago",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "vless",
+      "paired": 33,
+      "phase": "full",
+      "region": "chicago",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 32,
+      "carrier": "vless",
+      "paired": 32,
+      "phase": "E",
+      "region": "singapore",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 32,
+      "carrier": "vless",
+      "paired": 32,
+      "phase": "L",
+      "region": "singapore",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 32,
+      "carrier": "vless",
+      "paired": 32,
+      "phase": "M",
+      "region": "singapore",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 32,
+      "carrier": "vless",
+      "paired": 32,
+      "phase": "full",
+      "region": "singapore",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "vless",
+      "paired": 33,
+      "phase": "E",
+      "region": "tokyo",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "vless",
+      "paired": 33,
+      "phase": "L",
+      "region": "tokyo",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "vless",
+      "paired": 33,
+      "phase": "M",
+      "region": "tokyo",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "vless",
+      "paired": 33,
+      "phase": "full",
+      "region": "tokyo",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 34,
+      "carrier": "vless-reality",
+      "paired": 34,
+      "phase": "E",
+      "region": "chicago",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 34,
+      "carrier": "vless-reality",
+      "paired": 34,
+      "phase": "L",
+      "region": "chicago",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 34,
+      "carrier": "vless-reality",
+      "paired": 34,
+      "phase": "M",
+      "region": "chicago",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 34,
+      "carrier": "vless-reality",
+      "paired": 34,
+      "phase": "full",
+      "region": "chicago",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "vless-reality",
+      "paired": 33,
+      "phase": "E",
+      "region": "singapore",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "vless-reality",
+      "paired": 33,
+      "phase": "L",
+      "region": "singapore",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "vless-reality",
+      "paired": 33,
+      "phase": "M",
+      "region": "singapore",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "vless-reality",
+      "paired": 33,
+      "phase": "full",
+      "region": "singapore",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "vless-reality",
+      "paired": 33,
+      "phase": "E",
+      "region": "tokyo",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "vless-reality",
+      "paired": 33,
+      "phase": "L",
+      "region": "tokyo",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "vless-reality",
+      "paired": 33,
+      "phase": "M",
+      "region": "tokyo",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "vless-reality",
+      "paired": 33,
+      "phase": "full",
+      "region": "tokyo",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 34,
+      "carrier": "vmess",
+      "paired": 34,
+      "phase": "E",
+      "region": "chicago",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 34,
+      "carrier": "vmess",
+      "paired": 34,
+      "phase": "L",
+      "region": "chicago",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 34,
+      "carrier": "vmess",
+      "paired": 34,
+      "phase": "M",
+      "region": "chicago",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 34,
+      "carrier": "vmess",
+      "paired": 34,
+      "phase": "full",
+      "region": "chicago",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "vmess",
+      "paired": 33,
+      "phase": "E",
+      "region": "singapore",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "vmess",
+      "paired": 33,
+      "phase": "L",
+      "region": "singapore",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "vmess",
+      "paired": 33,
+      "phase": "M",
+      "region": "singapore",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 33,
+      "carrier": "vmess",
+      "paired": 33,
+      "phase": "full",
+      "region": "singapore",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 32,
+      "carrier": "vmess",
+      "paired": 32,
+      "phase": "E",
+      "region": "tokyo",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 32,
+      "carrier": "vmess",
+      "paired": 32,
+      "phase": "L",
+      "region": "tokyo",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 32,
+      "carrier": "vmess",
+      "paired": 32,
+      "phase": "M",
+      "region": "tokyo",
+      "workload": "W4m"
+    },
+    {
+      "candidates": 32,
+      "carrier": "vmess",
+      "paired": 32,
+      "phase": "full",
+      "region": "tokyo",
+      "workload": "W4m"
+    }
+  ],
+  "data_sha256": "2e99a239dd930683d2fc2e653ae338a968f01d0100295945b6b381b2aa9c3dff",
+  "finished_utc": "2026-12-01T08:01:12.469710+00:00",
+  "inputs": {
+    "Tor_crawl/code/paper3_supplement_sites.py": "c8de2a367c2a16ae622acd0ba7d74ad71d56c16a6c1a0b43b5885ee1a5350a97",
+    "Tor_crawl/data/recapture-v3/c2-w2-site-coverage/metadata/eligible_cohort.json": "1b9ce7fb1b2d695fae5b3d707ba681f4af9126642c425b6e630b9318d9c65567",
+    "Tor_crawl/data/recapture-v3/c2-w2-site-coverage/registry/execution.json": "24d6de7ad1fddb9bac5f1f41741a47a782886012d9c7f49ad45589dc7a287c0f",
+    "Tor_crawl/data/recapture-v3/c5-workload-train/metadata/accepted_capture_manifest.json": "45ff9f33a83439a55a6083ca4dbf96da45bda1dff5f91855778e3955e718c5d1",
+    "Tor_crawl/data/recapture-v3/c5-workload-train/registry/development_sites.json": "eb01e88ed8a3500c30357363d130441fb58d072c7670457dab9fde72abf2c21a",
+    "Tor_crawl/data/recapture-v3/registry/site_sources/public_suffix_list.dat": "019fcc1daca33416846853ee1f3b99ea6cc6f03388ecd4ce3e5317039bcfd004"
+  },
+  "retained_observations": 5424,
+  "started_utc": "2026-12-01T07:59:41.763708+00:00",
+  "status": "extracted",
+  "tshark": "TShark (Wireshark) 4.0.17 (Git v4.0.17 packaged as 4.0.17-0+deb12u3)."
+}

@@ -1,0 +1,1474 @@
+{
+  "candidates": 1192,
+  "cells": {
+    "hysteria2": {
+      "common": 90,
+      "common_by_fold": [
+        18,
+        19,
+        18,
+        20,
+        15
+      ],
+      "common_sites_by_fold": [
+        18,
+        19,
+        18,
+        20,
+        15
+      ],
+      "invalid": {},
+      "pairs": 99,
+      "target_links": {
+        "2": 90,
+        "3": 9
+      },
+      "top_clock_resolved": 99,
+      "windows": {
+        "pure/E": {
+          "both_directions": 99,
+          "covered": 99,
+          "includes_bootstrap": 0,
+          "includes_connection_start": 99,
+          "p10_p50_p90": {
+            "connection_count": [
+              1.0,
+              1.0,
+              2.0
+            ],
+            "event_count": [
+              48.0,
+              56.0,
+              71.5
+            ],
+            "payload_bytes": [
+              28431.5,
+              32641.5,
+              41808.5
+            ],
+            "request_overlap_s": [
+              10.0,
+              10.0,
+              10.0
+            ]
+          },
+          "phase_verified": 96,
+          "targets": {
+            "pure_verified": 99
+          },
+          "valid": 96
+        },
+        "pure/L": {
+          "both_directions": 99,
+          "covered": 99,
+          "includes_bootstrap": 0,
+          "includes_connection_start": 0,
+          "p10_p50_p90": {
+            "connection_count": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "event_count": [
+              9.0,
+              13.0,
+              25.0
+            ],
+            "payload_bytes": [
+              2841.0,
+              6122.0,
+              14054.000000000005
+            ],
+            "request_overlap_s": [
+              10.0,
+              10.0,
+              10.0
+            ]
+          },
+          "phase_verified": 99,
+          "targets": {
+            "pure_verified": 99
+          },
+          "valid": 99
+        },
+        "pure/M": {
+          "both_directions": 99,
+          "covered": 99,
+          "includes_bootstrap": 0,
+          "includes_connection_start": 0,
+          "p10_p50_p90": {
+            "connection_count": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "event_count": [
+              8.0,
+              12.0,
+              21.0
+            ],
+            "payload_bytes": [
+              2554.2000000000003,
+              5006.0,
+              13083.400000000001
+            ],
+            "request_overlap_s": [
+              10.0,
+              10.0,
+              10.0
+            ]
+          },
+          "phase_verified": 99,
+          "targets": {
+            "pure_verified": 99
+          },
+          "valid": 99
+        },
+        "top/E": {
+          "both_directions": 99,
+          "covered": 99,
+          "includes_bootstrap": 99,
+          "includes_connection_start": 99,
+          "p10_p50_p90": {
+            "connection_count": [
+              1.0,
+              1.0,
+              2.0
+            ],
+            "event_count": [
+              185.4,
+              208.0,
+              238.8
+            ],
+            "payload_bytes": [
+              100219.2,
+              109102.0,
+              128210.99999999999
+            ],
+            "request_overlap_s": [
+              6.2452504976,
+              7.044179216,
+              7.653237030400001
+            ]
+          },
+          "phase_verified": 93,
+          "targets": {
+            "top_active": 98,
+            "unresolved": 1
+          },
+          "valid": 93
+        },
+        "top/L": {
+          "both_directions": 99,
+          "covered": 99,
+          "includes_bootstrap": 0,
+          "includes_connection_start": 0,
+          "p10_p50_p90": {
+            "connection_count": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "event_count": [
+              14.0,
+              21.0,
+              37.2
+            ],
+            "payload_bytes": [
+              5558.8,
+              9341.0,
+              17258.200000000004
+            ],
+            "request_overlap_s": [
+              10.0,
+              10.0,
+              10.0
+            ]
+          },
+          "phase_verified": 99,
+          "targets": {
+            "top_active": 99
+          },
+          "valid": 99
+        },
+        "top/M": {
+          "both_directions": 99,
+          "covered": 99,
+          "includes_bootstrap": 0,
+          "includes_connection_start": 0,
+          "p10_p50_p90": {
+            "connection_count": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "event_count": [
+              14.0,
+              22.0,
+              34.0
+            ],
+            "payload_bytes": [
+              5247.8,
+              9662.0,
+              17550.400000000005
+            ],
+            "request_overlap_s": [
+              10.0,
+              10.0,
+              10.0
+            ]
+          },
+          "phase_verified": 99,
+          "targets": {
+            "top_active": 99
+          },
+          "valid": 99
+        }
+      },
+      "witnessed": 90,
+      "witnessed_by_fold": [
+        18,
+        19,
+        18,
+        20,
+        15
+      ],
+      "witnessed_sites_by_fold": [
+        18,
+        19,
+        18,
+        20,
+        15
+      ]
+    },
+    "ss": {
+      "common": 100,
+      "common_by_fold": [
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "common_sites_by_fold": [
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "invalid": {},
+      "pairs": 100,
+      "target_links": {
+        "2": 91,
+        "3": 9
+      },
+      "top_clock_resolved": 100,
+      "windows": {
+        "pure/E": {
+          "both_directions": 100,
+          "covered": 100,
+          "includes_bootstrap": 0,
+          "includes_connection_start": 100,
+          "p10_p50_p90": {
+            "connection_count": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "event_count": [
+              15.0,
+              17.0,
+              23.0
+            ],
+            "payload_bytes": [
+              9990.2,
+              12528.0,
+              19678.50000000002
+            ],
+            "request_overlap_s": [
+              10.0,
+              10.0,
+              10.0
+            ]
+          },
+          "phase_verified": 100,
+          "targets": {
+            "pure_verified": 100
+          },
+          "valid": 100
+        },
+        "pure/L": {
+          "both_directions": 100,
+          "covered": 100,
+          "includes_bootstrap": 0,
+          "includes_connection_start": 1,
+          "p10_p50_p90": {
+            "connection_count": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "event_count": [
+              4.0,
+              6.0,
+              12.0
+            ],
+            "payload_bytes": [
+              2514.6,
+              4930.0,
+              12055.500000000013
+            ],
+            "request_overlap_s": [
+              10.0,
+              10.0,
+              10.0
+            ]
+          },
+          "phase_verified": 100,
+          "targets": {
+            "pure_verified": 100
+          },
+          "valid": 100
+        },
+        "pure/M": {
+          "both_directions": 100,
+          "covered": 100,
+          "includes_bootstrap": 0,
+          "includes_connection_start": 2,
+          "p10_p50_p90": {
+            "connection_count": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "event_count": [
+              4.0,
+              8.0,
+              15.0
+            ],
+            "payload_bytes": [
+              2288.6,
+              5471.0,
+              11761.200000000008
+            ],
+            "request_overlap_s": [
+              10.0,
+              10.0,
+              10.0
+            ]
+          },
+          "phase_verified": 100,
+          "targets": {
+            "pure_verified": 100
+          },
+          "valid": 100
+        },
+        "top/E": {
+          "both_directions": 100,
+          "covered": 100,
+          "includes_bootstrap": 100,
+          "includes_connection_start": 100,
+          "p10_p50_p90": {
+            "connection_count": [
+              2.0,
+              2.0,
+              2.0
+            ],
+            "event_count": [
+              101.9,
+              119.5,
+              142.20000000000002
+            ],
+            "payload_bytes": [
+              73396.3,
+              84087.5,
+              104876.90000000001
+            ],
+            "request_overlap_s": [
+              6.4508911472,
+              7.437684824,
+              7.8404603343999995
+            ]
+          },
+          "phase_verified": 100,
+          "targets": {
+            "top_active": 100
+          },
+          "valid": 100
+        },
+        "top/L": {
+          "both_directions": 100,
+          "covered": 100,
+          "includes_bootstrap": 0,
+          "includes_connection_start": 0,
+          "p10_p50_p90": {
+            "connection_count": [
+              2.0,
+              2.0,
+              2.0
+            ],
+            "event_count": [
+              7.0,
+              11.0,
+              19.10000000000001
+            ],
+            "payload_bytes": [
+              5013.6,
+              8443.0,
+              14893.000000000007
+            ],
+            "request_overlap_s": [
+              10.0,
+              10.0,
+              10.0
+            ]
+          },
+          "phase_verified": 100,
+          "targets": {
+            "top_active": 100
+          },
+          "valid": 100
+        },
+        "top/M": {
+          "both_directions": 100,
+          "covered": 100,
+          "includes_bootstrap": 0,
+          "includes_connection_start": 0,
+          "p10_p50_p90": {
+            "connection_count": [
+              2.0,
+              2.0,
+              2.0
+            ],
+            "event_count": [
+              7.0,
+              11.0,
+              18.200000000000017
+            ],
+            "payload_bytes": [
+              5018.0,
+              8270.0,
+              15090.2
+            ],
+            "request_overlap_s": [
+              10.0,
+              10.0,
+              10.0
+            ]
+          },
+          "phase_verified": 100,
+          "targets": {
+            "top_active": 100
+          },
+          "valid": 100
+        }
+      },
+      "witnessed": 100,
+      "witnessed_by_fold": [
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "witnessed_sites_by_fold": [
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    "trojan": {
+      "common": 100,
+      "common_by_fold": [
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "common_sites_by_fold": [
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "invalid": {},
+      "pairs": 100,
+      "target_links": {
+        "2": 87,
+        "3": 13
+      },
+      "top_clock_resolved": 100,
+      "windows": {
+        "pure/E": {
+          "both_directions": 100,
+          "covered": 100,
+          "includes_bootstrap": 0,
+          "includes_connection_start": 100,
+          "p10_p50_p90": {
+            "connection_count": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "event_count": [
+              19.0,
+              22.0,
+              28.10000000000001
+            ],
+            "payload_bytes": [
+              13659.3,
+              16429.5,
+              23610.300000000007
+            ],
+            "request_overlap_s": [
+              10.0,
+              10.0,
+              10.0
+            ]
+          },
+          "phase_verified": 100,
+          "targets": {
+            "pure_verified": 100
+          },
+          "valid": 100
+        },
+        "pure/L": {
+          "both_directions": 100,
+          "covered": 100,
+          "includes_bootstrap": 0,
+          "includes_connection_start": 0,
+          "p10_p50_p90": {
+            "connection_count": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "event_count": [
+              5.0,
+              7.0,
+              13.0
+            ],
+            "payload_bytes": [
+              2459.0,
+              4849.5,
+              12669.400000000005
+            ],
+            "request_overlap_s": [
+              10.0,
+              10.0,
+              10.0
+            ]
+          },
+          "phase_verified": 100,
+          "targets": {
+            "pure_verified": 100
+          },
+          "valid": 100
+        },
+        "pure/M": {
+          "both_directions": 100,
+          "covered": 100,
+          "includes_bootstrap": 0,
+          "includes_connection_start": 2,
+          "p10_p50_p90": {
+            "connection_count": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "event_count": [
+              4.0,
+              6.0,
+              14.0
+            ],
+            "payload_bytes": [
+              2530.8,
+              4814.5,
+              13185.300000000001
+            ],
+            "request_overlap_s": [
+              10.0,
+              10.0,
+              10.0
+            ]
+          },
+          "phase_verified": 100,
+          "targets": {
+            "pure_verified": 100
+          },
+          "valid": 100
+        },
+        "top/E": {
+          "both_directions": 100,
+          "covered": 100,
+          "includes_bootstrap": 100,
+          "includes_connection_start": 100,
+          "p10_p50_p90": {
+            "connection_count": [
+              2.0,
+              2.0,
+              3.0
+            ],
+            "event_count": [
+              112.9,
+              127.0,
+              165.0
+            ],
+            "payload_bytes": [
+              82285.1,
+              90001.0,
+              117577.50000000001
+            ],
+            "request_overlap_s": [
+              5.639034564,
+              7.051964012,
+              7.667461060000002
+            ]
+          },
+          "phase_verified": 100,
+          "targets": {
+            "top_active": 100
+          },
+          "valid": 100
+        },
+        "top/L": {
+          "both_directions": 100,
+          "covered": 100,
+          "includes_bootstrap": 0,
+          "includes_connection_start": 0,
+          "p10_p50_p90": {
+            "connection_count": [
+              2.0,
+              2.0,
+              3.0
+            ],
+            "event_count": [
+              7.0,
+              11.0,
+              18.0
+            ],
+            "payload_bytes": [
+              4934.0,
+              7871.0,
+              15248.000000000005
+            ],
+            "request_overlap_s": [
+              10.0,
+              10.0,
+              10.0
+            ]
+          },
+          "phase_verified": 100,
+          "targets": {
+            "top_active": 100
+          },
+          "valid": 100
+        },
+        "top/M": {
+          "both_directions": 100,
+          "covered": 100,
+          "includes_bootstrap": 0,
+          "includes_connection_start": 0,
+          "p10_p50_p90": {
+            "connection_count": [
+              2.0,
+              2.0,
+              3.0
+            ],
+            "event_count": [
+              7.0,
+              10.0,
+              18.0
+            ],
+            "payload_bytes": [
+              5365.8,
+              7849.0,
+              14856.2
+            ],
+            "request_overlap_s": [
+              10.0,
+              10.0,
+              10.0
+            ]
+          },
+          "phase_verified": 100,
+          "targets": {
+            "top_active": 100
+          },
+          "valid": 100
+        }
+      },
+      "witnessed": 100,
+      "witnessed_by_fold": [
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "witnessed_sites_by_fold": [
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    "vless": {
+      "common": 98,
+      "common_by_fold": [
+        20,
+        20,
+        19,
+        20,
+        19
+      ],
+      "common_sites_by_fold": [
+        20,
+        20,
+        19,
+        20,
+        19
+      ],
+      "invalid": {},
+      "pairs": 98,
+      "target_links": {
+        "1": 1,
+        "2": 86,
+        "3": 11
+      },
+      "top_clock_resolved": 98,
+      "windows": {
+        "pure/E": {
+          "both_directions": 98,
+          "covered": 98,
+          "includes_bootstrap": 0,
+          "includes_connection_start": 98,
+          "p10_p50_p90": {
+            "connection_count": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "event_count": [
+              19.0,
+              22.0,
+              29.599999999999994
+            ],
+            "payload_bytes": [
+              13478.0,
+              16971.5,
+              24946.599999999995
+            ],
+            "request_overlap_s": [
+              10.0,
+              10.0,
+              10.0
+            ]
+          },
+          "phase_verified": 98,
+          "targets": {
+            "pure_verified": 98
+          },
+          "valid": 98
+        },
+        "pure/L": {
+          "both_directions": 98,
+          "covered": 98,
+          "includes_bootstrap": 0,
+          "includes_connection_start": 1,
+          "p10_p50_p90": {
+            "connection_count": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "event_count": [
+              5.0,
+              7.0,
+              13.0
+            ],
+            "payload_bytes": [
+              2460.9,
+              4842.0,
+              13173.1
+            ],
+            "request_overlap_s": [
+              10.0,
+              10.0,
+              10.0
+            ]
+          },
+          "phase_verified": 98,
+          "targets": {
+            "pure_verified": 98
+          },
+          "valid": 98
+        },
+        "pure/M": {
+          "both_directions": 98,
+          "covered": 98,
+          "includes_bootstrap": 0,
+          "includes_connection_start": 0,
+          "p10_p50_p90": {
+            "connection_count": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "event_count": [
+              4.0,
+              6.0,
+              12.899999999999991
+            ],
+            "payload_bytes": [
+              2585.2000000000003,
+              4614.0,
+              12776.099999999999
+            ],
+            "request_overlap_s": [
+              10.0,
+              10.0,
+              10.0
+            ]
+          },
+          "phase_verified": 98,
+          "targets": {
+            "pure_verified": 98
+          },
+          "valid": 98
+        },
+        "top/E": {
+          "both_directions": 98,
+          "covered": 98,
+          "includes_bootstrap": 98,
+          "includes_connection_start": 98,
+          "p10_p50_p90": {
+            "connection_count": [
+              2.0,
+              2.0,
+              3.0
+            ],
+            "event_count": [
+              113.7,
+              130.5,
+              162.3
+            ],
+            "payload_bytes": [
+              81505.6,
+              93174.0,
+              116606.2
+            ],
+            "request_overlap_s": [
+              5.778636741600001,
+              7.040710476,
+              7.6470949416
+            ]
+          },
+          "phase_verified": 98,
+          "targets": {
+            "top_active": 98
+          },
+          "valid": 98
+        },
+        "top/L": {
+          "both_directions": 98,
+          "covered": 98,
+          "includes_bootstrap": 0,
+          "includes_connection_start": 0,
+          "p10_p50_p90": {
+            "connection_count": [
+              2.0,
+              2.0,
+              3.0
+            ],
+            "event_count": [
+              7.0,
+              11.0,
+              20.0
+            ],
+            "payload_bytes": [
+              4907.6,
+              8106.0,
+              15265.799999999997
+            ],
+            "request_overlap_s": [
+              10.0,
+              10.0,
+              10.0
+            ]
+          },
+          "phase_verified": 98,
+          "targets": {
+            "top_active": 98
+          },
+          "valid": 98
+        },
+        "top/M": {
+          "both_directions": 98,
+          "covered": 98,
+          "includes_bootstrap": 0,
+          "includes_connection_start": 0,
+          "p10_p50_p90": {
+            "connection_count": [
+              2.0,
+              2.0,
+              3.0
+            ],
+            "event_count": [
+              7.0,
+              11.0,
+              18.299999999999997
+            ],
+            "payload_bytes": [
+              4876.8,
+              8106.0,
+              14331.2
+            ],
+            "request_overlap_s": [
+              10.0,
+              10.0,
+              10.0
+            ]
+          },
+          "phase_verified": 98,
+          "targets": {
+            "top_active": 98
+          },
+          "valid": 98
+        }
+      },
+      "witnessed": 98,
+      "witnessed_by_fold": [
+        20,
+        20,
+        19,
+        20,
+        19
+      ],
+      "witnessed_sites_by_fold": [
+        20,
+        20,
+        19,
+        20,
+        19
+      ]
+    },
+    "vless-reality": {
+      "common": 100,
+      "common_by_fold": [
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "common_sites_by_fold": [
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "invalid": {},
+      "pairs": 100,
+      "target_links": {
+        "2": 92,
+        "3": 8
+      },
+      "top_clock_resolved": 100,
+      "windows": {
+        "pure/E": {
+          "both_directions": 100,
+          "covered": 100,
+          "includes_bootstrap": 0,
+          "includes_connection_start": 100,
+          "p10_p50_p90": {
+            "connection_count": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "event_count": [
+              19.0,
+              21.0,
+              28.200000000000017
+            ],
+            "payload_bytes": [
+              11669.4,
+              14501.5,
+              22243.600000000002
+            ],
+            "request_overlap_s": [
+              10.0,
+              10.0,
+              10.0
+            ]
+          },
+          "phase_verified": 100,
+          "targets": {
+            "pure_verified": 100
+          },
+          "valid": 100
+        },
+        "pure/L": {
+          "both_directions": 100,
+          "covered": 100,
+          "includes_bootstrap": 0,
+          "includes_connection_start": 2,
+          "p10_p50_p90": {
+            "connection_count": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "event_count": [
+              5.0,
+              7.0,
+              13.0
+            ],
+            "payload_bytes": [
+              2514.6,
+              4691.0,
+              11172.000000000005
+            ],
+            "request_overlap_s": [
+              10.0,
+              10.0,
+              10.0
+            ]
+          },
+          "phase_verified": 100,
+          "targets": {
+            "pure_verified": 100
+          },
+          "valid": 100
+        },
+        "pure/M": {
+          "both_directions": 100,
+          "covered": 100,
+          "includes_bootstrap": 0,
+          "includes_connection_start": 1,
+          "p10_p50_p90": {
+            "connection_count": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "event_count": [
+              4.0,
+              7.0,
+              12.0
+            ],
+            "payload_bytes": [
+              2489.9,
+              4965.0,
+              12093.300000000005
+            ],
+            "request_overlap_s": [
+              10.0,
+              10.0,
+              10.0
+            ]
+          },
+          "phase_verified": 100,
+          "targets": {
+            "pure_verified": 100
+          },
+          "valid": 100
+        },
+        "top/E": {
+          "both_directions": 100,
+          "covered": 100,
+          "includes_bootstrap": 100,
+          "includes_connection_start": 100,
+          "p10_p50_p90": {
+            "connection_count": [
+              2.0,
+              2.0,
+              2.0
+            ],
+            "event_count": [
+              111.0,
+              125.0,
+              164.0
+            ],
+            "payload_bytes": [
+              77840.6,
+              85387.5,
+              114402.40000000001
+            ],
+            "request_overlap_s": [
+              5.824493056000001,
+              6.850176016,
+              7.2515519784
+            ]
+          },
+          "phase_verified": 100,
+          "targets": {
+            "top_active": 100
+          },
+          "valid": 100
+        },
+        "top/L": {
+          "both_directions": 100,
+          "covered": 100,
+          "includes_bootstrap": 0,
+          "includes_connection_start": 0,
+          "p10_p50_p90": {
+            "connection_count": [
+              2.0,
+              2.0,
+              2.0
+            ],
+            "event_count": [
+              7.0,
+              10.0,
+              18.10000000000001
+            ],
+            "payload_bytes": [
+              4934.0,
+              7548.0,
+              15831.400000000001
+            ],
+            "request_overlap_s": [
+              10.0,
+              10.0,
+              10.0
+            ]
+          },
+          "phase_verified": 100,
+          "targets": {
+            "top_active": 100
+          },
+          "valid": 100
+        },
+        "top/M": {
+          "both_directions": 100,
+          "covered": 100,
+          "includes_bootstrap": 0,
+          "includes_connection_start": 0,
+          "p10_p50_p90": {
+            "connection_count": [
+              2.0,
+              2.0,
+              2.0
+            ],
+            "event_count": [
+              7.0,
+              11.0,
+              18.0
+            ],
+            "payload_bytes": [
+              4807.8,
+              8106.0,
+              14947.200000000004
+            ],
+            "request_overlap_s": [
+              10.0,
+              10.0,
+              10.0
+            ]
+          },
+          "phase_verified": 100,
+          "targets": {
+            "top_active": 100
+          },
+          "valid": 100
+        }
+      },
+      "witnessed": 100,
+      "witnessed_by_fold": [
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "witnessed_sites_by_fold": [
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    "vmess": {
+      "common": 99,
+      "common_by_fold": [
+        20,
+        20,
+        19,
+        20,
+        20
+      ],
+      "common_sites_by_fold": [
+        20,
+        20,
+        19,
+        20,
+        20
+      ],
+      "invalid": {},
+      "pairs": 99,
+      "target_links": {
+        "2": 88,
+        "3": 11
+      },
+      "top_clock_resolved": 99,
+      "windows": {
+        "pure/E": {
+          "both_directions": 99,
+          "covered": 99,
+          "includes_bootstrap": 0,
+          "includes_connection_start": 99,
+          "p10_p50_p90": {
+            "connection_count": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "event_count": [
+              20.0,
+              23.0,
+              30.400000000000006
+            ],
+            "payload_bytes": [
+              13642.0,
+              16648.0,
+              23450.8
+            ],
+            "request_overlap_s": [
+              10.0,
+              10.0,
+              10.0
+            ]
+          },
+          "phase_verified": 99,
+          "targets": {
+            "pure_verified": 99
+          },
+          "valid": 99
+        },
+        "pure/L": {
+          "both_directions": 99,
+          "covered": 99,
+          "includes_bootstrap": 0,
+          "includes_connection_start": 1,
+          "p10_p50_p90": {
+            "connection_count": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "event_count": [
+              5.0,
+              7.0,
+              13.0
+            ],
+            "payload_bytes": [
+              2664.0,
+              4866.0,
+              11557.200000000006
+            ],
+            "request_overlap_s": [
+              10.0,
+              10.0,
+              10.0
+            ]
+          },
+          "phase_verified": 99,
+          "targets": {
+            "pure_verified": 99
+          },
+          "valid": 99
+        },
+        "pure/M": {
+          "both_directions": 99,
+          "covered": 99,
+          "includes_bootstrap": 0,
+          "includes_connection_start": 1,
+          "p10_p50_p90": {
+            "connection_count": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "event_count": [
+              4.0,
+              6.0,
+              13.200000000000003
+            ],
+            "payload_bytes": [
+              2371.2000000000003,
+              4869.0,
+              13388.800000000001
+            ],
+            "request_overlap_s": [
+              10.0,
+              10.0,
+              10.0
+            ]
+          },
+          "phase_verified": 99,
+          "targets": {
+            "pure_verified": 99
+          },
+          "valid": 99
+        },
+        "top/E": {
+          "both_directions": 99,
+          "covered": 99,
+          "includes_bootstrap": 99,
+          "includes_connection_start": 99,
+          "p10_p50_p90": {
+            "connection_count": [
+              2.0,
+              2.0,
+              3.0
+            ],
+            "event_count": [
+              115.6,
+              129.0,
+              156.0
+            ],
+            "payload_bytes": [
+              81101.4,
+              90668.0,
+              111656.2
+            ],
+            "request_overlap_s": [
+              6.1989056512000005,
+              7.050001712,
+              7.6399234528
+            ]
+          },
+          "phase_verified": 99,
+          "targets": {
+            "top_active": 99
+          },
+          "valid": 99
+        },
+        "top/L": {
+          "both_directions": 99,
+          "covered": 99,
+          "includes_bootstrap": 0,
+          "includes_connection_start": 0,
+          "p10_p50_p90": {
+            "connection_count": [
+              2.0,
+              2.0,
+              3.0
+            ],
+            "event_count": [
+              7.0,
+              10.0,
+              21.400000000000006
+            ],
+            "payload_bytes": [
+              4804.8,
+              7636.0,
+              18102.4
+            ],
+            "request_overlap_s": [
+              10.0,
+              10.0,
+              10.0
+            ]
+          },
+          "phase_verified": 99,
+          "targets": {
+            "top_active": 99
+          },
+          "valid": 99
+        },
+        "top/M": {
+          "both_directions": 99,
+          "covered": 99,
+          "includes_bootstrap": 0,
+          "includes_connection_start": 0,
+          "p10_p50_p90": {
+            "connection_count": [
+              2.0,
+              2.0,
+              3.0
+            ],
+            "event_count": [
+              7.0,
+              11.0,
+              20.200000000000003
+            ],
+            "payload_bytes": [
+              4925.2,
+              7592.0,
+              15890.800000000001
+            ],
+            "request_overlap_s": [
+              10.0,
+              10.0,
+              10.0
+            ]
+          },
+          "phase_verified": 99,
+          "targets": {
+            "top_active": 99
+          },
+          "valid": 99
+        }
+      },
+      "witnessed": 99,
+      "witnessed_by_fold": [
+        20,
+        20,
+        19,
+        20,
+        20
+      ],
+      "witnessed_sites_by_fold": [
+        20,
+        20,
+        19,
+        20,
+        20
+      ]
+    }
+  },
+  "feature_names": [
+    "log_up_bytes",
+    "log_down_bytes",
+    "log_up_events",
+    "log_down_events",
+    "log_connections",
+    "up_log_size_mean",
+    "up_log_size_std",
+    "down_log_size_mean",
+    "down_log_size_std",
+    "up_log_gap_ms_mean",
+    "up_log_gap_ms_std",
+    "down_log_gap_ms_mean",
+    "down_log_gap_ms_std"
+  ],
+  "finished_utc": "2026-11-30T17:30:44.346891+00:00",
+  "input_sha256": {
+    "Tor_crawl/code/paper3_supplement_sites.py": "c8de2a367c2a16ae622acd0ba7d74ad71d56c16a6c1a0b43b5885ee1a5350a97",
+    "Tor_crawl/data/recapture-v3/c5-workload-train/metadata/accepted_capture_manifest.json": "45ff9f33a83439a55a6083ca4dbf96da45bda1dff5f91855778e3955e718c5d1",
+    "Tor_crawl/data/recapture-v3/c5-workload-train/registry/development_sites.json": "eb01e88ed8a3500c30357363d130441fb58d072c7670457dab9fde72abf2c21a",
+    "Tor_crawl/data/recapture-v3/registry/site_sources/public_suffix_list.dat": "019fcc1daca33416846853ee1f3b99ea6cc6f03388ecd4ce3e5317039bcfd004"
+  },
+  "ledger_sha256": "5de6dcb7b43151d64de033640e446a697fa178c2bafeb184f0c9ff86f0657952",
+  "positions": {
+    "E": 0,
+    "L": 50,
+    "M": 30
+  },
+  "source_sha256": "69bf669d642ae2e78da4ce8a3ba86dc0ea1be85784e05866f145dd1df9e69bc1",
+  "started_utc": "2026-11-30T17:29:44.841849+00:00",
+  "status": "coverage_preflight_complete",
+  "tshark": "TShark (Wireshark) 4.0.17 (Git v4.0.17 packaged as 4.0.17-0+deb12u3).",
+  "window_s": 10
+}

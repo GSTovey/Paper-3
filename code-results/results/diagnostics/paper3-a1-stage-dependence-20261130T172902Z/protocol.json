@@ -1,0 +1,120 @@
+{
+  "bootstrap": 2000,
+  "bootstrap_seed": 20261201,
+  "candidates": 1192,
+  "data_sha256": "5de6dcb7b43151d64de033640e446a697fa178c2bafeb184f0c9ff86f0657952",
+  "effect_threshold": 0.05,
+  "equivalence_tolerance": 0.02,
+  "features": [
+    "log_up_bytes",
+    "log_down_bytes",
+    "log_up_events",
+    "log_down_events",
+    "log_connections",
+    "up_log_size_mean",
+    "up_log_size_std",
+    "down_log_size_mean",
+    "down_log_size_std",
+    "up_log_gap_ms_mean",
+    "up_log_gap_ms_std",
+    "down_log_gap_ms_mean",
+    "down_log_gap_ms_std"
+  ],
+  "frozen_utc": "2026-11-30T17:32:49.298421+00:00",
+  "input_sha256": {
+    "Tor_crawl/code/paper3_supplement_sites.py": "c8de2a367c2a16ae622acd0ba7d74ad71d56c16a6c1a0b43b5885ee1a5350a97",
+    "Tor_crawl/data/recapture-v3/c5-workload-train/metadata/accepted_capture_manifest.json": "45ff9f33a83439a55a6083ca4dbf96da45bda1dff5f91855778e3955e718c5d1",
+    "Tor_crawl/data/recapture-v3/c5-workload-train/registry/development_sites.json": "eb01e88ed8a3500c30357363d130441fb58d072c7670457dab9fde72abf2c21a",
+    "Tor_crawl/data/recapture-v3/registry/site_sources/public_suffix_list.dat": "019fcc1daca33416846853ee1f3b99ea6cc6f03388ecd4ce3e5317039bcfd004"
+  },
+  "lightgbm": {
+    "params": {
+      "deterministic": true,
+      "force_col_wise": true,
+      "lambda_l2": 1.0,
+      "learning_rate": 0.05,
+      "min_data_in_bin": 1,
+      "min_data_in_leaf": 5,
+      "num_leaves": 15,
+      "num_threads": 1,
+      "objective": "binary",
+      "seed": 42,
+      "verbosity": -1
+    },
+    "rounds": 160
+  },
+  "logistic": {
+    "C": 1.0,
+    "max_iter": 1000,
+    "penalty": "l2",
+    "solver": "lbfgs",
+    "weighted_scaler": true
+  },
+  "metrics": [
+    "auc",
+    "ber",
+    "pair_order"
+  ],
+  "min_valid_draws": 1900,
+  "model_seed": 42,
+  "phases": [
+    "E",
+    "M",
+    "L"
+  ],
+  "plan_sha256": "eb51464c2b47f2e6bafe4c122d296ff2f8522db94c4e00ea5be44445fc4455e9",
+  "positions": {
+    "E": 0,
+    "L": 50,
+    "M": 30
+  },
+  "preflight_sha256": "c8d47d0e3751965353fc9c0b87ac16f17e2d099d90fcac8de6141bd336e3c999",
+  "primary_target": "M",
+  "required_mechanisms": 2,
+  "run_id": "paper3-a1-stage-dependence-20261130T172902Z",
+  "secondary_target": "L",
+  "source_sha256": {
+    "paper3_a1_stage_data.py": "69bf669d642ae2e78da4ce8a3ba86dc0ea1be85784e05866f145dd1df9e69bc1",
+    "paper3_a1_stage_evaluate.py": "e8912f6b53d197372a937a543a01b9bd3129d860d815e952ad7e3263976cab96",
+    "paper3_budgeted_transfer_data.py": "bc05897098534de22e6e9862a53d5da343b78264ec29be80732d6b1daa0d86ba",
+    "paper3_carrier_stage1_audit.py": "36f794a938cf2bf780090684189489cc23b42ea70eacfb0c0d17c94050178f54",
+    "paper3_carrier_stage2_analysis.py": "b990f8083a6c5d0f461befdb4895c3dcf1121227d11cc5c47bc4f976530347fa",
+    "paper3_carrier_stage3_c4.py": "de1b17923fe8279971d5c0bf619758fa33c622e9bddbae5bc54e60ed0e766364",
+    "paper3_carrier_stage3_prototype.py": "cbea121da72dd5ee0f8f16e7e1eb4854b39da34b60e4d0e91e68c1e0aead1f6a",
+    "paper3_structure_feasibility.py": "4fafd6bc234c14d2fd0481dde25f4c0fe2f4f9d36821058b408e12a90a2c83be",
+    "paper3_w4m_structure_events.py": "e4b29a7aec336b9afa9b7b252e9319e2d26a7c9d8f279afbcc65960ff55e0868"
+  },
+  "status": "frozen_pre_fit",
+  "supported": {
+    "active": [
+      "hysteria2",
+      "ss",
+      "trojan",
+      "vless",
+      "vless-reality",
+      "vmess"
+    ],
+    "run": [
+      "hysteria2",
+      "ss",
+      "trojan",
+      "vless",
+      "vless-reality",
+      "vmess"
+    ]
+  },
+  "thresholds": {
+    "logit": 0.0,
+    "training_weights": {
+      "joint_window": 0.3333333333333333,
+      "single": 1.0
+    }
+  },
+  "training": [
+    "E",
+    "M",
+    "L",
+    "joint"
+  ],
+  "window_s": 10
+}

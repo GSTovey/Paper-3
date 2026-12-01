@@ -1,0 +1,11 @@
+test_all_contrasts_reference_unique_registered_fits (test_paper3_direction_a_refinement.AdditiveRepresentationTests.test_all_contrasts_reference_unique_registered_fits) ... ok
+test_effective_joint_matches_marginals_and_supported_residual (test_paper3_direction_a_refinement.AdditiveRepresentationTests.test_effective_joint_matches_marginals_and_supported_residual) ... ok
+test_every_representation_preserves_the_original_13_values (test_paper3_direction_a_refinement.AdditiveRepresentationTests.test_every_representation_preserves_the_original_13_values) ... ok
+test_explicit_masks_are_identical_and_sparse_blocks_are_disabled (test_paper3_direction_a_refinement.AdditiveRepresentationTests.test_explicit_masks_are_identical_and_sparse_blocks_are_disabled) ... ok
+test_permutation_preserves_base_availability_marginals_and_composition (test_paper3_direction_a_refinement.AdditiveRepresentationTests.test_permutation_preserves_base_availability_marginals_and_composition) ... ok
+test_same_support_requires_eligible_equal_patterns_in_both_visits (test_paper3_direction_a_refinement.AdditiveRepresentationTests.test_same_support_requires_eligible_equal_patterns_in_both_visits) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.019s
+
+OK

@@ -1,0 +1,19 @@
+{
+  "audit": {
+    "folds": 70,
+    "model_fits": 14280,
+    "prediction_vectors": 17080,
+    "scenarios": 14,
+    "threshold_fits": 2800
+  },
+  "files_sha256": {
+    "budget-metrics.csv": "a8e24ab7a69d9f9d79fbcb3709ff7257c0f4107a97854e1a8c404d2df2462ba6",
+    "metrics.json": "fbe7db8bed181b1b33f5025502357e2c2a709bebaadf3ffacb20a564de6739b9"
+  },
+  "finished_utc": "2026-11-30T16:15:41.267832+00:00",
+  "fit_receipt_sha256": "bc83ba7189043c1468fa61248c89708453cf4c5827a6630e725f998974032179",
+  "protocol_sha256": "b33bdb772e3f2512643e311f681fade3e61a8e853540d84065a9a5a5566e3342",
+  "run_id": "paper3-budgeted-transfer-rq1-20261130T155743Z",
+  "started_utc": "2026-11-30T16:15:25.536802+00:00",
+  "status": "completed_development_rq1"
+}

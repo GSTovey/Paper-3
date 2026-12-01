@@ -1,0 +1,7752 @@
+{
+  "allowed_pairs_sha256": "1b0f4d9b4bb2872184df56084759a3a7d04cc67aed43c60bb68fefa9dac494ba",
+  "cells": {
+    "chicago/ss/W1/c2-pure-w1": {
+      "candidates": {
+        "pure": 694,
+        "top": 61
+      },
+      "endpoint_configurations": 1,
+      "pair_statuses": {
+        "included": 106,
+        "mate_or_self_ineligible": 16,
+        "not_one_run_per_class": 633
+      },
+      "pairs_by_fold": [
+        13,
+        12,
+        11,
+        12,
+        5
+      ],
+      "reused_pairs": 0,
+      "sites_by_fold": [
+        12,
+        11,
+        10,
+        12,
+        5
+      ],
+      "statuses": {
+        "eligible": 678,
+        "site_outside_frozen_development_or_ambiguous": 77
+      }
+    },
+    "chicago/ss/W1/d1-formal-20261104": {
+      "candidates": {
+        "pure": 225,
+        "top": 184
+      },
+      "endpoint_configurations": 1,
+      "pair_statuses": {
+        "included": 330,
+        "mate_or_self_ineligible": 18,
+        "not_one_run_per_class": 61
+      },
+      "pairs_by_fold": [
+        36,
+        35,
+        29,
+        33,
+        32
+      ],
+      "reused_pairs": 0,
+      "sites_by_fold": [
+        17,
+        18,
+        14,
+        16,
+        19
+      ],
+      "statuses": {
+        "eligible": 386,
+        "site_outside_frozen_development_or_ambiguous": 23
+      }
+    },
+    "chicago/ss/W2/c2-w2-site-coverage": {
+      "candidates": {
+        "pure": 20,
+        "top": 20
+      },
+      "endpoint_configurations": 1,
+      "pair_statuses": {
+        "included": 40
+      },
+      "pairs_by_fold": [
+        4,
+        4,
+        4,
+        5,
+        3
+      ],
+      "reused_pairs": 4,
+      "sites_by_fold": [
+        4,
+        4,
+        4,
+        5,
+        3
+      ],
+      "statuses": {
+        "eligible": 40
+      }
+    },
+    "chicago/ss/W4m/c5-workload-train": {
+      "candidates": {
+        "pure": 34,
+        "top": 34
+      },
+      "endpoint_configurations": 1,
+      "pair_statuses": {
+        "included": 68
+      },
+      "pairs_by_fold": [
+        7,
+        7,
+        6,
+        7,
+        7
+      ],
+      "reused_pairs": 0,
+      "sites_by_fold": [
+        7,
+        7,
+        6,
+        7,
+        7
+      ],
+      "statuses": {
+        "eligible": 68
+      }
+    },
+    "chicago/trojan/W1/c2-pure-w1": {
+      "candidates": {
+        "pure": 694,
+        "top": 58
+      },
+      "endpoint_configurations": 1,
+      "pair_statuses": {
+        "included": 94,
+        "mate_or_self_ineligible": 22,
+        "not_one_run_per_class": 636
+      },
+      "pairs_by_fold": [
+        12,
+        11,
+        7,
+        7,
+        10
+      ],
+      "reused_pairs": 0,
+      "sites_by_fold": [
+        12,
+        11,
+        7,
+        7,
+        7
+      ],
+      "statuses": {
+        "eligible": 671,
+        "site_outside_frozen_development_or_ambiguous": 81
+      }
+    },
+    "chicago/trojan/W1/d1-formal-20261104": {
+      "candidates": {
+        "pure": 225,
+        "top": 184
+      },
+      "endpoint_configurations": 1,
+      "pair_statuses": {
+        "included": 334,
+        "mate_or_self_ineligible": 20,
+        "not_one_run_per_class": 55
+      },
+      "pairs_by_fold": [
+        36,
+        35,
+        32,
+        33,
+        31
+      ],
+      "reused_pairs": 0,
+      "sites_by_fold": [
+        18,
+        18,
+        15,
+        16,
+        18
+      ],
+      "statuses": {
+        "eligible": 386,
+        "site_outside_frozen_development_or_ambiguous": 23
+      }
+    },
+    "chicago/trojan/W2/c2-w2-site-coverage": {
+      "candidates": {
+        "pure": 20,
+        "top": 20
+      },
+      "endpoint_configurations": 1,
+      "pair_statuses": {
+        "included": 40
+      },
+      "pairs_by_fold": [
+        4,
+        5,
+        3,
+        5,
+        3
+      ],
+      "reused_pairs": 3,
+      "sites_by_fold": [
+        4,
+        5,
+        3,
+        5,
+        3
+      ],
+      "statuses": {
+        "eligible": 40
+      }
+    },
+    "chicago/trojan/W4m/c5-workload-train": {
+      "candidates": {
+        "pure": 33,
+        "top": 33
+      },
+      "endpoint_configurations": 1,
+      "pair_statuses": {
+        "included": 66
+      },
+      "pairs_by_fold": [
+        6,
+        7,
+        7,
+        6,
+        7
+      ],
+      "reused_pairs": 0,
+      "sites_by_fold": [
+        6,
+        7,
+        7,
+        6,
+        7
+      ],
+      "statuses": {
+        "eligible": 66
+      }
+    },
+    "chicago/vless/W1/c2-pure-w1": {
+      "candidates": {
+        "pure": 694,
+        "top": 60
+      },
+      "endpoint_configurations": 1,
+      "pair_statuses": {
+        "included": 110,
+        "mate_or_self_ineligible": 10,
+        "not_one_run_per_class": 634
+      },
+      "pairs_by_fold": [
+        16,
+        8,
+        9,
+        8,
+        14
+      ],
+      "reused_pairs": 0,
+      "sites_by_fold": [
+        13,
+        8,
+        9,
+        7,
+        12
+      ],
+      "statuses": {
+        "eligible": 679,
+        "site_outside_frozen_development_or_ambiguous": 75
+      }
+    },
+    "chicago/vless/W1/d1-formal-20261104": {
+      "candidates": {
+        "pure": 226,
+        "top": 183
+      },
+      "endpoint_configurations": 1,
+      "pair_statuses": {
+        "included": 326,
+        "mate_or_self_ineligible": 28,
+        "not_one_run_per_class": 55
+      },
+      "pairs_by_fold": [
+        35,
+        34,
+        33,
+        32,
+        29
+      ],
+      "reused_pairs": 0,
+      "sites_by_fold": [
+        16,
+        18,
+        15,
+        16,
+        20
+      ],
+      "statuses": {
+        "eligible": 381,
+        "site_outside_frozen_development_or_ambiguous": 28
+      }
+    },
+    "chicago/vless/W2/c2-w2-site-coverage": {
+      "candidates": {
+        "pure": 20,
+        "top": 20
+      },
+      "endpoint_configurations": 1,
+      "pair_statuses": {
+        "included": 40
+      },
+      "pairs_by_fold": [
+        4,
+        4,
+        5,
+        4,
+        3
+      ],
+      "reused_pairs": 3,
+      "sites_by_fold": [
+        4,
+        4,
+        5,
+        4,
+        3
+      ],
+      "statuses": {
+        "eligible": 40
+      }
+    },
+    "chicago/vless/W4m/c5-workload-train": {
+      "candidates": {
+        "pure": 33,
+        "top": 33
+      },
+      "endpoint_configurations": 1,
+      "pair_statuses": {
+        "included": 66
+      },
+      "pairs_by_fold": [
+        7,
+        6,
+        7,
+        7,
+        6
+      ],
+      "reused_pairs": 0,
+      "sites_by_fold": [
+        7,
+        6,
+        7,
+        7,
+        6
+      ],
+      "statuses": {
+        "eligible": 66
+      }
+    },
+    "chicago/vmess/W1/c2-pure-w1": {
+      "candidates": {
+        "pure": 694,
+        "top": 56
+      },
+      "endpoint_configurations": 1,
+      "pair_statuses": {
+        "included": 104,
+        "mate_or_self_ineligible": 8,
+        "not_one_run_per_class": 638
+      },
+      "pairs_by_fold": [
+        11,
+        8,
+        16,
+        6,
+        11
+      ],
+      "reused_pairs": 0,
+      "sites_by_fold": [
+        9,
+        8,
+        16,
+        6,
+        11
+      ],
+      "statuses": {
+        "eligible": 677,
+        "site_outside_frozen_development_or_ambiguous": 73
+      }
+    },
+    "chicago/vmess/W1/d1-formal-20261104": {
+      "candidates": {
+        "pure": 229,
+        "top": 171
+      },
+      "endpoint_configurations": 1,
+      "pair_statuses": {
+        "included": 312,
+        "mate_or_self_ineligible": 20,
+        "not_one_run_per_class": 68
+      },
+      "pairs_by_fold": [
+        36,
+        33,
+        35,
+        26,
+        26
+      ],
+      "reused_pairs": 0,
+      "sites_by_fold": [
+        17,
+        17,
+        15,
+        15,
+        17
+      ],
+      "statuses": {
+        "eligible": 377,
+        "site_outside_frozen_development_or_ambiguous": 23
+      }
+    },
+    "chicago/vmess/W2/c2-w2-site-coverage": {
+      "candidates": {
+        "pure": 20,
+        "top": 20
+      },
+      "endpoint_configurations": 1,
+      "pair_statuses": {
+        "included": 40
+      },
+      "pairs_by_fold": [
+        5,
+        3,
+        4,
+        5,
+        3
+      ],
+      "reused_pairs": 3,
+      "sites_by_fold": [
+        5,
+        3,
+        4,
+        5,
+        3
+      ],
+      "statuses": {
+        "eligible": 40
+      }
+    },
+    "chicago/vmess/W4m/c5-workload-train": {
+      "candidates": {
+        "pure": 34,
+        "top": 34
+      },
+      "endpoint_configurations": 1,
+      "pair_statuses": {
+        "included": 68
+      },
+      "pairs_by_fold": [
+        7,
+        7,
+        6,
+        7,
+        7
+      ],
+      "reused_pairs": 0,
+      "sites_by_fold": [
+        7,
+        7,
+        6,
+        7,
+        7
+      ],
+      "statuses": {
+        "eligible": 68
+      }
+    },
+    "singapore/ss/W1/c2-pure-w1": {
+      "candidates": {
+        "pure": 694,
+        "top": 64
+      },
+      "endpoint_configurations": 1,
+      "pair_statuses": {
+        "included": 110,
+        "mate_or_self_ineligible": 16,
+        "not_one_run_per_class": 630,
+        "pair_conditions_differ": 2
+      },
+      "pairs_by_fold": [
+        13,
+        12,
+        11,
+        13,
+        6
+      ],
+      "reused_pairs": 0,
+      "sites_by_fold": [
+        12,
+        11,
+        11,
+        13,
+        6
+      ],
+      "statuses": {
+        "eligible": 682,
+        "site_outside_frozen_development_or_ambiguous": 76
+      }
+    },
+    "singapore/ss/W2/c2-w2-site-coverage": {
+      "candidates": {
+        "pure": 20,
+        "top": 20
+      },
+      "endpoint_configurations": 1,
+      "pair_statuses": {
+        "included": 40
+      },
+      "pairs_by_fold": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "reused_pairs": 2,
+      "sites_by_fold": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "statuses": {
+        "eligible": 40
+      }
+    },
+    "singapore/ss/W4m/c5-workload-train": {
+      "candidates": {
+        "pure": 33,
+        "top": 33
+      },
+      "endpoint_configurations": 1,
+      "pair_statuses": {
+        "included": 66
+      },
+      "pairs_by_fold": [
+        6,
+        7,
+        7,
+        6,
+        7
+      ],
+      "reused_pairs": 0,
+      "sites_by_fold": [
+        6,
+        7,
+        7,
+        6,
+        7
+      ],
+      "statuses": {
+        "eligible": 66
+      }
+    },
+    "singapore/trojan/W1/c2-pure-w1": {
+      "candidates": {
+        "pure": 694,
+        "top": 56
+      },
+      "endpoint_configurations": 1,
+      "pair_statuses": {
+        "included": 94,
+        "mate_or_self_ineligible": 18,
+        "not_one_run_per_class": 638
+      },
+      "pairs_by_fold": [
+        13,
+        11,
+        7,
+        6,
+        10
+      ],
+      "reused_pairs": 0,
+      "sites_by_fold": [
+        13,
+        11,
+        7,
+        6,
+        7
+      ],
+      "statuses": {
+        "eligible": 673,
+        "site_outside_frozen_development_or_ambiguous": 77
+      }
+    },
+    "singapore/trojan/W2/c2-w2-site-coverage": {
+      "candidates": {
+        "pure": 20,
+        "top": 20
+      },
+      "endpoint_configurations": 1,
+      "pair_statuses": {
+        "included": 40
+      },
+      "pairs_by_fold": [
+        4,
+        3,
+        5,
+        3,
+        5
+      ],
+      "reused_pairs": 2,
+      "sites_by_fold": [
+        4,
+        3,
+        5,
+        3,
+        5
+      ],
+      "statuses": {
+        "eligible": 40
+      }
+    },
+    "singapore/trojan/W4m/c5-workload-train": {
+      "candidates": {
+        "pure": 33,
+        "top": 33
+      },
+      "endpoint_configurations": 1,
+      "pair_statuses": {
+        "included": 66
+      },
+      "pairs_by_fold": [
+        7,
+        6,
+        7,
+        7,
+        6
+      ],
+      "reused_pairs": 0,
+      "sites_by_fold": [
+        7,
+        6,
+        7,
+        7,
+        6
+      ],
+      "statuses": {
+        "eligible": 66
+      }
+    },
+    "singapore/vless/W1/c2-pure-w1": {
+      "candidates": {
+        "pure": 694,
+        "top": 58
+      },
+      "endpoint_configurations": 1,
+      "pair_statuses": {
+        "included": 104,
+        "mate_or_self_ineligible": 12,
+        "not_one_run_per_class": 636
+      },
+      "pairs_by_fold": [
+        13,
+        8,
+        9,
+        8,
+        14
+      ],
+      "reused_pairs": 0,
+      "sites_by_fold": [
+        12,
+        8,
+        9,
+        7,
+        12
+      ],
+      "statuses": {
+        "eligible": 678,
+        "site_outside_frozen_development_or_ambiguous": 74
+      }
+    },
+    "singapore/vless/W2/c2-w2-site-coverage": {
+      "candidates": {
+        "pure": 20,
+        "top": 20
+      },
+      "endpoint_configurations": 1,
+      "pair_statuses": {
+        "included": 40
+      },
+      "pairs_by_fold": [
+        3,
+        4,
+        4,
+        5,
+        4
+      ],
+      "reused_pairs": 3,
+      "sites_by_fold": [
+        3,
+        4,
+        4,
+        5,
+        4
+      ],
+      "statuses": {
+        "eligible": 40
+      }
+    },
+    "singapore/vless/W4m/c5-workload-train": {
+      "candidates": {
+        "pure": 32,
+        "top": 33
+      },
+      "endpoint_configurations": 1,
+      "pair_statuses": {
+        "included": 64,
+        "not_one_run_per_class": 1
+      },
+      "pairs_by_fold": [
+        7,
+        7,
+        5,
+        7,
+        6
+      ],
+      "reused_pairs": 0,
+      "sites_by_fold": [
+        7,
+        7,
+        5,
+        7,
+        6
+      ],
+      "statuses": {
+        "eligible": 65
+      }
+    },
+    "singapore/vmess/W1/c2-pure-w1": {
+      "candidates": {
+        "pure": 694,
+        "top": 55
+      },
+      "endpoint_configurations": 1,
+      "pair_statuses": {
+        "included": 100,
+        "mate_or_self_ineligible": 10,
+        "not_one_run_per_class": 639
+      },
+      "pairs_by_fold": [
+        11,
+        8,
+        15,
+        6,
+        10
+      ],
+      "reused_pairs": 0,
+      "sites_by_fold": [
+        8,
+        8,
+        15,
+        6,
+        10
+      ],
+      "statuses": {
+        "eligible": 676,
+        "site_outside_frozen_development_or_ambiguous": 73
+      }
+    },
+    "singapore/vmess/W2/c2-w2-site-coverage": {
+      "candidates": {
+        "pure": 20,
+        "top": 20
+      },
+      "endpoint_configurations": 1,
+      "pair_statuses": {
+        "included": 40
+      },
+      "pairs_by_fold": [
+        3,
+        5,
+        4,
+        4,
+        4
+      ],
+      "reused_pairs": 4,
+      "sites_by_fold": [
+        3,
+        5,
+        4,
+        4,
+        4
+      ],
+      "statuses": {
+        "eligible": 40
+      }
+    },
+    "singapore/vmess/W4m/c5-workload-train": {
+      "candidates": {
+        "pure": 33,
+        "top": 33
+      },
+      "endpoint_configurations": 1,
+      "pair_statuses": {
+        "included": 66
+      },
+      "pairs_by_fold": [
+        6,
+        7,
+        7,
+        6,
+        7
+      ],
+      "reused_pairs": 0,
+      "sites_by_fold": [
+        6,
+        7,
+        7,
+        6,
+        7
+      ],
+      "statuses": {
+        "eligible": 66
+      }
+    },
+    "tokyo/ss/W1/c2-pure-w1": {
+      "candidates": {
+        "pure": 694,
+        "top": 64
+      },
+      "endpoint_configurations": 1,
+      "pair_statuses": {
+        "included": 112,
+        "mate_or_self_ineligible": 16,
+        "not_one_run_per_class": 630
+      },
+      "pairs_by_fold": [
+        13,
+        12,
+        12,
+        13,
+        6
+      ],
+      "reused_pairs": 0,
+      "sites_by_fold": [
+        12,
+        11,
+        11,
+        13,
+        6
+      ],
+      "statuses": {
+        "eligible": 680,
+        "site_outside_frozen_development_or_ambiguous": 78
+      }
+    },
+    "tokyo/ss/W2/c2-w2-site-coverage": {
+      "candidates": {
+        "pure": 19,
+        "top": 19
+      },
+      "endpoint_configurations": 1,
+      "pair_statuses": {
+        "included": 38
+      },
+      "pairs_by_fold": [
+        4,
+        4,
+        3,
+        3,
+        5
+      ],
+      "reused_pairs": 2,
+      "sites_by_fold": [
+        4,
+        4,
+        3,
+        3,
+        5
+      ],
+      "statuses": {
+        "eligible": 38
+      }
+    },
+    "tokyo/ss/W4m/c5-workload-train": {
+      "candidates": {
+        "pure": 33,
+        "top": 33
+      },
+      "endpoint_configurations": 1,
+      "pair_statuses": {
+        "included": 66
+      },
+      "pairs_by_fold": [
+        7,
+        6,
+        7,
+        7,
+        6
+      ],
+      "reused_pairs": 0,
+      "sites_by_fold": [
+        7,
+        6,
+        7,
+        7,
+        6
+      ],
+      "statuses": {
+        "eligible": 66
+      }
+    },
+    "tokyo/trojan/W1/c2-pure-w1": {
+      "candidates": {
+        "pure": 694,
+        "top": 56
+      },
+      "endpoint_configurations": 1,
+      "pair_statuses": {
+        "included": 94,
+        "mate_or_self_ineligible": 18,
+        "not_one_run_per_class": 638
+      },
+      "pairs_by_fold": [
+        13,
+        11,
+        7,
+        6,
+        10
+      ],
+      "reused_pairs": 0,
+      "sites_by_fold": [
+        13,
+        11,
+        7,
+        6,
+        7
+      ],
+      "statuses": {
+        "eligible": 671,
+        "site_outside_frozen_development_or_ambiguous": 79
+      }
+    },
+    "tokyo/trojan/W2/c2-w2-site-coverage": {
+      "candidates": {
+        "pure": 19,
+        "top": 19
+      },
+      "endpoint_configurations": 1,
+      "pair_statuses": {
+        "included": 38
+      },
+      "pairs_by_fold": [
+        4,
+        4,
+        4,
+        4,
+        3
+      ],
+      "reused_pairs": 3,
+      "sites_by_fold": [
+        4,
+        4,
+        4,
+        4,
+        3
+      ],
+      "statuses": {
+        "eligible": 38
+      }
+    },
+    "tokyo/trojan/W4m/c5-workload-train": {
+      "candidates": {
+        "pure": 34,
+        "top": 34
+      },
+      "endpoint_configurations": 1,
+      "pair_statuses": {
+        "included": 68
+      },
+      "pairs_by_fold": [
+        7,
+        7,
+        6,
+        7,
+        7
+      ],
+      "reused_pairs": 0,
+      "sites_by_fold": [
+        7,
+        7,
+        6,
+        7,
+        7
+      ],
+      "statuses": {
+        "eligible": 68
+      }
+    },
+    "tokyo/vless/W1/c2-pure-w1": {
+      "candidates": {
+        "pure": 694,
+        "top": 57
+      },
+      "endpoint_configurations": 1,
+      "pair_statuses": {
+        "included": 100,
+        "mate_or_self_ineligible": 12,
+        "not_one_run_per_class": 637,
+        "pair_conditions_differ": 2
+      },
+      "pairs_by_fold": [
+        14,
+        7,
+        9,
+        7,
+        13
+      ],
+      "reused_pairs": 0,
+      "sites_by_fold": [
+        11,
+        7,
+        9,
+        6,
+        11
+      ],
+      "statuses": {
+        "eligible": 675,
+        "site_outside_frozen_development_or_ambiguous": 76
+      }
+    },
+    "tokyo/vless/W2/c2-w2-site-coverage": {
+      "candidates": {
+        "pure": 20,
+        "top": 20
+      },
+      "endpoint_configurations": 1,
+      "pair_statuses": {
+        "included": 40
+      },
+      "pairs_by_fold": [
+        5,
+        4,
+        3,
+        3,
+        5
+      ],
+      "reused_pairs": 2,
+      "sites_by_fold": [
+        5,
+        4,
+        3,
+        3,
+        5
+      ],
+      "statuses": {
+        "eligible": 40
+      }
+    },
+    "tokyo/vless/W4m/c5-workload-train": {
+      "candidates": {
+        "pure": 33,
+        "top": 33
+      },
+      "endpoint_configurations": 1,
+      "pair_statuses": {
+        "included": 66
+      },
+      "pairs_by_fold": [
+        6,
+        7,
+        7,
+        6,
+        7
+      ],
+      "reused_pairs": 0,
+      "sites_by_fold": [
+        6,
+        7,
+        7,
+        6,
+        7
+      ],
+      "statuses": {
+        "eligible": 66
+      }
+    },
+    "tokyo/vmess/W1/c2-pure-w1": {
+      "candidates": {
+        "pure": 694,
+        "top": 56
+      },
+      "endpoint_configurations": 1,
+      "pair_statuses": {
+        "included": 104,
+        "mate_or_self_ineligible": 8,
+        "not_one_run_per_class": 638
+      },
+      "pairs_by_fold": [
+        11,
+        8,
+        16,
+        7,
+        10
+      ],
+      "reused_pairs": 0,
+      "sites_by_fold": [
+        8,
+        8,
+        16,
+        7,
+        10
+      ],
+      "statuses": {
+        "eligible": 676,
+        "site_outside_frozen_development_or_ambiguous": 74
+      }
+    },
+    "tokyo/vmess/W2/c2-w2-site-coverage": {
+      "candidates": {
+        "pure": 18,
+        "top": 18
+      },
+      "endpoint_configurations": 1,
+      "pair_statuses": {
+        "included": 36
+      },
+      "pairs_by_fold": [
+        4,
+        3,
+        4,
+        3,
+        4
+      ],
+      "reused_pairs": 1,
+      "sites_by_fold": [
+        4,
+        3,
+        4,
+        3,
+        4
+      ],
+      "statuses": {
+        "eligible": 36
+      }
+    },
+    "tokyo/vmess/W4m/c5-workload-train": {
+      "candidates": {
+        "pure": 33,
+        "top": 32
+      },
+      "endpoint_configurations": 1,
+      "pair_statuses": {
+        "included": 64,
+        "not_one_run_per_class": 1
+      },
+      "pairs_by_fold": [
+        7,
+        6,
+        6,
+        7,
+        6
+      ],
+      "reused_pairs": 0,
+      "sites_by_fold": [
+        7,
+        6,
+        6,
+        7,
+        6
+      ],
+      "statuses": {
+        "eligible": 65
+      }
+    }
+  },
+  "finished_utc": "2026-11-30T16:10:47.449903+00:00",
+  "frozen_registry_noncanonical_entries": [
+    "github.io",
+    "64.176.214.176",
+    "us.com",
+    "blogspot.com"
+  ],
+  "frozen_registry_sites": 469,
+  "input_sha256": {
+    "Tor_crawl/code/paper3_supplement_sites.py": "c8de2a367c2a16ae622acd0ba7d74ad71d56c16a6c1a0b43b5885ee1a5350a97",
+    "Tor_crawl/data/recapture-v3/c2-w2-site-coverage/metadata/accepted_w2_cohort.json": "3c1858c79dd6a26845cad936b3ae75c75daba03a7d631fc417308fce8cc5ec27",
+    "Tor_crawl/data/recapture-v3/c5-workload-train/metadata/accepted_capture_manifest.json": "45ff9f33a83439a55a6083ca4dbf96da45bda1dff5f91855778e3955e718c5d1",
+    "Tor_crawl/data/recapture-v3/c5-workload-train/registry/development_sites.json": "eb01e88ed8a3500c30357363d130441fb58d072c7670457dab9fde72abf2c21a",
+    "Tor_crawl/data/recapture-v3/registry/site_sources/public_suffix_list.dat": "019fcc1daca33416846853ee1f3b99ea6cc6f03388ecd4ce3e5317039bcfd004",
+    "paper3/data/results/main-experiments/paper3-m0-20261112/task_manifest.jsonl": "d5a031bfe8107ea5a8ab5247ab6fd09c42689047f286f000f90e016d2ca90370"
+  },
+  "overlaps": [
+    {
+      "left": "chicago/ss/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "right": "chicago/ss/W1/d1-formal-20261104",
+      "right_pairs_by_fold": [
+        6,
+        0,
+        0,
+        0,
+        2
+      ],
+      "same_endpoint_shared_sites": 2,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "left": "chicago/ss/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        2,
+        0,
+        2,
+        0,
+        0
+      ],
+      "right": "chicago/ss/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        2,
+        0,
+        2,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 4,
+      "shared_sites_by_fold": [
+        2,
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "chicago/ss/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        2,
+        2,
+        3,
+        1,
+        0
+      ],
+      "right": "chicago/ss/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        2,
+        2,
+        2,
+        1,
+        0
+      ],
+      "same_endpoint_shared_sites": 7,
+      "shared_sites_by_fold": [
+        2,
+        2,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "left": "chicago/ss/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        4,
+        3,
+        2,
+        2,
+        2
+      ],
+      "right": "chicago/trojan/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        4,
+        3,
+        2,
+        2,
+        4
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        4,
+        3,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "left": "chicago/ss/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "right": "chicago/trojan/W1/d1-formal-20261104",
+      "right_pairs_by_fold": [
+        6,
+        0,
+        0,
+        0,
+        2
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "left": "chicago/ss/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        1,
+        0,
+        2,
+        1,
+        0
+      ],
+      "right": "chicago/trojan/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        1,
+        0,
+        2,
+        1,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "left": "chicago/ss/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "right": "chicago/trojan/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "chicago/ss/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        4,
+        3,
+        2,
+        2,
+        2
+      ],
+      "right": "chicago/vless/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        7,
+        3,
+        2,
+        3,
+        2
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        4,
+        3,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "left": "chicago/ss/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "right": "chicago/vless/W1/d1-formal-20261104",
+      "right_pairs_by_fold": [
+        6,
+        0,
+        0,
+        0,
+        2
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "left": "chicago/ss/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        1,
+        2,
+        0,
+        1,
+        0
+      ],
+      "right": "chicago/vless/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        1,
+        2,
+        0,
+        1,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        2,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "left": "chicago/ss/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        0,
+        1,
+        1,
+        0,
+        2
+      ],
+      "right": "chicago/vless/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        0,
+        1,
+        1,
+        0,
+        2
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        1,
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "left": "chicago/ss/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        4,
+        1,
+        6,
+        1,
+        0
+      ],
+      "right": "chicago/vmess/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        5,
+        1,
+        5,
+        1,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        4,
+        1,
+        5,
+        1,
+        0
+      ]
+    },
+    {
+      "left": "chicago/ss/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "right": "chicago/vmess/W1/d1-formal-20261104",
+      "right_pairs_by_fold": [
+        5,
+        0,
+        0,
+        0,
+        2
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "left": "chicago/ss/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        2,
+        0,
+        2,
+        1,
+        0
+      ],
+      "right": "chicago/vmess/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        2,
+        0,
+        2,
+        1,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        0,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "left": "chicago/ss/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        2,
+        2,
+        3,
+        1,
+        0
+      ],
+      "right": "chicago/vmess/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        2,
+        2,
+        2,
+        1,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        2,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "left": "chicago/ss/W1/d1-formal-20261104",
+      "left_pairs_by_fold": [
+        2,
+        2,
+        0,
+        8,
+        4
+      ],
+      "right": "chicago/ss/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        1,
+        1,
+        0,
+        2,
+        2
+      ],
+      "same_endpoint_shared_sites": 6,
+      "shared_sites_by_fold": [
+        1,
+        1,
+        0,
+        2,
+        2
+      ]
+    },
+    {
+      "left": "chicago/ss/W1/d1-formal-20261104",
+      "left_pairs_by_fold": [
+        3,
+        6,
+        2,
+        4,
+        4
+      ],
+      "right": "chicago/ss/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        2,
+        3,
+        1,
+        1,
+        2
+      ],
+      "same_endpoint_shared_sites": 9,
+      "shared_sites_by_fold": [
+        2,
+        3,
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "left": "chicago/ss/W1/d1-formal-20261104",
+      "left_pairs_by_fold": [
+        6,
+        0,
+        0,
+        0,
+        2
+      ],
+      "right": "chicago/trojan/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        1,
+        0,
+        0,
+        0,
+        3
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "left": "chicago/ss/W1/d1-formal-20261104",
+      "left_pairs_by_fold": [
+        36,
+        35,
+        29,
+        33,
+        29
+      ],
+      "right": "chicago/trojan/W1/d1-formal-20261104",
+      "right_pairs_by_fold": [
+        35,
+        35,
+        31,
+        33,
+        30
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        17,
+        18,
+        14,
+        16,
+        17
+      ]
+    },
+    {
+      "left": "chicago/ss/W1/d1-formal-20261104",
+      "left_pairs_by_fold": [
+        2,
+        2,
+        0,
+        8,
+        4
+      ],
+      "right": "chicago/trojan/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        1,
+        1,
+        0,
+        2,
+        2
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        1,
+        0,
+        2,
+        2
+      ]
+    },
+    {
+      "left": "chicago/ss/W1/d1-formal-20261104",
+      "left_pairs_by_fold": [
+        6,
+        8,
+        5,
+        3,
+        2
+      ],
+      "right": "chicago/trojan/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        2,
+        4,
+        2,
+        2,
+        1
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        4,
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "left": "chicago/ss/W1/d1-formal-20261104",
+      "left_pairs_by_fold": [
+        7,
+        0,
+        0,
+        0,
+        2
+      ],
+      "right": "chicago/vless/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        5,
+        0,
+        0,
+        0,
+        1
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "left": "chicago/ss/W1/d1-formal-20261104",
+      "left_pairs_by_fold": [
+        35,
+        35,
+        29,
+        32,
+        31
+      ],
+      "right": "chicago/vless/W1/d1-formal-20261104",
+      "right_pairs_by_fold": [
+        35,
+        34,
+        31,
+        31,
+        27
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        16,
+        18,
+        14,
+        15,
+        18
+      ]
+    },
+    {
+      "left": "chicago/ss/W1/d1-formal-20261104",
+      "left_pairs_by_fold": [
+        0,
+        0,
+        1,
+        1,
+        4
+      ],
+      "right": "chicago/vless/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        0,
+        0,
+        1,
+        1,
+        2
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        0,
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "left": "chicago/ss/W1/d1-formal-20261104",
+      "left_pairs_by_fold": [
+        2,
+        3,
+        0,
+        6,
+        2
+      ],
+      "right": "chicago/vless/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        1,
+        2,
+        0,
+        2,
+        2
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        2,
+        0,
+        2,
+        2
+      ]
+    },
+    {
+      "left": "chicago/ss/W1/d1-formal-20261104",
+      "left_pairs_by_fold": [
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right": "chicago/vmess/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "chicago/ss/W1/d1-formal-20261104",
+      "left_pairs_by_fold": [
+        35,
+        33,
+        29,
+        31,
+        29
+      ],
+      "right": "chicago/vmess/W1/d1-formal-20261104",
+      "right_pairs_by_fold": [
+        35,
+        33,
+        33,
+        26,
+        26
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        16,
+        17,
+        14,
+        15,
+        17
+      ]
+    },
+    {
+      "left": "chicago/ss/W1/d1-formal-20261104",
+      "left_pairs_by_fold": [
+        4,
+        2,
+        0,
+        8,
+        4
+      ],
+      "right": "chicago/vmess/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        2,
+        1,
+        0,
+        2,
+        2
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        1,
+        0,
+        2,
+        2
+      ]
+    },
+    {
+      "left": "chicago/ss/W1/d1-formal-20261104",
+      "left_pairs_by_fold": [
+        3,
+        6,
+        2,
+        4,
+        4
+      ],
+      "right": "chicago/vmess/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        2,
+        3,
+        1,
+        1,
+        2
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        3,
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "left": "chicago/ss/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        2
+      ],
+      "right": "chicago/ss/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        2
+      ],
+      "same_endpoint_shared_sites": 4,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "left": "chicago/ss/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "right": "chicago/trojan/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "chicago/ss/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        1,
+        1,
+        0,
+        2,
+        2
+      ],
+      "right": "chicago/trojan/W1/d1-formal-20261104",
+      "right_pairs_by_fold": [
+        2,
+        2,
+        0,
+        7,
+        4
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        1,
+        0,
+        2,
+        2
+      ]
+    },
+    {
+      "left": "chicago/ss/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        3,
+        4,
+        3,
+        4,
+        3
+      ],
+      "right": "chicago/trojan/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        3,
+        4,
+        3,
+        4,
+        3
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        3,
+        4,
+        3,
+        4,
+        3
+      ]
+    },
+    {
+      "left": "chicago/ss/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "right": "chicago/trojan/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "chicago/ss/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        1,
+        1,
+        2,
+        0,
+        0
+      ],
+      "right": "chicago/vless/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        1,
+        1,
+        2,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        1,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "chicago/ss/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        1,
+        1,
+        0,
+        2,
+        2
+      ],
+      "right": "chicago/vless/W1/d1-formal-20261104",
+      "right_pairs_by_fold": [
+        2,
+        2,
+        0,
+        7,
+        2
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        1,
+        0,
+        2,
+        2
+      ]
+    },
+    {
+      "left": "chicago/ss/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        0,
+        1,
+        1,
+        1,
+        3
+      ],
+      "right": "chicago/vless/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        0,
+        1,
+        1,
+        1,
+        3
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        1,
+        1,
+        1,
+        3
+      ]
+    },
+    {
+      "left": "chicago/ss/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        0,
+        1,
+        1,
+        3,
+        0
+      ],
+      "right": "chicago/vless/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        0,
+        1,
+        1,
+        3,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        1,
+        1,
+        3,
+        0
+      ]
+    },
+    {
+      "left": "chicago/ss/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        1,
+        0,
+        2,
+        1,
+        0
+      ],
+      "right": "chicago/vmess/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        1,
+        0,
+        2,
+        1,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "left": "chicago/ss/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        1,
+        1,
+        0,
+        2,
+        2
+      ],
+      "right": "chicago/vmess/W1/d1-formal-20261104",
+      "right_pairs_by_fold": [
+        2,
+        2,
+        0,
+        5,
+        4
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        1,
+        0,
+        2,
+        2
+      ]
+    },
+    {
+      "left": "chicago/ss/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        4,
+        3,
+        4,
+        4,
+        3
+      ],
+      "right": "chicago/vmess/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        4,
+        3,
+        4,
+        4,
+        3
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        4,
+        3,
+        4,
+        4,
+        3
+      ]
+    },
+    {
+      "left": "chicago/ss/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        2
+      ],
+      "right": "chicago/vmess/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        2
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "left": "chicago/ss/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        1,
+        2,
+        1,
+        1,
+        0
+      ],
+      "right": "chicago/trojan/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        1,
+        2,
+        1,
+        1,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        2,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "left": "chicago/ss/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        2,
+        3,
+        1,
+        1,
+        2
+      ],
+      "right": "chicago/trojan/W1/d1-formal-20261104",
+      "right_pairs_by_fold": [
+        4,
+        6,
+        2,
+        3,
+        3
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        3,
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "left": "chicago/ss/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        2
+      ],
+      "right": "chicago/trojan/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        2
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "left": "chicago/ss/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right": "chicago/trojan/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "chicago/ss/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        0,
+        2,
+        1,
+        1,
+        2
+      ],
+      "right": "chicago/vless/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        0,
+        2,
+        1,
+        1,
+        2
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        2,
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "left": "chicago/ss/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        2,
+        3,
+        1,
+        1,
+        2
+      ],
+      "right": "chicago/vless/W1/d1-formal-20261104",
+      "right_pairs_by_fold": [
+        4,
+        6,
+        2,
+        4,
+        2
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        3,
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "left": "chicago/ss/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        0,
+        2,
+        0,
+        0,
+        2
+      ],
+      "right": "chicago/vless/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        0,
+        2,
+        0,
+        0,
+        2
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        2,
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "left": "chicago/ss/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right": "chicago/vless/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "chicago/ss/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        1,
+        0,
+        2,
+        0,
+        1
+      ],
+      "right": "chicago/vmess/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        1,
+        0,
+        2,
+        0,
+        1
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "left": "chicago/ss/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        2,
+        3,
+        1,
+        1,
+        2
+      ],
+      "right": "chicago/vmess/W1/d1-formal-20261104",
+      "right_pairs_by_fold": [
+        4,
+        5,
+        2,
+        2,
+        4
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        3,
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "left": "chicago/ss/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        2
+      ],
+      "right": "chicago/vmess/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        2
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "left": "chicago/ss/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        7,
+        7,
+        6,
+        7,
+        7
+      ],
+      "right": "chicago/vmess/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        7,
+        7,
+        6,
+        7,
+        7
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        7,
+        7,
+        6,
+        7,
+        7
+      ]
+    },
+    {
+      "left": "chicago/trojan/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        1,
+        0,
+        0,
+        0,
+        3
+      ],
+      "right": "chicago/trojan/W1/d1-formal-20261104",
+      "right_pairs_by_fold": [
+        6,
+        0,
+        0,
+        0,
+        2
+      ],
+      "same_endpoint_shared_sites": 2,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "left": "chicago/trojan/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        1,
+        2,
+        1,
+        1,
+        0
+      ],
+      "right": "chicago/trojan/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        1,
+        2,
+        1,
+        1,
+        0
+      ],
+      "same_endpoint_shared_sites": 5,
+      "shared_sites_by_fold": [
+        1,
+        2,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "left": "chicago/trojan/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        2,
+        1,
+        0,
+        0,
+        1
+      ],
+      "right": "chicago/trojan/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        2,
+        1,
+        0,
+        0,
+        1
+      ],
+      "same_endpoint_shared_sites": 4,
+      "shared_sites_by_fold": [
+        2,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "left": "chicago/trojan/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        3,
+        3,
+        2,
+        2,
+        4
+      ],
+      "right": "chicago/vless/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        6,
+        3,
+        2,
+        2,
+        2
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        3,
+        3,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "left": "chicago/trojan/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        1,
+        0,
+        0,
+        0,
+        3
+      ],
+      "right": "chicago/vless/W1/d1-formal-20261104",
+      "right_pairs_by_fold": [
+        6,
+        0,
+        0,
+        0,
+        2
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "left": "chicago/trojan/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        2,
+        1,
+        0,
+        1,
+        0
+      ],
+      "right": "chicago/vless/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        2,
+        1,
+        0,
+        1,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "left": "chicago/trojan/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "right": "chicago/vless/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "left": "chicago/trojan/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        3,
+        3,
+        4,
+        0,
+        2
+      ],
+      "right": "chicago/vmess/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        4,
+        3,
+        4,
+        0,
+        2
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        3,
+        3,
+        4,
+        0,
+        2
+      ]
+    },
+    {
+      "left": "chicago/trojan/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        1,
+        0,
+        0,
+        0,
+        3
+      ],
+      "right": "chicago/vmess/W1/d1-formal-20261104",
+      "right_pairs_by_fold": [
+        5,
+        0,
+        0,
+        0,
+        2
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "left": "chicago/trojan/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "right": "chicago/vmess/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "left": "chicago/trojan/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        1,
+        2,
+        1,
+        1,
+        0
+      ],
+      "right": "chicago/vmess/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        1,
+        2,
+        1,
+        1,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        2,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "left": "chicago/trojan/W1/d1-formal-20261104",
+      "left_pairs_by_fold": [
+        2,
+        2,
+        0,
+        7,
+        4
+      ],
+      "right": "chicago/trojan/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        1,
+        1,
+        0,
+        2,
+        2
+      ],
+      "same_endpoint_shared_sites": 6,
+      "shared_sites_by_fold": [
+        1,
+        1,
+        0,
+        2,
+        2
+      ]
+    },
+    {
+      "left": "chicago/trojan/W1/d1-formal-20261104",
+      "left_pairs_by_fold": [
+        6,
+        7,
+        7,
+        4,
+        2
+      ],
+      "right": "chicago/trojan/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        2,
+        4,
+        2,
+        2,
+        1
+      ],
+      "same_endpoint_shared_sites": 11,
+      "shared_sites_by_fold": [
+        2,
+        4,
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "left": "chicago/trojan/W1/d1-formal-20261104",
+      "left_pairs_by_fold": [
+        8,
+        0,
+        0,
+        0,
+        2
+      ],
+      "right": "chicago/vless/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        5,
+        0,
+        0,
+        0,
+        1
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "left": "chicago/trojan/W1/d1-formal-20261104",
+      "left_pairs_by_fold": [
+        34,
+        35,
+        32,
+        31,
+        29
+      ],
+      "right": "chicago/vless/W1/d1-formal-20261104",
+      "right_pairs_by_fold": [
+        35,
+        34,
+        33,
+        31,
+        25
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        16,
+        18,
+        15,
+        15,
+        17
+      ]
+    },
+    {
+      "left": "chicago/trojan/W1/d1-formal-20261104",
+      "left_pairs_by_fold": [
+        0,
+        0,
+        2,
+        2,
+        4
+      ],
+      "right": "chicago/vless/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        0,
+        0,
+        1,
+        1,
+        2
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        0,
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "left": "chicago/trojan/W1/d1-formal-20261104",
+      "left_pairs_by_fold": [
+        2,
+        3,
+        0,
+        6,
+        4
+      ],
+      "right": "chicago/vless/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        1,
+        2,
+        0,
+        2,
+        2
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        2,
+        0,
+        2,
+        2
+      ]
+    },
+    {
+      "left": "chicago/trojan/W1/d1-formal-20261104",
+      "left_pairs_by_fold": [
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right": "chicago/vmess/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "chicago/trojan/W1/d1-formal-20261104",
+      "left_pairs_by_fold": [
+        35,
+        33,
+        32,
+        31,
+        26
+      ],
+      "right": "chicago/vmess/W1/d1-formal-20261104",
+      "right_pairs_by_fold": [
+        36,
+        33,
+        35,
+        26,
+        24
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        17,
+        17,
+        15,
+        15,
+        15
+      ]
+    },
+    {
+      "left": "chicago/trojan/W1/d1-formal-20261104",
+      "left_pairs_by_fold": [
+        4,
+        2,
+        0,
+        7,
+        4
+      ],
+      "right": "chicago/vmess/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        2,
+        1,
+        0,
+        2,
+        2
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        1,
+        0,
+        2,
+        2
+      ]
+    },
+    {
+      "left": "chicago/trojan/W1/d1-formal-20261104",
+      "left_pairs_by_fold": [
+        4,
+        6,
+        2,
+        3,
+        3
+      ],
+      "right": "chicago/vmess/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        2,
+        3,
+        1,
+        1,
+        2
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        3,
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "left": "chicago/trojan/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "right": "chicago/trojan/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 2,
+      "shared_sites_by_fold": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "chicago/trojan/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        0,
+        1,
+        2,
+        0,
+        0
+      ],
+      "right": "chicago/vless/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        0,
+        1,
+        2,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        1,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "chicago/trojan/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        1,
+        1,
+        0,
+        2,
+        2
+      ],
+      "right": "chicago/vless/W1/d1-formal-20261104",
+      "right_pairs_by_fold": [
+        2,
+        2,
+        0,
+        7,
+        2
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        1,
+        0,
+        2,
+        2
+      ]
+    },
+    {
+      "left": "chicago/trojan/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        1,
+        1,
+        0,
+        1,
+        3
+      ],
+      "right": "chicago/vless/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        1,
+        1,
+        0,
+        1,
+        3
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        1,
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "left": "chicago/trojan/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        0,
+        1,
+        1,
+        3,
+        0
+      ],
+      "right": "chicago/vless/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        0,
+        1,
+        1,
+        3,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        1,
+        1,
+        3,
+        0
+      ]
+    },
+    {
+      "left": "chicago/trojan/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        1,
+        1,
+        2,
+        0,
+        0
+      ],
+      "right": "chicago/vmess/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        1,
+        1,
+        2,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        1,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "chicago/trojan/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        1,
+        1,
+        0,
+        2,
+        2
+      ],
+      "right": "chicago/vmess/W1/d1-formal-20261104",
+      "right_pairs_by_fold": [
+        2,
+        2,
+        0,
+        5,
+        4
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        1,
+        0,
+        2,
+        2
+      ]
+    },
+    {
+      "left": "chicago/trojan/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        3,
+        3,
+        3,
+        5,
+        3
+      ],
+      "right": "chicago/vmess/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        3,
+        3,
+        3,
+        5,
+        3
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        3,
+        3,
+        3,
+        5,
+        3
+      ]
+    },
+    {
+      "left": "chicago/trojan/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        2
+      ],
+      "right": "chicago/vmess/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        2
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "left": "chicago/trojan/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        2,
+        0,
+        1,
+        0,
+        1
+      ],
+      "right": "chicago/vless/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        2,
+        0,
+        1,
+        0,
+        2
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "left": "chicago/trojan/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        2,
+        4,
+        2,
+        2,
+        1
+      ],
+      "right": "chicago/vless/W1/d1-formal-20261104",
+      "right_pairs_by_fold": [
+        6,
+        8,
+        6,
+        3,
+        2
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        4,
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "left": "chicago/trojan/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "right": "chicago/vless/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "left": "chicago/trojan/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right": "chicago/vless/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "chicago/trojan/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        2,
+        0,
+        1,
+        0,
+        1
+      ],
+      "right": "chicago/vmess/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        2,
+        0,
+        1,
+        0,
+        1
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "left": "chicago/trojan/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        2,
+        4,
+        2,
+        2,
+        1
+      ],
+      "right": "chicago/vmess/W1/d1-formal-20261104",
+      "right_pairs_by_fold": [
+        6,
+        7,
+        8,
+        3,
+        2
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        4,
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "left": "chicago/trojan/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "right": "chicago/vmess/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "chicago/trojan/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right": "chicago/vmess/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "chicago/vless/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        5,
+        0,
+        0,
+        0,
+        1
+      ],
+      "right": "chicago/vless/W1/d1-formal-20261104",
+      "right_pairs_by_fold": [
+        8,
+        0,
+        0,
+        0,
+        2
+      ],
+      "same_endpoint_shared_sites": 3,
+      "shared_sites_by_fold": [
+        2,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "left": "chicago/vless/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        2,
+        1,
+        1,
+        1,
+        0
+      ],
+      "right": "chicago/vless/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        2,
+        1,
+        1,
+        1,
+        0
+      ],
+      "same_endpoint_shared_sites": 5,
+      "shared_sites_by_fold": [
+        2,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "left": "chicago/vless/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "right": "chicago/vless/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 2,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "chicago/vless/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        8,
+        2,
+        5,
+        3,
+        3
+      ],
+      "right": "chicago/vmess/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        6,
+        2,
+        5,
+        2,
+        3
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        5,
+        2,
+        5,
+        2,
+        3
+      ]
+    },
+    {
+      "left": "chicago/vless/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        5,
+        0,
+        0,
+        0,
+        1
+      ],
+      "right": "chicago/vmess/W1/d1-formal-20261104",
+      "right_pairs_by_fold": [
+        7,
+        0,
+        0,
+        0,
+        2
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "left": "chicago/vless/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        1,
+        1,
+        2,
+        0,
+        0
+      ],
+      "right": "chicago/vmess/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        1,
+        1,
+        2,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        1,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "chicago/vless/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        0,
+        2,
+        1,
+        1,
+        2
+      ],
+      "right": "chicago/vmess/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        0,
+        2,
+        1,
+        1,
+        2
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        2,
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "left": "chicago/vless/W1/d1-formal-20261104",
+      "left_pairs_by_fold": [
+        0,
+        0,
+        2,
+        1,
+        2
+      ],
+      "right": "chicago/vless/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        0,
+        0,
+        1,
+        1,
+        2
+      ],
+      "same_endpoint_shared_sites": 4,
+      "shared_sites_by_fold": [
+        0,
+        0,
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "left": "chicago/vless/W1/d1-formal-20261104",
+      "left_pairs_by_fold": [
+        2,
+        3,
+        0,
+        5,
+        2
+      ],
+      "right": "chicago/vless/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        1,
+        2,
+        0,
+        2,
+        2
+      ],
+      "same_endpoint_shared_sites": 7,
+      "shared_sites_by_fold": [
+        1,
+        2,
+        0,
+        2,
+        2
+      ]
+    },
+    {
+      "left": "chicago/vless/W1/d1-formal-20261104",
+      "left_pairs_by_fold": [
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right": "chicago/vmess/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "chicago/vless/W1/d1-formal-20261104",
+      "left_pairs_by_fold": [
+        35,
+        32,
+        33,
+        29,
+        25
+      ],
+      "right": "chicago/vmess/W1/d1-formal-20261104",
+      "right_pairs_by_fold": [
+        35,
+        33,
+        35,
+        25,
+        26
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        16,
+        17,
+        15,
+        14,
+        17
+      ]
+    },
+    {
+      "left": "chicago/vless/W1/d1-formal-20261104",
+      "left_pairs_by_fold": [
+        4,
+        2,
+        0,
+        7,
+        2
+      ],
+      "right": "chicago/vmess/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        2,
+        1,
+        0,
+        2,
+        2
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        1,
+        0,
+        2,
+        2
+      ]
+    },
+    {
+      "left": "chicago/vless/W1/d1-formal-20261104",
+      "left_pairs_by_fold": [
+        4,
+        6,
+        2,
+        4,
+        2
+      ],
+      "right": "chicago/vmess/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        2,
+        3,
+        1,
+        1,
+        2
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        3,
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "left": "chicago/vless/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "right": "chicago/vless/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "same_endpoint_shared_sites": 3,
+      "shared_sites_by_fold": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "left": "chicago/vless/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        2,
+        0,
+        1,
+        1,
+        0
+      ],
+      "right": "chicago/vmess/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        2,
+        0,
+        1,
+        1,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "left": "chicago/vless/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        0,
+        0,
+        1,
+        1,
+        2
+      ],
+      "right": "chicago/vmess/W1/d1-formal-20261104",
+      "right_pairs_by_fold": [
+        0,
+        0,
+        2,
+        1,
+        4
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        0,
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "left": "chicago/vless/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        0,
+        0,
+        1,
+        1,
+        3
+      ],
+      "right": "chicago/vmess/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        0,
+        0,
+        1,
+        1,
+        3
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        0,
+        1,
+        1,
+        3
+      ]
+    },
+    {
+      "left": "chicago/vless/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        0,
+        2,
+        0,
+        0,
+        2
+      ],
+      "right": "chicago/vmess/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        0,
+        2,
+        0,
+        0,
+        2
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        2,
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "left": "chicago/vless/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        2,
+        0,
+        1,
+        0,
+        1
+      ],
+      "right": "chicago/vmess/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        2,
+        0,
+        1,
+        0,
+        1
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "left": "chicago/vless/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        1,
+        2,
+        0,
+        2,
+        2
+      ],
+      "right": "chicago/vmess/W1/d1-formal-20261104",
+      "right_pairs_by_fold": [
+        2,
+        4,
+        0,
+        5,
+        4
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        2,
+        0,
+        2,
+        2
+      ]
+    },
+    {
+      "left": "chicago/vless/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        0,
+        0,
+        1,
+        3,
+        0
+      ],
+      "right": "chicago/vmess/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        0,
+        0,
+        1,
+        3,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        0,
+        1,
+        3,
+        0
+      ]
+    },
+    {
+      "left": "chicago/vless/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right": "chicago/vmess/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "chicago/vmess/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right": "chicago/vmess/W1/d1-formal-20261104",
+      "right_pairs_by_fold": [
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 1,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "chicago/vmess/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        1,
+        0,
+        2,
+        0,
+        0
+      ],
+      "right": "chicago/vmess/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        1,
+        0,
+        2,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 3,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "chicago/vmess/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        1,
+        0,
+        2,
+        0,
+        1
+      ],
+      "right": "chicago/vmess/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        1,
+        0,
+        2,
+        0,
+        1
+      ],
+      "same_endpoint_shared_sites": 4,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "left": "chicago/vmess/W1/d1-formal-20261104",
+      "left_pairs_by_fold": [
+        3,
+        2,
+        0,
+        5,
+        4
+      ],
+      "right": "chicago/vmess/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        2,
+        1,
+        0,
+        2,
+        2
+      ],
+      "same_endpoint_shared_sites": 7,
+      "shared_sites_by_fold": [
+        2,
+        1,
+        0,
+        2,
+        2
+      ]
+    },
+    {
+      "left": "chicago/vmess/W1/d1-formal-20261104",
+      "left_pairs_by_fold": [
+        4,
+        5,
+        2,
+        2,
+        4
+      ],
+      "right": "chicago/vmess/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        2,
+        3,
+        1,
+        1,
+        2
+      ],
+      "same_endpoint_shared_sites": 9,
+      "shared_sites_by_fold": [
+        2,
+        3,
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "left": "chicago/vmess/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        2
+      ],
+      "right": "chicago/vmess/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        2
+      ],
+      "same_endpoint_shared_sites": 4,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "left": "singapore/ss/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        1,
+        2,
+        0,
+        1,
+        0
+      ],
+      "right": "singapore/ss/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        1,
+        2,
+        0,
+        1,
+        0
+      ],
+      "same_endpoint_shared_sites": 4,
+      "shared_sites_by_fold": [
+        1,
+        2,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "left": "singapore/ss/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "right": "singapore/ss/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 2,
+      "shared_sites_by_fold": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "singapore/ss/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        4,
+        3,
+        2,
+        2,
+        2
+      ],
+      "right": "singapore/trojan/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        4,
+        3,
+        2,
+        2,
+        4
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        4,
+        3,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "left": "singapore/ss/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        1,
+        2,
+        0,
+        0,
+        0
+      ],
+      "right": "singapore/trojan/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        1,
+        2,
+        0,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "singapore/ss/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        0,
+        1,
+        1,
+        0,
+        2
+      ],
+      "right": "singapore/trojan/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        0,
+        1,
+        1,
+        0,
+        2
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        1,
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "left": "singapore/ss/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        4,
+        3,
+        2,
+        2,
+        3
+      ],
+      "right": "singapore/vless/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        5,
+        3,
+        2,
+        3,
+        3
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        4,
+        3,
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "left": "singapore/ss/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        2,
+        1,
+        0,
+        1,
+        0
+      ],
+      "right": "singapore/vless/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        2,
+        1,
+        0,
+        1,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "left": "singapore/ss/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        2,
+        2,
+        2,
+        1,
+        0
+      ],
+      "right": "singapore/vless/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        2,
+        2,
+        2,
+        1,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        2,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "left": "singapore/ss/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        4,
+        1,
+        5,
+        1,
+        0
+      ],
+      "right": "singapore/vmess/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        6,
+        1,
+        5,
+        1,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        4,
+        1,
+        5,
+        1,
+        0
+      ]
+    },
+    {
+      "left": "singapore/ss/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        1,
+        2,
+        0,
+        0,
+        0
+      ],
+      "right": "singapore/vmess/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        1,
+        2,
+        0,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "singapore/ss/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "right": "singapore/vmess/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "singapore/ss/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "right": "singapore/ss/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "same_endpoint_shared_sites": 2,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "left": "singapore/ss/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        2,
+        1,
+        0,
+        1,
+        0
+      ],
+      "right": "singapore/trojan/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        2,
+        1,
+        0,
+        1,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "left": "singapore/ss/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        3,
+        3,
+        4,
+        3,
+        4
+      ],
+      "right": "singapore/trojan/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        3,
+        3,
+        4,
+        3,
+        4
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        3,
+        3,
+        4,
+        3,
+        4
+      ]
+    },
+    {
+      "left": "singapore/ss/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "right": "singapore/trojan/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "left": "singapore/ss/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "right": "singapore/vless/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "left": "singapore/ss/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        0,
+        1,
+        0,
+        2,
+        4
+      ],
+      "right": "singapore/vless/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        0,
+        1,
+        0,
+        2,
+        4
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        1,
+        0,
+        2,
+        4
+      ]
+    },
+    {
+      "left": "singapore/ss/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "right": "singapore/vless/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "singapore/ss/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        2,
+        0,
+        1,
+        2,
+        1
+      ],
+      "right": "singapore/vmess/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        2,
+        0,
+        1,
+        2,
+        1
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        0,
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "left": "singapore/ss/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        2,
+        3,
+        4,
+        3,
+        4
+      ],
+      "right": "singapore/vmess/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        2,
+        3,
+        4,
+        3,
+        4
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        3,
+        4,
+        3,
+        4
+      ]
+    },
+    {
+      "left": "singapore/ss/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "right": "singapore/vmess/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "left": "singapore/ss/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        2,
+        1,
+        0,
+        0,
+        1
+      ],
+      "right": "singapore/trojan/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        2,
+        1,
+        0,
+        0,
+        1
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "left": "singapore/ss/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "right": "singapore/trojan/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "left": "singapore/ss/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right": "singapore/trojan/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "singapore/ss/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        2,
+        0,
+        1,
+        0,
+        1
+      ],
+      "right": "singapore/vless/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        2,
+        0,
+        1,
+        0,
+        2
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "left": "singapore/ss/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right": "singapore/vless/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "singapore/ss/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right": "singapore/vless/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "singapore/ss/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        2,
+        0,
+        1,
+        0,
+        1
+      ],
+      "right": "singapore/vmess/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        2,
+        0,
+        1,
+        0,
+        1
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "left": "singapore/ss/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "right": "singapore/vmess/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "left": "singapore/ss/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        6,
+        7,
+        7,
+        6,
+        7
+      ],
+      "right": "singapore/vmess/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        6,
+        7,
+        7,
+        6,
+        7
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        6,
+        7,
+        7,
+        6,
+        7
+      ]
+    },
+    {
+      "left": "singapore/trojan/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "right": "singapore/trojan/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 3,
+      "shared_sites_by_fold": [
+        2,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "singapore/trojan/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "right": "singapore/trojan/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "same_endpoint_shared_sites": 2,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "left": "singapore/trojan/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        3,
+        3,
+        2,
+        1,
+        4
+      ],
+      "right": "singapore/vless/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        4,
+        3,
+        2,
+        1,
+        2
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        3,
+        3,
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "left": "singapore/trojan/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "right": "singapore/vless/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "left": "singapore/trojan/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        1,
+        2,
+        1,
+        1,
+        0
+      ],
+      "right": "singapore/vless/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        1,
+        2,
+        1,
+        1,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        2,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "left": "singapore/trojan/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        3,
+        3,
+        4,
+        0,
+        2
+      ],
+      "right": "singapore/vmess/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        5,
+        3,
+        4,
+        0,
+        2
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        3,
+        3,
+        4,
+        0,
+        2
+      ]
+    },
+    {
+      "left": "singapore/trojan/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "right": "singapore/vmess/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "singapore/trojan/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        2,
+        1,
+        0,
+        0,
+        1
+      ],
+      "right": "singapore/vmess/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        2,
+        1,
+        0,
+        0,
+        1
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "left": "singapore/trojan/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "right": "singapore/trojan/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "same_endpoint_shared_sites": 2,
+      "shared_sites_by_fold": [
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "left": "singapore/trojan/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "right": "singapore/vless/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "left": "singapore/trojan/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        4
+      ],
+      "right": "singapore/vless/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        4
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        4
+      ]
+    },
+    {
+      "left": "singapore/trojan/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "right": "singapore/vless/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "singapore/trojan/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        2,
+        0,
+        1,
+        2,
+        1
+      ],
+      "right": "singapore/vmess/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        2,
+        0,
+        1,
+        2,
+        1
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        0,
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "left": "singapore/trojan/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        2,
+        3,
+        4,
+        3,
+        4
+      ],
+      "right": "singapore/vmess/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        2,
+        3,
+        4,
+        3,
+        4
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        3,
+        4,
+        3,
+        4
+      ]
+    },
+    {
+      "left": "singapore/trojan/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "right": "singapore/vmess/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "left": "singapore/trojan/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "right": "singapore/vless/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "singapore/trojan/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        0,
+        1,
+        2,
+        1,
+        1
+      ],
+      "right": "singapore/vless/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        0,
+        1,
+        2,
+        1,
+        1
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        1,
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "left": "singapore/trojan/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right": "singapore/vless/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "singapore/trojan/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "right": "singapore/vmess/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "left": "singapore/trojan/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "right": "singapore/vmess/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "left": "singapore/trojan/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right": "singapore/vmess/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "singapore/vless/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        1,
+        1,
+        0,
+        2,
+        1
+      ],
+      "right": "singapore/vless/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        1,
+        1,
+        0,
+        2,
+        1
+      ],
+      "same_endpoint_shared_sites": 5,
+      "shared_sites_by_fold": [
+        1,
+        1,
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "left": "singapore/vless/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        0,
+        2,
+        1,
+        1,
+        2
+      ],
+      "right": "singapore/vless/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        0,
+        2,
+        1,
+        1,
+        2
+      ],
+      "same_endpoint_shared_sites": 6,
+      "shared_sites_by_fold": [
+        0,
+        2,
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "left": "singapore/vless/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        5,
+        2,
+        5,
+        3,
+        3
+      ],
+      "right": "singapore/vmess/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        6,
+        2,
+        5,
+        2,
+        3
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        4,
+        2,
+        5,
+        2,
+        3
+      ]
+    },
+    {
+      "left": "singapore/vless/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "right": "singapore/vmess/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "left": "singapore/vless/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        2,
+        0,
+        1,
+        0,
+        2
+      ],
+      "right": "singapore/vmess/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        2,
+        0,
+        1,
+        0,
+        1
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "left": "singapore/vless/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "right": "singapore/vless/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "same_endpoint_shared_sites": 2,
+      "shared_sites_by_fold": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "left": "singapore/vless/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "right": "singapore/vmess/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        0,
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "left": "singapore/vless/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        0,
+        0,
+        0,
+        2,
+        4
+      ],
+      "right": "singapore/vmess/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        0,
+        0,
+        0,
+        2,
+        4
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        0,
+        0,
+        2,
+        4
+      ]
+    },
+    {
+      "left": "singapore/vless/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right": "singapore/vmess/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "singapore/vless/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        1,
+        0,
+        2,
+        0,
+        1
+      ],
+      "right": "singapore/vmess/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        1,
+        0,
+        2,
+        0,
+        1
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "left": "singapore/vless/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "right": "singapore/vmess/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "singapore/vless/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right": "singapore/vmess/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "singapore/vmess/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        4,
+        1,
+        1,
+        3,
+        1
+      ],
+      "right": "singapore/vmess/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        2,
+        1,
+        1,
+        3,
+        1
+      ],
+      "same_endpoint_shared_sites": 8,
+      "shared_sites_by_fold": [
+        2,
+        1,
+        1,
+        3,
+        1
+      ]
+    },
+    {
+      "left": "singapore/vmess/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        2,
+        0,
+        1,
+        0,
+        1
+      ],
+      "right": "singapore/vmess/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        2,
+        0,
+        1,
+        0,
+        1
+      ],
+      "same_endpoint_shared_sites": 4,
+      "shared_sites_by_fold": [
+        2,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "left": "singapore/vmess/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "right": "singapore/vmess/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "same_endpoint_shared_sites": 2,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "left": "tokyo/ss/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        2,
+        1,
+        0,
+        1,
+        0
+      ],
+      "right": "tokyo/ss/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        2,
+        1,
+        0,
+        1,
+        0
+      ],
+      "same_endpoint_shared_sites": 4,
+      "shared_sites_by_fold": [
+        2,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "left": "tokyo/ss/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        0,
+        1,
+        1,
+        0,
+        2
+      ],
+      "right": "tokyo/ss/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        0,
+        1,
+        1,
+        0,
+        2
+      ],
+      "same_endpoint_shared_sites": 4,
+      "shared_sites_by_fold": [
+        0,
+        1,
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "left": "tokyo/ss/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        4,
+        3,
+        2,
+        2,
+        2
+      ],
+      "right": "tokyo/trojan/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        4,
+        3,
+        2,
+        2,
+        4
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        4,
+        3,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "left": "tokyo/ss/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        3,
+        1,
+        0,
+        1,
+        0
+      ],
+      "right": "tokyo/trojan/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        3,
+        1,
+        0,
+        1,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        3,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "left": "tokyo/ss/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        2,
+        2,
+        3,
+        1,
+        0
+      ],
+      "right": "tokyo/trojan/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        2,
+        2,
+        2,
+        1,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        2,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "left": "tokyo/ss/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        4,
+        3,
+        2,
+        2,
+        2
+      ],
+      "right": "tokyo/vless/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        7,
+        3,
+        2,
+        3,
+        2
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        4,
+        3,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "left": "tokyo/ss/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        2,
+        0,
+        2,
+        0,
+        0
+      ],
+      "right": "tokyo/vless/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        2,
+        0,
+        2,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "tokyo/ss/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "right": "tokyo/vless/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "tokyo/ss/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        4,
+        1,
+        7,
+        2,
+        0
+      ],
+      "right": "tokyo/vmess/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        6,
+        1,
+        6,
+        2,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        4,
+        1,
+        6,
+        2,
+        0
+      ]
+    },
+    {
+      "left": "tokyo/ss/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        2,
+        1,
+        0,
+        1,
+        0
+      ],
+      "right": "tokyo/vmess/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        2,
+        1,
+        0,
+        1,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "left": "tokyo/ss/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        0,
+        1,
+        1,
+        0,
+        2
+      ],
+      "right": "tokyo/vmess/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        0,
+        1,
+        1,
+        0,
+        2
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        1,
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "left": "tokyo/ss/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "right": "tokyo/ss/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "same_endpoint_shared_sites": 4,
+      "shared_sites_by_fold": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "left": "tokyo/ss/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "right": "tokyo/trojan/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "left": "tokyo/ss/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "right": "tokyo/trojan/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "left": "tokyo/ss/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "right": "tokyo/trojan/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "left": "tokyo/ss/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        2,
+        1,
+        0,
+        2,
+        1
+      ],
+      "right": "tokyo/vless/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        5,
+        1,
+        0,
+        2,
+        1
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        1,
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "left": "tokyo/ss/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        2,
+        1,
+        0,
+        0,
+        5
+      ],
+      "right": "tokyo/vless/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        2,
+        1,
+        0,
+        0,
+        5
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        1,
+        0,
+        0,
+        5
+      ]
+    },
+    {
+      "left": "tokyo/ss/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right": "tokyo/vless/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "tokyo/ss/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "right": "tokyo/vmess/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        3,
+        1,
+        0,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "tokyo/ss/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        2,
+        2,
+        3,
+        3,
+        4
+      ],
+      "right": "tokyo/vmess/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        2,
+        2,
+        3,
+        3,
+        4
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        2,
+        3,
+        3,
+        4
+      ]
+    },
+    {
+      "left": "tokyo/ss/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "right": "tokyo/vmess/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "left": "tokyo/ss/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "right": "tokyo/trojan/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "left": "tokyo/ss/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        0,
+        1,
+        2,
+        1,
+        1
+      ],
+      "right": "tokyo/trojan/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        0,
+        1,
+        2,
+        1,
+        1
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        1,
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "left": "tokyo/ss/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right": "tokyo/trojan/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "tokyo/ss/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "right": "tokyo/vless/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "tokyo/ss/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        0,
+        0,
+        1,
+        2,
+        1
+      ],
+      "right": "tokyo/vless/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        0,
+        0,
+        1,
+        2,
+        1
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        0,
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "left": "tokyo/ss/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right": "tokyo/vless/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "tokyo/ss/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "right": "tokyo/vmess/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "left": "tokyo/ss/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        0,
+        1,
+        2,
+        1,
+        1
+      ],
+      "right": "tokyo/vmess/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        0,
+        1,
+        2,
+        1,
+        1
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        1,
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "left": "tokyo/ss/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        7,
+        6,
+        6,
+        7,
+        6
+      ],
+      "right": "tokyo/vmess/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        7,
+        6,
+        6,
+        7,
+        6
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        7,
+        6,
+        6,
+        7,
+        6
+      ]
+    },
+    {
+      "left": "tokyo/trojan/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "right": "tokyo/trojan/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "same_endpoint_shared_sites": 3,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "left": "tokyo/trojan/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        1,
+        2,
+        1,
+        1,
+        0
+      ],
+      "right": "tokyo/trojan/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        1,
+        2,
+        1,
+        1,
+        0
+      ],
+      "same_endpoint_shared_sites": 5,
+      "shared_sites_by_fold": [
+        1,
+        2,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "left": "tokyo/trojan/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        3,
+        3,
+        2,
+        1,
+        4
+      ],
+      "right": "tokyo/vless/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        6,
+        3,
+        2,
+        1,
+        2
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        3,
+        3,
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "left": "tokyo/trojan/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        2,
+        2,
+        1,
+        0,
+        0
+      ],
+      "right": "tokyo/vless/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        2,
+        2,
+        1,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        2,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "tokyo/trojan/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        2,
+        1,
+        0,
+        0,
+        1
+      ],
+      "right": "tokyo/vless/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        2,
+        1,
+        0,
+        0,
+        1
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "left": "tokyo/trojan/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        3,
+        3,
+        4,
+        0,
+        2
+      ],
+      "right": "tokyo/vmess/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        5,
+        3,
+        4,
+        0,
+        2
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        3,
+        3,
+        4,
+        0,
+        2
+      ]
+    },
+    {
+      "left": "tokyo/trojan/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "right": "tokyo/vmess/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "left": "tokyo/trojan/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "right": "tokyo/vmess/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "left": "tokyo/trojan/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "right": "tokyo/trojan/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "same_endpoint_shared_sites": 2,
+      "shared_sites_by_fold": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "left": "tokyo/trojan/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        3,
+        1,
+        0,
+        2,
+        0
+      ],
+      "right": "tokyo/vless/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        6,
+        1,
+        0,
+        2,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        3,
+        1,
+        0,
+        2,
+        0
+      ]
+    },
+    {
+      "left": "tokyo/trojan/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        2,
+        0,
+        0,
+        0,
+        3
+      ],
+      "right": "tokyo/vless/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        2,
+        0,
+        0,
+        0,
+        3
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        0,
+        0,
+        0,
+        3
+      ]
+    },
+    {
+      "left": "tokyo/trojan/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right": "tokyo/vless/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "tokyo/trojan/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "right": "tokyo/vmess/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        3,
+        0,
+        0,
+        1,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "left": "tokyo/trojan/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        2,
+        3,
+        4,
+        3,
+        3
+      ],
+      "right": "tokyo/vmess/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        2,
+        3,
+        4,
+        3,
+        3
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        3,
+        4,
+        3,
+        3
+      ]
+    },
+    {
+      "left": "tokyo/trojan/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        0,
+        1,
+        2,
+        1,
+        1
+      ],
+      "right": "tokyo/vmess/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        0,
+        1,
+        2,
+        1,
+        1
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        1,
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "left": "tokyo/trojan/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        0,
+        2,
+        1,
+        1,
+        2
+      ],
+      "right": "tokyo/vless/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        0,
+        2,
+        1,
+        1,
+        2
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        2,
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "left": "tokyo/trojan/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "right": "tokyo/vless/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "left": "tokyo/trojan/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right": "tokyo/vless/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "tokyo/trojan/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        1,
+        0,
+        2,
+        0,
+        1
+      ],
+      "right": "tokyo/vmess/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        1,
+        0,
+        2,
+        0,
+        1
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "left": "tokyo/trojan/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "right": "tokyo/vmess/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "left": "tokyo/trojan/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right": "tokyo/vmess/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "tokyo/vless/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        5,
+        1,
+        2,
+        0,
+        1
+      ],
+      "right": "tokyo/vless/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        2,
+        1,
+        2,
+        0,
+        1
+      ],
+      "same_endpoint_shared_sites": 6,
+      "shared_sites_by_fold": [
+        2,
+        1,
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "left": "tokyo/vless/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        2,
+        0,
+        1,
+        0,
+        2
+      ],
+      "right": "tokyo/vless/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        2,
+        0,
+        1,
+        0,
+        1
+      ],
+      "same_endpoint_shared_sites": 4,
+      "shared_sites_by_fold": [
+        2,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "left": "tokyo/vless/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        7,
+        2,
+        5,
+        3,
+        3
+      ],
+      "right": "tokyo/vmess/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        6,
+        2,
+        5,
+        2,
+        3
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        4,
+        2,
+        5,
+        2,
+        3
+      ]
+    },
+    {
+      "left": "tokyo/vless/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        2,
+        1,
+        0,
+        2,
+        1
+      ],
+      "right": "tokyo/vmess/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        2,
+        1,
+        0,
+        2,
+        1
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        1,
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "left": "tokyo/vless/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "right": "tokyo/vmess/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "tokyo/vless/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "right": "tokyo/vless/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 2,
+      "shared_sites_by_fold": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "tokyo/vless/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        2,
+        1,
+        2,
+        0,
+        0
+      ],
+      "right": "tokyo/vmess/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        4,
+        1,
+        2,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        1,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "tokyo/vless/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        1,
+        0,
+        0,
+        0,
+        4
+      ],
+      "right": "tokyo/vmess/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        1,
+        0,
+        0,
+        0,
+        4
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        0,
+        0,
+        4
+      ]
+    },
+    {
+      "left": "tokyo/vless/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        0,
+        0,
+        1,
+        2,
+        1
+      ],
+      "right": "tokyo/vmess/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        0,
+        0,
+        1,
+        2,
+        1
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        0,
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "left": "tokyo/vless/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        2,
+        0,
+        1,
+        0,
+        1
+      ],
+      "right": "tokyo/vmess/W1/c2-pure-w1",
+      "right_pairs_by_fold": [
+        2,
+        0,
+        1,
+        0,
+        1
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        2,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "left": "tokyo/vless/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right": "tokyo/vmess/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "tokyo/vless/W4m/c5-workload-train",
+      "left_pairs_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right": "tokyo/vmess/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 0,
+      "shared_sites_by_fold": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "tokyo/vmess/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right": "tokyo/vmess/W2/c2-w2-site-coverage",
+      "right_pairs_by_fold": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "same_endpoint_shared_sites": 1,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "left": "tokyo/vmess/W1/c2-pure-w1",
+      "left_pairs_by_fold": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "right": "tokyo/vmess/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "same_endpoint_shared_sites": 3,
+      "shared_sites_by_fold": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "left": "tokyo/vmess/W2/c2-w2-site-coverage",
+      "left_pairs_by_fold": [
+        0,
+        1,
+        2,
+        1,
+        1
+      ],
+      "right": "tokyo/vmess/W4m/c5-workload-train",
+      "right_pairs_by_fold": [
+        0,
+        1,
+        2,
+        1,
+        1
+      ],
+      "same_endpoint_shared_sites": 5,
+      "shared_sites_by_fold": [
+        0,
+        1,
+        2,
+        1,
+        1
+      ]
+    }
+  ],
+  "source_sha256": "bc05897098534de22e6e9862a53d5da343b78264ec29be80732d6b1daa0d86ba",
+  "started_utc": "2026-11-30T16:10:26.594542+00:00",
+  "total_candidates": 11924,
+  "total_eligible_attempts": 10914,
+  "total_pairs": 1900
+}

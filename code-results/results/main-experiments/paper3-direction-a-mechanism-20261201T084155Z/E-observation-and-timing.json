@@ -1,0 +1,104 @@
+{
+  "batches": [
+    1,
+    64
+  ],
+  "cpu_model": "Intel(R) Xeon(R) Gold 6330 CPU @ 2.00GHz",
+  "environment_threads": 1,
+  "observation": "E-only source fits score all E/M/L with just the transport context and shared terms",
+  "pinned_cpu": 0,
+  "tested_folds": [
+    {
+      "fold": 0,
+      "model_context": [
+        "TCP",
+        "UDP"
+      ],
+      "phase_columns": 0,
+      "score_anchor_levels": [
+        0,
+        30,
+        50
+      ],
+      "scored_windows": 708,
+      "train_anchor_levels": [
+        0
+      ],
+      "training_visits": 938
+    },
+    {
+      "fold": 1,
+      "model_context": [
+        "TCP",
+        "UDP"
+      ],
+      "phase_columns": 0,
+      "score_anchor_levels": [
+        0,
+        30,
+        50
+      ],
+      "scored_windows": 714,
+      "train_anchor_levels": [
+        0
+      ],
+      "training_visits": 936
+    },
+    {
+      "fold": 2,
+      "model_context": [
+        "TCP",
+        "UDP"
+      ],
+      "phase_columns": 0,
+      "score_anchor_levels": [
+        0,
+        30,
+        50
+      ],
+      "scored_windows": 696,
+      "train_anchor_levels": [
+        0
+      ],
+      "training_visits": 942
+    },
+    {
+      "fold": 3,
+      "model_context": [
+        "TCP",
+        "UDP"
+      ],
+      "phase_columns": 0,
+      "score_anchor_levels": [
+        0,
+        30,
+        50
+      ],
+      "scored_windows": 720,
+      "train_anchor_levels": [
+        0
+      ],
+      "training_visits": 934
+    },
+    {
+      "fold": 4,
+      "model_context": [
+        "TCP",
+        "UDP"
+      ],
+      "phase_columns": 0,
+      "score_anchor_levels": [
+        0,
+        30,
+        50
+      ],
+      "scored_windows": 684,
+      "train_anchor_levels": [
+        0
+      ],
+      "training_visits": 946
+    }
+  ],
+  "timing_scope": "numeric feature and context matrices to raw score including fold scaling, masking, and the existing prediction API",
+  "warmup_calls": 20
+}
