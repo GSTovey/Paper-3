@@ -1,6 +1,6 @@
 # Paper#3 承载变换 Stage 1 执行计划
 
-> 2026-11-30 归档状态为 `completed_evidence`。历史记录的术语和结果按原协议解释。[研究方向转换记录](../../summaries/2026-11-30-paper3-direction-transition-record.md)
+> 2026-11-30 归档状态为 `completed_evidence`。历史记录的术语和结果按原协议解释。[研究方向转换记录](../../summaries/history/2026-11-30-paper3-direction-transition-record.md)
 
 2026-11-30。本轮研究 pre 与 client_outer 的真实观测关系。数据构造、数学对象探索和专项查新并行推进，随后汇总为一份研究报告和最多三个待讨论的构想。[研究方向指南](2026-11-30-paper3-carrier-transformation-research-guideline.md)
 

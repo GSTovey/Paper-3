@@ -1,6 +1,6 @@
 # Paper#3 Stage 1 · 承载变换首轮研究报告
 
-> 2026-11-30 归档状态为 `completed_evidence`。历史记录的术语和结果按原协议解释。[研究方向转换记录](../2026-11-30-paper3-direction-transition-record.md)
+> 2026-11-30 归档状态为 `completed_evidence`。历史记录的术语和结果按原协议解释。[研究方向转换记录](2026-11-30-paper3-direction-transition-record.md)
 
 2026-11-30。首轮收敛到**按观测阶段定义的双向 TCP 载荷字节变换**。芝加哥 W1 核心库有 1,006 个通过实际配对核验的开发对照，其中 672 对来自首选的四种 TCP 承载。抽检显示，同一承载在请求窗口和完整捕获期间可能呈现不同的类别间距变化；观测阶段应进入数学模型。首选构想是用同次观测估计承载条件下的字节变换，再检验该关系能否改善只用外层的表示。[研究方向指南](../../ideas/history/2026-11-30-paper3-carrier-transformation-research-guideline.md) · [执行计划](../../ideas/history/2026-11-30-paper3-carrier-transformation-stage1-plan.md)
 

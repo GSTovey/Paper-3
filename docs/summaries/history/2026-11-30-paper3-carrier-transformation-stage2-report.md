@@ -1,6 +1,6 @@
 # Paper#3 Stage 2 · 低维承载变换与真实配对检验
 
-> 2026-11-30 归档状态为 `completed_evidence`。历史记录的术语和结果按原协议解释。[研究方向转换记录](../2026-11-30-paper3-direction-transition-record.md)
+> 2026-11-30 归档状态为 `completed_evidence`。历史记录的术语和结果按原协议解释。[研究方向转换记录](2026-11-30-paper3-direction-transition-record.md)
 
 2026-11-30。**SS、Trojan、VMess、VLESS 四种整类留出验证均通过预登记标准，进入最小方法原型的条件已经达到。** 在同一批源训练访问与目标评价访问上，真实 pre/client_outer 配对对四种未参与拟合的承载均带来正向条件预测增益。完整捕获口径下，相对同条件置换的 MAE 改善为 0.0161–0.0379，各承载的 95% 区间下界均高于零。证据覆盖芝加哥 W1 的受控访问级连接组。[Stage 1 研究报告](2026-11-30-paper3-carrier-transformation-stage1-report.md)
 

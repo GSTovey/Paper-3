@@ -45,7 +45,7 @@
 - [`docs/`](./docs/)：构思与阶段总结。
 - [`code-results/`](./code-results/)：本地审计代码、远程运行结果及诊断材料。
 - [`paper-writing/`](./paper-writing/)：LaTeX 源码、数据绘图和手绘图稿。
-- [`history/`](./history/)：归档、废弃和暂时无法归类的文件。
+- `history/`：归档、废弃和暂时无法归类的文件。
 
 每个工作分支都保留自己的 `history/`，用于隔离退役或无法归类的材料。新文件不得直接散落到根目录。
 

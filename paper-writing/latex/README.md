@@ -1,6 +1,6 @@
 # IEEE Transactions bilingual manuscript scaffold
 
-**Historical manuscript.** The introduction and related work describe the one-way, single-flow detection task and its associated low-FPR claims. These sections were marked inactive on 2026-11-30. [Research direction transition](../../docs/summaries/2026-11-30-paper3-direction-transition-record.md)
+**Historical manuscript.** The introduction and related work describe the one-way, single-flow detection task and its associated low-FPR claims. These sections were marked inactive on 2026-11-30. [Research direction transition](../../docs/summaries/history/2026-11-30-paper3-direction-transition-record.md)
 
 The historical draft uses the supplied IEEE Transactions class. `bilingual-draft.sty` adds Chinese typesetting and visible bilingual review boxes.
 

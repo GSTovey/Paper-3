@@ -1,10 +1,10 @@
 # Paper #3 研究档案
 
-**2026-11-30 方向转换归档。** 复杂承载环境下的低成本识别知识迁移登记为 `active_candidate`，处于问题成立性验证阶段。归档文档中的状态、指标和执行命令保留各自记录时点的语义。[当前研究方向指南](../ideas/2026-11-30-paper3-budgeted-transfer-research-guideline.md) · [研究方向转换记录](../summaries/2026-11-30-paper3-direction-transition-record.md)
+**2026-12-01 归档。** 本轮归档低成本迁移、承载与观测条件论证、A1 及连接组成核查的 10 份文档。归档文档的状态、指标和执行命令沿用原记录时点的含义。尚未入库的运行产物与图表以工作区相对路径标注。[当前候选定位](../ideas/2026-12-01-paper3-dissertation-positioning-reassessment.md) · [前一轮方向转换记录](../summaries/history/2026-11-30-paper3-direction-transition-record.md)
 
-`completed_evidence` 标记已完成且按原口径保留的证据。`closed` 标记已结项的方法构想或验证任务。`historical_evaluation` 标记沿用旧协议解释的评价结果。具体方向状态与证据边界见[转换记录的研究状态](../summaries/2026-11-30-paper3-direction-transition-record.md#研究状态)。
+`completed_evidence` 标记已完成且按原口径保留的证据。`closed` 标记已结项的方法构想或验证任务。`historical_evaluation` 标记沿用旧协议解释的评价结果。
 
-## 旧任务保留的证据
+## 已归档的研究证据
 
 | 研究路线 | 可保留的观察与适用边界 | 来源 |
 | --- | --- | --- |
@@ -20,6 +20,10 @@
 | 真实配对增强 Stage 3 | `closed`。真实配对增强相对同条件置换未建立独立分类收益。 | [增强原型结项](../summaries/history/2026-11-30-paper3-carrier-transformation-stage3-report.md) |
 | 通信结构保持 | `closed`。主窗口的连接内变向贡献减少 52.7%，排序差值未达到门槛。跨连接关系支持不足，运行状态对照按条件跳过。 | [可行性验证结项](../summaries/history/2026-11-30-paper3-communication-structure-feasibility-report.md) |
 | 常驻会话 | `historical_evaluation`。G3 与 Stage 3 的评分单位和规则不同，各自在历史协议下解释。 | [G3 会话评价](../summaries/history/2026-11-24-paper3-g1-g4-execution-handoff.md#g3中途观察与首次告警) · [Stage 3 C4 复核](../summaries/history/2026-11-30-paper3-carrier-transformation-stage3-report.md) |
+| 低成本迁移 | `closed`。十个明显源工作点缺口均能以 2–4 个目标类别对通过常规联合训练达到预设容差。候选方法缺口未通过立项判据。 | [RQ1 验证报告](../summaries/history/2026-12-01-paper3-budgeted-transfer-rq1-report.md) |
+| 承载与观测条件 | 实采机制属性、C1 干预和样本支持可供复核。观测条件论证保留 A1 形成时的立项背景。 | [承载范围](../ideas/history/2026-12-01-paper3-carrier-scope-reassessment.md) · [观测条件](../ideas/history/2026-12-01-paper3-observation-condition-reassessment.md) |
+| A1 观测阶段 | `completed_evidence`。后续窗口具有条件内判别性，固定起始窗规则存在阶段迁移损失。常规联合训练在三类 TCP 机制上达到容差。 | [A1 执行报告](../summaries/history/2026-12-01-paper3-A1-stage-dependence-report.md) |
+| 连接计数与组成 | `completed_evidence`。连接计数可在 W4m 的五种 TCP 配置中单独取得高 AUROC。路径核查支持其在 W4m 的来源，W2 与 W4m 的类别方向翻转。 | [判别证据复盘](../summaries/history/2026-12-01-paper3-A1-discriminative-evidence-review.md) · [连接组成核查](../summaries/history/2026-12-01-paper3-connection-composition-review.md) |
 
 ## 可复用数据资产与评价边界
 
@@ -35,7 +39,7 @@
 
 ## 文档目录
 
-### 构想与协议（30 份）
+### 构想与协议（35 份）
 
 | 日期 | 档案 | 用途标记 |
 | --- | --- | --- |
@@ -69,8 +73,13 @@
 | 2026-11-30 | [承载变换研究指南](../ideas/history/2026-11-30-paper3-carrier-transformation-research-guideline.md) | `closed` |
 | 2026-11-30 | [承载变换 Stage 1 计划](../ideas/history/2026-11-30-paper3-carrier-transformation-stage1-plan.md) | 已执行协议 |
 | 2026-11-30 | [通信结构保持可行性验证计划](../ideas/history/2026-11-30-paper3-communication-structure-feasibility-plan.md) | `closed`，按批准方案和冻结协议补档 |
+| 2026-11-30 | [低成本迁移研究方向指南](../ideas/history/2026-11-30-paper3-budgeted-transfer-research-guideline.md) | `closed`，上一轮候选定位 |
+| 2026-11-30 | [低成本迁移 RQ1 可行性验证](../ideas/history/2026-11-30-paper3-budgeted-transfer-feasibility-plan.md) | 已执行协议 |
+| 2026-12-01 | [代表性承载机制重审](../ideas/history/2026-12-01-paper3-carrier-scope-reassessment.md) | 实采配置核验与数据适用范围 |
+| 2026-12-01 | [观测条件与 ToP 可识别性研究论证](../ideas/history/2026-12-01-paper3-observation-condition-reassessment.md) | 历史候选论证 |
+| 2026-12-01 | [A1 观测阶段依赖性验证](../ideas/history/2026-12-01-paper3-A1-stage-dependence-plan.md) | 已执行协议 |
 
-### 总结与证据（57 份）
+### 总结与证据（62 份）
 
 | 日期 | 档案 | 用途标记 |
 | --- | --- | --- |
@@ -131,3 +140,8 @@
 | 2026-11-30 | [承载变换 Stage 2 研究报告](../summaries/history/2026-11-30-paper3-carrier-transformation-stage2-report.md) | `completed_evidence` |
 | 2026-11-30 | [真实配对增强 Stage 3 结项报告](../summaries/history/2026-11-30-paper3-carrier-transformation-stage3-report.md) | `closed`，含 C4 历史复核 |
 | 2026-11-30 | [通信结构保持可行性验证报告](../summaries/history/2026-11-30-paper3-communication-structure-feasibility-report.md) | `closed`，含样本支持记录 |
+| 2026-11-30 | [研究方向转换记录](../summaries/history/2026-11-30-paper3-direction-transition-record.md) | 历史方向变更 |
+| 2026-12-01 | [低成本迁移 RQ1 验证报告](../summaries/history/2026-12-01-paper3-budgeted-transfer-rq1-report.md) | `completed_evidence`，含方案去留 |
+| 2026-12-01 | [A1 观测阶段依赖性执行报告](../summaries/history/2026-12-01-paper3-A1-stage-dependence-report.md) | `completed_evidence` |
+| 2026-12-01 | [A1 判别证据结项复盘](../summaries/history/2026-12-01-paper3-A1-discriminative-evidence-review.md) | `completed_evidence` |
+| 2026-12-01 | [ToP/Pure 通信连接组成核查](../summaries/history/2026-12-01-paper3-connection-composition-review.md) | `completed_evidence`，含 A1 结项 |

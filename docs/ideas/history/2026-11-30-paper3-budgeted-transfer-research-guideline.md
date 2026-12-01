@@ -1,6 +1,6 @@
 # Paper#3 低成本迁移研究方向指南
 
-2026-11-30。**当前候选主线为复杂承载环境下的低成本识别知识迁移。** 研究阶段为迁移问题成立性验证。英文工作方向为 Budget-Efficient Traffic Classification Transfer under Carrier and Workload Shifts。论文题目和方法机制将在问题验证与专项查新后确定。[研究方向转换记录](../summaries/2026-11-30-paper3-direction-transition-record.md)
+2026-11-30。**当前候选主线为复杂承载环境下的低成本识别知识迁移。** 研究阶段为迁移问题成立性验证。英文工作方向为 Budget-Efficient Traffic Classification Transfer under Carrier and Workload Shifts。论文题目和方法机制将在问题验证与专项查新后确定。[研究方向转换记录](../../summaries/history/2026-11-30-paper3-direction-transition-record.md)
 
 ## 科学问题与研究定位
 
@@ -42,10 +42,10 @@ RQ1 决定本方向是否成立及应该解决哪种瓶颈。RQ2 的技术机制
 
 ## 数据资产与评价边界
 
-- 开发候选来自既有正式采集数据，按验收清单和实际用途确认可用的源、目标及类别支持。开发侧优先核对承载与负载的具体组合，以及实际注册域、采集活动、配对或会话层级和观测窗口的一致性。[数据构造交接](../summaries/history/2026-11-11-paper3-capture-data-handoff.md)
+- 开发候选来自既有正式采集数据，按验收清单和实际用途确认可用的源、目标及类别支持。开发侧优先核对承载与负载的具体组合，以及实际注册域、采集活动、配对或会话层级和观测窗口的一致性。[数据构造交接](../../summaries/history/2026-11-11-paper3-capture-data-handoff.md)
 - 已反复使用的开发折提供开发证据。目标适应与评价按独立身份划分，避免同站点、同次访问、同一配对或会话跨越预设用途。目标充分监督参考的样本同样来自允许使用的目标开发训练池。
-- C4 已评估会话保留历史评价用途。C6 与 S0/S1 的已开封结果沿用旧协议评价用途，其余保护数据维持封存。独立评价资格根据实际访问记录与用途清单核实。[研究档案的数据边界](../history/README.md)
-- 正式采集已结项。原始 PCAP、验收清单和权威运行产物保留在 Linux，仓库保存文档、代码及可复核的小型结果。[数据来源与状态](../summaries/history/2026-11-12-paper3-c5c6-capture-execution.md)
+- C4 已评估会话保留历史评价用途。C6 与 S0/S1 的已开封结果沿用旧协议评价用途，其余保护数据维持封存。独立评价资格根据实际访问记录与用途清单核实。[研究档案的数据边界](../../history/README.md)
+- 正式采集已结项。原始 PCAP、验收清单和权威运行产物保留在 Linux，仓库保存文档、代码及可复核的小型结果。[数据来源与状态](../../summaries/history/2026-11-12-paper3-c5c6-capture-execution.md)
 
 ## 立项条件与方法要求
 

@@ -1,6 +1,6 @@
 # Paper#3 Stage 3 · 真实承载变换增强原型结项
 
-> 2026-11-30 归档状态为 `closed`。历史记录的术语和结果按原协议解释。[研究方向转换记录](../2026-11-30-paper3-direction-transition-record.md)
+> 2026-11-30 归档状态为 `closed`。历史记录的术语和结果按原协议解释。[研究方向转换记录](2026-11-30-paper3-direction-transition-record.md)
 
 2026-11-30。**当前增强构造结项。** 完整捕获的主读出中，四种留出承载的普通监督 BER 均低于预登记的 3 个百分点门槛。真实配对 C 与置换配对 D 在全部 289 次评价访问上的分类决定一致，逐承载的 BER 和 AUROC 增益均为 0。请求窗在三种承载上有剩余错误，C 与 D 的 BER 仍并列。常驻会话复核显示，按外层活动分组后，冻结的完整捕获模型漏掉了全部 60 个 ToP 会话。[Stage 2 研究报告](2026-11-30-paper3-carrier-transformation-stage2-report.md)
 
