@@ -1,0 +1,22 @@
+{
+  "counts_by_phase": {
+    "E": 994,
+    "L": 994,
+    "M": 994
+  },
+  "finished_utc": "2026-12-02T02:13:54.319924+00:00",
+  "flows": 4638,
+  "from_ledger_sha256": "2e99a239dd930683d2fc2e653ae338a968f01d0100295945b6b381b2aa9c3dff",
+  "header_bytes_per_packet": 80,
+  "max_stored_packets_per_flow": 50,
+  "maximum_flows_per_window": 3,
+  "pairs": 497,
+  "payload_bytes_per_packet": 240,
+  "sites": 100,
+  "started_utc": "2026-12-02T02:12:13.328414+00:00",
+  "view_sha256": "d03943f332ca84e8b3259942cad952d5e184502927e8a6ef37feea753a8fd90f",
+  "visits": 994,
+  "window_audit_sha256": "5de6dcb7b43151d64de033640e446a697fa178c2bafeb184f0c9ff86f0657952",
+  "window_sha256": "385aae8ab6f5cdab2778e537ac686fd567917de353b4976b96b26c6d8a44eb45",
+  "windows": 2982
+}

@@ -1,0 +1,1 @@
+{"model":"NestTor PAST window adaptation","source":"archived 99-feature PAST and T-branch HGB settings","pooling":"unweighted mean of PAST flow features within each window","training_unit":"window","folds_and_workpoint":"unchanged shared E-optimization, E-calibration, and held-out E/M/L policy"}

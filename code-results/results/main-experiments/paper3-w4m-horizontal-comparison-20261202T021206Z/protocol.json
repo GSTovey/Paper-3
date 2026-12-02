@@ -1,0 +1,75 @@
+{
+  "status": "registered_before_fitting",
+  "cohort": "Frozen Direction A W4m 5 TCP carriers, 497 paired visits across 100 sites, 3 closed windows per visit",
+  "windows_start_and_duration_seconds": {
+    "E": [
+      0,
+      10
+    ],
+    "M": [
+      30,
+      10
+    ],
+    "L": [
+      50,
+      10
+    ]
+  },
+  "track": "Shared new-payload outer TCP event view, per-flow method-internal encoding budgets",
+  "tasks": [
+    "E→E",
+    "E→M",
+    "E→L"
+  ],
+  "source_phase": "E",
+  "site_folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "split": "target fold k, source E validation fold (k+1) mod 5, E training on remaining folds",
+  "threshold": "minimum balanced error on the same source E validation fold, ties nearest zero",
+  "selection": "Fixed readouts and source validation only; each target phase scores the same registered window IDs for all included methods",
+  "training_supervision": "Window-level binary label only. Mean pool frozen embeddings or pool flow logits and train through the window objective.",
+  "planned_core_methods": [
+    "TorFacet",
+    "LR-13",
+    "LightGBM-13",
+    "LightGBM-27",
+    "RandomForest-13",
+    "ET-BERT window mean",
+    "TrafficFormer window mean",
+    "TFE-GNN window adaptation"
+  ],
+  "supplemental_cached_encoders_if_available": [
+    "YaTC window mean",
+    "NetMamba window mean"
+  ],
+  "common_view": "Original client_outer PCAP, verified hash and frozen window event counts/features. Headers masked for address, port, identity fields and volatile options. Bytes from frames having deduplicated new transport payload. Up to 50 frames per flow stored for encoders. Statistical methods use all window events.",
+  "authority": "C5 W4m allowlist, historical A1 window freeze and Direction A paired-feature ledger",
+  "TFE_GNN": {
+    "seed": 32,
+    "epoch_budget": 20,
+    "selection_metric": "source validation AUROC; break ties by validation loss; patience 5",
+    "initializer": "random",
+    "pooling": "mean of native per-flow binary logits",
+    "max_flows_per_optimization_batch": 24,
+    "learning_rate": 0.001
+  },
+  "embedding_heads": {
+    "seed": 13,
+    "head": "L2 linear logistic regression with C=1 and native representation; no fine-tuned TorVerse/NestTor checkpoints"
+  },
+  "metrics": [
+    "AUROC within each fold then weighted by positive-negative pair counts",
+    "BER",
+    "Macro-F1",
+    "TPR",
+    "FPR",
+    "matched pair ordering",
+    "site-cluster 95% intervals"
+  ],
+  "scope": "comparative development evidence; existing authorized development PCAPs only"
+}

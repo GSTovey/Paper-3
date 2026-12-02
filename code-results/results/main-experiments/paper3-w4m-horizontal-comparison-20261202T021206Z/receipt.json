@@ -1,0 +1,52 @@
+{
+  "bootstrap_draws": 2000,
+  "bootstrap_seed": 13,
+  "files_sha256": {
+    "by-carrier.csv": "a0b0b7102c25695b94a633eb96aa014b63195931cc19f5fb891fe9aa5cc9989e",
+    "metrics.csv": "25854bf6824570d8d1016c14992cd81f51dcf2dd3599cf5460fd2e3f6800ad35",
+    "predictions.csv.gz": "86b920b4ecf86c16914d0ef05f12c8aaae50bc6d7745667cc98ef8ed1557f142",
+    "workpoints.csv": "42e55d9e0f847a0a0b9d1e7bb365a148b051e52330b74fb3c22cc83f8f19e029"
+  },
+  "finished_utc": "2026-12-02T02:24:25.551043+00:00",
+  "input": {
+    "counts_by_phase": {
+      "E": 994,
+      "L": 994,
+      "M": 994
+    },
+    "finished_utc": "2026-12-02T02:13:54.319924+00:00",
+    "flows": 4638,
+    "from_ledger_sha256": "2e99a239dd930683d2fc2e653ae338a968f01d0100295945b6b381b2aa9c3dff",
+    "header_bytes_per_packet": 80,
+    "max_stored_packets_per_flow": 50,
+    "maximum_flows_per_window": 3,
+    "pairs": 497,
+    "payload_bytes_per_packet": 240,
+    "sites": 100,
+    "started_utc": "2026-12-02T02:12:13.328414+00:00",
+    "view_sha256": "d03943f332ca84e8b3259942cad952d5e184502927e8a6ef37feea753a8fd90f",
+    "visits": 994,
+    "window_audit_sha256": "5de6dcb7b43151d64de033640e446a697fa178c2bafeb184f0c9ff86f0657952",
+    "window_sha256": "385aae8ab6f5cdab2778e537ac686fd567917de353b4976b96b26c6d8a44eb45",
+    "windows": 2982
+  },
+  "lightgbm": "4.7.0",
+  "methods": [
+    "torfacet",
+    "lr13",
+    "rf13",
+    "lgbm13",
+    "lgbm27",
+    "etbert",
+    "trafficformer",
+    "yatc",
+    "netmamba",
+    "tfegnn",
+    "nesttor"
+  ],
+  "observations": 2982,
+  "prediction_rows": 32802,
+  "protocol_sha256": "e622615f3a788684d7f0e87c7819b6fd64cf1f6bff039bd1edea1ca6c44681b1",
+  "run_id": "paper3-w4m-horizontal-comparison-20261202T021206Z",
+  "sklearn": "1.9.0"
+}
