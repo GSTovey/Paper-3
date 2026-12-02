@@ -110,7 +110,7 @@ E-only 同支持位后加入 G1，AUROC 在 M/L 提高 10.87/5.22 个百分点�
 
 采用标准方法型论文组织：I Introduction（背景、动机、任务概述、RQ、贡献）；II Related Work；III Methodology（任务及观察接口定义作为首小节，证据矩阵、27 维编码、条件读出）；IV Experiments（数据、基线、划分、指标、协议）；V Results and Analysis（主对比优先、RQ1–RQ3 结果、消融与机制、局限）；VI Conclusion。数据不作为独立贡献章节；无需把每个 RQ 分割成独立理论章节。
 
-临时方法名：**TorFacet**（facet 表示不同观察层面的行为依据，未核对名称唯一性）。候选标题：**TorFacet: Rethinking Behavioral Signatures for Tor-over-Proxy Detection**。不在主实验完成前使用 Robust/Invariant 等性能承诺性词语。
+方法统一命名为 **TorClue**（clue 指代理外层流量提供的判别线索）。论文英文标题为 **TorClue: When Can Proxy Traffic Reveal the Presence of Tor?**。不在主实验完成前使用 Robust/Invariant 等性能承诺性词语。
 
 ## 7. 证据索引
 

@@ -7,7 +7,7 @@
 
 \begin{zhblock}{res-overall}
 % @zh-begin:res-overall
-训练中同时覆盖两类网页任务时，TorFacet 对两种负载的所有完整访问对都给出了正确的分数顺序。表~\ref{tab:overall} 的 BER 同时表明，按零分阈值逐次访问判决仍会产生错误。完整访问中的多数差异已能由基础统计捕捉。将观察范围缩到十秒并联合训练三个时段后，基础统计上的 LightGBM 得到 1.24\% 的宏平均 BER，低于 TorFacet 的 1.89\%。
+训练中同时覆盖两类网页任务时，TorClue 对两种负载的所有完整访问对都给出了正确的分数顺序。表~\ref{tab:overall} 的 BER 同时表明，按零分阈值逐次访问判决仍会产生错误。完整访问中的多数差异已能由基础统计捕捉。将观察范围缩到十秒并联合训练三个时段后，基础统计上的 LightGBM 得到 1.24\% 的宏平均 BER，低于 TorClue 的 1.89\%。
 % @zh-end:res-overall
 \end{zhblock}
 
@@ -23,11 +23,11 @@
 \toprule
 目标观测 & 分类器 & AUROC & 配对排序 & BER \\
 \midrule
-W2 全程  & TorFacet     & 100.00 & 100.00 & 0.14 \\
+W2 全程  & TorClue     & 100.00 & 100.00 & 0.14 \\
          & 基础统计+树  &  99.98 & 100.00 & 0.28 \\
-W4m 全程 & TorFacet     & 100.00 & 100.00 & 0.18 \\
+W4m 全程 & TorClue     & 100.00 & 100.00 & 0.18 \\
          & 基础统计+树  &  99.92 &  99.92 & 0.26 \\
-三个阶段 & TorFacet     &  99.08 &  99.56 & 1.89 \\
+三个阶段 & TorClue     &  99.08 &  99.56 & 1.89 \\
          & 基础统计+树  &  99.63 &  99.74 & 1.24 \\
 \bottomrule
 \end{tabular}
@@ -48,7 +48,7 @@ W4m 全程 & TorFacet     & 100.00 & 100.00 & 0.18 \\
 % Source: paper3-unified-framework-20261201T113020Z/migration-{ranking,ber}.csv
 % suite=stage, carrier=macro, V2+mask/interaction, threshold_source_cv.
 \begin{table}[t]
-\caption{TorFacet 的跨阶段迁移。各格依次为 AUROC 和源侧阈值下的 BER（\%），每个目标窗使用相同的 587 对访问。}
+\caption{TorClue 的跨阶段迁移。各格依次为 AUROC 和源侧阈值下的 BER（\%），每个目标窗使用相同的 587 对访问。}
 \label{tab:stage}
 \centering
 \footnotesize
@@ -67,13 +67,13 @@ L        &  99.60 / 8.67 & 98.75 / 2.69  & 98.57 / 2.72  \\
 
 \begin{zhblock}{res-tree-threshold}
 % @zh-begin:res-tree-threshold
-同样只用 E 训练，输入相同 27 个特征的 LightGBM 在 M 和 L 上仍有 85.22\% 和 88.65\% 的 AUROC。它却把两个时段的全部窗口都判为 Pure，零分阈值和源侧选定阈值下的 BER 均为 50\%。两类目标分数仍有可利用的顺序，但它们都落在源阈值的同一侧。TorFacet 在这两个目标窗保留了部分 ToP 判决，其中后段的误差低于中段。
+同样只用 E 训练，输入相同 27 个特征的 LightGBM 在 M 和 L 上仍有 85.22\% 和 88.65\% 的 AUROC。它却把两个时段的全部窗口都判为 Pure，零分阈值和源侧选定阈值下的 BER 均为 50\%。两类目标分数仍有可利用的顺序，但它们都落在源阈值的同一侧。TorClue 在这两个目标窗保留了部分 ToP 判决，其中后段的误差低于中段。
 % @zh-end:res-tree-threshold
 \end{zhblock}
 
 \begin{zhblock}{res-workload}
 % @zh-begin:res-workload
-完整访问的负载迁移也有方向差异（表~\ref{tab:workload}）。以多资源网页训练、到持续交互任务测试时，13 维基础统计上的 LightGBM 在排序和源阈值判决上均优于 TorFacet。反向迁移时，树模型的 AUROC 仍较高，TorFacet 的 BER 低了 3.85 个百分点。两个方向都使用源数据选择阈值，目标任务的标签只用于计分。
+完整访问的负载迁移也有方向差异（表~\ref{tab:workload}）。以多资源网页训练、到持续交互任务测试时，13 维基础统计上的 LightGBM 在排序和源阈值判决上均优于 TorClue。反向迁移时，树模型的 AUROC 仍较高，TorClue 的 BER 低了 3.85 个百分点。两个方向都使用源数据选择阈值，目标任务的标签只用于计分。
 % @zh-end:res-workload
 \end{zhblock}
 
@@ -90,7 +90,7 @@ L        &  99.60 / 8.67 & 98.75 / 2.69  & 98.57 / 2.72  \\
 输入及分类器 & W2 $\to$ W4m & W4m $\to$ W2 \\
 \midrule
 13 维条件交互 & 96.09 / 49.17 & 76.65 / 40.68 \\
-TorFacet      & 84.87 / 37.60 & 88.76 / 18.55 \\
+TorClue      & 84.87 / 37.60 & 88.76 / 18.55 \\
 13 维 LightGBM & 99.99 / 11.90 & 95.17 / 22.40 \\
 \bottomrule
 \end{tabular}
@@ -164,7 +164,7 @@ Hysteria~2 切换 Brutal 和带宽 & 359 & 70.75 & 73.82 \\
 
 \begin{zhblock}{res-ablation-decisions}
 % @zh-begin:res-ablation-decisions
-在零分阈值下，加入分布量使中段 BER 从 36.86\% 升至 40.31\%，后段则从 24.89\% 降至 20.48\%。中段的 AUROC 上升了，按原阈值判决时，保留可用性指示量的 19 维逻辑模型错误更少。进一步加入时间格与长度格的联合频率残差，两个目标窗的 AUROC 分别下降 2.68 和 2.49 个百分点。在只有一条可见连接的方向上，连接之间的分配统计也没有可比较的对象。因此 TorFacet 保留两个单独的边际分布，并显式编码各方向的支持情况。
+在零分阈值下，加入分布量使中段 BER 从 36.86\% 升至 40.31\%，后段则从 24.89\% 降至 20.48\%。中段的 AUROC 上升了，按原阈值判决时，保留可用性指示量的 19 维逻辑模型错误更少。进一步加入时间格与长度格的联合频率残差，两个目标窗的 AUROC 分别下降 2.68 和 2.49 个百分点。在只有一条可见连接的方向上，连接之间的分配统计也没有可比较的对象。因此 TorClue 保留两个单独的边际分布，并显式编码各方向的支持情况。
 % @zh-end:res-ablation-decisions
 \end{zhblock}
 
@@ -180,7 +180,7 @@ Hysteria~2 切换 Brutal 和带宽 & 359 & 70.75 & 73.82 \\
 
 \begin{zhblock}{res-efficiency}
 % @zh-begin:res-efficiency
-在单核 Intel Xeon Gold 6330 上，对已在内存中的数值特征计时，从标准化和掩码处理开始，到输出模型分数为止。TorFacet 同时计算各特征组的分数贡献。对五折模型分别取运行时间中位数，再取五折的中位数。单条调用时，TorFacet 用时 $98.97\,\mu\mathrm{s}$，相同 27 维输入的 LightGBM 为 $54.21\,\mu\mathrm{s}$。每次批量评分 64 条时，两者的每条耗时分别为 $2.06$ 和 $2.89\,\mu\mathrm{s}$。两种模型的耗时顺序随批量大小改变。抓包解析和事件编码发生在这段计时之前。
+在单核 Intel Xeon Gold 6330 上，对已在内存中的数值特征计时，从标准化和掩码处理开始，到输出模型分数为止。TorClue 同时计算各特征组的分数贡献。对五折模型分别取运行时间中位数，再取五折的中位数。单条调用时，TorClue 用时 $98.97\,\mu\mathrm{s}$，相同 27 维输入的 LightGBM 为 $54.21\,\mu\mathrm{s}$。每次批量评分 64 条时，两者的每条耗时分别为 $2.06$ 和 $2.89\,\mu\mathrm{s}$。两种模型的耗时顺序随批量大小改变。抓包解析和事件编码发生在这段计时之前。
 % @zh-end:res-efficiency
 \end{zhblock}
 

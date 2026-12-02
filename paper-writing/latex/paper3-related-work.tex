@@ -21,7 +21,7 @@ SETTDM 将聚合流切分为滑动子窗，把时序统计与残差网络提取�
 
 \begin{zhblock}{related-representations}
 % @zh-begin:related-representations
-ET-BERT 从未标注流量中学习数据报字节的上下文表示~\cite{lin2022bert}。YaTC 把包内字节和流内包组织成多层次流量矩阵，通过掩码重建学习表示~\cite{zhao2023yet}。NetMamba 采用单向状态空间模型编码流量序列~\cite{wang2024netmamba}。三者均可为流量分类提供特征。访问级标签还要求界定哪些流属于同一次观察，以及怎样合并这些流。Tracegram 将流作为实例，通过感知时间的聚合模块学习整段轨迹的表示~\cite{qu2026tracegram}。TorFacet 直接按访问或窗口汇总可见事件，因而可以逐项考察连接数、两个方向各自的事件时间分布和载荷长度分布各自的判别作用。
+ET-BERT 从未标注流量中学习数据报字节的上下文表示~\cite{lin2022bert}。YaTC 把包内字节和流内包组织成多层次流量矩阵，通过掩码重建学习表示~\cite{zhao2023yet}。NetMamba 采用单向状态空间模型编码流量序列~\cite{wang2024netmamba}。三者均可为流量分类提供特征。访问级标签还要求界定哪些流属于同一次观察，以及怎样合并这些流。Tracegram 将流作为实例，通过感知时间的聚合模块学习整段轨迹的表示~\cite{qu2026tracegram}。TorClue 直接按访问或窗口汇总可见事件，因而可以逐项考察连接数、两个方向各自的事件时间分布和载荷长度分布各自的判别作用。
 % @zh-end:related-representations
 \end{zhblock}
 

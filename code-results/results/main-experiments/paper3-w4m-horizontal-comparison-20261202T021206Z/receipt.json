@@ -31,8 +31,13 @@
     "windows": 2982
   },
   "lightgbm": "4.7.0",
+  "local_files_sha256": {
+    "by-carrier.csv": "f4c295442c2f93e380043d41c346d707e25a9bed94ab628c840e938eb2847203",
+    "metrics.csv": "89b8d2ec750187a6b34ed18e58cf2b4594a684196479a69a2ae013d9ac03bb83",
+    "workpoints.csv": "49c1fa9dc5a71d109c6cbf46ede1d36b36b37933d8c4d28281ea47f5bcae95aa"
+  },
   "methods": [
-    "torfacet",
+    "torclue",
     "lr13",
     "rf13",
     "lgbm13",

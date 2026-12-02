@@ -40,7 +40,7 @@ def get_scores(method, fit, valid, target, observations, labels, matrices, embed
         return learner.decision_function(matrix[valid]), learner.decision_function(matrix[target])
 
     design, head = {
-        "torfacet": ("V2+mask", "interaction"), "lr13": ("V0", "logistic"),
+        "torclue": ("V2+mask", "interaction"), "lr13": ("V0", "logistic"),
         "lgbm13": ("V0", "lightgbm"), "lgbm27": ("V2+mask", "lightgbm"),
     }[method]
     matrix = matrices[design]
@@ -112,8 +112,8 @@ def metrics(predictions, methods):
             detail.extend(dict(method=method, target=phase, carrier=carrier, **measure(group))
                           for carrier, group in frame.groupby("carrier"))
         for row in local:
-            delta = method_bootstrap[row["method"]] - method_bootstrap["torfacet"]
-            row["ber_minus_torfacet_ci_low"], row["ber_minus_torfacet_ci_high"] = np.quantile(
+            delta = method_bootstrap[row["method"]] - method_bootstrap["torclue"]
+            row["ber_minus_torclue_ci_low"], row["ber_minus_torclue_ci_high"] = np.quantile(
                 delta, [0.025, 0.975],
             )
         summary.extend(local)

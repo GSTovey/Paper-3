@@ -34,7 +34,7 @@
   "selection": "Fixed readouts and source validation only; each target phase scores the same registered window IDs for all included methods",
   "training_supervision": "Window-level binary label only. Mean pool frozen embeddings or pool flow logits and train through the window objective.",
   "planned_core_methods": [
-    "TorFacet",
+    "TorClue",
     "LR-13",
     "LightGBM-13",
     "LightGBM-27",

@@ -2,11 +2,15 @@
 
 本文件夹用于第三篇论文的研究讨论、远程实验审计、结果分析、论文写作和图表维护。目录规则见 [AGENTS.md](./AGENTS.md)。
 
+## 论文命名
+
+本项目的方法统一命名为 **TorClue**，论文英文题目为 **TorClue: When Can Proxy Traffic Reveal the Presence of Tor?**。正文、图表、代码、实验记录及归档统一使用这一名称。[当前论文稿](./paper-writing/latex/paper3.pdf)
+
 ## 当前状态（2026-12-02）
 
-**TorFacet 研究复杂代理承载下有限双向局部观测的 ToP 识别。** 在 W4m 五种 TCP 承载的 497 个原类别对上，改进方法的 E→M BER 从 26.36% 降至 1.81%。共享 10 秒起始源窗训练时，5 秒中段窗口的 BER 为 12.68%。[研究计划](./docs/ideas/2026-12-02-torfacet-short-observation-refinement-plan.md) · [阶段总结](./docs/summaries/2026-12-02-torfacet-short-observation-refinement-report.md)
+**TorClue 研究复杂代理承载下有限双向局部观测的 ToP 识别。** 在 W4m 五种 TCP 承载的 497 个原类别对上，改进方法的 E→M BER 从 26.36% 降至 1.81%。共享 10 秒起始源窗训练时，5 秒中段窗口的 BER 为 12.68%。[研究计划](./docs/ideas/2026-12-02-torclue-short-observation-refinement-plan.md) · [阶段总结](./docs/summaries/2026-12-02-torclue-short-observation-refinement-report.md)
 
-正式对照为 LR 13D、LightGBM 13D、LightGBM 27D、NestTor、ET-BERT、TrafficFormer、YaTC、NetMamba、TFE-GNN 和 TorFacet。[2/5/10 秒结果图](./paper-writing/figures-drawing/2026-12-02-torfacet-short-observation-ber.png)
+正式对照为 LR 13D、LightGBM 13D、LightGBM 27D、NestTor、ET-BERT、TrafficFormer、YaTC、NetMamba、TFE-GNN 和 TorClue。[2/5/10 秒结果图](./paper-writing/figures-drawing/2026-12-02-torclue-short-observation-ber.png)
 
 Paper#3 在博士论文中连接 NestTor 的复合目标识别与 TorVerse 的开放世界决策。低成本迁移、A1 观测阶段验证与当前短窗实验共用已批准的开发范围。数据采集已结项。
 

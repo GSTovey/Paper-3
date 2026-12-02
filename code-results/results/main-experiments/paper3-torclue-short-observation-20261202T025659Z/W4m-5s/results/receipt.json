@@ -1,0 +1,33 @@
+{
+  "active_torclue_variant": "T4_rate",
+  "artifacts_sha256": {
+    "by-carrier.csv": "3895298b2b0fba7e8392a3ab0d8bace6cc9ffe22d3a65f1bacd3138b15b5ac5f",
+    "metrics.csv": "7699da31d9b8ba961e0798fa9cb76a6901467b492f2d0b1ea155719d04fce79c",
+    "predictions.csv.gz": "f070e2779cca4825e2776afb27c4cbe313ca855f479f0f9f8b0b4780d3710568",
+    "workpoints.csv": "cb2964c05e3970c0adef7d311fcfe6ae98ba2b83d852b5df597393adfbe439c3"
+  },
+  "case": "W4m-5s",
+  "cohort_sha256": "2faedb72c62bde7a02e027212e17b653a5f6912739dad60398223b9170ae685d",
+  "comparison_status": "complete",
+  "finished_utc": "2026-12-02T03:18:46.591573+00:00",
+  "local_files_sha256": {
+    "by-carrier.csv": "314090890c973b2d1587685b422154ed5028f13f98c409ac4af9789865ca4266",
+    "metrics.csv": "dc040ea47154f01e2c3476bd0097b0671ace7e474d1afb75df2c252659206b08",
+    "workpoints.csv": "fc5f248fb539664950764359b0bb27188a191fbee38c72bc9c6a2805c99ff793"
+  },
+  "methods": {
+    "etbert": "ET-BERT",
+    "lgbm13": "LightGBM 13D",
+    "lgbm27": "LightGBM 27D",
+    "lr13": "LR 13D",
+    "nesttor": "NestTor",
+    "netmamba": "NetMamba",
+    "tfegnn": "TFE-GNN",
+    "torclue": "TorClue",
+    "trafficformer": "TrafficFormer",
+    "yatc": "YaTC"
+  },
+  "protocol_sha256": "b227793a42fa901a6d8f29f338fcaaca856b69cb1ff732ba0736bd5003b004a0",
+  "target_windows": 5957,
+  "torclue_receipt_sha256": "17b9f584a816fcb8a0a9c35bc87c74ebc98b53fe2e521b2c4cd513267c474eb9"
+}

@@ -4,7 +4,7 @@
 
 ## 论文骨架
 
-入口为 `paper3.tex`，沿用 IEEEtran 与双语写作模板。六个独立章节依次为 Introduction、Related Work、Methodology、Experiments、Results and Analysis 和 Conclusion。任务定义位于 Methodology 的首小节，Discussion 位于 Results and Analysis。工作标题暂用 TorFacet，正文和正式结果待比较完成后补入。[LaTeX 入口](../../paper-writing/latex/paper3.tex) · [方法开发阶段总结](2026-12-01-paper3-method-development-milestone.md)
+入口为 `paper3.tex`，沿用 IEEEtran 与双语写作模板。六个独立章节依次为 Introduction、Related Work、Methodology、Experiments、Results and Analysis 和 Conclusion。任务定义位于 Methodology 的首小节，Discussion 位于 Results and Analysis。工作标题暂用 TorClue，正文和正式结果待比较完成后补入。[LaTeX 入口](../../paper-writing/latex/paper3.tex) · [方法开发阶段总结](2026-12-01-paper3-method-development-milestone.md)
 
 ## 盘点与迁移
 
