@@ -1,0 +1,36 @@
+{
+  "bootstrap_draws": 2000,
+  "bootstrap_seed": 13,
+  "code_sha256": "3a6186e855e36a5b38fc301ac3ddf3f7af13a5030fd7e165d715936752183124",
+  "common_windows": {
+    "L": 646,
+    "M": 656
+  },
+  "files_sha256": {
+    "by-carrier.csv": "e3662e28e4a735a41a607d91cf4d8bfac6d0ac4af2b6de3ac65c90b1d6268a8e",
+    "contrasts.csv": "ef54b8c3dac0933b25d10e6c1d78fb8e5594af49a96a05b85bb37d30b46fcb87",
+    "metrics.csv": "4b4e43e2d9958c8ee935f309160a7be7bd2d1510e9e15f4586af9343c987b3f2"
+  },
+  "finished_utc": "2026-12-02T07:54:24.028391+00:00",
+  "input_sha256": {
+    "fixed_E10_target_2s": "8ffbcea9f44835682492105a82557328107c7997ae5a1cb15b5de8874b79cc1b",
+    "fixed_E10_target_5s": "1be788fb3ab2130bc0e88d49e8a383fe6ae3ea1a64b34dc38d3e568333d2ef3c",
+    "reference_10s": "86b920b4ecf86c16914d0ef05f12c8aaae50bc6d7745667cc98ef8ed1557f142",
+    "torclue_10s": "dc15e9c84889f80e85bb041766f071e7392bbd31518878649751eca786f52de7"
+  },
+  "method_ids": [
+    "lr13",
+    "lgbm13",
+    "lgbm27",
+    "nesttor",
+    "etbert",
+    "trafficformer",
+    "yatc",
+    "netmamba",
+    "tfegnn",
+    "torclue"
+  ],
+  "source_scope": "original 10 s E, unchanged saved predictions, TorClue frozen T4_rate",
+  "started_utc": "2026-12-02T07:54:01.697580+00:00",
+  "status": "complete"
+}

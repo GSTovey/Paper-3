@@ -1,0 +1,139 @@
+{
+  "axes": [
+    "task",
+    "phase",
+    "budget_s",
+    "condition",
+    "transport",
+    "window_state",
+    "target_state",
+    "has_payload",
+    "scorable",
+    "windows"
+  ],
+  "coverage": [
+    [
+      "fixed",
+      "L",
+      6,
+      "pure",
+      "tcp",
+      "full_budget",
+      "pure_verified",
+      true,
+      true,
+      497
+    ],
+    [
+      "fixed",
+      "L",
+      6,
+      "top",
+      "tcp",
+      "full_budget",
+      "top_active",
+      true,
+      true,
+      497
+    ],
+    [
+      "fixed",
+      "L",
+      8,
+      "pure",
+      "tcp",
+      "full_budget",
+      "pure_verified",
+      true,
+      true,
+      497
+    ],
+    [
+      "fixed",
+      "L",
+      8,
+      "top",
+      "tcp",
+      "full_budget",
+      "top_active",
+      true,
+      true,
+      497
+    ],
+    [
+      "fixed",
+      "M",
+      6,
+      "pure",
+      "tcp",
+      "full_budget",
+      "pure_verified",
+      true,
+      true,
+      497
+    ],
+    [
+      "fixed",
+      "M",
+      6,
+      "top",
+      "tcp",
+      "full_budget",
+      "top_active",
+      true,
+      true,
+      497
+    ],
+    [
+      "fixed",
+      "M",
+      8,
+      "pure",
+      "tcp",
+      "full_budget",
+      "pure_verified",
+      true,
+      true,
+      497
+    ],
+    [
+      "fixed",
+      "M",
+      8,
+      "top",
+      "tcp",
+      "full_budget",
+      "top_active",
+      true,
+      true,
+      497
+    ]
+  ],
+  "files": {
+    "visits.jsonl.gz": "96fcdce8a3e20a7a4fb09a077693fa5973181b6d66b6d84c46a4a221b182e16c",
+    "windows.jsonl.gz": "f134a693fb2425df64d0836df70b38e35f4d57f9f7be49eb6c43b9539ec01ab2"
+  },
+  "finished_utc": "2026-12-02T07:48:46.284473+00:00",
+  "inputs": {
+    "a1_sha256": "5de6dcb7b43151d64de033640e446a697fa178c2bafeb184f0c9ff86f0657952",
+    "reference": "paper3-w4m-horizontal-comparison-20261202T021206Z",
+    "w1_sha256": "1b0f4d9b4bb2872184df56084759a3a7d04cc67aed43c60bb68fefa9dac494ba"
+  },
+  "preflight": {
+    "measured": 994
+  },
+  "scored": 3976,
+  "started_utc": "2026-12-02T07:48:00.183289+00:00",
+  "status": "extracted",
+  "target_budgets_s": [
+    6,
+    8
+  ],
+  "target_phases": [
+    "M",
+    "L"
+  ],
+  "visits": 994,
+  "windows": 3976,
+  "workload": "W4m"
+}

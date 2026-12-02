@@ -68,10 +68,13 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("results", type=Path)
     parser.add_argument("output", type=Path)
+    parser.add_argument("--alignment-report", type=Path)
     args = parser.parse_args()
+    if args.output.suffix.lower() != ".pdf":
+        parser.error("The figure output must be a PDF")
     plt.rcParams.update({"font.family": "serif", "font.serif": ["Times New Roman", "DejaVu Serif"],
                          "font.size": 9, "axes.spines.top": False, "axes.spines.right": False,
-                         "axes.titleweight": "semibold"})
+                         "axes.titleweight": "semibold", "pdf.fonttype": 42})
     fig, axes = plt.subplots(1, 2, figsize=(7.4, 3.3), sharey=True)
     for panel, phase, title in zip(axes, ("M", "L"), ("Middle start (30 s)", "Late start (50 s)")):
         data, samples = plot_rows(args.results, phase)
@@ -84,6 +87,7 @@ def main():
                        zorder=4 if active else 3, alpha=1. if active else .85)
         panel.set_title(title)
         panel.set_xticks(BUDGETS, [f"{b} s\n$n$={samples[b]:,}" for b in BUDGETS])
+        plt.setp(panel.get_xticklabels(), linespacing=1.45)
         panel.set_ylim(0, 65)
         panel.set_xlim(1.45, 10.55)
         panel.yaxis.grid(color="#e7e7e7", linewidth=.65)
@@ -93,8 +97,12 @@ def main():
     handles, labels = axes[0].get_legend_handles_labels()
     fig.legend(handles, labels, loc="lower center", frameon=False, ncol=5, fontsize=8, columnspacing=1.55)
     fig.subplots_adjust(left=.10, right=.985, bottom=.31, top=.89, wspace=.22)
+    if args.alignment_report is not None:
+        from audit_panel_alignment import require_matplotlib_panel_alignment
+        require_matplotlib_panel_alignment(fig, json_out=args.alignment_report, strict=True)
     with args.output.open("xb") as handle:
-        fig.savefig(handle, format=args.output.suffix.lstrip("."), dpi=300, facecolor="white")
+        fig.savefig(handle, format="pdf", facecolor="white", metadata={"Title": "W4m short-observation comparison",
+                    "CreationDate": None})
 
 
 if __name__ == "__main__":

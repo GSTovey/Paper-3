@@ -1,5 +1,5 @@
 % !TeX program = xelatex
-% Manuscript structure from docs/summaries/2026-12-01-paper3-method-development-milestone.md.
+% TorClue manuscript with the frozen W4m comparison and observation-budget results.
 % Give IEEEtran its Times metrics during initialization. The draft uses OpenType below.
 \RequirePackage[T1]{fontenc}
 \documentclass[journal]{IEEEtran}
@@ -33,6 +33,7 @@
 \renewcommand{\IEEEkeywordsname}{关键词}
 % Chinese table captions use upright glyphs in the IEEE table layout.
 \AddToHook{env/table/begin}{\let\scshape\upshape}
+\AddToHook{env/table*/begin}{\let\scshape\upshape}
 \renewcommand{\tablename}{表}
 \renewcommand{\figurename}{图}
 \renewcommand{\refname}{\texorpdfstring{\textup{参考文献}}{参考文献}}
@@ -54,7 +55,7 @@
 
 \begin{abstract}
 % @zh-begin:paper3-abstract
-当 Tor 经由加密代理接入网络时，客户端到代理之间的连接既受 Tor 通信影响，也受网页访问方式和代理配置影响。本文考察这些外层行为在什么条件下能区分 Tor-over-Proxy（ToP）与使用同一代理的普通访问。我们将两类访问按任务配对，比较行为差异的方向，并用四个采集位置的记录核对连接来源。在网页及其同源资源的加载过程中，普通代理通常建立更多有载荷的外层 TCP 连接。持续访问同一目标时，ToP 的连接数通常更高。代理配置也能改变判别方向。在 360 个匹配的 AnyTLS 配置对照中，关闭填充后，上行相对短载荷占比的 ToP 配对胜率由 97.22\% 降至 24.44\%。TorClue 将一次访问或一个定长窗口的双向外层事件编码为 27 个特征，用带条件交互项的逻辑回归估计 ToP 得分。在六种承载的站点留出实验中，我们比较了两个只用起始窗训练的线性模型。保持基础统计与方向可用性指示相同，加入相对时间和长度分布后，中段与后段的受试者工作特征曲线下面积（AUROC）分别提高 10.87 和 5.22 个百分点。按零分阈值判决时，中段的平衡错误率上升 3.45 个百分点，后段下降 4.41 个百分点。观察阶段改变后，排序与阈值判决对同一组特征的响应可以不同。
+客户端至加密代理的双向流量可以保留 Tor-over-Proxy（ToP）的行为证据，但单项行为的判别方向会随通信条件改变。在多资源页面加载与同目标持续交互共有的 42 个条件块中，有载荷 TCP 连接数的 ToP 配对胜率由 3.57\% 变为 96.43\%。关闭 AnyTLS 写入填充也使上行相对短载荷占比的判别方向反转。本文提出 TorClue，使用源窗内的多尺度局部视图训练，并以通信速率、相对间隔及其有效支持度编码目标窗口。在五种 TCP 承载的 497 个类别对上，仅用 10 秒起始窗监督，TorClue 在 10 秒中段和后段的平衡错误率分别为 1.81\% 和 1.51\%。中段观测缩短为 5 秒时，Macro-F1 为 87.14\%，ToP 召回率为 75.45\%，普通代理误报率为 0.80\%。中段观测延长至 8 秒后，平衡错误率为 2.41\%。配对分析显示，延长观测的收益在共同可评分窗口上仍然存在。
 % @zh-end:paper3-abstract
 \end{abstract}
 

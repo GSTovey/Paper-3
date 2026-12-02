@@ -7,6 +7,7 @@ from pathlib import Path
 import numpy as np
 
 from paper3_budgeted_transfer_data import records
+from paper3_comparison_methods import TORCLUE_SOURCE_GROUP, TORCLUE_VARIANT
 from paper3_direction_a_features import build_features
 from paper3_direction_a_refinement_features import assemble, blocks
 from paper3_torclue_local_evaluate import local_matrix
@@ -42,8 +43,8 @@ def score_observation(record, model, predict):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--models", type=Path, required=True)
-    parser.add_argument("--train-group", required=True)
-    parser.add_argument("--variant", required=True)
+    parser.add_argument("--train-group", default=TORCLUE_SOURCE_GROUP)
+    parser.add_argument("--variant", default=TORCLUE_VARIANT)
     parser.add_argument("--fold", type=int, choices=range(5), required=True)
     parser.add_argument("--input", type=Path, required=True)
     args = parser.parse_args()

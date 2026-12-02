@@ -1,0 +1,9 @@
+phase,outcome_5s,windows,predicted_top_10s
+M,TP,375,374
+M,FN,122,113
+M,TN,493,5
+M,FP,4,3
+L,TP,387,387
+L,FN,109,100
+L,TN,496,5
+L,FP,1,1

@@ -1,0 +1,34 @@
+{
+  "base_windows_sha256": "476e3bb0d69663236c1b5fd917bdb50b03d3a0a82154f8de158afa6635e062c5",
+  "bootstrap_draws": 2000,
+  "bootstrap_seed": 13,
+  "code_sha256": "0bc739db808097ec7f88c6f09e07d11e5511599e9423e7247c24c8b30288b1cc",
+  "files_sha256": {
+    "contrasts.csv": "317d5a1a9ac910b1d506d9393617da8d1d5648690920f2ae634906b672904a34",
+    "metrics.csv": "dba12a77a8ced49f9b6117c52d1d3d30362278a0273340f86b2e957d9b2dc9c5",
+    "models.jsonl.gz": "224ecb47b598e78f785411d0ca9b85d788b188b8c9a2609cd631ba555f59bbf9",
+    "predictions.csv.gz": "9e3e556e995822180285607d178e75b86d5773f2d007097015f62269ff0991b4",
+    "source-checks.csv": "64e28a7a0295b1ebcbb17969e07a859f3db636b05fa380c22f994a5fe09ce920"
+  },
+  "finished_utc": "2026-12-02T07:53:23.926183+00:00",
+  "fitted_models": 15,
+  "folds": 5,
+  "frozen_model_sha256": "d2139fece112f0b27d514f3a7863786004717184f643747e00108e3d685c5f50",
+  "interval_gate_without_shrink": "indicator of at least one valid interval",
+  "mode": "ablation",
+  "new_variants": [
+    "A2",
+    "A3",
+    "A4"
+  ],
+  "original_model_sha256": "03fdfc8ce16b709e94bd1ee18c9b7cf0852848c571f65a7eccee9d0880ea1c63",
+  "reference_predictions_sha256": "dc15e9c84889f80e85bb041766f071e7392bbd31518878649751eca786f52de7",
+  "retained_scores_max_abs_error": {
+    "A0": 0.0,
+    "A1": 0.0,
+    "A5": 0.0
+  },
+  "started_utc": "2026-12-02T07:53:07.024669+00:00",
+  "status": "complete",
+  "target_scopes": "original regression at 10 s and verified fixed windows at 5 s"
+}

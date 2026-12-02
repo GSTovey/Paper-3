@@ -8,9 +8,9 @@
 
 ## 当前状态（2026-12-02）
 
-**TorClue 研究复杂代理承载下有限双向局部观测的 ToP 识别。** 在 W4m 五种 TCP 承载的 497 个原类别对上，改进方法的 E→M BER 从 26.36% 降至 1.81%。共享 10 秒起始源窗训练时，5 秒中段窗口的 BER 为 12.68%。[研究计划](./docs/ideas/2026-12-02-torclue-short-observation-refinement-plan.md) · [阶段总结](./docs/summaries/2026-12-02-torclue-short-observation-refinement-report.md)
+**TorClue 采用冻结的 T4（运行标签 `T4_rate`）。** 在 W4m 五种 TCP 承载的 497 个类别对上，10 秒中、后段 BER 为 1.81% 和 1.51%。固定 10 秒起始源监督时，5、6、8 秒中段 BER 分别为 12.68%、7.24%、2.41%。[当前研究总结](./docs/summaries/2026-12-02-torclue-method-finalization-report.md) · [短观测开发记录](./docs/summaries/2026-12-02-torclue-short-observation-refinement-report.md)
 
-正式对照为 LR 13D、LightGBM 13D、LightGBM 27D、NestTor、ET-BERT、TrafficFormer、YaTC、NetMamba、TFE-GNN 和 TorClue。[2/5/10 秒结果图](./paper-writing/figures-drawing/2026-12-02-torclue-short-observation-ber.png)
+正式比较包括 LR 13D、LightGBM 13D、LightGBM 27D、NestTor、ET-BERT、TrafficFormer、YaTC、NetMamba、TFE-GNN 和 TorClue。[观测时长与覆盖 PDF](./paper-writing/figures-drawing/torclue-observation-budget.pdf) · [十种方法短窗对照 PDF](./paper-writing/figures-drawing/2026-12-02-torclue-short-observation-ber.pdf)
 
 Paper#3 在博士论文中连接 NestTor 的复合目标识别与 TorVerse 的开放世界决策。低成本迁移、A1 观测阶段验证与当前短窗实验共用已批准的开发范围。数据采集已结项。
 

@@ -23,6 +23,7 @@ from paper3_w4m_structure_events import file_digest
 
 
 BUDGETS = (1, 2, 5, 10)
+SUPPLEMENTARY_BUDGETS = (6, 8)
 OTHER_STARTS = {"A13": 13, "A24": 24, "A43": 43}
 E_VIEWS = {1: (1, 3, 5, 7, 9), 2: (2, 4, 6, 8), 5: (2.5, 5)}
 W1_LEDGER_SHA = "1b0f4d9b4bb2872184df56084759a3a7d04cc67aed43c60bb68fefa9dac494ba"
@@ -143,7 +144,12 @@ def gap_features(events, duration_ns):
     return dict(relative_gap=relative_stats, gap_support=list(map(len, chunks)), median_log_gap=log_medians)
 
 
-def view_specs(workload, natural, start, original):
+def view_specs(workload, natural, start, original, supplementary_targets=False):
+    if supplementary_targets:
+        for phase in ("M", "L"):
+            for budget in SUPPLEMENTARY_BUDGETS:
+                yield "fixed", phase, POSITIONS[phase], budget * NS, budget
+        return
     anchors = {**POSITIONS, **OTHER_STARTS} if workload == "W4m" else {"E": 0}
     for phase, offset in anchors.items():
         for budget in BUDGETS:
@@ -157,7 +163,7 @@ def view_specs(workload, natural, start, original):
         yield "regression", phase, POSITIONS[phase], 10 * NS, 10
 
 
-def extract_one(root, workload, row, register, folds, archived, original):
+def extract_one(root, workload, row, register, folds, archived, original, supplementary_targets=False):
     raw, receipt, outer, port, common = bind(root, workload, row, register, folds, archived)
     if not outer:
         return dict(common, preflight="no_attributable_outer"), []
@@ -182,7 +188,8 @@ def extract_one(root, workload, row, register, folds, archived, original):
                  frozen_tcp=bool(original))
     times = [packet.time for packet, _, _ in outer]
     rows = []
-    for task, phase, offset, duration, budget in view_specs(workload, natural, first.time, original):
+    specs = view_specs(workload, natural, first.time, original, supplementary_targets)
+    for task, phase, offset, duration, budget in specs:
         low, high = first.time + round(offset * NS), first.time + round(offset * NS) + duration
         if task == "regression":
             observed_end = high
@@ -241,6 +248,10 @@ def run(args):
             old[row["attempt"]][row["phase"]] = row
         archived = read_a1(args.a1)
         allowed = [(row, archived[row["attempt_id"]], old.get(row["attempt_id"], {})) for row in cohort(root)]
+        if args.supplementary_targets:
+            allowed = [(row, receipt, original) for row, receipt, original in allowed if original]
+            if {row["attempt_id"] for row, _, _ in allowed} != set(old):
+                raise ValueError("Supplementary targets must use the complete frozen TCP roster")
     elif workload == "W2":
         allowed = [(row, None, {}) for row in w2_manifest(root)]
     else:
@@ -254,7 +265,7 @@ def run(args):
     visits, windows = [], []
     identities = set()
     def extract(item):
-        return extract_one(root, workload, item[0], register, folds, item[1], item[2])
+        return extract_one(root, workload, item[0], register, folds, item[1], item[2], args.supplementary_targets)
 
     with ThreadPoolExecutor(max_workers=args.workers) as pool:
         for number, (visit, rows) in enumerate(pool.map(extract, allowed), 1):
@@ -278,6 +289,8 @@ def run(args):
         files={p.name: file_digest(p) for p in args.output.glob("*.jsonl.gz")},
         inputs=dict(reference=args.reference.name, w1_sha256=W1_LEDGER_SHA,
                     a1_sha256=file_digest(args.a1) if workload == "W4m" else None),
+        **({"target_budgets_s": SUPPLEMENTARY_BUDGETS, "target_phases": ("M", "L")}
+           if args.supplementary_targets else {}),
         status="smoke" if args.limit else "extracted",
     ))
     print(f"{workload}: {len(visits)} visits, {len(windows)} windows", flush=True)
@@ -293,7 +306,12 @@ def main():
     parser.add_argument("--w1", type=Path, required=True)
     parser.add_argument("--workers", type=int, default=12)
     parser.add_argument("--limit", type=int)
-    run(parser.parse_args())
+    parser.add_argument("--supplementary-targets", action="store_true",
+                        help="Extract only 6/8 s M/L targets on the frozen W4m TCP roster")
+    args = parser.parse_args()
+    if args.supplementary_targets and args.workload != "W4m":
+        parser.error("Supplementary targets require the frozen W4m cohort")
+    run(args)
 
 
 if __name__ == "__main__":

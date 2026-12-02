@@ -1,0 +1,32 @@
+{
+  "additional_windows_sha256": "f134a693fb2425df64d0836df70b38e35f4d57f9f7be49eb6c43b9539ec01ab2",
+  "base_windows_sha256": "476e3bb0d69663236c1b5fd917bdb50b03d3a0a82154f8de158afa6635e062c5",
+  "bootstrap_draws": 2000,
+  "bootstrap_seed": 13,
+  "code_sha256": "0bc739db808097ec7f88c6f09e07d11e5511599e9423e7247c24c8b30288b1cc",
+  "common_budgets_s": [
+    2,
+    5,
+    6,
+    8,
+    10
+  ],
+  "diagnostic_workpoint_scope": "matched 5/10 s, per target fold, diagnostics only",
+  "files_sha256": {
+    "contrasts.csv": "31e444bd2c5fcd0a922f683132ea2c438a62110b924008a52fb63cb56d810dae",
+    "diagnostic-workpoints.csv": "09870a759eabfc7becc880a977406498403a6f36dca5dcec1e98ee82c909bedd",
+    "metrics.csv": "b627f4e726cf3185d97e6c0b918d9cadc6574b1441893eb1dbcef13a6b9accf6",
+    "misses-profile.csv": "3a6056f1a905f0a51628bd30bf1eb7d8bd6d245e30d9e8c936e6505fcaab726d",
+    "misses-transitions.csv": "116ed4b2614ce4378c1fbb922592e75348b618e88a66e803cbb2d7dc5a6c8cdf",
+    "predictions.csv.gz": "5b5e9a0210eb81bfa2a72a122a5fe6c8be8f2685909199cc613b33d0775c1171"
+  },
+  "finished_utc": "2026-12-02T07:53:18.341338+00:00",
+  "folds": 5,
+  "frozen_model_sha256": "d2139fece112f0b27d514f3a7863786004717184f643747e00108e3d685c5f50",
+  "mode": "budgets",
+  "original_model_sha256": null,
+  "reference_predictions_sha256": "dc15e9c84889f80e85bb041766f071e7392bbd31518878649751eca786f52de7",
+  "retained_scores_max_abs_error": 0.0,
+  "started_utc": "2026-12-02T07:53:07.226106+00:00",
+  "status": "complete"
+}

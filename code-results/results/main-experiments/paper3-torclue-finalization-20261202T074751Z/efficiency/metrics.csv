@@ -1,0 +1,11 @@
+method,device,device_name,input_scope,input_p50_ms,inference_p50_ms,total_p50_ms,total_p95_ms,model_bytes,model_format,windows,repeats,max_logit_difference
+lr13,CPU,Intel(R) Xeon(R) Gold 6330 CPU @ 2.00GHz,decoded_events,0.1373355,0.099047,0.2380695,0.276237,1071,JSON including readout and cutoff,64,3,3.552713678800501e-15
+lgbm13,CPU,Intel(R) Xeon(R) Gold 6330 CPU @ 2.00GHz,decoded_events,0.1420515,0.095188,0.238143,0.2764055,65040,JSON including readout and cutoff,64,3,0.0
+lgbm27,CPU,Intel(R) Xeon(R) Gold 6330 CPU @ 2.00GHz,decoded_events,1.0436109999999998,0.1226655,1.1681085,1.3379492,66153,JSON including readout and cutoff,64,3,0.0
+nesttor,CPU,Intel(R) Xeon(R) Gold 6330 CPU @ 2.00GHz,decoded_events,3.8342425,3.164296,7.0334699999999994,10.30522205,250849,pickle including readout and cutoff,64,3,0.0
+etbert,GPU,NVIDIA GeForce RTX 4090,sanitized_flow_bytes,0.0122305,7.7601115,7.772071,8.12115695,715555553,released checkpoint and JSON readout,64,3,1.0234492955341068e-05
+trafficformer,GPU,NVIDIA GeForce RTX 4090,sanitized_flow_bytes,0.012154499999999999,8.3875915,8.399941,8.9224687,715561982,released checkpoint and JSON readout,64,3,2.1387860403621062e-05
+yatc,GPU,NVIDIA GeForce RTX 4090,sanitized_flow_bytes,0.0132485,9.3608555,9.374030999999999,10.09644655,27041891,released checkpoint and JSON readout,64,3,4.024073737896039e-06
+netmamba,GPU,NVIDIA GeForce RTX 4090,sanitized_flow_bytes,0.012497000000000001,2.7637885,2.7766089999999997,2.8563404,26193895,released checkpoint and JSON readout,64,3,1.2368520625472001e-05
+tfegnn,GPU,NVIDIA GeForce RTX 4090,sanitized_flow_bytes,40.3035215,11.1875255,50.9141005,109.32256034999999,177413423,PyTorch state_dict,64,3,0.00054931640625
+torclue,CPU,Intel(R) Xeon(R) Gold 6330 CPU @ 2.00GHz,decoded_events,1.184142,0.1502675,1.3354975,1.5655590000000001,2035,JSON including readout and cutoff,64,3,8.881784197001252e-16

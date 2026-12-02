@@ -12,6 +12,7 @@ from sklearn.metrics import roc_auc_score
 
 from paper3_budgeted_transfer_data import read_json, records, utc_now, write_json, write_records
 from paper3_compare_w4m_evaluate import BOOTSTRAPS, SEED, weighted_fold_auc
+from paper3_comparison_methods import TORCLUE_VARIANT
 from paper3_direction_a_refinement_features import Matrix, assemble, blocks
 from paper3_unified_recognition import fit_artifact, predictor, select_matrix, source_workpoint
 from paper3_w4m_structure_events import file_digest
@@ -20,11 +21,12 @@ from paper3_w4m_structure_events import file_digest
 BUDGETS = (1, 2, 5, 10)
 W1_CARRIERS = {"ss", "trojan", "vmess", "vless"}
 REPRESENTATIONS = ("raw", "gap_relative", "gap_rate", "gap_supported")
+ABLATION_REPRESENTATIONS = ("rate_only", "gap_relative_no_shrink", "gap_rate_no_shrink")
 CORE_VARIANTS = {
     "T1": ("raw", True),
     "T2": ("gap_relative", False),
     "T4": ("gap_relative", True),
-    "T4_rate": ("gap_rate", True),
+    TORCLUE_VARIANT: ("gap_rate", True),
     "T4_gap_support": ("gap_supported", True),
 }
 IDS = ("sample_id", "attempt", "pair", "site", "fold", "region", "carrier", "workload",
@@ -34,16 +36,19 @@ IDS = ("sample_id", "attempt", "pair", "site", "fold", "region", "carrier", "wor
 def local_matrix(raw, rows, representation):
     if representation == "raw":
         return raw
+    if representation not in REPRESENTATIONS + ABLATION_REPRESENTATIONS:
+        raise ValueError(f"Unknown TorClue representation: {representation}")
     x, available = raw.x.copy(), raw.available.astype(float)
-    support = np.asarray([r["gap_support"] for r in rows])
-    if representation in {"gap_relative", "gap_rate"}:
+    if representation in {"gap_relative", "gap_rate", "gap_relative_no_shrink", "gap_rate_no_shrink"}:
         x[:, 9:13] = np.asarray([r["relative_gap"] for r in rows])
-    if representation == "gap_rate":
+    if representation in {"gap_rate", "rate_only", "gap_rate_no_shrink"}:
         counts = np.asarray([r["counts"][:4] for r in rows])
         durations = np.asarray([r["duration_s"] for r in rows])
         x[:, :4] = np.log1p(counts / durations[:, None])
-    reliability = support / (support + 2.)
-    available[:, 9:13] = np.repeat(reliability, 2, axis=1)
+    if representation != "rate_only":
+        support = np.asarray([r["gap_support"] for r in rows])
+        reliability = (support > 0 if representation.endswith("_no_shrink") else support / (support + 2.))
+        available[:, 9:13] = np.repeat(reliability, 2, axis=1)
     return Matrix(x, available, raw.groups)
 
 
@@ -201,6 +206,13 @@ def local_source(rows, workload, budget, scope):
     return (choose(rows, workload=workload, transport=scope, phase="E", task="fixed", budget_s=budget))
 
 
+def frozen_e10_source_masks(rows):
+    early = choose(rows, workload="W4m", phase="E", frozen_tcp=True)
+    original = early & choose(rows, task="regression")
+    local = early & np.asarray([r["budget_s"] < 10 for r in rows])
+    return original, original | local
+
+
 def evaluation_rows(paths, carriers=None):
     rows, coverage, hashes = [], Counter(), {}
     sites, pairs, physical = {}, {}, {}
@@ -291,11 +303,7 @@ class LocalEvaluation:
                         self.assign(model, test & natural, "T0", "natural_same_load")
 
     def discovery(self):
-        ea = self.regression & choose(self.rows, phase="E")
-        early = choose(self.rows, workload="W4m", phase="E", frozen_tcp=True)
-        crop = early & ~self.regression
-        crop &= np.asarray([r["budget_s"] < 10 for r in self.rows])
-        source_with_views = ea | crop
+        ea, source_with_views = frozen_e10_source_masks(self.rows)
         for fold in range(5):
             _, valid, test = self.roles(fold)
             self.assign(self.old[fold], test & self.regression, "T0", "original_regression")
@@ -442,7 +450,7 @@ def main():
     parser.add_argument("output", type=Path)
     parser.add_argument("--reference-models", required=True, type=Path)
     parser.add_argument("--data", required=True, nargs="+", type=Path)
-    parser.add_argument("--candidate", choices=tuple(CORE_VARIANTS), default="T4")
+    parser.add_argument("--candidate", choices=tuple(CORE_VARIANTS), default=TORCLUE_VARIANT)
     args = parser.parse_args()
     started = utc_now()
     rows, coverage, hashes = evaluation_rows(args.data, W1_CARRIERS if args.mode == "w1_transfer" else None)

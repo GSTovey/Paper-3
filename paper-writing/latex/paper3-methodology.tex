@@ -7,13 +7,13 @@
 
 \begin{zhblock}{method-observation}
 % @zh-begin:method-observation
-观察点位于客户端通往代理服务器的链路。一次观测 $x$ 覆盖起止时刻已知的一次访问，或从该访问中截取的一个定长窗口。ToP 访问由应用发起，Tor 客户端通过代理连接 Tor 接入节点，记为 $y=1$。Pure 访问由应用直接通过同一承载的代理请求目标，记为 $y=0$。窗口标签来自对应任务及窗内通信活动的核验。模型对整个 $x$ 输出一个分数，同一访问内的各条连接共用这一观测范围，分别保留自己的连接标识。
+观察点位于客户端通往代理服务器的链路。设 $X_{a,T}$ 为从观察时刻 $a$ 开始、时长为 $T$ 的双向外层事件集合，只包含半开区间 $[a,a+T)$ 内的事件。ToP 访问中，Tor 客户端通过代理连接 Tor 接入节点，记为 $y=1$。Pure 访问直接通过同一承载的代理请求目标，记为 $y=0$。数据采集用任务身份和窗内活动核验标签。分类器接收给定观察范围与其所属的外层连接集合，并为整个窗口输出一个分数。
 % @zh-end:method-observation
 \end{zhblock}
 
 \begin{zhblock}{method-events}
 % @zh-begin:method-events
-令 $T$ 为观测时长，每个有载荷的外层事件记为 $(t_i,d_i,\ell_i,k_i)$，依次表示相对观测起点的时间、相对客户端的方向、有效载荷字节数和可见连接标识。TCP 按连接和方向检查序列号区间，只将观察区间内首次出现的载荷字节计入事件。UDP 按外层数据报记录载荷，连接标识对应可见的 UDP 会话。时间戳相同的事件按捕获帧序排列。模型使用这些双向事件和可见的传输类型，有统一起点的定长窗还可以使用已知的窗位置。
+每个有载荷的外层事件记为 $(t_i,d_i,\ell_i,k_i)$，依次表示相对观测起点的时间、相对客户端的方向、新增有效载荷字节数和可见连接标识。TCP 在窗内按连接和方向检查序列号区间，扣除窗内已见载荷。UDP 按外层数据报记录载荷，连接标识对应可见的 UDP 会话。时间戳相同的事件按捕获帧序排列。观察时长、事件和可见传输类型均可在关窗后从该观测得到。
 % @zh-end:method-events
 \end{zhblock}
 
@@ -23,9 +23,18 @@
 
 \begin{zhblock}{method-overview}
 % @zh-begin:method-overview
-行为分析和识别使用相同的外层记录。分析时，将同一采集条件下的一次 ToP 访问与一次 Pure 访问配成对，比较两者的连接数、时序或长度分布。遇到方向改变的行为，再对照客户端本地代理入口、客户端外层、代理服务器入站和出站四处的记录，以及请求和代理日志，检查它来自哪些连接。识别时只需一次客户端外层观测。编码器把不同数量的事件汇总为定长向量，分类器根据训练中可见的条件对各项特征加权。
+图~\ref{fig:torclue-framework} 对应两条流程。配对行为分析用客户端本地代理入口、客户端外层、代理服务器入站和出站的记录解释判别方向，为表示设计提供依据。TorClue 训练时由源窗构造多个局部视图，使用同一个编码器和分类器。推理时，编码器把一次客户端外层观测汇总为尺度相关向量，分类器依据源验证选定的阈值输出 ToP 或 Pure。
 % @zh-end:method-overview
 \end{zhblock}
+
+% @zh-begin:fig-framework
+\begin{figure}[!t]
+\centering
+\vspace*{23mm}
+\caption{TorClue 的训练与局部观测推理框架。}
+\label{fig:torclue-framework}
+\end{figure}
+% @zh-end:fig-framework
 
 \subsection{\paperheading{行为差异的配对估计}{Conditional Evidence Modeling}}
 \label{sec:conditional-evidence}
@@ -49,13 +58,18 @@ $D_{cf}$ 为正表示较大的 $f$ 值偏向 ToP，为负则偏向 Pure。每个
 % @zh-end:method-common-support
 \end{zhblock}
 
-\subsection{\paperheading{双向外层事件的表示}{Multi-granular Behavioral Representation}}
+\subsection{\paperheading{观测尺度相关的行为表示}{Observation-scale Behavioral Representation}}
 \label{sec:behavioral-representation}
 % Specify the 13 base statistics, 6 directional availability indicators, and 8 marginals.
 
 \begin{zhblock}{method-base}
 % @zh-begin:method-base
-基础表示 $\phi_{13}$ 保留通信规模和连接内时序。前五项是两个方向各自的载荷字节总数、事件数，以及整个观察内有载荷的连接数，计数取 $\log(1+u)$。其余八项分别在上、下行计算。每个方向将有效载荷长度和相邻事件间隔各取 $\log(1+u)$，再分别求均值与标准差。间隔以毫秒计，只取同一连接、同一方向上的相邻事件。没有可计算事件或间隔时，对应的基础统计取零。
+给定方向 $d$ 的载荷字节数 $B_d$、事件数 $N_d$ 和以秒计的观测时长 $T$，TorClue 用 $\log(1+B_d/T)$ 和 $\log(1+N_d/T)$ 表示两个方向的通信速率。它还保留全窗有载荷连接数 $C$ 的 $\log(1+C)$，以及各方向 $\log(1+\ell_i)$ 的均值和总体标准差。相邻间隔 $\Delta t_{d,i}$ 只取自同一连接、同一方向的窗内事件，并在与 $T$ 相同的单位下转换为
+\begin{equation}
+  g_{d,i}=\log\!\left(1+\Delta t_{d,i}N_d/T\right).
+  \label{eq:relative-gap}
+\end{equation}
+各方向分别取 $g_{d,i}$ 的均值和总体标准差。两组速率、连接计数、载荷和间隔统计共组成 13 个基础坐标。无数据的均值和标准差在计算阶段取零。
 % @zh-end:method-base
 \end{zhblock}
 
@@ -67,34 +81,42 @@ $D_{cf}$ 为正表示较大的 $f$ 值偏向 ToP，为负则偏向 Pure。每个
 
 \begin{zhblock}{method-support}
 % @zh-begin:method-support
-另设六个二值指示量 $\mathbf m$。对每个方向分别记录是否至少有一个事件、是否至少有四个事件、是否在至少四个事件中观察到两条或更多连接。这些量记录一个窗口内可用于统计的事件和连接是否足够。例如，单连接窗口可以计算时间和长度分布，但没有连接之间的分配差异可供比较。将两个方向的分布分别拼接为 $\mathbf p^t$ 和 $\mathbf p^\ell$，得到
+另设六个二值指示量 $\mathbf m$。对每个方向分别记录是否至少有一个事件、是否至少有四个事件、是否在至少四个事件中观察到两条或更多连接。将两个方向的相对分布和基础统计拼接为
 \begin{equation}
   \Phi(x)=[\,\phi_{13}(x),\,\mathbf m(x),\,\mathbf p^t(x),\,\mathbf p^\ell(x)\,]
   \in\mathbb R^{27}.
   \label{eq:encoding}
 \end{equation}
-对每个坐标，使用源训练折中可计算该项的观测及其访问权重估计均值与尺度。无事件方向的分布坐标在标准化后置零，可用性指示量仍作为输入。
+令 $a_j$ 为坐标 $j$ 的支持权重。若方向 $d$ 有 $m_d$ 个有效间隔，两项间隔统计均使用 $a_j=m_d/(m_d+2)$。方向边际在无事件时取 $a_j=0$，其余可用坐标取 1。源训练折以访问权重乘 $a_j$ 估计各坐标的均值 $\mu_j$ 和尺度 $\sigma_j$，零方差坐标的尺度取 1。分类器使用 $z_j=a_j(\Phi_j-\mu_j)/\sigma_j$。因此，缺少有效间隔时该方向的间隔分量对分数贡献为零。
 % @zh-end:method-support
 \end{zhblock}
 
-\subsection{\paperheading{带条件交互项的分类器}{Conditional Classification}}
+\subsection{\paperheading{多尺度局部视图学习}{Multi-scale Local View Learning}}
+\label{sec:local-view-learning}
+
+\begin{zhblock}{method-view-learning}
+% @zh-begin:method-view-learning
+每次源访问给定一个可监督窗口。核心实验的源窗是外层起点后的 10 秒。训练使用完整源窗，并从其中构造时长为 1、2 和 5 秒的视图。每个较短时长使用起点为 0 的视图，另分别使用起点 $\{1,3,5,7,9\}$、$\{2,4,6,8\}$ 和 $\{2.5,5\}$ 秒的视图。所有视图都位于源窗内，沿用其源访问的 ToP/Pure 标签。每次访问总权重为 1，先由可用时长均分，再由同一时长的可用起点均分。模型用这组权重拟合特征变换与分类器，源验证沿用相同取窗与权重规则。
+% @zh-end:method-view-learning
+\end{zhblock}
+
+\subsection{\paperheading{分类与局部推理}{Classification}}
 \label{sec:conditional-classification}
 % Specify training-side transforms, L2 interactions, observable conditions, and scoring.
 
 \begin{zhblock}{method-score}
 % @zh-begin:method-score
-以 $\mathbf z$ 表示标准化后的特征，以 $\mathbf h$ 表示可观测条件的指示向量。线性预测分数为
+核心 TCP 实验只用起始源窗。可见传输类型在源侧恒定，派生视图的相对起点也未作为条件列。这五折实际使用同一个形式的共享线性读出
 \begin{equation}
- s(x)=b+\boldsymbol\beta^\top\mathbf z
-      +\sum_{j}h_j\bigl(a_j+\boldsymbol\gamma_j^\top\mathbf z\bigr).
+ s(X_{a,T})=b+\boldsymbol\beta^\top\mathbf z .
  \label{eq:score}
 \end{equation}
-$b$ 和 $\boldsymbol\beta$ 由全部源训练观测共享。每个可用条件有截距偏移 $a_j$ 和斜率偏移 $\boldsymbol\gamma_j$。训练最小化按访问加权的二元逻辑损失，除共享截距外，各项使用系数为 1 的 $L_2$ 惩罚。训练数据中有多个取值的条件才建立指示列。因此，仅用起始窗训练的模型在中、后窗使用同一组共享项和 TCP 或 UDP 交互项。三个时段联合训练时，模型还可学习已知窗口位置对应的偏移。
+每折在源训练站点上最小化加权二元逻辑损失，对斜率施加系数为 1 的 $L_2$ 惩罚。验证只用源验证站点，按加权 BER 最小选择阈值 $\tau$，并将平局裁决为最接近零的阈值。
 % @zh-end:method-score
 \end{zhblock}
 
 \begin{zhblock}{method-inference}
 % @zh-begin:method-inference
-给定阈值 $\tau$，若 $s(x)\geq\tau$ 则判为 ToP。分数可以按式~\eqref{eq:score} 分解到基础统计、可用性和两组分布量，可以由此读出某次判决中各组特征的数值贡献。式~\eqref{eq:evidence} 描述单项行为在配对样本中的方向，而分类器的系数反映在其他特征同时进入模型时该项对分数的贡献。实验另行检验证据矩阵能否用于筛选交互项，主分类器使用式~\eqref{eq:score} 的全部可用项。
+当 $s(X_{a,T})\geq\tau$ 时判为 ToP。推理只需当前窗口的事件和时长。训练中的起始、中段和后段标记用于划分实验，标签核验和行为证据矩阵用于离线分析。式~\eqref{eq:score} 可将分数分解为通信速率、连接数、长度、间隔、可用性和两组相对边际的加性贡献。
 % @zh-end:method-inference
 \end{zhblock}

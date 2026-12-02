@@ -12,7 +12,7 @@
 
 \begin{zhblock}{related-nested}
 % @zh-begin:related-nested
-SETTDM 将聚合流切分为滑动子窗，把时序统计与残差网络提取的空间特征相结合，识别经过二次加密的 Tor 流量~\cite{li2024settDM}。NestTor 单独估计代理条件下的 Tor 得分，使普通代理成为直接参照，并以单条外层 TCP 流作为判决单位~\cite{zhou2026nesttor}。本文的标签对应一次访问或其中已核实活动的时间窗。同一次访问可以含有应用请求、Tor 引导和多条通往不同端点的连接，因此比较的基本量是两次配对访问在相同观察范围内的行为差。
+SETTDM 将聚合流切分为滑动子窗，把时序统计与残差网络提取的空间特征相结合，识别经过二次加密的 Tor 流量~\cite{li2024settDM}。NestTor 单独估计代理条件下的 Tor 得分，在单条完整双向外层 TCP 流内部提取阶段行为~\cite{zhou2026nesttor}。本文以给定时段内属于同一次访问的多条外层连接为观察单位，并在同承载的配对任务中核查各项行为。TorClue 的输入可以从持续通信中途开始，窗口按自身时长归一化。
 % @zh-end:related-nested
 \end{zhblock}
 
@@ -21,7 +21,7 @@ SETTDM 将聚合流切分为滑动子窗，把时序统计与残差网络提取�
 
 \begin{zhblock}{related-representations}
 % @zh-begin:related-representations
-ET-BERT 从未标注流量中学习数据报字节的上下文表示~\cite{lin2022bert}。YaTC 把包内字节和流内包组织成多层次流量矩阵，通过掩码重建学习表示~\cite{zhao2023yet}。NetMamba 采用单向状态空间模型编码流量序列~\cite{wang2024netmamba}。三者均可为流量分类提供特征。访问级标签还要求界定哪些流属于同一次观察，以及怎样合并这些流。Tracegram 将流作为实例，通过感知时间的聚合模块学习整段轨迹的表示~\cite{qu2026tracegram}。TorClue 直接按访问或窗口汇总可见事件，因而可以逐项考察连接数、两个方向各自的事件时间分布和载荷长度分布各自的判别作用。
+ET-BERT 从未标注流量中学习数据报字节的上下文表示~\cite{lin2022bert}。YaTC 把包内字节和流内包组织成多层次流量矩阵，通过掩码重建学习表示~\cite{zhao2023yet}。NetMamba 采用单向状态空间模型编码流量序列~\cite{wang2024netmamba}。访问级标签还要求界定哪些流属于同一次观察，以及怎样合并这些流。Tracegram 将流作为实例，通过感知时间的聚合模块学习整段轨迹的表示~\cite{qu2026tracegram}。TorClue 在窗口内汇总各方向的通信速率与相对分布，并按可用事件给相邻间隔赋权，使同一模型能评价不同时长的局部观察。
 % @zh-end:related-representations
 \end{zhblock}
 

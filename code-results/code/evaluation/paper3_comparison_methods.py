@@ -2,6 +2,9 @@
 
 from hashlib import sha256
 
+TORCLUE_VARIANT = "T4_rate"
+TORCLUE_SOURCE_GROUP = "W4m_E10"
+
 METHOD_NAMES = {
     "lr13": "LR 13D",
     "lgbm13": "LightGBM 13D",
