@@ -1,0 +1,14 @@
+{
+  "event_windows_per_budget": 64,
+  "files_sha256": {
+    "efficiency.csv": "09cacc0e26e66c6e768c81af38bcb6d1bf63b757e2155ace3c6b68396f5743fa"
+  },
+  "finished_utc": "2026-12-02T03:17:57.024310+00:00",
+  "mode": "profile",
+  "model_sha256": "d2139fece112f0b27d514f3a7863786004717184f643747e00108e3d685c5f50",
+  "original_model_sha256": "03fdfc8ce16b709e94bd1ee18c9b7cf0852848c571f65a7eccee9d0880ea1c63",
+  "profiles": 8,
+  "sample_seed": 13,
+  "started_utc": "2026-12-02T03:16:48.995332+00:00",
+  "timing_scope": "single-window features and prediction from decoded events; PCAP load and wait excluded"
+}

@@ -1,0 +1,74 @@
+{
+  "counts": [
+    [
+      "A13",
+      "pure",
+      301
+    ],
+    [
+      "A13",
+      "top",
+      342
+    ],
+    [
+      "A24",
+      "pure",
+      303
+    ],
+    [
+      "A24",
+      "top",
+      343
+    ],
+    [
+      "A43",
+      "pure",
+      328
+    ],
+    [
+      "A43",
+      "top",
+      345
+    ],
+    [
+      "E",
+      "pure",
+      493
+    ],
+    [
+      "E",
+      "top",
+      494
+    ],
+    [
+      "L",
+      "pure",
+      289
+    ],
+    [
+      "L",
+      "top",
+      357
+    ],
+    [
+      "M",
+      "pure",
+      306
+    ],
+    [
+      "M",
+      "top",
+      350
+    ]
+  ],
+  "data_sha256": "476e3bb0d69663236c1b5fd917bdb50b03d3a0a82154f8de158afa6635e062c5",
+  "finished_utc": "2026-12-02T03:10:13.274509+00:00",
+  "flows": 5441,
+  "nesttor_config_sha256": "e33f1726e2f8c0d6d661b9b1365c5b0eb602fe6e8fd90920b9d5022f28bcb4c4",
+  "nesttor_sha256": "9fcc1fee76383b2a94eaba3f8c0a309a51ed5afe70c0eb39cee5dac0a04dd9e5",
+  "started_utc": "2026-12-02T03:08:24.481744+00:00",
+  "view_sha256": "59c0ef58ddff763fee100f8c4db7a3a0cbbe8d2dcda74eb704769402d0487e43",
+  "visits": 994,
+  "window_sha256": "e4c86eb73f0da2c48b809bfd7538fcb8d4bf05ac0f3bb937319d7ef29dc9535f",
+  "windows": 4251
+}

@@ -2,13 +2,13 @@
 
 本文件夹用于第三篇论文的研究讨论、远程实验审计、结果分析、论文写作和图表维护。目录规则见 [AGENTS.md](./AGENTS.md)。
 
-## 当前状态（2026-12-01）
+## 当前状态（2026-12-02）
 
-**Paper#3 当前候选定位为复杂承载下 Tor 识别依据的有效性研究。** 研究关注可观测行为的通信来源、局部判别性及其跨条件有效范围。在博士论文中，Paper#3 位于 NestTor 的复合目标识别与 TorVerse 的开放世界决策之间。
+**TorFacet 研究复杂代理承载下有限双向局部观测的 ToP 识别。** 在 W4m 五种 TCP 承载的 497 个原类别对上，改进方法的 E→M BER 从 26.36% 降至 1.81%。共享 10 秒起始源窗训练时，5 秒中段窗口的 BER 为 12.68%。[研究计划](./docs/ideas/2026-12-02-torfacet-short-observation-refinement-plan.md) · [阶段总结](./docs/summaries/2026-12-02-torfacet-short-observation-refinement-report.md)
 
-当前暂停新实验，集中梳理既有证据并论证判别证据有效性的评价方法。立项依据包括专项查新的结果、独立技术贡献和独立验证来源。
+正式对照为 LR 13D、LightGBM 13D、LightGBM 27D、NestTor、ET-BERT、TrafficFormer、YaTC、NetMamba、TFE-GNN 和 TorFacet。[2/5/10 秒结果图](./paper-writing/figures-drawing/2026-12-02-torfacet-short-observation-ber.png)
 
-低成本迁移与 A1 观测阶段验证已完成，相关结果并入候选方向的证据梳理。数据采集已结项，已开封的评价记录沿用原用途，仍处于保护状态的数据继续封存。
+Paper#3 在博士论文中连接 NestTor 的复合目标识别与 TorVerse 的开放世界决策。低成本迁移、A1 观测阶段验证与当前短窗实验共用已批准的开发范围。数据采集已结项。
 
 - [博士论文定位重审](./docs/ideas/2026-12-01-paper3-dissertation-positioning-reassessment.md)
 - [研究档案与历史证据](./docs/history/README.md)

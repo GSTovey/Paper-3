@@ -1,0 +1,18 @@
+{
+  "TFE_GNN": {
+    "epoch_budget": 20,
+    "initializer": "random",
+    "learning_rate": 0.001,
+    "max_flows_per_optimization_batch": 24,
+    "pooling": "mean of native per-flow binary logits",
+    "seed": 32,
+    "selection_metric": "source validation AUROC; break ties by validation loss; patience 5"
+  },
+  "budget_s": 2,
+  "reference_protocol_sha256": "e622615f3a788684d7f0e87c7819b6fd64cf1f6bff039bd1edea1ca6c44681b1",
+  "source_phase": "E",
+  "target_phase_map": {},
+  "task": "fixed",
+  "training": "Source local E only; validation role (k+1)%5; target role k",
+  "workload": "W4m"
+}

@@ -9,12 +9,11 @@ import lightgbm
 import numpy as np
 import pandas as pd
 import sklearn
-from scipy.special import logit
-from sklearn.ensemble import RandomForestClassifier
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import f1_score, roc_auc_score
 
 from paper3_budgeted_transfer_data import records, utc_now, write_json
+from paper3_comparison_methods import METHODS
 from paper3_direction_a_refinement_features import assemble, blocks
 from paper3_unified_recognition import fit_artifact, predictor, select_matrix, source_workpoint
 from paper3_w4m_structure_events import file_digest
@@ -39,19 +38,6 @@ def get_scores(method, fit, valid, target, observations, labels, matrices, embed
         matrix = embeddings[method]
         learner.fit(matrix[fit], labels[fit])
         return learner.decision_function(matrix[valid]), learner.decision_function(matrix[target])
-
-    if method == "rf13":
-        matrix = matrices["V0"].x
-        learner = RandomForestClassifier(
-            n_estimators=300, max_depth=16, min_samples_leaf=2, class_weight="balanced_subsample",
-            n_jobs=4, random_state=SEED,
-        )
-        learner.fit(matrix[fit], labels[fit])
-
-        def score(index):
-            return logit(np.clip(learner.predict_proba(matrix[index])[:, 1], 1e-7, 1 - 1e-7))
-
-        return score(valid), score(target)
 
     design, head = {
         "torfacet": ("V2+mask", "interaction"), "lr13": ("V0", "logistic"),
@@ -140,7 +126,8 @@ def main():
     parser.add_argument("output", type=Path)
     parser.add_argument("--embeddings", type=Path)
     parser.add_argument("--omit-tfegnn", action="store_true")
-    parser.add_argument("--include-nesttor", action="store_true")
+    parser.add_argument("--include-nesttor", action="store_true",
+                        help="Compatibility option. NestTor is part of the default comparison.")
     args = parser.parse_args()
     run = args.run
     prep = json.loads((run / "input/coverage.json").read_text())
@@ -162,14 +149,10 @@ def main():
         if embeddings[method].shape[0] != len(observations):
             raise ValueError(f"Mismatched window count for {method}")
 
-    methods = ["torfacet", "lr13", "rf13", "lgbm13", "lgbm27", *EMBEDDERS]
-    if not args.omit_tfegnn:
-        methods.append("tfegnn")
-    if args.include_nesttor:
-        nesttor = json.loads((run / "nesttor/receipt.json").read_text())
-        if nesttor["window_sha256"] != prep["window_sha256"]:
-            raise ValueError("NestTor uses a different window roster")
-        methods.append("nesttor")
+    methods = [method for method in METHODS if method != "tfegnn" or not args.omit_tfegnn]
+    nesttor = json.loads((run / "nesttor/receipt.json").read_text())
+    if nesttor["window_sha256"] != prep["window_sha256"]:
+        raise ValueError("NestTor uses a different window roster")
     base = pd.DataFrame(observations)[["attempt", "pair", "site", "carrier", "fold", "phase", "condition"]]
     base["label"] = base["condition"].map({"pure": 0, "top": 1})
     base["sample_id"] = base["attempt"] + "/" + base["phase"]

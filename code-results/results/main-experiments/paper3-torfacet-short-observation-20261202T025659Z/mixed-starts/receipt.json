@@ -1,0 +1,23 @@
+{
+  "bootstrap_draws": 2000,
+  "bootstrap_seed": 13,
+  "candidate": "T4_rate",
+  "files_sha256": {
+    "by-carrier.csv": "03da7e76a12722d75fbf0238cbe8ffce4d1bbfa81e799179d607d8d666566819",
+    "metrics.csv": "b04c5b5464f0aab430fcfc4c5a5ad9147c60dc60b987b27e573280c276f13de1",
+    "models.jsonl.gz": "05a97b54770e6b43e57d1c2342b9cb6716284eefafdef639efe608874ebdd9ab",
+    "predictions.csv.gz": "a74e97152787ddbd26e3cc44cd920ca9b091cba9fe4f197d817b05246e3424db"
+  },
+  "finished_utc": "2026-12-02T03:11:40.876540+00:00",
+  "fitted_models": 20,
+  "input_windows_sha256": {
+    "W4m": "476e3bb0d69663236c1b5fd917bdb50b03d3a0a82154f8de158afa6635e062c5"
+  },
+  "mode": "mixed_starts",
+  "prediction_rows": 20416,
+  "reference_models_sha256": "03fdfc8ce16b709e94bd1ee18c9b7cf0852848c571f65a7eccee9d0880ea1c63",
+  "source_roles": "test fold k; validation E/M/L fold (k+1)%5; training E/M/L remaining folds",
+  "source_sha256": "260fd1e18f729e09b4641b16ef1b4c325a4733d1eb0ae773c8fe557196f2cccf",
+  "started_utc": "2026-12-02T03:11:26.446924+00:00",
+  "target_labels_used_for": "scoring only"
+}

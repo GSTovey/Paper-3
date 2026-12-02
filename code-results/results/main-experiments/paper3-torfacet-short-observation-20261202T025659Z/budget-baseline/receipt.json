@@ -1,0 +1,24 @@
+{
+  "bootstrap_draws": 2000,
+  "bootstrap_seed": 13,
+  "candidate": null,
+  "files_sha256": {
+    "by-carrier.csv": "ac312d0f98c8c27ffd7cc8b2752667c99cb3d70d70423b284af0f37365625a9e",
+    "metrics.csv": "ad5f326b42caf5bf7c00d2d63e77ab1d018728b71c016db34a909e7b017b8fdf",
+    "models.jsonl.gz": "4f4aae47903f673e9fb5dd215e4f1515d0b2933c36d35ce61a92718c9055f1d3",
+    "predictions.csv.gz": "8e66a48f272bfc1474a48af2f6b78dc246e6205bd23f8588037149c2e2018d53"
+  },
+  "finished_utc": "2026-12-02T03:06:27.181519+00:00",
+  "fitted_models": 40,
+  "input_windows_sha256": {
+    "W2": "37224bf283f69dba2d1556cf05b15b8e3c88ac766e7b1ae5289ee88c7ac8f1e9",
+    "W4m": "476e3bb0d69663236c1b5fd917bdb50b03d3a0a82154f8de158afa6635e062c5"
+  },
+  "mode": "baseline",
+  "prediction_rows": 73011,
+  "reference_models_sha256": "03fdfc8ce16b709e94bd1ee18c9b7cf0852848c571f65a7eccee9d0880ea1c63",
+  "source_roles": "test fold k; validation E fold (k+1)%5; training remaining",
+  "source_sha256": "78de08d741a1e301f2344718f1d93ee7b756a772b57acc1ad96a96fea948b925",
+  "started_utc": "2026-12-02T03:05:50.110748+00:00",
+  "target_labels_used_for": "scoring only"
+}

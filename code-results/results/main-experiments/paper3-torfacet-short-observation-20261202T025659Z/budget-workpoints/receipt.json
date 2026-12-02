@@ -1,0 +1,17 @@
+{
+  "files_sha256": {
+    "by-carrier.csv": "db559780cf6c54cf550494ae7b35d7b2fcdd4b107f357d167eb36266a83fcb2b",
+    "metrics.csv": "aea0f8f2d73be2137e1d1b466f27e20006a3c0f463fee1b2e22f16dcbbd35540",
+    "predictions.csv.gz": "77579fb5f85e1cfefaf3a7fba50dac4e16c2f382e4ec1db7db46b728501251ff",
+    "workpoints.csv": "32723360eb4fbeae2a918c24e3c302261b03da70819834d4a0479f7a600a7ff4"
+  },
+  "finished_utc": "2026-12-02T03:16:21.872117+00:00",
+  "input_windows_sha256": {
+    "W1": "6aacff07f7765e36fbf27a1eaae1ed37d957bf234a62f39738457e9bb39fb29a",
+    "W2": "37224bf283f69dba2d1556cf05b15b8e3c88ac766e7b1ae5289ee88c7ac8f1e9",
+    "W4m": "476e3bb0d69663236c1b5fd917bdb50b03d3a0a82154f8de158afa6635e062c5"
+  },
+  "mode": "workpoints",
+  "model_sha256": "d2139fece112f0b27d514f3a7863786004717184f643747e00108e3d685c5f50",
+  "started_utc": "2026-12-02T03:15:54.782821+00:00"
+}

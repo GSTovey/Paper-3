@@ -1,0 +1,16 @@
+{
+  "method_names": {
+    "etbert": "ET-BERT",
+    "lgbm13": "LightGBM 13D",
+    "lgbm27": "LightGBM 27D",
+    "lr13": "LR 13D",
+    "nesttor": "NestTor",
+    "netmamba": "NetMamba",
+    "tfegnn": "TFE-GNN",
+    "torfacet": "TorFacet",
+    "trafficformer": "TrafficFormer",
+    "yatc": "YaTC"
+  },
+  "reference": "paper3-w4m-horizontal-comparison-20261202T021206Z",
+  "reference_receipt_sha256": "825daadd17e33274b1d842572d353c4dd3c8150199344884ea26fe98ad6fcfad"
+}

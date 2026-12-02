@@ -1,0 +1,23 @@
+{
+  "files_sha256": {
+    "coverage-by-cohort.csv": "eb0f805960b9dbf362491c8d9d7ee332c4d8553f65937c481fc75e015def50d5",
+    "natural-duration-by-carrier.csv": "6a1915127262ef74e9e5f240cc0fb5937c7b8458c467a278d41ab78db3a6a4d7"
+  },
+  "finished_utc": "2026-12-02T03:22:52.363677+00:00",
+  "input_windows_sha256": {
+    "W1": {
+      "visits.jsonl.gz": "0a8fa79eedae476dfed8814f44ec3a94a0071bf73e37e2d4ce263d6f9b618a5d",
+      "windows.jsonl.gz": "6aacff07f7765e36fbf27a1eaae1ed37d957bf234a62f39738457e9bb39fb29a"
+    },
+    "W2": {
+      "visits.jsonl.gz": "070de8cdc0d1c0e737140a16450466ceefc83264c4ca768ec216c4cae8c1110e",
+      "windows.jsonl.gz": "37224bf283f69dba2d1556cf05b15b8e3c88ac766e7b1ae5289ee88c7ac8f1e9"
+    },
+    "W4m": {
+      "visits.jsonl.gz": "dd8829570a841f4d4fe05f47474838b28c750e9f634e14c1db4012d78d570e52",
+      "windows.jsonl.gz": "476e3bb0d69663236c1b5fd917bdb50b03d3a0a82154f8de158afa6635e062c5"
+    }
+  },
+  "mode": "coverage",
+  "started_utc": "2026-12-02T03:22:45.982734+00:00"
+}
