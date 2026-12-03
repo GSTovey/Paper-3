@@ -1,0 +1,254 @@
+{
+  "argv": {
+    "controls": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-scientific-controls-20261203T032305Z/results",
+    "data": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torfacet-short-observation-20261202T025659Z/data-W4m",
+    "output": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavioral-evidence-20261203T053437Z/minimal",
+    "structure": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-structure-conditioned-20261203T035315Z/results"
+  },
+  "boosting_rounds": 160,
+  "bootstrap": {
+    "replicates": 2000,
+    "seed": 13,
+    "unit": "site"
+  },
+  "feature_sets": {
+    "F0": [
+      "log_connections"
+    ],
+    "F1-LR": [
+      "up_log_size_mean"
+    ],
+    "F1-rule": [
+      "up_log_size_mean"
+    ],
+    "F1-tree": [
+      "up_log_size_mean"
+    ],
+    "F2": [
+      "up_log_size_mean",
+      "down_log_size_mean"
+    ],
+    "F3": [
+      "up_log_size_mean",
+      "up_log_size_std",
+      "down_log_size_mean",
+      "down_log_size_std"
+    ],
+    "F4": [
+      "log_up_bytes",
+      "log_down_bytes",
+      "log_up_events",
+      "log_down_events",
+      "up_log_size_mean",
+      "up_log_size_std",
+      "down_log_size_mean",
+      "down_log_size_std"
+    ],
+    "F5": [
+      "log_up_bytes",
+      "log_down_bytes",
+      "log_up_events",
+      "log_down_events",
+      "up_log_gap_ms_mean",
+      "up_log_gap_ms_std",
+      "down_log_gap_ms_mean",
+      "down_log_gap_ms_std",
+      "G1_up",
+      "G1_down",
+      "G2_up",
+      "G2_down",
+      "up_early_time_mass",
+      "up_early_time_complement",
+      "up_relative_short_mass",
+      "up_relative_short_complement",
+      "down_early_time_mass",
+      "down_early_time_complement",
+      "down_relative_short_mass",
+      "down_relative_short_complement"
+    ],
+    "F6": [
+      "log_up_events",
+      "log_down_events",
+      "up_log_gap_ms_mean",
+      "up_log_gap_ms_std",
+      "down_log_gap_ms_mean",
+      "down_log_gap_ms_std",
+      "G1_up",
+      "G1_down",
+      "G2_up",
+      "G2_down",
+      "up_early_time_mass",
+      "up_early_time_complement",
+      "up_relative_short_mass",
+      "up_relative_short_complement",
+      "down_early_time_mass",
+      "down_early_time_complement",
+      "down_relative_short_mass",
+      "down_relative_short_complement"
+    ],
+    "F7": [
+      "log_up_bytes",
+      "log_down_bytes",
+      "log_up_events",
+      "log_down_events",
+      "up_log_size_mean",
+      "up_log_size_std",
+      "down_log_size_mean",
+      "down_log_size_std",
+      "up_log_gap_ms_mean",
+      "up_log_gap_ms_std",
+      "down_log_gap_ms_mean",
+      "down_log_gap_ms_std",
+      "G1_up",
+      "G1_down",
+      "G2_up",
+      "G2_down",
+      "up_early_time_mass",
+      "up_early_time_complement",
+      "up_relative_short_mass",
+      "up_relative_short_complement",
+      "down_early_time_mass",
+      "down_early_time_complement",
+      "down_relative_short_mass",
+      "down_relative_short_complement"
+    ],
+    "F8": [
+      "log_up_bytes",
+      "log_down_bytes",
+      "log_up_events",
+      "log_down_events",
+      "log_connections",
+      "up_log_size_mean",
+      "up_log_size_std",
+      "down_log_size_mean",
+      "down_log_size_std",
+      "up_log_gap_ms_mean",
+      "up_log_gap_ms_std",
+      "down_log_gap_ms_mean",
+      "down_log_gap_ms_std",
+      "G1_up",
+      "G1_down",
+      "G2_up",
+      "G2_down",
+      "G3_up",
+      "G3_down",
+      "up_early_time_mass",
+      "up_early_time_complement",
+      "up_relative_short_mass",
+      "up_relative_short_complement",
+      "down_early_time_mass",
+      "down_early_time_complement",
+      "down_relative_short_mass",
+      "down_relative_short_complement"
+    ],
+    "Q:down_log_size_mean": [
+      "down_log_size_mean"
+    ],
+    "Q:down_log_size_std": [
+      "down_log_size_std"
+    ],
+    "Q:log_down_bytes": [
+      "log_down_bytes"
+    ],
+    "Q:log_down_events": [
+      "log_down_events"
+    ],
+    "Q:log_up_bytes": [
+      "log_up_bytes"
+    ],
+    "Q:log_up_events": [
+      "log_up_events"
+    ],
+    "Q:up_log_size_std": [
+      "up_log_size_std"
+    ]
+  },
+  "files_sha256": {
+    "contrasts.csv": "37a447e3d0f4ff5db82dbc861bf247cb751bfcd398a2e24ab2c5d8a9e7d2dcbd",
+    "feature-profiles.csv": "8640e2330c3769e2ca4791986f8a4fcdf2d328b2a2a4cd7e6c3a18a8fdb94fea",
+    "length-splits.csv": "d8e999a32a122abd54eaaf6be47e66b53df8066f34f84d9768ca68158c3f6538",
+    "metrics.csv": "84dd08b9929b03ecda27d9f2ef755c48ff94d5b72ce3c15c08fd8f2f4c479b14",
+    "models.jsonl.gz": "9499cc6e4a1ef87f796e5b8621e70c9ef0e818b0ba1975153e0d9201017895e7",
+    "predictions.csv.gz": "261bcb778e96b63e9b4b7154771099b83824f8a27c9e8314323cb69a92d94de3",
+    "source-workpoints.csv": "72fafd6b93b6367b2345e5cbcbbf1b05e89a2c6721c1a8736376b0995db1d0b8"
+  },
+  "finished_utc": "2026-12-03T05:35:36.354548+00:00",
+  "fitted_models": 75,
+  "inputs_sha256": {
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-scientific-controls-20261203T032305Z/results/models.jsonl.gz": "4aa10bea6bb1b1c9fce1e413d12d95aa995d265a81e4d7faa5e60cae2495b927",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-structure-conditioned-20261203T035315Z/results/models.jsonl.gz": "5813c03abdaae75e433b2bf30b3d2e3a391b75b54a2979af4f6cf66e7d906302",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-structure-conditioned-20261203T035315Z/results/predictions.csv.gz": "938b86b8216192fd4558d3e41e9caa8b06df9603acc7b91c6fb8fbb63c23b163",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torfacet-short-observation-20261202T025659Z/data-W4m/windows.jsonl.gz": "476e3bb0d69663236c1b5fd917bdb50b03d3a0a82154f8de158afa6635e062c5"
+  },
+  "lightgbm": "4.7.0",
+  "lightgbm_parameters": {
+    "deterministic": true,
+    "force_col_wise": true,
+    "lambda_l2": 1.0,
+    "learning_rate": 0.05,
+    "min_data_in_bin": 1,
+    "min_data_in_leaf": 5,
+    "num_leaves": 15,
+    "num_threads": 1,
+    "objective": "binary",
+    "seed": 42,
+    "verbosity": -1
+  },
+  "missing": [
+    {
+      "budget_s": 5,
+      "condition": "top",
+      "events": 2,
+      "observations": 1,
+      "phase": "L",
+      "target_state": "top_inactive",
+      "window_state": "full_budget"
+    }
+  ],
+  "numpy": "2.4.6",
+  "python": "3.11.15",
+  "reference_errors": {
+    "F0": 0.0,
+    "F7": 0.0,
+    "F8": 0.0
+  },
+  "source_roles": "test k; validation (k+1)%5; remaining fit; V3 visit equality",
+  "source_sha256": "c2e11914dc9c7b3c8dd1570d67b27f0cc31308165cf0cbe085d539e6c8554534",
+  "source_view_support": {
+    "S5": {
+      "1": 994
+    },
+    "V0": {
+      "1": 994
+    },
+    "V1": {
+      "2": 7,
+      "3": 98,
+      "4": 889
+    },
+    "V1-shift": {
+      "2": 7,
+      "3": 98,
+      "4": 889
+    },
+    "V2": {
+      "3": 994
+    },
+    "V2-long": {
+      "3": 994
+    },
+    "V3": {
+      "7": 3,
+      "8": 31,
+      "9": 101,
+      "10": 158,
+      "11": 138,
+      "12": 127,
+      "13": 151,
+      "14": 140,
+      "15": 145
+    }
+  },
+  "started_utc": "2026-12-03T05:34:42.951697+00:00",
+  "status": "complete"
+}

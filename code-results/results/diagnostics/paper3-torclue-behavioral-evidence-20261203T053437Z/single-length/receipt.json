@@ -1,0 +1,47 @@
+{
+  "argv": {
+    "controls": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-scientific-controls-20261203T032305Z/results",
+    "data": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torfacet-short-observation-20261202T025659Z/data-W4m",
+    "output": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavioral-evidence-20261203T053437Z/single-length",
+    "single_tree_reference": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavioral-evidence-20261203T053437Z/minimal",
+    "structure": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-structure-conditioned-20261203T035315Z/results"
+  },
+  "boosting_rounds": 160,
+  "bootstrap": {
+    "replicates": 2000,
+    "seed": 13,
+    "unit": "site"
+  },
+  "files_sha256": {
+    "models.jsonl.gz": "18cf0155511567503275d0da9d28a6ad2ab9eef29a0215f757614b9dd7fef0e9",
+    "predictions.csv.gz": "b50d90da246e1e485f299ed92fa225f7d7e264f8003cf0937b80033c683c29ba",
+    "single-tree-contrasts.csv": "039ea2d157c523a13449a2cfe8f211a143732fb010562fe5e4bb8e93e69bd868",
+    "single-tree-metrics.csv": "ee58953764925f36cc447d37891a922825d00c9f6cbbac656165d859585337cc"
+  },
+  "finished_utc": "2026-12-03T05:50:19.777685+00:00",
+  "fitted_models": 15,
+  "inputs_sha256": {
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavioral-evidence-20261203T053437Z/minimal/predictions.csv.gz": "261bcb778e96b63e9b4b7154771099b83824f8a27c9e8314323cb69a92d94de3",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torfacet-short-observation-20261202T025659Z/data-W4m/windows.jsonl.gz": "476e3bb0d69663236c1b5fd917bdb50b03d3a0a82154f8de158afa6635e062c5"
+  },
+  "lightgbm": "4.7.0",
+  "lightgbm_parameters": {
+    "deterministic": true,
+    "force_col_wise": true,
+    "lambda_l2": 1.0,
+    "learning_rate": 0.05,
+    "min_data_in_bin": 1,
+    "min_data_in_leaf": 5,
+    "num_leaves": 15,
+    "num_threads": 1,
+    "objective": "binary",
+    "seed": 42,
+    "verbosity": -1
+  },
+  "numpy": "2.4.6",
+  "python": "3.11.15",
+  "source_roles": "same frozen site-isolated W4m V3; additional single-coordinate trees",
+  "source_sha256": "d0053124fcb5cd08056c90a91c3df2a23cb18695d90feabdda9cc82c0970c66b",
+  "started_utc": "2026-12-03T05:50:06.050875+00:00",
+  "status": "complete"
+}

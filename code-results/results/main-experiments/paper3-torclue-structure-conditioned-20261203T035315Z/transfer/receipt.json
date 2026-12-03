@@ -1,0 +1,42 @@
+{
+  "argv": [
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-structure-conditioned-20261203T035315Z/source/paper3_torclue_structure_transfer.py",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-structure-conditioned-20261203T035315Z/transfer",
+    "--controls",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-scientific-controls-20261203T032305Z/results",
+    "--w4m",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-structure-conditioned-20261203T035315Z/results",
+    "--w1",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torfacet-short-observation-20261202T025659Z/W1-observations",
+    "--w2",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torfacet-short-observation-20261202T025659Z/data-W2"
+  ],
+  "budget_s": 5,
+  "carriers": [
+    "ss",
+    "trojan",
+    "vless",
+    "vmess"
+  ],
+  "code_sha256": "d831d849dd51ddc0ef3ba84ccb91a579008fefe9b48cd045ae9b6062a0b63377",
+  "files_sha256": {
+    "contrasts.csv": "5a57229b83c69136adfb98085b7b59a00b78b4a37c1ec653a47ad71a064ccac2",
+    "metrics.csv": "6a09c508a28293092fa1a5aa6cbee1d3aa590ead3d4b8bf3331f01e89d1cbcbf",
+    "models.jsonl.gz": "ae3ea89fb808a910d1f3deb04f4609ed2f896e03d630b64400f777a2fa0102b5",
+    "predictions.csv.gz": "ecef7ad06badd593538b53dcc7a79311a0284798fe03e593045669e9a4cc003e"
+  },
+  "finished_utc": "2026-12-03T03:58:40.159778+00:00",
+  "inputs_sha256": {
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-scientific-controls-20261203T032305Z/results/models.jsonl.gz": "4aa10bea6bb1b1c9fce1e413d12d95aa995d265a81e4d7faa5e60cae2495b927",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-scientific-controls-20261203T032305Z/results/predictions.csv.gz": "21841efce64df406314c0fb5d660f95b22549b3801c01968a28964f76292f5ac",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-structure-conditioned-20261203T035315Z/results/models.jsonl.gz": "5813c03abdaae75e433b2bf30b3d2e3a391b75b54a2979af4f6cf66e7d906302",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torfacet-short-observation-20261202T025659Z/W1-observations/windows.jsonl.gz": "6aacff07f7765e36fbf27a1eaae1ed37d957bf234a62f39738457e9bb39fb29a",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torfacet-short-observation-20261202T025659Z/data-W2/windows.jsonl.gz": "37224bf283f69dba2d1556cf05b15b8e3c88ac766e7b1ae5289ee88c7ac8f1e9"
+  },
+  "phase": "E",
+  "predictions": 17586,
+  "same_load_fitted_models": 30,
+  "source": "frozen five-carrier W4m bundles; same-workload models use available E-local views within 10 s",
+  "started_utc": "2026-12-03T03:58:24.182503+00:00",
+  "status": "complete"
+}

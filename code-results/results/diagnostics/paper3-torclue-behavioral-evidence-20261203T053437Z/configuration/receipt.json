@@ -1,0 +1,121 @@
+{
+  "argv": {
+    "c1": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-direction-a-mechanism-20261201T084155Z/c1",
+    "output": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavioral-evidence-20261203T053437Z/configuration",
+    "root": "/mnt/data/zcx",
+    "workers": "16"
+  },
+  "boosting_rounds": 160,
+  "bootstrap": {
+    "replicates": 2000,
+    "seed": 13,
+    "unit": "site"
+  },
+  "configurations": [
+    {
+      "arm": "anytls-pad-default",
+      "hy2_cc": [],
+      "hy2_obfs": [],
+      "observations": 720,
+      "padding_ids": [
+        "51c076943b847cb7dc3b3953993e2012cbf1a3478839cfdc167bef79a77ddab0"
+      ],
+      "sites": 38,
+      "tcp_median_span_s": 6.3202255009999995
+    },
+    {
+      "arm": "anytls-pad-off",
+      "hy2_cc": [],
+      "hy2_obfs": [],
+      "observations": 720,
+      "padding_ids": [
+        "644a4e9b972f30fd87ec703562e68896e076b1bdbc2bf4e6dec6a331a0499c48"
+      ],
+      "sites": 38,
+      "tcp_median_span_s": 6.604957001
+    },
+    {
+      "arm": "anytls-pad-shift",
+      "hy2_cc": [],
+      "hy2_obfs": [],
+      "observations": 718,
+      "padding_ids": [
+        "1687d3383f84d16083beb1b0e723095b0bbac6b540a63c7a97f8b981c29ec320"
+      ],
+      "sites": 38,
+      "tcp_median_span_s": 6.781991501
+    },
+    {
+      "arm": "hy2-base",
+      "hy2_cc": [
+        "bbr"
+      ],
+      "hy2_obfs": [
+        "none"
+      ],
+      "observations": 718,
+      "padding_ids": [],
+      "sites": 38,
+      "tcp_median_span_s": 6.0983650009999995
+    },
+    {
+      "arm": "hy2-cc-alt",
+      "hy2_cc": [
+        "brutal"
+      ],
+      "hy2_obfs": [
+        "none"
+      ],
+      "observations": 718,
+      "padding_ids": [],
+      "sites": 38,
+      "tcp_median_span_s": 5.871499001
+    },
+    {
+      "arm": "hy2-salamander",
+      "hy2_cc": [
+        "bbr"
+      ],
+      "hy2_obfs": [
+        "salamander"
+      ],
+      "observations": 720,
+      "padding_ids": [],
+      "sites": 38,
+      "tcp_median_span_s": 6.388176501
+    }
+  ],
+  "estimand": "whole target connection, matched C1 development blocks; base rule fixed on target and source",
+  "files_sha256": {
+    "configuration-effects.csv": "dd88e07f537280b7976d0ca798f8fa35983d065c49a54ecc64f3755b112dda47",
+    "configuration-lengths.csv": "a2db1304effcbf69d333df7fa323ccb04825d38eb76097343ce2fb1db3b02962",
+    "configuration-metrics.csv": "b789ec99567ff743d9f039f168a6d2811718cdd0baffa38e9286dd8ac4330db4",
+    "models.jsonl.gz": "98e422051977f87f1d9dfcffe96a3c1eb4b0892ba9b6276abd76a25170970f13",
+    "predictions.csv.gz": "be99cc279b2fd812149c55eba4fa91fd85130b40b54386de4e1a84644f06b607"
+  },
+  "finished_utc": "2026-12-03T05:45:02.847699+00:00",
+  "fitted_models": 240,
+  "inputs_sha256": {
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-direction-a-mechanism-20261201T084155Z/c1/coverage.json": "c12c7e02430d87f8e97eb59c9c352b1969831dc0c5d4b954710e70f8eab41dd6",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-direction-a-mechanism-20261201T084155Z/c1/features.jsonl.gz": "1e94c12554e03013686292cd6c50e724eb7925cfdf74a257b4e26b7e96c7b84d"
+  },
+  "lightgbm": "4.7.0",
+  "lightgbm_parameters": {
+    "deterministic": true,
+    "force_col_wise": true,
+    "lambda_l2": 1.0,
+    "learning_rate": 0.05,
+    "min_data_in_bin": 1,
+    "min_data_in_leaf": 5,
+    "num_leaves": 15,
+    "num_threads": 1,
+    "objective": "binary",
+    "seed": 42,
+    "verbosity": -1
+  },
+  "numpy": "2.4.6",
+  "python": "3.11.15",
+  "source_sha256": "c2e11914dc9c7b3c8dd1570d67b27f0cc31308165cf0cbe085d539e6c8554534",
+  "started_utc": "2026-12-03T05:43:59.330832+00:00",
+  "status": "complete"
+}

@@ -1,0 +1,379 @@
+{
+  "argv": [
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-scientific-controls-20261203T032305Z/source/paper3_torclue_scientific_controls.py",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-scientific-controls-20261203T032305Z/results",
+    "--data",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torfacet-short-observation-20261202T025659Z/data-W4m",
+    "--horizontal",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-w4m-horizontal-comparison-20261202T021206Z",
+    "--short",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torfacet-short-observation-20261202T025659Z",
+    "--finalization",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-finalization-20261202T074751Z"
+  ],
+  "bootstrap": {
+    "cluster": "site",
+    "intervals": "percentile 95%",
+    "paired": true,
+    "replicates": 2000,
+    "seed": 13
+  },
+  "code_sha256": "0f25268dd77971ca36cbd473d981f720eeb1866f867be4ad325adb5ec1a475d4",
+  "cohort": {
+    "pairs": 497,
+    "sites": 100,
+    "tcp_carriers": [
+      "ss",
+      "trojan",
+      "vless",
+      "vless-reality",
+      "vmess"
+    ],
+    "unscorable": [
+      {
+        "budget_s": 5,
+        "condition": "top",
+        "events": 2,
+        "observations": 1,
+        "phase": "L",
+        "target_state": "top_inactive",
+        "window_state": "full_budget"
+      }
+    ],
+    "visits": 994
+  },
+  "dependencies": {
+    "paper3_a1_stage_evaluate": {
+      "path": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-unified-framework-20261201T113020Z/source/paper3_a1_stage_evaluate.py",
+      "sha256": "e8912f6b53d197372a937a543a01b9bd3129d860d815e952ad7e3263976cab96"
+    },
+    "paper3_compare_w4m_evaluate": {
+      "path": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-w4m-horizontal-comparison-20261202T021206Z/source/paper3_compare_w4m_evaluate.py",
+      "sha256": "cf32349b8b4fee5aecd9e0ce595b74ba8134ff4cf2730b5572aa6c8485c58037"
+    },
+    "paper3_direction_a_features": {
+      "path": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-unified-framework-20261201T113020Z/source/paper3_direction_a_features.py",
+      "sha256": "059e75bb42ca118564e4a4f2d19f73b95439a11ddc7a1e7a78fa27007eb93d76"
+    },
+    "paper3_direction_a_readout": {
+      "path": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-unified-framework-20261201T113020Z/source/paper3_direction_a_readout.py",
+      "sha256": "94f7f47bdd3bab650abbb020a0c901588ba6d56b6754721e9a5aa1bcc5566391"
+    },
+    "paper3_direction_a_refinement_features": {
+      "path": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-unified-framework-20261201T113020Z/source/paper3_direction_a_refinement_features.py",
+      "sha256": "d5c4eb01ff029c2d5ab6e08ea2e01734b9c0861f113de6f5e83677e72561df39"
+    },
+    "paper3_torclue_finalization": {
+      "path": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-finalization-20261202T074751Z/source/paper3_torclue_finalization.py",
+      "sha256": "0bc739db808097ec7f88c6f09e07d11e5511599e9423e7247c24c8b30288b1cc"
+    },
+    "paper3_torclue_local_checks": {
+      "path": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-scientific-controls-20261203T032305Z/source/paper3_torclue_local_checks.py",
+      "sha256": "0999b5a67ddb590c1ab09eda6cc5d897d30a16d07e4e4e5d686606ba09bbcfc4"
+    },
+    "paper3_torclue_local_evaluate": {
+      "path": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-finalization-20261202T074751Z/source/paper3_torclue_local_evaluate.py",
+      "sha256": "9a7787ea41074bf27b7fed680d44567adbf90d68e9c51072c4c0b123eaa077e6"
+    },
+    "paper3_unified_recognition": {
+      "path": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-unified-framework-20261201T113020Z/source/paper3_unified_recognition.py",
+      "sha256": "649d18e97ad86b02ac7854dfdf4015393206ecc041b9434805408343c5ccbea1"
+    }
+  },
+  "environment": {
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONNOUSERSITE": "1",
+    "PYTHONPATH": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-scientific-controls-20261203T032305Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-finalization-20261202T074751Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-w4m-horizontal-comparison-20261202T021206Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-w4m-horizontal-comparison-20261202T021206Z/scapy-site:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-unified-framework-20261201T113020Z/source"
+  },
+  "files_sha256": {
+    "contrasts.csv": "93f925fc63746a02d24e20290cb0817f95862c2d3a568fce1f190d58daddb820",
+    "metrics.csv": "4dba4f216438e0c8e8290b947e8ce23725a841b55e06259ab0d4e9cc4b8243b3",
+    "models.jsonl.gz": "4aa10bea6bb1b1c9fce1e413d12d95aa995d265a81e4d7faa5e60cae2495b927",
+    "predictions.csv.gz": "21841efce64df406314c0fb5d660f95b22549b3801c01968a28964f76292f5ac",
+    "source-validation.csv": "e3df19be42557159d0da257563cc5da28b5edc9adcb675a8ae7a8dca275cd8ae"
+  },
+  "finished_utc": "2026-12-03T03:25:11.293658+00:00",
+  "fitted_methods": {
+    "C0": [
+      "C0",
+      "interaction",
+      "V3"
+    ],
+    "C1": [
+      "C1",
+      "interaction",
+      "V3"
+    ],
+    "C2": [
+      "C2",
+      "interaction",
+      "V3"
+    ],
+    "LGBM-A5-MV": [
+      "gap_rate",
+      "lightgbm",
+      "V3"
+    ],
+    "LGBM27-MV": [
+      "raw",
+      "lightgbm",
+      "V3"
+    ],
+    "LR13-MV": [
+      "V0",
+      "logistic",
+      "V3"
+    ],
+    "S5": [
+      "gap_rate",
+      "interaction",
+      "S5"
+    ],
+    "V0": [
+      "gap_rate",
+      "interaction",
+      "V0"
+    ],
+    "V1": [
+      "gap_rate",
+      "interaction",
+      "V1"
+    ],
+    "V1-shift": [
+      "gap_rate",
+      "interaction",
+      "V1-shift"
+    ],
+    "V2": [
+      "gap_rate",
+      "interaction",
+      "V2"
+    ],
+    "V2-long": [
+      "gap_rate",
+      "interaction",
+      "V2-long"
+    ]
+  },
+  "fitted_models": 60,
+  "inputs_sha256": {
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-finalization-20261202T074751Z/ablation/models.jsonl.gz": "224ecb47b598e78f785411d0ca9b85d788b188b8c9a2609cd631ba555f59bbf9",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-finalization-20261202T074751Z/ablation/predictions.csv.gz": "9e3e556e995822180285607d178e75b86d5773f2d007097015f62269ff0991b4",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torfacet-short-observation-20261202T025659Z/W4m-5s/results-E10/predictions.csv.gz": "1be788fb3ab2130bc0e88d49e8a383fe6ae3ea1a64b34dc38d3e568333d2ef3c",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torfacet-short-observation-20261202T025659Z/data-W4m/windows.jsonl.gz": "476e3bb0d69663236c1b5fd917bdb50b03d3a0a82154f8de158afa6635e062c5",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torfacet-short-observation-20261202T025659Z/refinement/models.jsonl.gz": "d2139fece112f0b27d514f3a7863786004717184f643747e00108e3d685c5f50",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torfacet-short-observation-20261202T025659Z/refinement/predictions.csv.gz": "dc15e9c84889f80e85bb041766f071e7392bbd31518878649751eca786f52de7",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-w4m-horizontal-comparison-20261202T021206Z/protocol.json": "e622615f3a788684d7f0e87c7819b6fd64cf1f6bff039bd1edea1ca6c44681b1",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-w4m-horizontal-comparison-20261202T021206Z/results-final/predictions.csv.gz": "86b920b4ecf86c16914d0ef05f12c8aaae50bc6d7745667cc98ef8ed1557f142",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-w4m-horizontal-comparison-20261202T021206Z/results-final/workpoints.csv": "42e55d9e0f847a0a0b9d1e7bb365a148b051e52330b74fb3c22cc83f8f19e029"
+  },
+  "lightgbm": "4.7.0",
+  "lightgbm_params": {
+    "deterministic": true,
+    "force_col_wise": true,
+    "lambda_l2": 1.0,
+    "learning_rate": 0.05,
+    "min_data_in_bin": 1,
+    "min_data_in_leaf": 5,
+    "num_leaves": 15,
+    "num_threads": 1,
+    "objective": "binary",
+    "seed": 42,
+    "verbosity": -1
+  },
+  "lightgbm_rounds": 160,
+  "linear_l2": 1.0,
+  "numpy": "2.4.6",
+  "pandas": "3.0.5",
+  "python": "3.11.15",
+  "python_executable": "/home/das/anaconda3/envs/zcx-baselines/bin/python",
+  "run_id": "paper3-torclue-scientific-controls-20261203T032305Z",
+  "scipy": "1.17.1",
+  "scored_rows": 125224,
+  "sklearn": "1.9.0",
+  "source_settings": {
+    "folds": "test k, validate (k+1)%5, train on remaining three site folds",
+    "frozen_view_count_by_visit": {
+      "S5": {
+        "1": 994
+      },
+      "V0": {
+        "1": 994
+      },
+      "V1": {
+        "2": 7,
+        "3": 98,
+        "4": 889
+      },
+      "V1-shift": {
+        "2": 7,
+        "3": 98,
+        "4": 889
+      },
+      "V2": {
+        "3": 994
+      },
+      "V2-long": {
+        "3": 994
+      },
+      "V3": {
+        "7": 3,
+        "8": 31,
+        "9": 101,
+        "10": 158,
+        "11": 138,
+        "12": 127,
+        "13": 151,
+        "14": 140,
+        "15": 145
+      }
+    },
+    "frozen_view_specs_start_duration_s": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2.5,
+        5
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        9,
+        1
+      ]
+    ],
+    "recipes_start_duration_s": {
+      "S5": [
+        [
+          0,
+          5
+        ]
+      ],
+      "V0": [
+        [
+          0,
+          10
+        ]
+      ],
+      "V1": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "V1-shift": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "V2": [
+        [
+          0,
+          5
+        ],
+        [
+          2.5,
+          5
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "V2-long": [
+        [
+          0,
+          10
+        ],
+        [
+          2.5,
+          5
+        ],
+        [
+          5,
+          5
+        ]
+      ]
+    },
+    "validation": "new models and A1\u2013A5 use V3; single-window baselines retain archived E10 cuts",
+    "weighting": "unit visit mass, equally across budgets then starts; equal views for V2-long"
+  },
+  "started_utc": "2026-12-03T03:24:35.601347+00:00",
+  "status": "complete"
+}

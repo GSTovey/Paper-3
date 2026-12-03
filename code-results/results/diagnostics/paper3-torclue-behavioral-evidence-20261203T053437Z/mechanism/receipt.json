@@ -1,0 +1,66 @@
+{
+  "alignment": "pre and client outer share client clock; VPS uses conservative interval from unique TCP signatures",
+  "argv": {
+    "a1": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-a1-stage-dependence-20261130T172902Z/preflight/window-audit.jsonl.gz",
+    "data": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torfacet-short-observation-20261202T025659Z/data-W4m",
+    "minimal": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavioral-evidence-20261203T053437Z/minimal",
+    "output": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavioral-evidence-20261203T053437Z/mechanism",
+    "root": "/mnt/data/zcx",
+    "workers": "16"
+  },
+  "boosting_rounds": 160,
+  "bootstrap": {
+    "replicates": 2000,
+    "seed": 13,
+    "unit": "site"
+  },
+  "files_sha256": {
+    "clock-support.csv": "3015566df470f38bd315d606e407b1478ec22bd10bd1847d26d63adf5222bc51",
+    "cross-view-effects.csv": "f2b00b93fc76dee5c1bb4a52382ab083e27f10fd538ca7851f66187a8287a20e",
+    "payload-frequencies.csv": "1342cb46e5ecaa9bc1f13edf104dc797764e2caea4f770ee2174a8a163db6e09",
+    "sensitivity-contrasts.csv": "5dd18811e279f0719c538d0576547f891ea4bed2acd0992c98082c8d9792fdcc",
+    "sensitivity-scores.csv.gz": "b00edf4233bb1176ddb2770004a6a6d38b2938a8cf6366f21bbaa815fb47ea77",
+    "sensitivity.csv": "68e82563f1e55c69c802c96b88e405dc93516cfee53d4eec2aa4e399ef0e43a2",
+    "tor-timing.csv": "bd9b85b8d6fac83053016e52223a92719071b6fa8b40b8e5182486b437e3e075",
+    "transport-profile.csv": "b271200774d38a98088685adb43ffa0b381b2a2f2b474fbc0542cc8152207bf2",
+    "transport-visits.csv.gz": "b32335d9ab7c35c03fc9ee0c0d08f8c0523b36bacb6de0cce083b2c511a98502",
+    "view-coverage.csv": "a9a8f6db1f7070fc615f04e368afa270773907ca52aa7b8ce210cbf9a533e14c",
+    "view-rows.csv.gz": "d54092bdf703749477c11d3e718faf561a1e99d7bf8e835ec5591b089d934833"
+  },
+  "finished_utc": "2026-12-03T05:44:26.793808+00:00",
+  "inputs_sha256": {
+    "/mnt/data/zcx/Tor_crawl/data/recapture-v3/c5-workload-train/metadata/accepted_capture_manifest.json": "45ff9f33a83439a55a6083ca4dbf96da45bda1dff5f91855778e3955e718c5d1",
+    "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-a1-stage-dependence-20261130T172902Z/preflight/window-audit.jsonl.gz": "5de6dcb7b43151d64de033640e446a697fa178c2bafeb184f0c9ff86f0657952",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavioral-evidence-20261203T053437Z/minimal/models.jsonl.gz": "9499cc6e4a1ef87f796e5b8621e70c9ef0e818b0ba1975153e0d9201017895e7",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torfacet-short-observation-20261202T025659Z/data-W4m/windows.jsonl.gz": "476e3bb0d69663236c1b5fd917bdb50b03d3a0a82154f8de158afa6635e062c5"
+  },
+  "lightgbm": "4.7.0",
+  "lightgbm_parameters": {
+    "deterministic": true,
+    "force_col_wise": true,
+    "lambda_l2": 1.0,
+    "learning_rate": 0.05,
+    "min_data_in_bin": 1,
+    "min_data_in_leaf": 5,
+    "num_leaves": 15,
+    "num_threads": 1,
+    "objective": "binary",
+    "seed": 42,
+    "verbosity": -1
+  },
+  "numpy": "2.4.6",
+  "perturbations": [
+    "quantize32",
+    "quantize128",
+    "scale075",
+    "offset32"
+  ],
+  "python": "3.11.15",
+  "replayed_windows": 5963,
+  "source_sha256": "c2e11914dc9c7b3c8dd1570d67b27f0cc31308165cf0cbe085d539e6c8554534",
+  "started_utc": "2026-12-03T05:42:10.835760+00:00",
+  "status": "complete",
+  "view_rows": 23852,
+  "visits": 994,
+  "workers": 16
+}

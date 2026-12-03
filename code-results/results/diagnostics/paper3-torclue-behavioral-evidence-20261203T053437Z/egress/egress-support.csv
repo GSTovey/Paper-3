@@ -1,0 +1,16 @@
+carrier,region,result,visits,pre_request_streams,matched_egress_streams
+ss,chicago,matched_bidirectional_prefix,34,34,34
+ss,singapore,matched_bidirectional_prefix,33,35,35
+ss,tokyo,matched_bidirectional_prefix,33,34,34
+trojan,chicago,matched_bidirectional_prefix,33,36,36
+trojan,singapore,matched_bidirectional_prefix,33,36,36
+trojan,tokyo,matched_bidirectional_prefix,34,34,34
+vless,chicago,matched_bidirectional_prefix,33,35,35
+vless,singapore,matched_bidirectional_prefix,32,32,32
+vless,tokyo,matched_bidirectional_prefix,33,34,34
+vless-reality,chicago,matched_bidirectional_prefix,34,34,34
+vless-reality,singapore,matched_bidirectional_prefix,33,36,36
+vless-reality,tokyo,matched_bidirectional_prefix,33,37,37
+vmess,chicago,matched_bidirectional_prefix,34,34,34
+vmess,singapore,matched_bidirectional_prefix,33,36,36
+vmess,tokyo,matched_bidirectional_prefix,32,34,34

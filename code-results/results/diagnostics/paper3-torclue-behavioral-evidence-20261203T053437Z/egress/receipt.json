@@ -1,0 +1,51 @@
+{
+  "argv": {
+    "a1": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-a1-stage-dependence-20261130T172902Z/preflight/window-audit.jsonl.gz",
+    "data": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torfacet-short-observation-20261202T025659Z/data-W4m",
+    "mechanism": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavioral-evidence-20261203T053437Z/mechanism",
+    "output": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavioral-evidence-20261203T053437Z/egress",
+    "root": "/mnt/data/zcx",
+    "workers": "16"
+  },
+  "boosting_rounds": 160,
+  "bootstrap": {
+    "replicates": 2000,
+    "seed": 13,
+    "unit": "site"
+  },
+  "files_sha256": {
+    "cross-view-effects.csv": "f076555b6130ebc683e1219b43b5c701e8ba5f518da332d2f95f66b99422264a",
+    "egress-support.csv": "e3c9a448533a1f9422d4be82f016a5376906a12796216e8d96adab22f48b780e",
+    "pure-egress-rows.csv.gz": "69f7c025c71c14ced63aef8f96e08d0077ab08ab81fddc5a276f670555916e81",
+    "view-coverage.csv": "7e65c275ac8852fc26edcf6df884a8f455eee602cd64879ba35d8e368fb9b4df"
+  },
+  "finished_utc": "2026-12-03T05:50:36.162628+00:00",
+  "inputs_sha256": {
+    "/mnt/data/zcx/Tor_crawl/data/recapture-v3/c5-workload-train/metadata/accepted_capture_manifest.json": "45ff9f33a83439a55a6083ca4dbf96da45bda1dff5f91855778e3955e718c5d1",
+    "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-a1-stage-dependence-20261130T172902Z/preflight/window-audit.jsonl.gz": "5de6dcb7b43151d64de033640e446a697fa178c2bafeb184f0c9ff86f0657952",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavioral-evidence-20261203T053437Z/mechanism/view-rows.csv.gz": "d54092bdf703749477c11d3e718faf561a1e99d7bf8e835ec5591b089d934833",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torfacet-short-observation-20261202T025659Z/data-W4m/windows.jsonl.gz": "476e3bb0d69663236c1b5fd917bdb50b03d3a0a82154f8de158afa6635e062c5"
+  },
+  "lightgbm": "4.7.0",
+  "lightgbm_parameters": {
+    "deterministic": true,
+    "force_col_wise": true,
+    "lambda_l2": 1.0,
+    "learning_rate": 0.05,
+    "min_data_in_bin": 1,
+    "min_data_in_leaf": 5,
+    "num_leaves": 15,
+    "num_threads": 1,
+    "objective": "binary",
+    "seed": 42,
+    "verbosity": -1
+  },
+  "match_bytes": 128,
+  "numpy": "2.4.6",
+  "prefix_limit": 4096,
+  "python": "3.11.15",
+  "source_sha256": "c2e11914dc9c7b3c8dd1570d67b27f0cc31308165cf0cbe085d539e6c8554534",
+  "started_utc": "2026-12-03T05:49:17.279817+00:00",
+  "status": "complete",
+  "workers": 16
+}

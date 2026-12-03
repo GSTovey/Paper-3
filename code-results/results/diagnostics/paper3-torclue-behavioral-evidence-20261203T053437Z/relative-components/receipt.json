@@ -1,0 +1,63 @@
+{
+  "argv": {
+    "extra": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-finalization-20261202T074751Z/extra-targets",
+    "minimal": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavioral-evidence-20261203T053437Z/minimal",
+    "output": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavioral-evidence-20261203T053437Z/relative-components",
+    "relative": "None",
+    "relative_components": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavioral-evidence-20261203T053437Z/relative",
+    "w1": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torfacet-short-observation-20261202T025659Z/W1-observations",
+    "w2": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torfacet-short-observation-20261202T025659Z/data-W2",
+    "w4m": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torfacet-short-observation-20261202T025659Z/data-W4m"
+  },
+  "boosting_rounds": 160,
+  "bootstrap": {
+    "replicates": 2000,
+    "seed": 13,
+    "unit": "site"
+  },
+  "feature_groups": {
+    "P2-bidirectional": [
+      0,
+      1
+    ],
+    "P2-within": [
+      2,
+      3
+    ]
+  },
+  "files_sha256": {
+    "component-contrasts.csv": "b2d81195c24d9a0dca3c541351707314d9deb7fd298d180f42db9d8918af0e4f",
+    "component-effects.csv": "680b5b17711084ae4b5cd8c18eeb508cbbc777f43c79cf48783ad24cfa427087",
+    "component-metrics.csv": "4d3628221f80c719e1cf946d58ae3d400e7384383d4d9ab3a64ff03c2a44cb89",
+    "models.jsonl.gz": "3994f8620db5da521cfe48f323de61290b66aa0cb1eb6671f9ac08ad5d0829f0",
+    "predictions.csv.gz": "15ed1b17b048e977bd01e5ce352411927d3dbec91dc4ecf9cad12c12cb712242"
+  },
+  "finished_utc": "2026-12-03T05:55:00.643896+00:00",
+  "fitted_models": 20,
+  "inputs_sha256": {
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavioral-evidence-20261203T053437Z/relative/predictions.csv.gz": "3a1975370e9c2694ec4f6435d6e89abf8c428478f90b5650b74c9952653c65c0",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-finalization-20261202T074751Z/extra-targets/windows.jsonl.gz": "f134a693fb2425df64d0836df70b38e35f4d57f9f7be49eb6c43b9539ec01ab2",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torfacet-short-observation-20261202T025659Z/W1-observations/windows.jsonl.gz": "6aacff07f7765e36fbf27a1eaae1ed37d957bf234a62f39738457e9bb39fb29a",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torfacet-short-observation-20261202T025659Z/data-W2/windows.jsonl.gz": "37224bf283f69dba2d1556cf05b15b8e3c88ac766e7b1ae5289ee88c7ac8f1e9",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torfacet-short-observation-20261202T025659Z/data-W4m/windows.jsonl.gz": "476e3bb0d69663236c1b5fd917bdb50b03d3a0a82154f8de158afa6635e062c5"
+  },
+  "lightgbm": "4.7.0",
+  "lightgbm_parameters": {
+    "deterministic": true,
+    "force_col_wise": true,
+    "lambda_l2": 1.0,
+    "learning_rate": 0.05,
+    "min_data_in_bin": 1,
+    "min_data_in_leaf": 5,
+    "num_leaves": 15,
+    "num_threads": 1,
+    "objective": "binary",
+    "seed": 42,
+    "verbosity": -1
+  },
+  "numpy": "2.4.6",
+  "python": "3.11.15",
+  "source_sha256": "c2e11914dc9c7b3c8dd1570d67b27f0cc31308165cf0cbe085d539e6c8554534",
+  "started_utc": "2026-12-03T05:54:28.766032+00:00",
+  "status": "complete"
+}
