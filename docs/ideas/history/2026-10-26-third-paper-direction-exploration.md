@@ -323,9 +323,9 @@ TorVerse 的 30 秒数据包集合不与第三篇单流指标直接混用。它�
 
 数据审计依据：
 
-- [Vast 全量端点与目标流审计](../../../code-results/results/diagnostics/vast-tor-proxy-audit-001/initial-result-20261024.md)
-- [用户确认的 Vast 采集语义](../../../code-results/results/diagnostics/vast-tor-proxy-audit-001/user-provided-collection-semantics-20261026.md)
-- [条件性目标流清单说明](../../../code-results/results/diagnostics/vast-tor-proxy-audit-001/flow-manifest-user-confirmed-scope-001/README.md)
-- [完整逐包事件附表说明](../../../code-results/results/diagnostics/vast-tor-proxy-audit-001/event-sidecar-full-002/README.md)
+- [Vast 全量端点与目标流审计](../../../code-results/results/history/vast-tor-proxy-audit-001/initial-result-20261024.md)
+- [用户确认的 Vast 采集语义](../../../code-results/results/history/vast-tor-proxy-audit-001/user-provided-collection-semantics-20261026.md)
+- [条件性目标流清单说明](../../../code-results/results/history/vast-tor-proxy-audit-001/flow-manifest-user-confirmed-scope-001/README.md)
+- [完整逐包事件附表说明](../../../code-results/results/history/vast-tor-proxy-audit-001/event-sidecar-full-002/README.md)
 
 

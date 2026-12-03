@@ -8,7 +8,7 @@ scope: "NestTor + TorVerse + Vast single-direction online ToP/Pure Proxy study"
 evidence_sources:
   - "docs/summaries/history/2026-10-23-dissertation-storyline-exploration.md"
   - "docs/ideas/history/2026-10-26-third-paper-direction-exploration.md"
-  - "code-results/results/diagnostics/vast-tor-proxy-audit-001/acceptance-matrix-20261024.md"
+  - "code-results/results/history/vast-tor-proxy-audit-001/acceptance-matrix-20261024.md"
   - "NestTor published manuscript and TorVerse current manuscript/evaluation summaries"
 ---
 

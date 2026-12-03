@@ -51,7 +51,7 @@ Paper#3 在博士论文中连接 NestTor 的复合目标识别与 TorVerse 的�
 - [`paper-writing/`](./paper-writing/)：LaTeX 源码、数据绘图和手绘图稿。
 - `history/`：归档、废弃和暂时无法归类的文件。
 
-每个工作分支都保留自己的 `history/`，用于隔离退役或无法归类的材料。新文件不得直接散落到根目录。
+每个工作分支都保留自己的 `history/`，用于隔离退役或无法归类的材料。新文件不得直接散落到根目录。主实验、消融和诊断按用途落盘，同批结果沿用同一个运行标识。确认内容完全相同的数据只保留一个实际文件，已有运行路径用相对符号链接指向该文件。
 
 ## 前期构想与历史阶段
 
@@ -61,7 +61,7 @@ Paper#3 在博士论文中连接 NestTor 的复合目标识别与 TorVerse 的�
 
 重抓前基础设施已完成：事件、元数据和标签契约、严格单向 prefix 回放、RQ1 分离式校准接口、RQ2 状态回放接口、RQ3 流级序贯指标和采集前 QA 均已通过合成数据验证。正式新数据到位后，旧 Vast 不再进入正式训练、评估或论文结果。
 
-当时按三条研究问题推进，完成了 Vast 全量传输层覆盖审计、第一轮 wrapper 留出单向基线、RQ1 机制分析、三种最小证据方法比较、Trojan oracle/轨迹先导、逐事件统一 cohort 和 FIN/RST 终止审计。固定 FPR 迁移关口当时未通过，RQ2/RQ3 已开始小规模机制先导。该阶段 Vast 采集点的 Hysteria2 PCAP 记录为客户端到本地代理 endpoint 的 TCP。[阶段启动记录](./docs/summaries/history/2026-10-27-third-paper-stage1-kickoff.md) · [统一 cohort 报告](./code-results/results/diagnostics/paper3-unified-cohort-prefix-003/unified-cohort-report-20261028.md)
+当时按三条研究问题推进，完成了 Vast 全量传输层覆盖审计、第一轮 wrapper 留出单向基线、RQ1 机制分析、三种最小证据方法比较、Trojan oracle/轨迹先导、逐事件统一 cohort 和 FIN/RST 终止审计。固定 FPR 迁移关口当时未通过，RQ2/RQ3 已开始小规模机制先导。该阶段 Vast 采集点的 Hysteria2 PCAP 记录为客户端到本地代理 endpoint 的 TCP。[阶段启动记录](./docs/summaries/history/2026-10-27-third-paper-stage1-kickoff.md) · [统一 cohort 报告](./code-results/results/history/paper3-unified-cohort-prefix-003/unified-cohort-report-20261028.md)
 
 2026-11-04 完成条件事件证据机制的 NumPy 原型、单向事件接口适配、合成机制实验和独立 PyTorch GRU 目标模块。合成结果用于验证因果性、条件依赖利用和不可辨识时的失效行为，当时尚待正式流量验证。[条件事件证据机制原型执行记录](./docs/summaries/history/2026-11-04-paper3-conditional-event-evidence-execution.md)
 

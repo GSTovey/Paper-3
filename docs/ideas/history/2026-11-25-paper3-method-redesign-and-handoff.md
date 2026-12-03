@@ -457,7 +457,7 @@ supersedes: "无。本文件不替代 docs/summaries/2026-11-25-paper3-overall-s
 
 ### 8.4 引言需要同步修改的地方
 
-文件：`paper-writing/latex/Sections/01-introduction.tex`（双语块）
+文件：`paper-writing/latex/history/single-flow-manuscript/Sections/01-introduction.tex`（双语块）
 
 - intro-finding-01："排序能够迁移，工作点不能"要收窄。
 - intro-insight-01 同步收窄。
@@ -511,11 +511,11 @@ supersedes: "无。本文件不替代 docs/summaries/2026-11-25-paper3-overall-s
 | 采集数据交接 | `docs/summaries/2026-11-11-paper3-capture-data-handoff.md` |
 | 上一轮执行指南 | `docs/ideas/history/2026-11-23-paper3-m1-and-parallel-workstreams-guide.md` |
 | 基准模型训练代码 | `code-results/code/evaluation/run_m0_prime.py` |
-| 早期单向 GRU 代码（特征定义可参考） | `code-results/code/models/stageA_causal_gru.py` |
+| 早期单向 GRU 代码（特征定义可参考） | `code-results/code/history/single-flow-prototypes/models/stageA_causal_gru.py` |
 | 抓包解析（含 TCP 序号字段） | `code-results/code/data-processing/paper3_controlled_capture.py` |
 | 失效分解表 | `code-results/results/diagnostics/paper3-g2-a4-20261124T083506Z/development/failure_decomposition_table.md` |
 | 封存考试结果 | `code-results/results/main-experiments/paper3-g2-a4-20261124T083506Z/reporting/primary_population_summary.csv` |
-| 引言草稿 | `paper-writing/latex/Sections/01-introduction.tex` |
+| 引言草稿 | `paper-writing/latex/history/single-flow-manuscript/Sections/01-introduction.tex` |
 | 文献库笔记 | `/Users/tovey/Desktop/Traffic_Papers/03-paper-notes/` |
 | 文献库引用文件 | `/Users/tovey/Desktop/Traffic_Papers/bibliography.bib` |
 | 文献库中 ToP 低误报检测的研究前沿页 | `/Users/tovey/Desktop/Traffic_Papers/12-research-fronts/tor-over-proxy-low-fpr-detection.md` |

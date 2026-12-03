@@ -1,6 +1,6 @@
 # Paper#3 RQ1 低成本迁移可行性验证结果
 
-**立项判据未通过。** 完整双向观测下，四种承载的 W1→W2、W1→W4m 及两个联合场景都存在明确的源模型缺口。W1 内四个跨承载对照的缺口均低于 5 个百分点。所有有缺口的场景都能通过常规联合训练在很小的目标预算内达到充分监督容差。达到预登记剩余缺口标准的目标环境为 0 个。 [事前登记](../../ideas/history/2026-11-30-paper3-budgeted-transfer-feasibility-plan.md) · 完整结果（工作区路径 `code-results/results/main-experiments/paper3-budgeted-transfer-rq1-20261130T155743Z/metrics.json`）
+**立项判据未通过。** 完整双向观测下，四种承载的 W1→W2、W1→W4m 及两个联合场景都存在明确的源模型缺口。W1 内四个跨承载对照的缺口均低于 5 个百分点。所有有缺口的场景都能通过常规联合训练在很小的目标预算内达到充分监督容差。达到预登记剩余缺口标准的目标环境为 0 个。 [事前登记](../../ideas/history/2026-11-30-paper3-budgeted-transfer-feasibility-plan.md) · 完整结果（工作区路径 `code-results/results/history/paper3-budgeted-transfer-rq1-20261130T155743Z/metrics.json`）
 
 ## Q1 环境变化是否导致性能下降
 
@@ -23,7 +23,7 @@
 | SS W1 → Trojan W4m | 33 / 33 | 50.00% | 0.00% | 50.00 [50.00, 50.00] |
 | Trojan W1 → SS W4m | 34 / 34 | 50.00% | 2.94% | 47.06 [42.65, 50.00] |
 
-四个 W1→W2 源模型的折内排序 AUROC 均为 100%，四个同承载 W1→W4m 的源模型 AUROC 为 93.70–98.70%。固定源阈值在这些目标条件上的错误远大于排序表现所反映的损失。Trojan W1→SS W4m 同时出现排序下降，M0 的 AUROC 为 76.40%，M6 恢复至 98.32%。 逐场景 AUROC 与 Macro-F1（工作区路径 `code-results/results/main-experiments/paper3-budgeted-transfer-rq1-20261130T155743Z/budget-metrics.csv`）
+四个 W1→W2 源模型的折内排序 AUROC 均为 100%，四个同承载 W1→W4m 的源模型 AUROC 为 93.70–98.70%。固定源阈值在这些目标条件上的错误远大于排序表现所反映的损失。Trojan W1→SS W4m 同时出现排序下降，M0 的 AUROC 为 76.40%，M6 恢复至 98.32%。 逐场景 AUROC 与 Macro-F1（工作区路径 `code-results/results/history/paper3-budgeted-transfer-rq1-20261130T155743Z/budget-metrics.csv`）
 
 ## Q2 充分目标监督能否恢复性能
 
@@ -33,14 +33,14 @@
 
 联合训练 M5 在十个有源模型缺口的场景均达到经验参考的 3 个百分点容差。区间确认的最小实测档位为 **2 对 × 8 场景**和 **4 对 × 2 场景**，每次分别使用 4 条或 8 条运行标签，覆盖 2 个或 4 个目标站点。两个需要 4 对的场景是 VLESS W1→W2 和 SS W1→Trojan W4m。目标独训 M1 在各场景使用 2–8 对也达到容差，M5 的实测标签成本在其中八个场景更低。
 
-在判定档位上，四个 W2 场景都在 8 对达到容差，四个 W4m 和两个联合场景都在 16 对达到容差。每项至少有一种常规基线满足配对区间判据。阈值适应 M2 在这些场景的判定档位仍有 5.30–27.94% BER，10 个场景合计 100 次跨折重复均低于同预算目标独训的分类表现。M5 在 SS W1→W4m 的 16 对档也出现 2/10 次负迁移，说明收益随方法和预算变化。 预算曲线面积、剩余缺口与负迁移计数（工作区路径 `code-results/results/main-experiments/paper3-budgeted-transfer-rq1-20261130T155743Z/metrics.json`）
+在判定档位上，四个 W2 场景都在 8 对达到容差，四个 W4m 和两个联合场景都在 16 对达到容差。每项至少有一种常规基线满足配对区间判据。阈值适应 M2 在这些场景的判定档位仍有 5.30–27.94% BER，10 个场景合计 100 次跨折重复均低于同预算目标独训的分类表现。M5 在 SS W1→W4m 的 16 对档也出现 2/10 次负迁移，说明收益随方法和预算变化。 预算曲线面积、剩余缺口与负迁移计数（工作区路径 `code-results/results/history/paper3-budgeted-transfer-rq1-20261130T155743Z/metrics.json`）
 
-图 14 个场景的平衡准确率与目标标注预算曲线（工作区路径 `paper-writing/figures-drawing/paper3-budgeted-transfer-rq1-20261130T155743Z.png`）
+图 14 个场景的平衡准确率与目标标注预算曲线（工作区路径 `paper-writing/figures-drawing/history/paper3-budgeted-transfer-rq1-20261130T155743Z.png`）
 
-曲线显示 10 个固定预算抽样的均值，两条横线分别为 M0 和 M6。各曲线终点是该场景五折共同支持的最大预算。所有方法、预算的点估计、站点聚类区间和标注站点数均可在数据表核对。 逐档结果表（工作区路径 `code-results/results/main-experiments/paper3-budgeted-transfer-rq1-20261130T155743Z/budget-metrics.csv`）
+曲线显示 10 个固定预算抽样的均值，两条横线分别为 M0 和 M6。各曲线终点是该场景五折共同支持的最大预算。所有方法、预算的点估计、站点聚类区间和标注站点数均可在数据表核对。 逐档结果表（工作区路径 `code-results/results/history/paper3-budgeted-transfer-rq1-20261130T155743Z/budget-metrics.csv`）
 
 ## 结论范围与执行证据
 
-结果限定于芝加哥的新启采集、完整 `client_outer` 连接组及开发站点交叉验证。跨负载及联合对照同时覆盖不同采集活动与站点组成。W1 和 W4m 的观测时长相差较大，完整捕获允许启动阶段、流量规模和时序共同提供判别证据。现有 W1 Pure 运行对统一 10 秒跨度的支持不足。站点聚类区间条件于已拟合模型和预算抽样，表中零误判与零宽度区间均属于当前评价样本。 数据覆盖（工作区路径 `code-results/results/main-experiments/paper3-budgeted-transfer-rq1-20261130T155743Z/scope-summary.json`） · 分类型观测时长（工作区路径 `code-results/results/main-experiments/paper3-budgeted-transfer-rq1-20261130T155743Z/feature-summary.json`）
+结果限定于芝加哥的新启采集、完整 `client_outer` 连接组及开发站点交叉验证。跨负载及联合对照同时覆盖不同采集活动与站点组成。W1 和 W4m 的观测时长相差较大，完整捕获允许启动阶段、流量规模和时序共同提供判别证据。现有 W1 Pure 运行对统一 10 秒跨度的支持不足。站点聚类区间条件于已拟合模型和预算抽样，表中零误判与零宽度区间均属于当前评价样本。 数据覆盖（工作区路径 `code-results/results/history/paper3-budgeted-transfer-rq1-20261130T155743Z/scope-summary.json`） · 分类型观测时长（工作区路径 `code-results/results/history/paper3-budgeted-transfer-rq1-20261130T155743Z/feature-summary.json`）
 
-Linux 于北京时间 2026-12-01 00:14:12 开始拟合，00:15:41 完成评估。14 个场景共 70 个外折、14,280 次模型拟合和 2,800 次阈值适应。评估核查了源训练、目标适应与目标评价的身份隔离、样本预算和嵌套关系；从未汇总的外折分数独立复算了全部 392 行 BER。工作区的程序、登记文档及回传结果已与 Linux 摘要核对。 拟合收据（工作区路径 `code-results/results/main-experiments/paper3-budgeted-transfer-rq1-20261130T155743Z/fit-receipt.json`） · 完成收据（工作区路径 `code-results/results/main-experiments/paper3-budgeted-transfer-rq1-20261130T155743Z/complete.json`）
+Linux 于北京时间 2026-12-01 00:14:12 开始拟合，00:15:41 完成评估。14 个场景共 70 个外折、14,280 次模型拟合和 2,800 次阈值适应。评估核查了源训练、目标适应与目标评价的身份隔离、样本预算和嵌套关系；从未汇总的外折分数独立复算了全部 392 行 BER。工作区的程序、登记文档及回传结果已与 Linux 摘要核对。 拟合收据（工作区路径 `code-results/results/history/paper3-budgeted-transfer-rq1-20261130T155743Z/fit-receipt.json`） · 完成收据（工作区路径 `code-results/results/history/paper3-budgeted-transfer-rq1-20261130T155743Z/complete.json`）

@@ -1,23 +1,8 @@
-# IEEE Transactions bilingual manuscript scaffold
+# TorClue LaTeX sources
 
-**Current manuscript.** TorClue is compiled from [paper3.tex](./paper3.tex) with XeLaTeX. The [draft PDF](./paper3.pdf) contains empty spaces for the first two figures and includes the Python-generated observation-budget PDF as Figure 3. [Experimental results and figure sources](../../docs/summaries/2026-12-02-torclue-method-finalization-report.md)
+The current manuscript starts at [paper3.tex](./paper3.tex). Its six chapter files, `reference.bib` and `bilingual-draft.sty` are stored at this level. Build with XeLaTeX and direct build artifacts to a separate directory. The [draft PDF](./paper3.pdf) includes the Python-generated Figure 3. [Experimental results and figure sources](../../docs/summaries/2026-12-02-torclue-method-finalization-report.md)
 
-**Historical manuscript.** The introduction and related work describe the one-way, single-flow detection task and its associated low-FPR claims. These sections were marked inactive on 2026-11-30. [Research direction transition](../../docs/summaries/history/2026-11-30-paper3-direction-transition-record.md)
-
-The historical draft uses the supplied IEEE Transactions class. `bilingual-draft.sty` adds Chinese typesetting and visible bilingual review boxes.
-
-Compile this mode with **XeLaTeX**. The package uses `xeCJK` and selects `PingFang SC` when it is available, with `Hiragino Sans GB` as a fallback.
-
-## Layout
-
-- `main.tex`: document entry point and package configuration.
-- `bilingual-draft.sty`: draft-only Chinese font setup and bilingual boxes.
-- `Sections/`: section-level manuscript sources, included from `main.tex`.
-- `Figures/`: figure assets and optional figure-environment snippets.
-- `Tables/`: table sources, inserted with `\input{Tables/<file>}` at the required position.
-- `Biography/`: author biography sources, enabled near the end of `main.tex` when ready.
-- `reference.bib`: BibTeX database.
-- `IEEEtran.cls`: document class copied from the supplied template.
+The [historical single-flow draft](./history/single-flow-manuscript/main.tex) and its dedicated `Sections/`, `Figures/`, `Tables/` and `Biography/` are grouped under `history/single-flow-manuscript/`. It shares the `IEEEtran.cls`, bilingual style and bibliography in `latex/`. From the archive directory, set `TEXINPUTS` and `BIBINPUTS` to the absolute path of `latex/` followed by a colon, then build `main.tex` with XeLaTeX. [Research direction transition](../../docs/summaries/history/2026-11-30-paper3-direction-transition-record.md)
 
 ## Bilingual block format
 
@@ -43,4 +28,4 @@ For a section heading, use the `zhheading` box for the Chinese heading and keep 
 
 ## Final English cleanup
 
-Before submission, remove `\usepackage{bilingual-draft}` from `main.tex`, remove the Chinese blocks and their `@zh-*` markers, remove the bilingual box wrappers, and retain the English manuscript with the normal IEEE layout. The original template in Downloads is unchanged.
+Before submission, remove `\usepackage{bilingual-draft}` from the manuscript entry point, remove the Chinese blocks and their `@zh-*` markers, remove the bilingual box wrappers, and retain the English manuscript with the normal IEEE layout. The original template in Downloads is unchanged.

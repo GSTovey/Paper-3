@@ -147,10 +147,10 @@ related_docs:
 
 | 文件 | 状态 |
 |---|---|
-| `paper-writing/latex/Sections/01-introduction.tex` | 中文初稿完成，8 个段落块；英文块暂为占位，`source_hash=sha256:pending` |
-| `paper-writing/latex/Sections/02-related-work.tex` | 新建，中文初稿完成，5 个小节；英文标题已对应，段落英文待译 |
+| `paper-writing/latex/history/single-flow-manuscript/Sections/01-introduction.tex` | 中文初稿完成，8 个段落块；英文块暂为占位，`source_hash=sha256:pending` |
+| `paper-writing/latex/history/single-flow-manuscript/Sections/02-related-work.tex` | 新建，中文初稿完成，5 个小节；英文标题已对应，段落英文待译 |
 | `paper-writing/latex/reference.bib` | 加入 42 条引用，全部来自 Traffic_Papers `bibliography.bib`，去掉摘要字段，按笔记中的发表场所补充 `booktitle`/`journal` |
-| `paper-writing/latex/main.tex` | 在引言后加入相关工作；启用参考文献 |
+| `paper-writing/latex/history/single-flow-manuscript/main.tex` | 在引言后加入相关工作；启用参考文献 |
 
 正文中凡依赖 G1–G4 结论的句子，均以 `% TODO(G1/G2/G3/G4)` 标出；每个数字旁用 `% claim-source:` 记录来源文件，便于后续建立 `claims.csv`。
 

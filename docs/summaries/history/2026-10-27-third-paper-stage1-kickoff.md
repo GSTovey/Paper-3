@@ -38,7 +38,7 @@ scope: "Vast ToP/Pure Proxy, single-direction evidence, wrapper-held-out feasibi
 
 输出目录固定为：
 
-`code-results/results/diagnostics/paper3-stage1-transport-audit-001/`
+`code-results/results/history/paper3-stage1-transport-audit-001/`
 
 ### 2. 单向可辨识性基线
 
@@ -76,12 +76,12 @@ scope: "Vast ToP/Pure Proxy, single-direction evidence, wrapper-held-out feasibi
 - 三种最小条件证据方法的比较未通过 Trojan 上行经验 FPR 关口；当前收敛到单向证据稳定性和校准边界，不推进 RQ2/RQ3。结果见 [RQ1 最小条件证据学习比较](../../../code-results/results/diagnostics/paper3-rq1-minimal-comparison-001/rq1-minimal-comparison-report-20261027.md)。
 - 新机制发现实验显示：Trojan 下行的 oracle Recall@1% 约为 0.779，而迁移阈值 Recall 约为 0.093，分数尺度迁移失效占主导；下行 ToP 分数状态反转率约为 89.4%，时间证据先导已启动。结果见 [机制发现报告](../../../code-results/results/diagnostics/paper3-mechanism-oracle-trajectory-001/mechanism-discovery-report-20261027.md)。
 - 由于现有数据没有连接日志和外层隧道映射，已建立[受控观测与目标流 provenance 规格](../../ideas/history/2026-10-27-third-paper-controlled-observation-capture-spec.md)；补充采集尚未执行。
-- 已完成逐事件快照版统一 cohort：99,710 条 candidate flow 在 16、32、64、128、256 和 full 中保持同一 `candidate_id`；Trojan 的预算覆盖率从 67.6% 降至 2.4%，短流保留并标记未决。结果见 [逐事件统一 cohort 报告](../../../code-results/results/diagnostics/paper3-unified-cohort-prefix-003/unified-cohort-report-20261028.md)。此前首轮输出误用了完整流最终统计，已标记为失效诊断结果。
+- 已完成逐事件快照版统一 cohort：99,710 条 candidate flow 在 16、32、64、128、256 和 full 中保持同一 `candidate_id`；Trojan 的预算覆盖率从 67.6% 降至 2.4%，短流保留并标记未决。结果见 [逐事件统一 cohort 报告](../../../code-results/results/history/paper3-unified-cohort-prefix-003/unified-cohort-report-20261028.md)。此前首轮输出误用了完整流最终统计，已标记为失效诊断结果。
 - 全量 candidate stream 终止审计已完成：50.1% 观察到 FIN，3.3% 观察到 RST，27.0% 同时观察到 FIN/RST，19.6% 没有观察到终止标记。结果见 [flow termination audit](../../../code-results/results/diagnostics/paper3-flow-termination-audit-001/flow-termination-report-20261028.md)。
 
 ## 依据
 
 - [第三篇方向探索](../../ideas/history/2026-10-26-third-paper-direction-exploration.md)
 - [与 NestTor、TorVerse 的关联分析](2026-10-26-third-paper-relation-to-nesttor-torverse.md)
-- [Vast 审计验收矩阵](../../../code-results/results/diagnostics/vast-tor-proxy-audit-001/acceptance-matrix-20261024.md)
-- [用户确认的 Vast 采集语义](../../../code-results/results/diagnostics/vast-tor-proxy-audit-001/user-provided-collection-semantics-20261026.md)
+- [Vast 审计验收矩阵](../../../code-results/results/history/vast-tor-proxy-audit-001/acceptance-matrix-20261024.md)
+- [用户确认的 Vast 采集语义](../../../code-results/results/history/vast-tor-proxy-audit-001/user-provided-collection-semantics-20261026.md)

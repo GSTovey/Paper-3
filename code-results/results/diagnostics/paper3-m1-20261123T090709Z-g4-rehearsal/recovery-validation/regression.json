@@ -1,12 +1,1 @@
-{
-  "status": "pass",
-  "cells": 336,
-  "exact_fields": [
-    "fp",
-    "negative",
-    "tp",
-    "positive",
-    "scored_negative",
-    "scored_positive"
-  ]
-}
+../rehearsal/regression.json

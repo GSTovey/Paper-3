@@ -1,18 +1,1 @@
-{
-  "generated_epoch": 1793847082.19764,
-  "dataset": "/mnt/data/zcx/Tor_crawl/data/recapture-v2/d1-formal-20261104",
-  "rule": "Only eligible_task attempts count as formal PCAP data. All failed attempts are excluded from formal counts. Existing failed PCAPs are preserved for audit and must not be used. Future failed PCAPs are discarded after validation.",
-  "attempts_total": 2517,
-  "eligible_tasks": 1633,
-  "failed_tasks": 884,
-  "formal_pcap_files": 6532,
-  "formal_pcap_bytes": 1051041282,
-  "excluded_attempts": 884,
-  "excluded_existing_pcap_files": 3428,
-  "excluded_existing_pcap_bytes": 313922261,
-  "eligible_quality_bad": 0,
-  "success_attempts_missing_four_pcaps": 0,
-  "new_retained_records": 6,
-  "new_excluded_records": 5,
-  "policy_code_sha256": "c9ac720137f10361120fbc5ae62091bbdd89941d3c926589e63bde58bece5d23"
-}
+pcap_inventory_20261105T025122Z.json

@@ -1,6 +1,6 @@
 # Paper#3 RQ1 低成本迁移可行性验证
 
-方案于北京时间 **2026-12-01 00:12** 在模型拟合前登记。Linux 运行标识为 `paper3-budgeted-transfer-rq1-20261130T155743Z`，代码基线为 `80cb28d`。登记收据固定输入、代码和以下判定规则。 [方向指南](2026-11-30-paper3-budgeted-transfer-research-guideline.md) · [方向转换记录](../../summaries/history/2026-11-30-paper3-direction-transition-record.md) · 协议收据（工作区路径 `code-results/results/main-experiments/paper3-budgeted-transfer-rq1-20261130T155743Z/protocol.json`）
+方案于北京时间 **2026-12-01 00:12** 在模型拟合前登记。Linux 运行标识为 `paper3-budgeted-transfer-rq1-20261130T155743Z`，代码基线为 `80cb28d`。登记收据固定输入、代码和以下判定规则。 [方向指南](2026-11-30-paper3-budgeted-transfer-research-guideline.md) · [方向转换记录](../../summaries/history/2026-11-30-paper3-direction-transition-record.md) · 协议收据（工作区路径 `code-results/results/history/paper3-budgeted-transfer-rq1-20261130T155743Z/protocol.json`）
 
 ## 研究问题
 
@@ -12,7 +12,7 @@
 
 开发输入来自核心库与 C2 W1 的既有开发清单、C2 共享 W2 验收清单，以及 C5 `multi_site` W4 的验收清单。检查 SS、Trojan、VMess、VLESS 在芝加哥、东京和新加坡的新启采集。以实际注册域匹配冻结五折，以真实配对和 `client_outer` 采集收据核对一次 Pure 与一次 ToP。核心库用记录中的代理地址、端口和唯一 TCP 对端复原本地端点。C2 W2 的既有采集引用通过原物理运行与原任务核验，每个运行只计一次。
 
-共检查 **11,924 次候选运行**，10,914 次通过运行级元数据核验，其中 **1,900 个完整类别对**进入配对覆盖。冻结开发站点注册表的 473 条记录中，469 条为可用于实际注册域匹配的域名，另外包含 3 条公共后缀与 1 个固定服务 IP。保护数据、C4 历史评价、C6 及 S0/S1 的旧协议评价均在本轮输入范围之外。 覆盖收据与输入摘要（工作区路径 `code-results/results/main-experiments/paper3-budgeted-transfer-rq1-20261130T155743Z/scope-summary.json`）
+共检查 **11,924 次候选运行**，10,914 次通过运行级元数据核验，其中 **1,900 个完整类别对**进入配对覆盖。冻结开发站点注册表的 473 条记录中，469 条为可用于实际注册域匹配的域名，另外包含 3 条公共后缀与 1 个固定服务 IP。保护数据、C4 历史评价、C6 及 S0/S1 的旧协议评价均在本轮输入范围之外。 覆盖收据与输入摘要（工作区路径 `code-results/results/history/paper3-budgeted-transfer-rq1-20261130T155743Z/scope-summary.json`）
 
 下表每格为 C2 W1、C2 共享 W2、C5 W4m 的完整类别对数，依次排列。另有芝加哥核心 W1 的 SS 165、Trojan 167、VMess 156、VLESS 163 对。
 
@@ -22,7 +22,7 @@
 | 东京 | 56 / 19 / 33 | 47 / 19 / 34 | 52 / 18 / 32 | 50 / 20 / 33 |
 | 新加坡 | 55 / 20 / 33 | 47 / 20 / 33 | 50 / 20 / 33 | 52 / 20 / 32 |
 
-正式矩阵固定在芝加哥。同承载跨负载比较采用 C2 W1，目标采用 C2 W2 或 C5 W4m。同负载跨承载比较在核心 W1 的共同实际注册域内进行。芝加哥全部 1,072 对在去重后仍有双向 TCP 载荷，并通过 PCAP 收据校验。共同站点不足以覆盖五折且满足站点数门槛的跨负载及联合场景采用各环境的完整配对池。这些对照同时受到负载、活动与实际站点组成影响。 特征提取收据（工作区路径 `code-results/results/main-experiments/paper3-budgeted-transfer-rq1-20261130T155743Z/feature-summary.json`）
+正式矩阵固定在芝加哥。同承载跨负载比较采用 C2 W1，目标采用 C2 W2 或 C5 W4m。同负载跨承载比较在核心 W1 的共同实际注册域内进行。芝加哥全部 1,072 对在去重后仍有双向 TCP 载荷，并通过 PCAP 收据校验。共同站点不足以覆盖五折且满足站点数门槛的跨负载及联合场景采用各环境的完整配对池。这些对照同时受到负载、活动与实际站点组成影响。 特征提取收据（工作区路径 `code-results/results/history/paper3-budgeted-transfer-rq1-20261130T155743Z/feature-summary.json`）
 
 ## 正式比较矩阵
 

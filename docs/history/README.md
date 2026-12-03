@@ -4,6 +4,8 @@
 
 `completed_evidence` 标记已完成且按原口径保留的证据。`closed` 标记已结项的方法构想或验证任务。`historical_evaluation` 标记沿用旧协议解释的评价结果。
 
+配套文件见 [单向单流旧稿](../../paper-writing/latex/history/single-flow-manuscript/main.tex)、[旧绘图与脚本](../../paper-writing/figures-drawing/history/)、[单向单流原型](../../code-results/code/history/single-flow-prototypes/) 和 [已结项运行](../../code-results/results/history/)。
+
 ## 已归档的研究证据
 
 | 研究路线 | 可保留的观察与适用边界 | 来源 |

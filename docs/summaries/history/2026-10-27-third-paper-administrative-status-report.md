@@ -192,12 +192,12 @@ RQ2/RQ3 的“启动”当前仅指分数轨迹和反转机制先导，不代表
 ## 七、证据文件
 
 - [阶段启动和当前关口](./2026-10-27-third-paper-stage1-kickoff.md)
-- [传输层审计结果](../../../code-results/results/diagnostics/paper3-stage1-transport-audit-001/transport-audit-result-20261027.md)
+- [传输层审计结果](../../../code-results/results/history/paper3-stage1-transport-audit-001/transport-audit-result-20261027.md)
 - [RQ1 机制分析](../../../code-results/results/diagnostics/paper3-rq1-mechanism-analysis-003/rq1-mechanism-report-20261027.md)
 - [RQ1 最小方法比较](../../../code-results/results/diagnostics/paper3-rq1-minimal-comparison-001/rq1-minimal-comparison-report-20261027.md)
 - [机制发现报告](../../../code-results/results/diagnostics/paper3-mechanism-oracle-trajectory-001/mechanism-discovery-report-20261027.md)
-- [统一测试总体与时间证据先导](../../../code-results/results/diagnostics/paper3-unified-cohort-prefix-002/unified-cohort-report-20261027.md)
-- [逐事件统一 cohort 报告](../../../code-results/results/diagnostics/paper3-unified-cohort-prefix-003/unified-cohort-report-20261028.md)
+- [统一测试总体与时间证据先导](../../../code-results/results/history/paper3-unified-cohort-prefix-002/unified-cohort-report-20261027.md)
+- [逐事件统一 cohort 报告](../../../code-results/results/history/paper3-unified-cohort-prefix-003/unified-cohort-report-20261028.md)
 - [Flow termination audit](../../../code-results/results/diagnostics/paper3-flow-termination-audit-001/flow-termination-report-20261028.md)
 - [受控观测与目标流 provenance 规格](../../ideas/history/2026-10-27-third-paper-controlled-observation-capture-spec.md)
 - [RQ1 条件证据规格](../../ideas/history/2026-10-27-third-paper-rq1-conditional-evidence-specification.md)

@@ -65,4 +65,4 @@ oracle 阈值只用于机制诊断，不属于正式泛化性能。
 - [oracle/迁移阈值原始结果](./oracle_transfer_metrics.csv)
 - [Trojan 分数轨迹](./trojan_score_trajectories.csv)
 - [轨迹汇总](./trajectory_summary.csv)
-- [观测层审计](../paper3-stage1-transport-audit-001/transport-audit-result-20261027.md)
+- [观测层审计](../../history/paper3-stage1-transport-audit-001/transport-audit-result-20261027.md)
