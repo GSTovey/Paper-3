@@ -1,0 +1,51 @@
+{
+  "argv": {
+    "experiment": "observation",
+    "output": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-identifier-restricted-20261203T073010Z/observation",
+    "prior": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavioral-evidence-20261203T053437Z",
+    "run_root": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-identifier-restricted-20261203T073010Z"
+  },
+  "bootstrap": {
+    "replicates": 2000,
+    "seed": 13,
+    "unit": "paired site"
+  },
+  "files_sha256": {
+    "contrasts.csv": "19184cbd21e55c70106bfbd48c83b3633087f6731656317d0598b917ab1f0fdd",
+    "metrics.csv": "3d3727aae009a3c94ce145e98792a03fd923d230febdb42f87a1e165fd6f5828",
+    "models.jsonl.gz": "2a85141ec2b10cb3de17e913ce28ca0e42cbb5782d34239064c399255315852c",
+    "predictions.csv.gz": "c53f32870dade7e6aae5b254affccbc2cc50ae6475dbae9debcc9a984a3bfce9",
+    "source-fits.csv": "9f5b349ff2519205138700fb38776e1c7a0d60b5926e485425378b5c696e1410"
+  },
+  "finished_utc": "2026-12-03T07:38:22.270300+00:00",
+  "fitted_models": 85,
+  "input_sha256": {
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavioral-evidence-20261203T053437Z/minimal/predictions.csv.gz": "261bcb778e96b63e9b4b7154771099b83824f8a27c9e8314323cb69a92d94de3",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavioral-evidence-20261203T053437Z/relative/predictions.csv.gz": "3a1975370e9c2694ec4f6435d6e89abf8c428478f90b5650b74c9952653c65c0",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-identifier-restricted-20261203T073010Z/data-W4m/observations.jsonl.gz": "82fe64e95261ac76619c39081ce6afc0fb91c13f13171ed2ed78428bc364894d"
+  },
+  "lightgbm": "4.7.0",
+  "lightgbm_params": {
+    "deterministic": true,
+    "force_col_wise": true,
+    "lambda_l2": 1.0,
+    "learning_rate": 0.05,
+    "min_data_in_bin": 1,
+    "min_data_in_leaf": 5,
+    "num_leaves": 15,
+    "num_threads": 1,
+    "objective": "binary",
+    "seed": 42,
+    "verbosity": -1
+  },
+  "lightgbm_rounds": 160,
+  "numpy": "2.4.6",
+  "python": "3.11.15 | packaged by conda-forge | (main, Jun 11 2026, 03:34:02) [GCC 14.3.0]",
+  "skipped_fits": 0,
+  "source_roles": "test k, validation k+1 modulo 5, remaining fit",
+  "source_sha256": "2e82cb5ef8714705449d3cfadc1e74b2b3d7b10bb90b33425199a3efbf22f5dd",
+  "source_weights": "eligible V3 or parents, each included visit weight 1",
+  "started_utc": "2026-12-03T07:36:35.011793+00:00",
+  "status": "complete",
+  "writer_sha256": "2e82cb5ef8714705449d3cfadc1e74b2b3d7b10bb90b33425199a3efbf22f5dd"
+}

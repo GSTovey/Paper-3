@@ -1,0 +1,53 @@
+{
+  "argv": {
+    "output": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-identifier-restricted-20261203T073010Z/candidate",
+    "run_root": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-identifier-restricted-20261203T073010Z"
+  },
+  "bootstrap": {
+    "replicates": 2000,
+    "seed": 13,
+    "unit": "paired site"
+  },
+  "files_sha256": {
+    "candidate-contrasts.csv": "d7b831fc0766acfadece3b8922892136b3ac7efd8dd4ce92df5adf22ffcca2fa",
+    "candidate-metrics.csv": "c243c1aa8e3654e5afbf55777cd7b3c83cca25d8e60267431f97227c12c89a13",
+    "models.jsonl.gz": "02cb2d14c04b10391808f3775f900b3b2ee4e37932f0f59846a960c74e3919ed",
+    "numeric-readout-timing.csv": "adea1fc770dc8d1f89fdf85d764b3ab7659ce6118a6d8812647ff5cf7c150f44",
+    "predictions.csv.gz": "9c8efe66fd3b8e0250480bc49b3a4f885d08e173d5413880e73f03632911e44b",
+    "rule-by-source-fold.csv": "147e930ec91ae4425cdff8ced5b625c0481869fb5d1f92afd2c3604369763db7"
+  },
+  "finished_utc": "2026-12-03T07:43:20.045524+00:00",
+  "fitted_models": 60,
+  "input_sha256": {
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-identifier-restricted-20261203T073010Z/data-C1/observations.jsonl.gz": "49083a2729cadc538a683d659a95e8615a764d20d810569a73a27af4c0577514",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-identifier-restricted-20261203T073010Z/data-W1/observations.jsonl.gz": "35d1d2af75cb298077a703837e3cd0a40e318210ac59f802542a2c25ce104ae9",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-identifier-restricted-20261203T073010Z/data-W2/observations.jsonl.gz": "55c1464555476b215e0e8c2b2bf20d8079623a0151c7df3f7b68c35bdda596bb",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-identifier-restricted-20261203T073010Z/data-W4m/observations.jsonl.gz": "82fe64e95261ac76619c39081ce6afc0fb91c13f13171ed2ed78428bc364894d",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-identifier-restricted-20261203T073010Z/load/models.jsonl.gz": "bcc6652143193190b350f3593f5a4ce0ba4123289ba2a819e1b284796f757274",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-identifier-restricted-20261203T073010Z/load/predictions.csv.gz": "813a6f19d2e5fead8f7bfadeeeab8ea0128b20988ba71305121f8c478ae54c62"
+  },
+  "lightgbm": "4.7.0",
+  "lightgbm_params": {
+    "deterministic": true,
+    "force_col_wise": true,
+    "lambda_l2": 1.0,
+    "learning_rate": 0.05,
+    "min_data_in_bin": 1,
+    "min_data_in_leaf": 5,
+    "num_leaves": 15,
+    "num_threads": 1,
+    "objective": "binary",
+    "seed": 42,
+    "verbosity": -1
+  },
+  "lightgbm_rounds": 160,
+  "numpy": "2.4.6",
+  "python": "3.11.15 | packaged by conda-forge | (main, Jun 11 2026, 03:34:02) [GCC 14.3.0]",
+  "skipped_fits": 0,
+  "source_roles": "test k, validation k+1 modulo 5, remaining fit",
+  "source_sha256": "9122dac41878bf42d265510ae75031a67a6d764b6263f3c4c1cf0d65d99111bc",
+  "source_weights": "eligible V3 or parents, each included visit weight 1",
+  "started_utc": "2026-12-03T07:42:58.490085+00:00",
+  "status": "complete",
+  "writer_sha256": "2e82cb5ef8714705449d3cfadc1e74b2b3d7b10bb90b33425199a3efbf22f5dd"
+}

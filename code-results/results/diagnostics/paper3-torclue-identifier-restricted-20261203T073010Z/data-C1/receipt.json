@@ -1,0 +1,112 @@
+{
+  "argv": {
+    "a1": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-a1-stage-dependence-20261130T172902Z/preflight/window-audit.jsonl.gz",
+    "c1": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-direction-a-mechanism-20261201T084155Z/c1",
+    "extra": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-finalization-20261202T074751Z/extra-targets",
+    "output": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-identifier-restricted-20261203T073010Z/data-C1",
+    "root": "/mnt/data/zcx",
+    "short": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torfacet-short-observation-20261202T025659Z",
+    "w1": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-budgeted-transfer-rq1-20261130T155743Z/coverage/allowed-pairs.jsonl.gz",
+    "workers": "12",
+    "workload": "C1"
+  },
+  "audited_event_windows": 266,
+  "diagnostic_layouts": {
+    "R1a-exact": [
+      "exact_byte_share"
+    ],
+    "R1b-exact": [
+      "exact_mean_logratio"
+    ],
+    "R1c": [
+      "byte_share",
+      "mean_share"
+    ],
+    "R1c-exact": [
+      "exact_byte_share",
+      "exact_mean_logratio"
+    ],
+    "S": [
+      "up_visible",
+      "down_visible",
+      "up_repeated",
+      "down_repeated",
+      "timing_visible"
+    ]
+  },
+  "files_sha256": {
+    "observations.jsonl.gz": "49083a2729cadc538a683d659a95e8615a764d20d810569a73a27af4c0577514"
+  },
+  "finished_utc": "2026-12-03T07:33:22.689245+00:00",
+  "input_sha256": {
+    "/mnt/data/zcx/Tor_crawl/data/recapture-v3/registry/arm_registry_v3.json": "a1b9d5559d80ee20ae433f6f6290c051b1bf813925e2230f0a7a46faec58ce1d",
+    "/mnt/data/zcx/Tor_crawl/data/recapture-v3/reports/c1_intervention_acceptance.json": "0ca55bd37e82c7108a274e7c65b99e98a41ac9669d3fe36bd48adfb9497139ef",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-direction-a-mechanism-20261201T084155Z/c1/coverage.json": "c12c7e02430d87f8e97eb59c9c352b1969831dc0c5d4b954710e70f8eab41dd6",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-direction-a-mechanism-20261201T084155Z/c1/features.jsonl.gz": "1e94c12554e03013686292cd6c50e724eb7925cfdf74a257b4e26b7e96c7b84d"
+  },
+  "local_layouts": {
+    "L0": [
+      "whole_mean_share"
+    ],
+    "L1": [
+      "first_mean_share"
+    ],
+    "L2": [
+      "second_mean_share"
+    ],
+    "L3": [
+      "first_mean_share",
+      "second_mean_share"
+    ],
+    "L4": [
+      "pooled_mean_share",
+      "local_spread"
+    ],
+    "S-local": [
+      "whole_visible",
+      "first_visible",
+      "second_visible"
+    ]
+  },
+  "main_layouts": {
+    "R1a": [
+      "byte_share"
+    ],
+    "R1b": [
+      "mean_share"
+    ],
+    "R1b-matched-R4": [
+      "mean_share"
+    ],
+    "R2": [
+      "up_span",
+      "down_span"
+    ],
+    "R3": [
+      "gap_contrast"
+    ],
+    "R4": [
+      "mean_share",
+      "up_span",
+      "down_span",
+      "gap_contrast"
+    ]
+  },
+  "observations": 4314,
+  "python": "3.11.15 | packaged by conda-forge | (main, Jun 11 2026, 03:34:02) [GCC 14.3.0]",
+  "quantization_bins": 8,
+  "simulated_support_cases": [
+    "empty",
+    "single_uplink",
+    "one_each",
+    "two_each_tied",
+    "two_each_direction_gaps",
+    "zero_payload_rejected"
+  ],
+  "source_sha256": "ca2510ef9b603b73ddd7510bca3c2ef48aa809a268a6db77d93f5100f2e78858",
+  "started_utc": "2026-12-03T07:31:16.662775+00:00",
+  "status": "complete",
+  "visits": 4314,
+  "workers": 12,
+  "workload": "C1"
+}
