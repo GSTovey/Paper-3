@@ -1,0 +1,45 @@
+{
+  "anchor_input_sha256": {
+    "W1": "ed91e1834545be5be74d31620b9470eef916cdf16fb6f5a5552868e59b716417",
+    "W2": "2f0b23330c6005bc8ca13acae4db20670947703a74ae6e2165d400c1e0ef01c0",
+    "W4m": "354ea4a4bae89aff6cc0d5150304286369d91acaac1b3757417f7a4304b0ef28"
+  },
+  "bins": 10,
+  "common_clocks_ms": [
+    1000,
+    1500,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000
+  ],
+  "confidence_epsilon": 0.05,
+  "files_sha256": {
+    "contrasts.csv": "e2a7326d23ce9167c22a77c73033b9e8b90e717361aac56b930e80c535a5bd36",
+    "decision-cdf.csv": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "decisions.csv.gz": "8bb4d59068058d269ce48eed1b9b596150013c83479c0ccddc84f79557e54f15",
+    "metrics.csv": "8ce467f98cd8616f81d271415f5764cf84c6002bc9fce8d3da5449aee9d2ed5c",
+    "source-binning-trials.csv": "bff00e7f303ee0a4f72f11ec1f16a3679756c415ba9fa19d112e65985e0f71fd",
+    "source-workpoints.csv": "87bd73f44ee2c6af33a954d7fd4268926b5a57c900cc0445ad99d842a7c5c888"
+  },
+  "finished_utc": "2026-12-04T08:09:47.382912+00:00",
+  "inner_site_folds": 5,
+  "internal_sha256": "b1c3acf2e2c6efc8f29bbe531bf214b2c742b00bf47e6e53b39c59798969b74d",
+  "lr_max_iter": 1000,
+  "optimum": "mean inner site-held-out LR accuracy",
+  "optuna": "4.6.0",
+  "selected_bins_clock_ms": 5000,
+  "source_seed": 13,
+  "source_sha256": "afa11ee9a446ba688f1c4e7fe0eb5814bb12542a60b4c614554c8b60d6493eb1",
+  "sources": [
+    "W1",
+    "W2",
+    "W4m"
+  ],
+  "started_utc": "2026-12-04T08:05:57.170904+00:00",
+  "status": "complete",
+  "study": "workload",
+  "trials_per_fold": 200,
+  "upstream": "3d2de27445bf15342761f2a2fc58d353635b3e92"
+}

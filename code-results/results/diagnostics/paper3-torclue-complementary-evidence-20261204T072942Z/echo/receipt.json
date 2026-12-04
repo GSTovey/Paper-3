@@ -1,0 +1,35 @@
+{
+  "anchor_input_sha256": "354ea4a4bae89aff6cc0d5150304286369d91acaac1b3757417f7a4304b0ef28",
+  "bins": 10,
+  "common_clocks_ms": [
+    1000,
+    1500,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000
+  ],
+  "confidence_epsilon": 0.05,
+  "files_sha256": {
+    "contrasts.csv": "dc1dd1641e440e84a4fa61c1501e7230d9530d304016caf8e753ff3e1cfed1e4",
+    "decision-cdf.csv": "216b5f5d8604cbbe2e21ae04947978266663bbb1f52e5808d4eb9d10f91fb683",
+    "decisions.csv.gz": "24631acb59fe8f13c4d8f6bc14ec2a6937fcef09bce3cbbc777f3efc973b3e27",
+    "metrics.csv": "4e399bebb2cfe8e2b193739b34a8738c02f4f0107ac963c6f764288472838f3a",
+    "source-binning-trials.csv": "3c4eaad33a36fb7b187b72fc727a45171a1602d17bf08f860153cd26bbbe9731",
+    "source-workpoints.csv": "6d42abe106b1f00bdccfc83fbecf9922f425457ee1db221e953d7324c6341f19"
+  },
+  "finished_utc": "2026-12-04T07:50:38.979188+00:00",
+  "inner_site_folds": 5,
+  "internal_sha256": "b1c3acf2e2c6efc8f29bbe531bf214b2c742b00bf47e6e53b39c59798969b74d",
+  "lr_max_iter": 1000,
+  "optimum": "mean inner site-held-out LR accuracy",
+  "optuna": "4.6.0",
+  "selected_bins_clock_ms": 5000,
+  "source_seed": 13,
+  "source_sha256": "1afcfd69e8c1dffa2261215689c22e7ab2505fbfad6027518505a14fe518a7b4",
+  "started_utc": "2026-12-04T07:44:43.478189+00:00",
+  "status": "complete",
+  "trials_per_fold": 200,
+  "upstream": "3d2de27445bf15342761f2a2fc58d353635b3e92"
+}

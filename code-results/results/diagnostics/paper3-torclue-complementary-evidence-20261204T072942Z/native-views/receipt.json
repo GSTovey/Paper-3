@@ -1,0 +1,29 @@
+{
+  "accepted_data": {
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/replay-W1/early.jsonl.gz": "ed91e1834545be5be74d31620b9470eef916cdf16fb6f5a5552868e59b716417",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/replay-W2/early.jsonl.gz": "2f0b23330c6005bc8ca13acae4db20670947703a74ae6e2165d400c1e0ef01c0",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/replay-W4m/early.jsonl.gz": "354ea4a4bae89aff6cc0d5150304286369d91acaac1b3757417f7a4304b0ef28"
+  },
+  "clocks_ms": [
+    1000,
+    1500,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000
+  ],
+  "files_sha256": {
+    "outer-byte-views.npz": "c877751a39bdeece21f7fc2289ae2b6f8073a338ceb9752f2f31081635853f9a",
+    "past.npy": "b5a4be55c587447013c438ac0ff74f3a0456c4a4cbf07802150550792e4e7512",
+    "roster.csv": "f37159f0dc2cb7459e3203212a5e627fa583af9c1018b37e1bbc6c6f52955759"
+  },
+  "finished_utc": "2026-12-04T07:43:09.728122+00:00",
+  "flow_views": 48464,
+  "past_config_sha256": "e33f1726e2f8c0d6d661b9b1365c5b0eb602fe6e8fd90920b9d5022f28bcb4c4",
+  "source_sha256": "7d87e6cfbcf1fa338d11ec2e1c4d791a36c62be2b94e5ee3e99f4c656023ce01",
+  "started_utc": "2026-12-04T07:36:04.325283+00:00",
+  "status": "complete",
+  "windows": 24571,
+  "workers": 12
+}

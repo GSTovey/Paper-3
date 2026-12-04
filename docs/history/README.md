@@ -8,7 +8,9 @@
 
 ## 当前研究入口
 
-受限早期识别最终验证已完成，保留两单元在已知起点的局部表示证据。 [研究计划](../ideas/2026-12-04-torclue-early-identification-finalization-plan.md) · [实测报告与论文定位](../summaries/2026-12-04-torclue-early-identification-finalization-report.md) · [R1b 受限表示](../summaries/history/2026-12-03-torclue-identifier-restricted-representation-report.md) · [R1b 形成机制](../summaries/history/2026-12-03-torclue-r1b-mechanism-report.md) · [任意位置行为单元结项](../summaries/2026-12-03-torclue-behavior-unit-learning-report.md)
+互补行为证据验证保留冻结 R1b 和两单元最小档位作为已知起点的受限探针。 [当前研究计划](../ideas/2026-12-04-torclue-complementary-evidence-finalization-plan.md) · [综合研究报告](../summaries/2026-12-04-torclue-complementary-evidence-finalization-report.md) · [论文组织](../ideas/torclue-final-paper-outline.md)
+
+可从[上轮受限早期识别验证](../summaries/2026-12-04-torclue-early-identification-finalization-report.md)核对同事件与完整分母证据。 [R1b 受限表示](../summaries/history/2026-12-03-torclue-identifier-restricted-representation-report.md) · [R1b 形成机制](../summaries/history/2026-12-03-torclue-r1b-mechanism-report.md) · [任意位置行为单元结项](../summaries/2026-12-03-torclue-behavior-unit-learning-report.md)
 
 ## 2026-12-03 · 固定时间窗阶段归档
 

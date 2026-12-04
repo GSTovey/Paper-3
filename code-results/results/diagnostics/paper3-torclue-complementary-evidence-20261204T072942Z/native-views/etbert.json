@@ -1,0 +1,14 @@
+{
+  "method": "etbert",
+  "device": "cuda:0",
+  "torch": "2.1.2+cu121",
+  "pretrained_sha256": "10fa968465cc952098e6218658b580cfe53f59db49b63d6f2fa0652365ea4f0b",
+  "sequence_representation": "CLS before native classification head, 128 tokens",
+  "shape": [
+    24571,
+    768
+  ],
+  "flows": 48464,
+  "input_sha256": "c877751a39bdeece21f7fc2289ae2b6f8073a338ceb9752f2f31081635853f9a",
+  "embedding_sha256": "82dd2ef9e013966a2b0d1bd77ca9c18887966be37bcf193b27eaf9d279633097"
+}

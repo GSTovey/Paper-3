@@ -1,0 +1,62 @@
+{
+  "anchors": {
+    "W1": 2521,
+    "W2": 472,
+    "W4m": 994
+  },
+  "clock_ms": [
+    1000,
+    1500,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000
+  ],
+  "cluster_bootstraps": 2000,
+  "confirmation_tested": true,
+  "files_sha256": {
+    "complementarity.csv": "60bc10377e79352712785ec4da7a9db649f0954ec307c4f7a5c95f545ee42301",
+    "contrasts.csv": "4124f0de05db055dcec69f092f6e01e36ad74103276da7237bb60f88cf6a067a",
+    "decision-cdf.csv": "bd292fbb4729ecea099bdb97585779643404d788b78b1d8ca3bc914f178b87c6",
+    "frontier.csv": "9e6eaf0518ed6ee3e6ad01475115feaedecac25ce79b7b60d33b896689cc6e69",
+    "joint-decisions.csv.gz": "fc610f813b6078886e9e7542d970f05699f7e6207fcbff2ec0292ff6e351b218",
+    "metrics.csv": "8ea49bf0c995a369000b4ea29878d19ce1dace9d9d3cc37e6f638db6e9fa0e39",
+    "policy-decisions.csv.gz": "b1c3acf2e2c6efc8f29bbe531bf214b2c742b00bf47e6e53b39c59798969b74d",
+    "source-workpoints.csv": "17379556b26d3d2699b6eea9d61b4ab3c32d07061e09c54c67240d29fe874a6b"
+  },
+  "finished_utc": "2026-12-04T07:37:40.763902+00:00",
+  "fpr_caps": [
+    0.05,
+    0.01
+  ],
+  "inputs_sha256": {
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/stage1-W1/observations.jsonl.gz": "2ab410f846d53c0607db3f9578acfdd9291de54096eb8cd90dc7cd5af8d2810f",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/stage1-W2/observations.jsonl.gz": "245fc57e2b27ea62f073a1a37daa415e35576cff149dcbbdbb9442ad9fac28b5",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/stage1-W4m/observations.jsonl.gz": "8c7a06d27188ed289f32f3ec23b29e0db1605f7ae1955869d6ebbc4c50a7e9a7",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/early-evaluation/decisions.csv.gz": "21b38cc104cdcea235b659e08662299d2eee6e8f9f1c65158d2868f1df75f7a4",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/early-evaluation/source-fits.csv": "68ffc353b0243b994bc550bf5a3b53e3e560f7de40d10a6abbb59cd710bffe7a",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/replay-W1/early.jsonl.gz": "ed91e1834545be5be74d31620b9470eef916cdf16fb6f5a5552868e59b716417",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/replay-W2/early.jsonl.gz": "2f0b23330c6005bc8ca13acae4db20670947703a74ae6e2165d400c1e0ef01c0",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/replay-W4m/early.jsonl.gz": "354ea4a4bae89aff6cc0d5150304286369d91acaac1b3757417f7a4304b0ef28"
+  },
+  "methods": [
+    "R1b-frozen",
+    "R1b-source",
+    "TorClue-basic",
+    "TorClue-confirmed",
+    "confidence-cascade",
+    "fixed-16-events",
+    "two-units-minimum",
+    "two-units-ordered",
+    "two-units-pooled"
+  ],
+  "previous_studies": [
+    "paper3-torclue-early-identification-20261204T032358Z",
+    "paper3-torclue-behavior-units-20261203T091408Z"
+  ],
+  "seed": 13,
+  "source_sha256": "2a92be3679b0036d0a523f8672e979c488ea1c9ecf37d4556a5f21f7afa5e120",
+  "started_utc": "2026-12-04T07:35:37.614372+00:00",
+  "status": "complete"
+}

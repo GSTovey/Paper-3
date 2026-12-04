@@ -1,0 +1,149 @@
+{
+  "run_id": "paper3-torclue-complementary-evidence-20261204T072942Z",
+  "status": "complete_development_verification",
+  "created_at": "2026-12-04T16:13:26.831600+08:00",
+  "authoritative_run": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-complementary-evidence-20261204T072942Z",
+  "repository_base_commit": "99e4bb5bc2f66f41319aafa6303bf23a5d3c9363",
+  "source_runs": [
+    "paper3-torclue-early-identification-20261204T032358Z",
+    "paper3-torclue-behavior-units-20261203T091408Z",
+    "paper3-w4m-horizontal-comparison-20261202T021206Z"
+  ],
+  "admitted_syn_visits": {
+    "W1": 2521,
+    "W2": 472,
+    "W4m": 994
+  },
+  "common_carriers": [
+    "ss",
+    "trojan",
+    "vmess",
+    "vless"
+  ],
+  "folds": "Frozen site fold j evaluates; fold (j+1)%5 calibrates; the other three folds fit.",
+  "decision_clocks_ms": [
+    1000,
+    1500,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000
+  ],
+  "source_fpr_caps": [
+    0.05,
+    0.01
+  ],
+  "seeds": {
+    "site_cluster_replicates": 2000,
+    "site_cluster_seed": 13,
+    "ECHO_TPE_seed": "13 + fold",
+    "NestTor_HGB_seed": 42,
+    "ET_BERT_pooled_logistic_seed": 13
+  },
+  "echo_upstream": {
+    "url": "https://github.com/echo-traffic/ECHO_traffic_classification",
+    "commit": "3d2de27445bf15342761f2a2fc58d353635b3e92",
+    "tpe_trials_per_fit_fold": 200,
+    "finished_optimization_folds": 25
+  },
+  "verification": {
+    "anonymized_joint_comparison_rows_cross_checked": 186886,
+    "basic_union_cells_independently_recomputed": 210,
+    "prior_ET_BERT_W4m_10s_embeddings_verified": 994,
+    "prior_ET_BERT_embedding_max_absolute_difference": 1.9073486328125e-06,
+    "original_ET_BERT_LR_max_iteration_warnings": 6
+  },
+  "stages": {
+    "internal": {
+      "remote_result_subdirectory": "internal",
+      "remote_launcher": "run-internal.sh",
+      "remote_source": "source/paper3_torclue_complementary.py",
+      "receipt_sha256": "9fd61eafcd62d42d7f66b3aa726fcec7381eb9a97d6654faa3abc6b1bd1e952b",
+      "source_sha256": "2a92be3679b0036d0a523f8672e979c488ea1c9ecf37d4556a5f21f7afa5e120",
+      "started_utc": "2026-12-04T07:35:37.614372+00:00",
+      "finished_utc": "2026-12-04T07:37:40.763902+00:00"
+    },
+    "native-views": {
+      "remote_result_subdirectory": "native-views",
+      "remote_launcher": "run-native-evaluation.sh",
+      "remote_source": "source/paper3_torclue_early_native_views.py",
+      "receipt_sha256": "bd85dadfbe2f5235d0f6069c87a1b59462a1434ad76b9b08bcb125dc4f723f9c",
+      "source_sha256": "7d87e6cfbcf1fa338d11ec2e1c4d791a36c62be2b94e5ee3e99f4c656023ce01",
+      "started_utc": "2026-12-04T07:36:04.325283+00:00",
+      "finished_utc": "2026-12-04T07:43:09.728122+00:00"
+    },
+    "external": {
+      "remote_result_subdirectory": "external",
+      "remote_launcher": "run-external.sh",
+      "remote_source": "source/paper3_torclue_early_native_evaluate.py",
+      "receipt_sha256": "51a8caf7e1b23d3a000d29cafaa0b88a5532ab7d8c532d9d4d64e54d4d651310",
+      "source_sha256": "9b16cdcc07741e99751eb6a559ddf5cf0f3972986dd614782e90e84604deeda8",
+      "started_utc": "2026-12-04T07:44:26.359355+00:00",
+      "finished_utc": "2026-12-04T07:50:38.217404+00:00"
+    },
+    "echo": {
+      "remote_result_subdirectory": "echo",
+      "remote_launcher": "run-echo.sh",
+      "remote_source": "source/paper3_torclue_echo_early_evaluate.py",
+      "receipt_sha256": "4db07540e48cff4688a5e36071759c054419e1ade55560538c62ea9144cc6ba2",
+      "source_sha256": "1afcfd69e8c1dffa2261215689c22e7ab2505fbfad6027518505a14fe518a7b4",
+      "started_utc": "2026-12-04T07:44:43.478189+00:00",
+      "finished_utc": "2026-12-04T07:50:38.979188+00:00"
+    },
+    "echo-ss": {
+      "remote_result_subdirectory": "echo-ss",
+      "remote_launcher": "run-echo-ss.sh",
+      "remote_source": "source/paper3_torclue_echo_held_carrier.py",
+      "receipt_sha256": "efe98d5738624821abc054d6e418a9c9f4c909edfaa9cc6e24879527f0236eb9",
+      "source_sha256": "58440304ba8169d5f6c348df856f4c65f2349ede998f8fb749e419acd056e484",
+      "started_utc": "2026-12-04T07:53:39.738981+00:00",
+      "finished_utc": "2026-12-04T07:59:16.262940+00:00"
+    },
+    "echo-workloads": {
+      "remote_result_subdirectory": "echo-workloads-processes",
+      "remote_launcher": "run-echo-workload-processes.sh",
+      "remote_source": "source/paper3_torclue_echo_workload_processes.py",
+      "receipt_sha256": "b62100e17d6ccff0ab7256848dd3d2a6f6aade1473f218ea0c6293a58fbc4580",
+      "source_sha256": "afa11ee9a446ba688f1c4e7fe0eb5814bb12542a60b4c614554c8b60d6493eb1",
+      "started_utc": "2026-12-04T08:05:57.170904+00:00",
+      "finished_utc": "2026-12-04T08:09:47.382912+00:00"
+    }
+  },
+  "local_joint_projection": "visit_key, pair_key and site_group are lexically ordered sequential pseudonyms, consistent across all comparison masks; the raw ledger has its own remote identity.",
+  "retention": "Authoritative predictions, native input arrays and execution environments remain in the Linux run. Local files include summaries and the pseudonymized joint ledger.",
+  "local_files_sha256": {
+    "echo/contrasts.csv": "dc1dd1641e440e84a4fa61c1501e7230d9530d304016caf8e753ff3e1cfed1e4",
+    "echo/decision-cdf.csv": "216b5f5d8604cbbe2e21ae04947978266663bbb1f52e5808d4eb9d10f91fb683",
+    "echo/metrics.csv": "4e399bebb2cfe8e2b193739b34a8738c02f4f0107ac963c6f764288472838f3a",
+    "echo/receipt.json": "4db07540e48cff4688a5e36071759c054419e1ade55560538c62ea9144cc6ba2",
+    "echo/source-binning-trials.csv": "3c4eaad33a36fb7b187b72fc727a45171a1602d17bf08f860153cd26bbbe9731",
+    "echo/source-workpoints.csv": "6d42abe106b1f00bdccfc83fbecf9922f425457ee1db221e953d7324c6341f19",
+    "echo-ss/contrasts.csv": "de87dbac2b58d7f4ef18a654c74475eb2c84392cc3d5daed06e41c7e67bbdcc6",
+    "echo-ss/metrics.csv": "12e4d00a8da7fa6a8a28c35cf59dd14e56576d5339689a6d334610cedda3904d",
+    "echo-ss/receipt.json": "efe98d5738624821abc054d6e418a9c9f4c909edfaa9cc6e24879527f0236eb9",
+    "echo-ss/source-binning-trials.csv": "954ce8194d15b106335f153913ac1b9481953a69fa6b56832d0eb8b9030e2d96",
+    "echo-ss/source-workpoints.csv": "95efbfd475766c37c772a8141c342cbe1dbc4d0e981e19ac5f91cb6e60280166",
+    "echo-workloads/contrasts.csv": "e2a7326d23ce9167c22a77c73033b9e8b90e717361aac56b930e80c535a5bd36",
+    "echo-workloads/metrics.csv": "8ce467f98cd8616f81d271415f5764cf84c6002bc9fce8d3da5449aee9d2ed5c",
+    "echo-workloads/receipt.json": "b62100e17d6ccff0ab7256848dd3d2a6f6aade1473f218ea0c6293a58fbc4580",
+    "echo-workloads/source-binning-trials.csv": "bff00e7f303ee0a4f72f11ec1f16a3679756c415ba9fa19d112e65985e0f71fd",
+    "echo-workloads/source-workpoints.csv": "87bd73f44ee2c6af33a954d7fd4268926b5a57c900cc0445ad99d842a7c5c888",
+    "external/contrasts.csv": "c7b0b3efebc4850efc194dd8d2055f10a0397eea54215b2fbff09a3765010070",
+    "external/decision-cdf.csv": "2edc4020e47d3f713a53c723f9169aa3d074f27dd5f5a96d1511597b9f3d42b6",
+    "external/metrics.csv": "2df96ee346528d156d6c06f264759fe83843e140570b4cfd821bde27d0220efd",
+    "external/receipt.json": "51a8caf7e1b23d3a000d29cafaa0b88a5532ab7d8c532d9d4d64e54d4d651310",
+    "external/source-workpoints.csv": "d4b9cdd2650a037a201e384cbc53d2851234d7fd971e6cd08ded3035d40a6262",
+    "frontier-all-methods.csv": "c300352191102ead2f7f5a7b332834acf4d1953b94997b4669805fb70f35a180",
+    "internal/complementarity.csv": "60bc10377e79352712785ec4da7a9db649f0954ec307c4f7a5c95f545ee42301",
+    "internal/contrasts.csv": "4124f0de05db055dcec69f092f6e01e36ad74103276da7237bb60f88cf6a067a",
+    "internal/decision-cdf.csv": "bd292fbb4729ecea099bdb97585779643404d788b78b1d8ca3bc914f178b87c6",
+    "internal/frontier.csv": "9e6eaf0518ed6ee3e6ad01475115feaedecac25ce79b7b60d33b896689cc6e69",
+    "internal/joint-decisions.csv.gz": "298b80e09d01fb1839c11110d916ada74af03cd4f2ec5ba9fbd3f2f02d7a4cb2",
+    "internal/metrics.csv": "8ea49bf0c995a369000b4ea29878d19ce1dace9d9d3cc37e6f638db6e9fa0e39",
+    "internal/receipt.json": "9fd61eafcd62d42d7f66b3aa726fcec7381eb9a97d6654faa3abc6b1bd1e952b",
+    "internal/source-workpoints.csv": "17379556b26d3d2699b6eea9d61b4ab3c32d07061e09c54c67240d29fe874a6b",
+    "native-views/etbert.json": "9d57f1c8a4889f8f87ffd359068feedbd4e418cb727bab16f8c03783f5b7e9e3",
+    "native-views/receipt.json": "bd85dadfbe2f5235d0f6069c87a1b59462a1434ad76b9b08bcb125dc4f723f9c"
+  }
+}

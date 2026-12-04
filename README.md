@@ -6,12 +6,13 @@
 
 本项目的方法统一命名为 **TorClue**，论文英文题目为 **TorClue: When Can Proxy Traffic Reveal the Presence of Tor?**。正文、图表、代码、实验记录及归档统一使用这一名称。[当前论文稿](./paper-writing/latex/paper3.pdf)
 
-## 当前研究 · 受限早期识别最终验证（2026-12-04）
+## 当前研究 · 互补行为证据验证与论文定型（2026-12-04）
 
-本轮完成同时间、同事件、完整分母和跨条件验证。两单元组成保留已知起点的早期证据，其主要判别关系是较小档位。论文定位收敛为复杂代理承载下判别证据的条件有效性研究，方法搜索结项。
+已知外层 SYN 起点的逐访问验证表明，局部证据能较早补回一部分 ToP，整体证据补足两类判定。基础联合的额外误报在严格预算下限制了实际收益。论文以条件有效性为主线，保留冻结 R1b 和两单元最小档位作为受限探针。
 
-- [当前研究计划](./docs/ideas/2026-12-04-torclue-early-identification-finalization-plan.md)
-- [最终验证报告与论文路线决定](./docs/summaries/2026-12-04-torclue-early-identification-finalization-report.md)
+- [当前研究计划](./docs/ideas/2026-12-04-torclue-complementary-evidence-finalization-plan.md)
+- [综合研究报告](./docs/summaries/2026-12-04-torclue-complementary-evidence-finalization-report.md) · [论文最终定位与七章提纲](./docs/ideas/torclue-final-paper-outline.md)
+- [上轮受限早期识别验证](./docs/summaries/2026-12-04-torclue-early-identification-finalization-report.md)
 - [任意位置行为单元结项报告](./docs/summaries/2026-12-03-torclue-behavior-unit-learning-report.md)
 - [阶段综合总结与参照角色](./docs/summaries/2026-12-03-torclue-research-consolidation.md)
 - [历史构想与协议索引](./docs/history/README.md#构想与协议46-份) · [历史总结与证据索引](./docs/history/README.md#总结与证据76-份)

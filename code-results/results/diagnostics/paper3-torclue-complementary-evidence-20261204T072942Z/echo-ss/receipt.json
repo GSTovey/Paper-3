@@ -1,0 +1,38 @@
+{
+  "anchor_input_sha256": "354ea4a4bae89aff6cc0d5150304286369d91acaac1b3757417f7a4304b0ef28",
+  "bins": 10,
+  "common_clocks_ms": [
+    1000,
+    1500,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000
+  ],
+  "confidence_epsilon": 0.05,
+  "files_sha256": {
+    "contrasts.csv": "de87dbac2b58d7f4ef18a654c74475eb2c84392cc3d5daed06e41c7e67bbdcc6",
+    "decision-cdf.csv": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "decisions.csv.gz": "b0194dd09d97348f1fcdf36905b297053ebd25dbb920d5c9f3664f7c35870b4a",
+    "metrics.csv": "12e4d00a8da7fa6a8a28c35cf59dd14e56576d5339689a6d334610cedda3904d",
+    "source-binning-trials.csv": "954ce8194d15b106335f153913ac1b9481953a69fa6b56832d0eb8b9030e2d96",
+    "source-workpoints.csv": "95efbfd475766c37c772a8141c342cbe1dbc4d0e981e19ac5f91cb6e60280166"
+  },
+  "finished_utc": "2026-12-04T07:59:16.262940+00:00",
+  "inner_site_folds": 5,
+  "internal_sha256": "b1c3acf2e2c6efc8f29bbe531bf214b2c742b00bf47e6e53b39c59798969b74d",
+  "lr_max_iter": 1000,
+  "optimum": "mean inner site-held-out LR accuracy",
+  "optuna": "4.6.0",
+  "selected_bins_clock_ms": 5000,
+  "source": "W4m-exclude-ss",
+  "source_seed": 13,
+  "source_selection": "all shared site roles excluding target carrier",
+  "source_sha256": "58440304ba8169d5f6c348df856f4c65f2349ede998f8fb749e419acd056e484",
+  "started_utc": "2026-12-04T07:53:39.738981+00:00",
+  "status": "complete",
+  "study": "carrier",
+  "trials_per_fold": 200,
+  "upstream": "3d2de27445bf15342761f2a2fc58d353635b3e92"
+}
