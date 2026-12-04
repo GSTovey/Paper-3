@@ -1,0 +1,4 @@
+condition,view,alignment,attempts,up_events,down_events,near_up,near_down,ORCONN,CIRC,STREAM
+top,client_outer,application_5,497,14185,17668,13967,17024,41,20989,2017
+top,client_outer,outer_E10,497,31348,33544,27558,30188,1051,32969,2190
+top,client_outer,outer_E5,497,25464,25137,22160,23017,1031,23249,1917

@@ -1,6 +1,6 @@
 # TorClue LaTeX sources
 
-The current manuscript starts at [paper3.tex](./paper3.tex). Its six chapter files, `reference.bib` and `bilingual-draft.sty` are stored at this level. Build with XeLaTeX and direct build artifacts to a separate directory. The [draft PDF](./paper3.pdf) includes the Python-generated Figure 3. [Experimental results and figure sources](../../docs/summaries/2026-12-02-torclue-method-finalization-report.md)
+The current manuscript starts at [paper3.tex](./paper3.tex). Its six chapter files, `reference.bib` and `bilingual-draft.sty` are stored at this level. Build with XeLaTeX and direct build artifacts to a separate directory. The [draft PDF](./paper3.pdf) includes the Python-generated Figure 3. [Experimental results and figure sources](../../docs/summaries/history/2026-12-02-torclue-method-finalization-report.md)
 
 The [historical single-flow draft](./history/single-flow-manuscript/main.tex) and its dedicated `Sections/`, `Figures/`, `Tables/` and `Biography/` are grouped under `history/single-flow-manuscript/`. It shares the `IEEEtran.cls`, bilingual style and bibliography in `latex/`. From the archive directory, set `TEXINPUTS` and `BIBINPUTS` to the absolute path of `latex/` followed by a colon, then build `main.tex` with XeLaTeX. [Research direction transition](../../docs/summaries/history/2026-11-30-paper3-direction-transition-record.md)
 

@@ -1,0 +1,109 @@
+{
+  "status": "complete",
+  "generated_utc": "2026-12-03T09:38:08.263311+00:00",
+  "observations_uncompressed_sha256": {
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/stage1-W4m/observations.jsonl.gz": "bdfe0ac90be4da2f901bfa7c2e9ca1836389bdcdfd7784c3a7c32d666c1bbed5",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/stage1-W4m-views-earliest/observations.jsonl.gz": "bdfe0ac90be4da2f901bfa7c2e9ca1836389bdcdfd7784c3a7c32d666c1bbed5"
+  },
+  "four_view_ledger": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/stage1-W4m-views-earliest/views.jsonl.gz",
+  "four_view_ledger_sha256": "3037065a9952de948218a572de0c88882113074e950f9477c5ed973009bfeae6",
+  "condition": "Same true pairs with a confirmed earliest first unit for both labels and all four views at both origins",
+  "same_pair_aligned_unit_ordering": [
+    {
+      "raw": "E",
+      "application_aligned": "AP0",
+      "view": "pre",
+      "common_pairs": 495,
+      "raw_pair_order": 0.7808080808080808,
+      "app_pair_order": 0.006060606060606061
+    },
+    {
+      "raw": "E",
+      "application_aligned": "AP0",
+      "view": "client_outer",
+      "common_pairs": 495,
+      "raw_pair_order": 0.402020202020202,
+      "app_pair_order": 0.8858585858585859
+    },
+    {
+      "raw": "E",
+      "application_aligned": "AP0",
+      "view": "vps_ingress",
+      "common_pairs": 495,
+      "raw_pair_order": 0.4676767676767677,
+      "app_pair_order": 0.9373737373737374
+    },
+    {
+      "raw": "E",
+      "application_aligned": "AP0",
+      "view": "vps_egress",
+      "common_pairs": 495,
+      "raw_pair_order": 0.049494949494949494,
+      "app_pair_order": 1.0
+    },
+    {
+      "raw": "M",
+      "application_aligned": "AP30",
+      "view": "pre",
+      "common_pairs": 9,
+      "raw_pair_order": 0.6111111111111112,
+      "app_pair_order": 0.6666666666666666
+    },
+    {
+      "raw": "M",
+      "application_aligned": "AP30",
+      "view": "client_outer",
+      "common_pairs": 9,
+      "raw_pair_order": 0.8333333333333334,
+      "app_pair_order": 0.8333333333333334
+    },
+    {
+      "raw": "M",
+      "application_aligned": "AP30",
+      "view": "vps_ingress",
+      "common_pairs": 9,
+      "raw_pair_order": 0.8333333333333334,
+      "app_pair_order": 0.8333333333333334
+    },
+    {
+      "raw": "M",
+      "application_aligned": "AP30",
+      "view": "vps_egress",
+      "common_pairs": 9,
+      "raw_pair_order": 0.8333333333333334,
+      "app_pair_order": 0.8333333333333334
+    },
+    {
+      "raw": "L",
+      "application_aligned": "AP50",
+      "view": "pre",
+      "common_pairs": 5,
+      "raw_pair_order": 0.8,
+      "app_pair_order": 0.7
+    },
+    {
+      "raw": "L",
+      "application_aligned": "AP50",
+      "view": "client_outer",
+      "common_pairs": 5,
+      "raw_pair_order": 0.8,
+      "app_pair_order": 0.7
+    },
+    {
+      "raw": "L",
+      "application_aligned": "AP50",
+      "view": "vps_ingress",
+      "common_pairs": 5,
+      "raw_pair_order": 0.8,
+      "app_pair_order": 0.7
+    },
+    {
+      "raw": "L",
+      "application_aligned": "AP50",
+      "view": "vps_egress",
+      "common_pairs": 5,
+      "raw_pair_order": 0.7,
+      "app_pair_order": 0.6
+    }
+  ]
+}

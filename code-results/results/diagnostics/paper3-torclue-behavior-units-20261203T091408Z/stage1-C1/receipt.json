@@ -1,0 +1,34 @@
+{
+  "argv": {
+    "a1": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-a1-stage-dependence-20261130T172902Z/preflight/window-audit.jsonl.gz",
+    "c1": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-direction-a-mechanism-20261201T084155Z/c1",
+    "limit": "None",
+    "output": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/stage1-C1",
+    "root": "/mnt/data/zcx",
+    "short": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torfacet-short-observation-20261202T025659Z",
+    "w1": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-budgeted-transfer-rq1-20261130T155743Z/coverage/allowed-pairs.jsonl.gz",
+    "workers": "12",
+    "workload": "C1"
+  },
+  "files_sha256": {
+    "joint-support.csv": "89609b4a26cd439a34b967093c1af2a280d4178a2ef80ca98a9a6a66396aea5e",
+    "observations.jsonl.gz": "0d4071a8aeda24d6b3c5e08d71e55b38648babeb24fedfd4c75c46d3ee90e6a8",
+    "support.csv": "d8bdc2550618ae2adddfa0ac97316d9d3e73b8e76d3085c7c5e2fc42f4c3d3ce"
+  },
+  "finished_utc": "2026-12-03T09:18:09.931044+00:00",
+  "four_view_rows": 0,
+  "input_sha256": {
+    "/mnt/data/zcx/Tor_crawl/data/recapture-v3/registry/arm_registry_v3.json": "a1b9d5559d80ee20ae433f6f6290c051b1bf813925e2230f0a7a46faec58ce1d",
+    "/mnt/data/zcx/Tor_crawl/data/recapture-v3/reports/c1_intervention_acceptance.json": "0ca55bd37e82c7108a274e7c65b99e98a41ac9669d3fe36bd48adfb9497139ef",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-direction-a-mechanism-20261201T084155Z/c1/coverage.json": "c12c7e02430d87f8e97eb59c9c352b1969831dc0c5d4b954710e70f8eab41dd6",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-direction-a-mechanism-20261201T084155Z/c1/features.jsonl.gz": "1e94c12554e03013686292cd6c50e724eb7925cfdf74a257b4e26b7e96c7b84d"
+  },
+  "legacy_verified": 0,
+  "observation_rows": 4314,
+  "python": "3.11.15 | packaged by conda-forge | (main, Jun 11 2026, 03:34:02) [GCC 14.3.0]",
+  "source_sha256": "43c08686b7129bd3eb650e3540d0a1b21f619193e913118e20b63614c54f35a6",
+  "started_utc": "2026-12-03T09:15:50.437077+00:00",
+  "status": "complete",
+  "visits": 4314,
+  "workload": "C1"
+}

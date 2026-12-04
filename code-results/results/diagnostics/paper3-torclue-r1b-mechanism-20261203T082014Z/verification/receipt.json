@@ -1,0 +1,20 @@
+{
+  "argv": {
+    "output": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-r1b-mechanism-20261203T082014Z/verification",
+    "root": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-r1b-mechanism-20261203T082014Z"
+  },
+  "checked_file_digests": 20,
+  "files_sha256": {
+    "class-transitions.csv": "19774cb7acd08a7b8557e837f28e163e9cd0c4ab15593bb6736ae4c95d7a1c66",
+    "matched-threshold.csv": "071c5788fe31f5188780b879a18b8298fae79c61e7bc618569d6c526d14520b9"
+  },
+  "finished_utc": "2026-12-03T08:29:41.009616+00:00",
+  "source_receipt_sha256": "0987650b1238daa1fd8d1c7b4602f28d131364e41c307efc982ba7fc14467ab4",
+  "source_sha256": "e59eac19937491a3f9300ba80271bea06a8020adb0773c535a4ceb29e2708b3c",
+  "started_utc": "2026-12-03T08:29:40.167520+00:00",
+  "status": "complete",
+  "verified_common_first_syn_anchors": 3987,
+  "verified_decomposition_rows": 1494,
+  "verified_view_decisions": 27683,
+  "verified_window_decisions": 31774
+}

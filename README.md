@@ -6,17 +6,16 @@
 
 本项目的方法统一命名为 **TorClue**，论文英文题目为 **TorClue: When Can Proxy Traffic Reveal the Presence of Tor?**。正文、图表、代码、实验记录及归档统一使用这一名称。[当前论文稿](./paper-writing/latex/paper3.pdf)
 
-## 当前状态（2026-12-02）
+## 当前研究 · 双向通信行为单元（2026-12-03）
 
-**TorClue 采用冻结的 T4（运行标签 `T4_rate`）。** 在 W4m 五种 TCP 承载的 497 个类别对上，10 秒中、后段 BER 为 1.81% 和 1.51%。固定 10 秒起始源监督时，5、6、8 秒中段 BER 分别为 12.68%、7.24%、2.41%。[当前研究总结](./docs/summaries/2026-12-02-torclue-method-finalization-report.md) · [短观测开发记录](./docs/summaries/2026-12-02-torclue-short-observation-refinement-report.md)
+本轮在既有数据上完成双向行为单元的观测、受限表示和跨条件验证。首次确认改善了 W4m 中后段的单位可得性，两单元组成在已知起点保留了早期判别信息。任意位置的固定工作点收益未建立，该技术分支结项。
 
-正式比较包括 LR 13D、LightGBM 13D、LightGBM 27D、NestTor、ET-BERT、TrafficFormer、YaTC、NetMamba、TFE-GNN 和 TorClue。[观测时长与覆盖 PDF](./paper-writing/figures-drawing/torclue-observation-budget.pdf) · [十种方法短窗对照 PDF](./paper-writing/figures-drawing/2026-12-02-torclue-short-observation-ber.pdf)
-
-Paper#3 在博士论文中连接 NestTor 的复合目标识别与 TorVerse 的开放世界决策。低成本迁移、A1 观测阶段验证与当前短窗实验共用已批准的开发范围。数据采集已结项。
-
-- [博士论文定位重审](./docs/ideas/2026-12-01-paper3-dissertation-positioning-reassessment.md)
-- [研究档案与历史证据](./docs/history/README.md)
-- [数据构造交接](./docs/summaries/history/2026-11-11-paper3-capture-data-handoff.md)
+- [当前研究计划](./docs/ideas/2026-12-03-torclue-behavior-unit-learning-plan.md)
+- [行为单元研究报告与路线决定](./docs/summaries/2026-12-03-torclue-behavior-unit-learning-report.md)
+- [阶段综合总结与参照角色](./docs/summaries/2026-12-03-torclue-research-consolidation.md)
+- [历史构想与协议索引](./docs/history/README.md#构想与协议46-份) · [历史总结与证据索引](./docs/history/README.md#总结与证据76-份)
+- [固定窗参照与正式比较](./docs/summaries/history/2026-12-03-torclue-final-scientific-controls-report.md) · [冻结的起始窗 R1b](./docs/summaries/history/2026-12-03-torclue-r1b-mechanism-report.md)
+- [博士论文定位重审](./docs/ideas/2026-12-01-paper3-dissertation-positioning-reassessment.md) · [数据构造交接](./docs/summaries/history/2026-11-11-paper3-capture-data-handoff.md)
 
 ## 历史阶段 · 承载变换与通信结构保持（2026-11-30）
 

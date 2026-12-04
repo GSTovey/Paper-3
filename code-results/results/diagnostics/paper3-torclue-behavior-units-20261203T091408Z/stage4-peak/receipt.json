@@ -1,0 +1,47 @@
+{
+  "argv": {
+    "mode": "peak",
+    "output": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/stage4-peak",
+    "pilot": "False",
+    "run": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z"
+  },
+  "files_sha256": {
+    "configuration-contrasts.csv": "e0bd4e9d510a7e890809f0c9927ef668d32e77793ba5e03ccf67b8a6c6795b2e",
+    "contrasts.csv": "c51bb450d27007d03abd8fe0be532af1a70ba3603d42fff971a95c97d9fc8d84",
+    "metrics.csv": "47375e5f83b3f6a6ecca5f459d6c159b2544ece2b07aa39c7f03f283226cd062",
+    "predictions.csv.gz": "7d524af849dd6808e990b2fa80059843abd057efcde020e245020a7e81253b58",
+    "source-fits.csv": "948c13307f5548e2d718e1d98894c987d83aaaa9be409f5758695220c0273692"
+  },
+  "finished_utc": "2026-12-03T09:45:56.176177+00:00",
+  "fit_role": "test fold j, validation (j+1)%5, fit remaining sites",
+  "inputs_sha256": {
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/stage1-C1/observations.jsonl.gz": "0d4071a8aeda24d6b3c5e08d71e55b38648babeb24fedfd4c75c46d3ee90e6a8",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/stage1-W1/observations.jsonl.gz": "2ab410f846d53c0607db3f9578acfdd9291de54096eb8cd90dc7cd5af8d2810f",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/stage1-W2/observations.jsonl.gz": "245fc57e2b27ea62f073a1a37daa415e35576cff149dcbbdbb9442ad9fac28b5",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/stage1-W4m/observations.jsonl.gz": "8c7a06d27188ed289f32f3ec23b29e0db1605f7ae1955869d6ebbc4c50a7e9a7",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/stage2-3-earliest/predictions.csv.gz": "163b0db98367d790e19d48b8366cd2ef3b6a6d220f34ef098567e429583b9eb9",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/stage2-3-earliest/source-fits.csv": "2515125c566fbc1d887b5033261949ee0f810d278aaf3ffeb52b8a4429929bbb"
+  },
+  "lgb_parameters": {
+    "deterministic": true,
+    "force_col_wise": true,
+    "lambda_l2": 1.0,
+    "learning_rate": 0.05,
+    "min_data_in_bin": 1,
+    "min_data_in_leaf": 5,
+    "num_leaves": 15,
+    "num_threads": 1,
+    "objective": "binary",
+    "seed": 42,
+    "verbosity": -1
+  },
+  "lgb_rounds": 160,
+  "lightgbm": "4.7.0",
+  "lr_l2": 1.0,
+  "permutation_seed": 20261203,
+  "prediction_rows": 152520,
+  "source_fit_rows": 220,
+  "source_sha256": "4c6db2e7fbd782ae52bf10e56fdf5753a1f7c076debedac30a447a8962e7e775",
+  "started_utc": "2026-12-03T09:44:11.308253+00:00",
+  "status": "complete"
+}

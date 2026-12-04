@@ -1,0 +1,27 @@
+{
+  "argv": {
+    "output": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/stage3-mechanism",
+    "run": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z"
+  },
+  "auxiliary_seed": 20261203,
+  "files_sha256": {
+    "connection-support.csv": "e138ce62f4a93289a9e1d72a93673ed834773f8edec90738d4234b52b1b8da14",
+    "context-probes.csv": "f1d29c2fecebadf778da2eda89b520849ea4dc546b5263d0f77afaaa1a693206",
+    "size-probes.csv": "45efffa6a68319d9838725c6be2271ec40a71ff56e2f2c2c04ffd8367bc0ec1f",
+    "support-probes.csv": "1cfc4af7c146495db34a9ff8e6b1a8a5b74e632f1bd8ed15bbb51d5d69781edf",
+    "view-organization.csv": "ed083d20be94613f5b81402e08813a0a70c8236d18aac929ca35be95b793557a",
+    "view-pair-ordering.csv": "43ebd0df6453113e54051450a2e7f679fd9800dea338cfd2f87fb6486205fa68",
+    "view-support.csv": "c64600c9a97700f34bb6f6804b7e19bec67e34210bb559ee08650af58d5b367c"
+  },
+  "finished_utc": "2026-12-03T09:27:57.169315+00:00",
+  "inputs_sha256": {
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/stage1-C1/observations.jsonl.gz": "0d4071a8aeda24d6b3c5e08d71e55b38648babeb24fedfd4c75c46d3ee90e6a8",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/stage1-W1/observations.jsonl.gz": "2ab410f846d53c0607db3f9578acfdd9291de54096eb8cd90dc7cd5af8d2810f",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/stage1-W2/observations.jsonl.gz": "245fc57e2b27ea62f073a1a37daa415e35576cff149dcbbdbb9442ad9fac28b5",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/stage1-W4m/observations.jsonl.gz": "8c7a06d27188ed289f32f3ec23b29e0db1605f7ae1955869d6ebbc4c50a7e9a7",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/stage1-W4m/views.jsonl.gz": "dbe8b4906f820687c074dec863c9979bed026d644802ebdcac33412f7c777e38"
+  },
+  "source_sha256": "1ab01f0d95aa5b68703dd0c9b6e50c413151676faf96fd57d54f633045b34872",
+  "started_utc": "2026-12-03T09:26:48.696972+00:00",
+  "status": "complete"
+}

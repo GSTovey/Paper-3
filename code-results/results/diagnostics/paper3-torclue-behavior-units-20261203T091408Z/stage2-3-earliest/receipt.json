@@ -1,0 +1,45 @@
+{
+  "argv": {
+    "mode": "earliest",
+    "output": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/stage2-3-earliest",
+    "pilot": "False",
+    "run": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z"
+  },
+  "files_sha256": {
+    "configuration-contrasts.csv": "5751d326c1a7853cc48af09f3e4c9241f4808c83c99f5de093ccfd1174f725dc",
+    "contrasts.csv": "102b869365611759fecac581a47dd1d6e49ac78e63e488df2d207923240c661e",
+    "metrics.csv": "00160e04c9cfb5f1920fd90d2c38f7e05f61a68d77c98ebb134ecb11ab87b74e",
+    "predictions.csv.gz": "163b0db98367d790e19d48b8366cd2ef3b6a6d220f34ef098567e429583b9eb9",
+    "source-fits.csv": "2515125c566fbc1d887b5033261949ee0f810d278aaf3ffeb52b8a4429929bbb"
+  },
+  "finished_utc": "2026-12-03T09:42:10.367098+00:00",
+  "fit_role": "test fold j, validation (j+1)%5, fit remaining sites",
+  "inputs_sha256": {
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/stage1-C1/observations.jsonl.gz": "0d4071a8aeda24d6b3c5e08d71e55b38648babeb24fedfd4c75c46d3ee90e6a8",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/stage1-W1/observations.jsonl.gz": "2ab410f846d53c0607db3f9578acfdd9291de54096eb8cd90dc7cd5af8d2810f",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/stage1-W2/observations.jsonl.gz": "245fc57e2b27ea62f073a1a37daa415e35576cff149dcbbdbb9442ad9fac28b5",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/stage1-W4m/observations.jsonl.gz": "8c7a06d27188ed289f32f3ec23b29e0db1605f7ae1955869d6ebbc4c50a7e9a7"
+  },
+  "lgb_parameters": {
+    "deterministic": true,
+    "force_col_wise": true,
+    "lambda_l2": 1.0,
+    "learning_rate": 0.05,
+    "min_data_in_bin": 1,
+    "min_data_in_leaf": 5,
+    "num_leaves": 15,
+    "num_threads": 1,
+    "objective": "binary",
+    "seed": 42,
+    "verbosity": -1
+  },
+  "lgb_rounds": 160,
+  "lightgbm": "4.7.0",
+  "lr_l2": 1.0,
+  "permutation_seed": 20261203,
+  "prediction_rows": 4473168,
+  "source_fit_rows": 6410,
+  "source_sha256": "c2a36694fb727d1505b0be5d53292e902325d6e2c772513264bffde0fcee4d2d",
+  "started_utc": "2026-12-03T09:30:32.384948+00:00",
+  "status": "complete"
+}

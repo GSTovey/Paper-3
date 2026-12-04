@@ -1,0 +1,7 @@
+workload,condition,declared,common_first_syn,accepted_measured,post_origin_tor,request_started_unknown,request_started_at_or_before_origin,request_started_inside_E5,request_started_at_or_after_E5,request_started_median_s,tor_bootstrapped_unknown,tor_bootstrapped_at_or_before_origin,tor_bootstrapped_inside_E5,tor_bootstrapped_at_or_after_E5,tor_bootstrapped_median_s
+W1,pure,1267,1257,1257,0,0,1257,10,0,-0.140127384,1267,0,0,0,
+W1,top,1267,1264,1264,3,0,0,1246,21,2.561916944,0,0,1246,21,2.561915664
+W2,pure,236,236,236,0,0,236,0,0,-0.14652013600000002,236,0,0,0,
+W2,top,236,236,236,0,0,0,229,7,2.752749144,0,0,229,7,2.7527469680000003
+W4m,pure,497,497,497,0,0,497,0,0,-0.146832432,497,0,0,0,
+W4m,top,497,497,497,0,0,0,490,7,2.951488824,0,0,490,7,2.951485496

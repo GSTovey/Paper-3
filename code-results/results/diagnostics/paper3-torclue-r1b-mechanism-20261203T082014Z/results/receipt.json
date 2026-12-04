@@ -1,0 +1,60 @@
+{
+  "argv": {
+    "extra": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-finalization-20261202T074751Z/extra-targets",
+    "output": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-r1b-mechanism-20261203T082014Z/results",
+    "restricted_prior": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-identifier-restricted-20261203T073010Z",
+    "run_root": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-r1b-mechanism-20261203T082014Z",
+    "short": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torfacet-short-observation-20261202T025659Z",
+    "views_prior": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavioral-evidence-20261203T053437Z"
+  },
+  "bootstrap": {
+    "clusters": "site",
+    "preserve_pairs": true,
+    "replicates": 2000,
+    "seed": 13
+  },
+  "files_sha256": {
+    "anchor-summary.csv": "dddfa7e44d3e308a3683cb8657bdd2a0ccb7aa2ddf90107bec4ea51e1e3b19eb",
+    "control-overlap.csv": "0fb6198c4b0f890fefd8bad9f01af4c29bf57c1d2a4dc8ad7ca8d50246273615",
+    "dedup-comparison.csv": "daa84fb80355d91d3a9b319125832d0b9c712806d8dabdf449c92da6d4cc50ed",
+    "ratio-decomposition.csv": "a1a8e631d9a04aa2fbb800a0ed69893f91c4c0fa34f1656797fe4fee4ada4e0e",
+    "same-pair-contrasts.csv": "eef68797be8268516fbdf208311f517f96105d370ca3d4a286ea10ba84658262",
+    "timing-breakdown.csv": "ca50878ef797f45021fb563c814f187755ef90a55069581fe17946d5919dc11d",
+    "trajectory-contrasts.csv": "021502425296f82a526c905d39d894f4213d33ad2c99a0d121744d5ab451450c",
+    "trajectory-metrics.csv": "c9768b8e6a7cbac9ec4161a215c26b4c2db6ac87724cf374cf3731eb677020a3",
+    "trajectory-transitions.csv": "9daa7e0ad6afddf391b33440130bfdeb5cf6a9d606c15010c73ee9c3897a5cf7",
+    "view-metrics.csv": "26a2f69fdc73dbf32d61832e7a5c82c2545a1254fd72fb333aec9ab5a83c0edd",
+    "view-scores.csv.gz": "4345d1ee9b64f10b215782ffdc86222e05cd7fcad8ca7c520c31f6dd3dcb0920",
+    "window-metrics.csv": "a6e961028359a197326f16c3bfbecce93c643b18c6cbfd6e41a13e23d0de25e9",
+    "window-scores.csv.gz": "7d63ce214dd500022bbf82e7ff39cb8e529bcb762d303d9240bb3a0ab0eae8fd"
+  },
+  "finished_utc": "2026-12-03T08:27:35.884077+00:00",
+  "fixed_rule": "5*Bup*Ndown >= 3*Bdown*Nup",
+  "inputs_sha256": {
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavioral-evidence-20261203T053437Z/egress/pure-egress-rows.csv.gz": "69f7c025c71c14ced63aef8f96e08d0077ab08ab81fddc5a276f670555916e81",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavioral-evidence-20261203T053437Z/mechanism/view-rows.csv.gz": "d54092bdf703749477c11d3e718faf561a1e99d7bf8e835ec5591b089d934833",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-finalization-20261202T074751Z/extra-targets/coverage.json": "523513319968cb03ec28d8e8c8e52d509299a545798f4c5bbac82c838d971511",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-finalization-20261202T074751Z/extra-targets/windows.jsonl.gz": "f134a693fb2425df64d0836df70b38e35f4d57f9f7be49eb6c43b9539ec01ab2",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-identifier-restricted-20261203T073010Z/candidate/predictions.csv.gz": "9c8efe66fd3b8e0250480bc49b3a4f885d08e173d5413880e73f03632911e44b",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-r1b-mechanism-20261203T082014Z/replay-W1/anchors.jsonl.gz": "4a4b3e313b15f34547c7b2c4ccd7fd177e9e39437feab65b89daf9aee9d6a61e",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-r1b-mechanism-20261203T082014Z/replay-W1/trajectories.jsonl.gz": "82adcfdcf7036a80b6311378594552289de31f861472419c3283bc9d5c42595b",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-r1b-mechanism-20261203T082014Z/replay-W2/anchors.jsonl.gz": "5512a08d1e9d2e4ad8ee61e109733eedec1230ac3bb25407388204567b7f725a",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-r1b-mechanism-20261203T082014Z/replay-W2/trajectories.jsonl.gz": "7ac5b4b7017eef4cb75917b496cb44c95dc665d5d97d684064484b5d71274461",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-r1b-mechanism-20261203T082014Z/replay-W4m/anchors.jsonl.gz": "9ca1942eec4601f19beea539d284878b56fdf6607a1ba86e7c435a4032507c99",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-r1b-mechanism-20261203T082014Z/replay-W4m/trajectories.jsonl.gz": "092ce549b85392269eb3ea18350282431cb7c48021ccc7f3b766c5439f50710c",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-r1b-mechanism-20261203T082014Z/replay-W4m/views.jsonl.gz": "17308d987009020c76b3529b4396d2125c3c14fdba07314ff635524ea000ec9b",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torfacet-short-observation-20261202T025659Z/W1-observations/coverage.json": "51707051e748577d0c9eb4eff0976bb36e4dbba41366672afea36f2419585c7f",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torfacet-short-observation-20261202T025659Z/W1-observations/windows.jsonl.gz": "6aacff07f7765e36fbf27a1eaae1ed37d957bf234a62f39738457e9bb39fb29a",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torfacet-short-observation-20261202T025659Z/data-W2/coverage.json": "fb0ae3be7a62546717e4f0c5d049e9ced2cc02acd99b37774509e611bda2fd0f",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torfacet-short-observation-20261202T025659Z/data-W2/windows.jsonl.gz": "37224bf283f69dba2d1556cf05b15b8e3c88ac766e7b1ae5289ee88c7ac8f1e9",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torfacet-short-observation-20261202T025659Z/data-W4m/coverage.json": "12ffeb14f74347df424f98da2855232b6ea194f29e45a6747d8636527e9f353a",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torfacet-short-observation-20261202T025659Z/data-W4m/windows.jsonl.gz": "476e3bb0d69663236c1b5fd917bdb50b03d3a0a82154f8de158afa6635e062c5"
+  },
+  "matched_prior_decisions": 11172,
+  "matched_prior_rows": 11175,
+  "original_E_view_rows_replayed": 7952,
+  "python": "3.11.15 | packaged by conda-forge | (main, Jun 11 2026, 03:34:02) [GCC 14.3.0]",
+  "source_sha256": "719147e4d633888bd1af1b8657bae0febd73ba63d7a8d077500e096e3783485a",
+  "started_utc": "2026-12-03T08:25:43.622886+00:00",
+  "status": "complete"
+}

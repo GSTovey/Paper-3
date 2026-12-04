@@ -1,0 +1,31 @@
+{
+  "argv": {
+    "earliest": "True",
+    "output": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/stage3-mechanism-earliest",
+    "run": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z",
+    "view_replay": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/stage1-W4m-views-earliest"
+  },
+  "auxiliary_seed": 20261203,
+  "files_sha256": {
+    "connection-support.csv": "7b57d929fd7ce034bce7f2af03e02d968ff24ebad4ba37b29d7f274687488a01",
+    "context-probes.csv": "8db507dc773038640f88fd881b6616335d110010a8923112abed34fa485b1f13",
+    "orientation-coverage.csv": "70274cac2fd25f92ed26da417f4d03abf3c82945885cbd718f55c5e68c3d6b5b",
+    "orientation-joint-support.csv": "7d0215e8f7ad12097a7b21f1225f5f218b8a2e0befa85a8209fa4b9675b2877f",
+    "size-probes.csv": "e07fe1fbea3a6e2f561623d20920cba0878a7a9634d85010eee68c84dadabf3c",
+    "support-probes.csv": "ef48766367eda8cf4a9b9b1f7cb6b8ba0f9217f80ea28f8f917a2dc0197809d5",
+    "view-organization.csv": "b6c840cce47013929d4dce7b6cc5f511d731c0da4255fcce9931620b42f65c73",
+    "view-pair-ordering.csv": "114f051d130547b40f8e6530866dcaaa7794f5e4d3c5c9488c9e5b9956ac8d04",
+    "view-support.csv": "dd6cfd8f498ffd5a10618850319e8e9aa6a6318d9c515827d74f1340afbc0147"
+  },
+  "finished_utc": "2026-12-03T09:35:40.293455+00:00",
+  "inputs_sha256": {
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/stage1-C1/observations.jsonl.gz": "0d4071a8aeda24d6b3c5e08d71e55b38648babeb24fedfd4c75c46d3ee90e6a8",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/stage1-W1/observations.jsonl.gz": "2ab410f846d53c0607db3f9578acfdd9291de54096eb8cd90dc7cd5af8d2810f",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/stage1-W2/observations.jsonl.gz": "245fc57e2b27ea62f073a1a37daa415e35576cff149dcbbdbb9442ad9fac28b5",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/stage1-W4m-views-earliest/views.jsonl.gz": "3037065a9952de948218a572de0c88882113074e950f9477c5ed973009bfeae6",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/stage1-W4m/observations.jsonl.gz": "8c7a06d27188ed289f32f3ec23b29e0db1605f7ae1955869d6ebbc4c50a7e9a7"
+  },
+  "source_sha256": "d2aa9280894e5b2889e508f159a60599430494d48c4c504530bd6db4fe1d0f11",
+  "started_utc": "2026-12-03T09:34:21.482440+00:00",
+  "status": "complete"
+}

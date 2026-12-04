@@ -6,6 +6,10 @@
 
 配套文件见 [单向单流旧稿](../../paper-writing/latex/history/single-flow-manuscript/main.tex)、[旧绘图与脚本](../../paper-writing/figures-drawing/history/)、[单向单流原型](../../code-results/code/history/single-flow-prototypes/) 和 [已结项运行](../../code-results/results/history/)。
 
+## 2026-12-03 · 固定时间窗阶段归档
+
+本轮将已结束的方案和执行报告移入各自的历史目录，原口径沿用各文档当时的定义。当前研究入口为[行为单元计划](../ideas/2026-12-03-torclue-behavior-unit-learning-plan.md)及[阶段综合总结](../summaries/2026-12-03-torclue-research-consolidation.md)。原始证据、运行路径和代码仍可通过原报告查阅。
+
 ## 已归档的研究证据
 
 | 研究路线 | 可保留的观察与适用边界 | 来源 |
@@ -41,7 +45,7 @@
 
 ## 文档目录
 
-### 构想与协议（35 份）
+### 构想与协议（46 份）
 
 | 日期 | 档案 | 用途标记 |
 | --- | --- | --- |
@@ -81,7 +85,19 @@
 | 2026-12-01 | [观测条件与 ToP 可识别性研究论证](../ideas/history/2026-12-01-paper3-observation-condition-reassessment.md) | 历史候选论证 |
 | 2026-12-01 | [A1 观测阶段依赖性验证](../ideas/history/2026-12-01-paper3-A1-stage-dependence-plan.md) | 已执行协议 |
 
-### 总结与证据（62 份）
+| 2026-12-01 | [Paper#3 方向 A · 候选方法冻结与机制验证](../ideas/history/2026-12-01-paper3-direction-A-mechanism-validation-plan.md) | 历史方案或规程 |
+| 2026-12-01 | [Paper#3 方向 A 延伸与技术研究策略调整](../ideas/history/2026-12-01-paper3-direction-A-methodology-design.md) | 历史方案或规程 |
+| 2026-12-01 | [Paper#3 方向 A · 结构化行为表示与条件判别原型开发](../ideas/history/2026-12-01-paper3-direction-A-prototype-plan.md) | 历史方案或规程 |
+| 2026-12-01 | [Paper#3 方向 A · 原型迭代与增强型行为表示](../ideas/history/2026-12-01-paper3-direction-A-prototype-refinement.md) | 历史方案或规程 |
+| 2026-12-01 | [Paper#3 · 证据驱动技术闭环验证协议](../ideas/history/2026-12-01-paper3-evidence-driven-closure-plan.md) | 历史方案或规程 |
+| 2026-12-01 | [Paper#3 · 统一技术框架构建](../ideas/history/2026-12-01-paper3-unified-technical-framework.md) | 历史方案或规程 |
+| 2026-12-02 | [TorClue 短时局部观察与识别改进计划](../ideas/history/2026-12-02-torclue-short-observation-refinement-plan.md) | 历史方案或规程 |
+| 2026-12-03 | [TorClue · 行为判别依据的稳定性与机制溯源计划](../ideas/history/2026-12-03-torclue-behavioral-evidence-stability-plan.md) | 历史方案或规程 |
+| 2026-12-03 | [TorClue · 强标识受限的行为表示学习计划](../ideas/history/2026-12-03-torclue-identifier-restricted-representation-plan.md) | 历史方案或规程 |
+| 2026-12-03 | [TorClue · R1b 溯源执行补充](../ideas/history/2026-12-03-torclue-r1b-mechanism-execution-addendum.md) | 历史方案或规程 |
+| 2026-12-03 | [TorClue 结构条件化行为证据学习计划](../ideas/history/2026-12-03-torclue-structure-conditioned-behavior-plan.md) | 历史方案或规程 |
+
+### 总结与证据（76 份）
 
 | 日期 | 档案 | 用途标记 |
 | --- | --- | --- |
@@ -147,3 +163,17 @@
 | 2026-12-01 | [A1 观测阶段依赖性执行报告](../summaries/history/2026-12-01-paper3-A1-stage-dependence-report.md) | `completed_evidence` |
 | 2026-12-01 | [A1 判别证据结项复盘](../summaries/history/2026-12-01-paper3-A1-discriminative-evidence-review.md) | `completed_evidence` |
 | 2026-12-01 | [ToP/Pure 通信连接组成核查](../summaries/history/2026-12-01-paper3-connection-composition-review.md) | `completed_evidence`，含 A1 结项 |
+| 2026-12-01 | [Paper#3 方向 A · 冻结候选的价值与 C1 机制验证](../summaries/history/2026-12-01-paper3-direction-A-mechanism-validation-report.md) | 历史实验与科学证据 |
+| 2026-12-01 | [Paper#3 方向 A · 增强型行为表示开发评价](../summaries/history/2026-12-01-paper3-direction-A-prototype-refinement-report.md) | 历史实验与科学证据 |
+| 2026-12-01 | [Paper#3 方向 A · 统一原型开发评价](../summaries/history/2026-12-01-paper3-direction-A-prototype-report.md) | 历史实验与科学证据 |
+| 2026-12-01 | [Paper#3 · 证据驱动技术闭环与论文定型](../summaries/history/2026-12-01-paper3-evidence-driven-closure-and-paper-positioning.md) | 历史实验与科学证据 |
+| 2026-12-01 | [Paper#3 阶段性研究总结：方法开发完成与正式主实验启动前基线](../summaries/history/2026-12-01-paper3-method-development-milestone.md) | 历史实验与科学证据 |
+| 2026-12-01 | [Paper#3 · 统一技术框架执行报告](../summaries/history/2026-12-01-paper3-unified-technical-framework-report.md) | 历史实验与科学证据 |
+| 2026-12-02 | [Paper#3 W4m TCP 横向对比结果](../summaries/history/2026-12-02-paper3-w4m-horizontal-comparison.md) | 历史实验与科学证据 |
+| 2026-12-02 | [TorClue 主方法收敛与论文实验总结](../summaries/history/2026-12-02-torclue-method-finalization-report.md) | 历史实验与科学证据 |
+| 2026-12-02 | [TorClue 短时局部观察与识别改进总结](../summaries/history/2026-12-02-torclue-short-observation-refinement-report.md) | 历史实验与科学证据 |
+| 2026-12-03 | [TorClue · 行为判别依据的稳定性与机制溯源](../summaries/history/2026-12-03-torclue-behavioral-evidence-stability-report.md) | 历史实验与科学证据 |
+| 2026-12-03 | [TorClue 最终科学对照实验](../summaries/history/2026-12-03-torclue-final-scientific-controls-report.md) | 历史实验与科学证据 |
+| 2026-12-03 | [TorClue · 强标识受限的行为表示学习](../summaries/history/2026-12-03-torclue-identifier-restricted-representation-report.md) | 历史实验与科学证据 |
+| 2026-12-03 | [TorClue · R1b 的形成机制与有效时间范围](../summaries/history/2026-12-03-torclue-r1b-mechanism-report.md) | 历史实验与科学证据 |
+| 2026-12-03 | [TorClue 结构条件化行为证据学习总结](../summaries/history/2026-12-03-torclue-structure-conditioned-behavior-report.md) | 历史实验与科学证据 |
