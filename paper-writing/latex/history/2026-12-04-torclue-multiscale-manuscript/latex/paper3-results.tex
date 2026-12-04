@@ -1,0 +1,230 @@
+\section{\paperheading{结果与分析}{Results and Analysis}}
+\label{sec:results}
+
+\subsection{\paperheading{起始监督下的跨阶段表现}{Overall Detection Performance}}
+\label{sec:overall-performance}
+
+\begin{zhblock}{res-overall}
+% @zh-begin:res-overall
+表~\ref{tab:overall} 汇报 10 秒跨阶段结果。起始测试中，若干统计对照已达到零 BER。TorClue 的优势出现在中、后段。在相同的 994 个目标窗口上，TorClue 的中段 BER 为 1.81\%，后段为 1.51\%。相对两个位置中 BER 最低的基线 YaTC，差值分别为 $-15.09$ 和 $-13.88$ 个百分点，站点聚类 95\% 区间分别为 $[-18.41,-11.85]$ 和 $[-16.83,-11.16]$。五种 TCP 承载的中段 BER 为 1.50\% 至 2.50\%。
+% @zh-end:res-overall
+\end{zhblock}
+
+% @zh-begin:res-overall-table
+% Source: paper3-torclue-finalization-20261202T074751Z/comparison/metrics.csv; budget=10, scope=eligible.
+\begin{table*}[!t]
+\caption{10 秒起始窗监督下的横向比较。每格为 Macro-F1 / BER / AUROC（\%），每个位置有 994 个窗口。}
+\label{tab:overall}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{14pt}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+方法 & E$\to$E & E$\to$M & E$\to$L \\
+\midrule
+LR 13D & 100.00 / 0.00 / 100.00 & 58.91 / 37.12 / 73.43 & 76.95 / 22.74 / 86.83 \\
+LightGBM 13D & 100.00 / 0.00 / 100.00 & 33.56 / 49.90 / 50.10 & 33.33 / 50.00 / 50.00 \\
+LightGBM 27D & 100.00 / 0.00 / 100.00 & 33.56 / 49.90 / 61.85 & 33.33 / 50.00 / 62.04 \\
+NestTor & 100.00 / 0.00 / 100.00 & 34.30 / 49.80 / 50.20 & 33.60 / 50.20 / 49.80 \\
+ET-BERT & 49.26 / 46.48 / 50.22 & 48.59 / 45.77 / 48.86 & 44.35 / 50.10 / 44.65 \\
+TrafficFormer & 51.14 / 46.88 / 51.65 & 42.10 / 56.94 / 33.28 & 39.07 / 59.76 / 31.15 \\
+YaTC & 66.72 / 32.90 / 76.10 & 82.93 / 16.90 / 91.16 & 84.48 / 15.39 / 90.81 \\
+NetMamba & 67.12 / 32.49 / 75.69 & 81.23 / 18.41 / 81.01 & 84.13 / 15.59 / 83.73 \\
+TFE-GNN & 98.99 / 1.01 / 99.83 & 47.07 / 43.66 / 90.51 & 46.65 / 43.96 / 87.25 \\
+\textbf{TorClue} & \textbf{99.60 / 0.40 / 100.00} & \textbf{98.19 / 1.81 / 99.80} & \textbf{98.49 / 1.51 / 99.94} \\
+\bottomrule
+\end{tabular}
+\end{table*}
+% @zh-end:res-overall-table
+
+\begin{zhblock}{res-stage}
+% @zh-begin:res-stage
+源阈值在部分对照上难以迁移到后续阶段。例如，TFE-GNN 的中段 AUROC 为 90.51\%，在固定源阈值下的召回率为 14.49\%。原 27 维线性方法的中段误报率为 49.09\%，数值分解显示间隔统计对 Pure 分数上移的贡献最大。TorClue 把该误报率降至 1.61\%，且保留 97.99\% 召回。排序和固定工作点的判决需要分别评价。
+% @zh-end:res-stage
+\end{zhblock}
+
+\subsection{\paperheading{有限时长的局部识别}{Recognition under Limited Observations}}
+\label{sec:local-results}
+
+\begin{zhblock}{res-short}
+% @zh-begin:res-short
+沿用同一 10 秒起始源窗时，2 秒和 5 秒中、后段的最低 BER 均来自 TorClue（表~\ref{tab:short}）。5 秒中段的 BER 为 12.68\%，比 LR 13D 低 16.40 个百分点，配对 95\% 区间为 $[-19.88,-12.93]$。从 13、24、43 秒开始的 5 秒窗各有 991 至 993 个可评分窗口，BER 为 10.20\% 至 11.19\%。
+% @zh-end:res-short
+\end{zhblock}
+
+% @zh-begin:res-short-table
+% Source: paper3-torclue-finalization-20261202T074751Z/comparison/metrics.csv; scope=eligible.
+\begin{table}[!t]
+\caption{固定 10 秒源窗时各方法的短窗 BER（\%）}
+\label{tab:short}
+\centering
+\footnotesize
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{2 秒} & \multicolumn{2}{c}{5 秒} \\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+方法 & M & L & M & L \\
+\midrule
+LR 13D & 40.97 & 35.69 & 29.07 & 30.92 \\
+LightGBM 13D & 50.00 & 50.00 & 49.90 & 50.00 \\
+LightGBM 27D & 50.00 & 50.00 & 49.90 & 50.00 \\
+NestTor & 49.71 & 49.86 & 49.80 & 50.10 \\
+ET-BERT & 46.38 & 53.72 & 45.77 & 50.82 \\
+TrafficFormer & 52.70 & 55.82 & 57.65 & 59.31 \\
+YaTC & 42.72 & 43.57 & 36.82 & 37.13 \\
+NetMamba & 50.65 & 50.28 & 44.27 & 43.97 \\
+TFE-GNN & 47.14 & 46.50 & 45.47 & 45.66 \\
+\textbf{TorClue} & \textbf{32.02} & \textbf{30.88} & \textbf{12.68} & \textbf{11.09} \\
+\midrule
+窗口数 & 656 & 646 & 994 & 993 \\
+\bottomrule
+\end{tabular}
+\end{table}
+% @zh-end:res-short-table
+
+\begin{zhblock}{res-budget}
+% @zh-begin:res-budget
+图~\ref{fig:observation-budget} 使用固定模型与固定工作点。中段从 2 秒增至 5 秒时，可评分覆盖率从 66.00\% 升至 100\%，召回率从 36.29\% 升至 75.45\%。中段 6 秒和 8 秒的 BER 分别为 7.24\% 和 2.41\%，后段为 7.95\% 和 2.31\%。在每种时长均可评分的同一批中段窗口上，5、6、8、10 秒的 BER 依次为 10.47\%、5.90\%、2.08\% 和 1.98\%。8 秒相对 5 秒的差为 $-8.39$ 个百分点，95\% 区间为 $[-10.64,-6.19]$。
+% @zh-end:res-budget
+\end{zhblock}
+
+% @zh-begin:fig-observation-budget
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{../figures-drawing/torclue-observation-budget.pdf}
+\caption{W4m 中、后段的观测时长、识别性能与可评分覆盖。实线使用各时长全部可评分窗口。虚线使用五种时长均可评分的共同窗口，中段 656 个，后段 646 个。每个起点有 994 个候选窗口。}
+\label{fig:observation-budget}
+\end{figure*}
+% @zh-end:fig-observation-budget
+
+\begin{zhblock}{res-false-negatives}
+% @zh-begin:res-false-negatives
+5 秒中段有 122 个 ToP 漏报和 4 个 Pure 误报。漏报窗口的有载荷连接数中位数为 1，正确识别的 ToP 为 2。上行有效间隔中位数分别为 0 和 1。延长同次访问到 10 秒后，113 个原漏报转为正确判决。对这 122 个原漏报，中段连接数分量和可用性分量的 logit 增量均值分别为 3.12 和 1.07，间隔分量增量为 0.45。在相同访问上，5 秒 AUROC 为 92.60\%，10 秒为 99.80\%。即使逐测试折用目标标签事后选出最小 BER 的阈值，5 秒 BER 仍为 10.97\%。结果指向短窗内当前表示可利用的证据较少，以及源阈值带来的小部分附加误差。
+% @zh-end:res-false-negatives
+\end{zhblock}
+
+\begin{zhblock}{res-source-coverage}
+% @zh-begin:res-source-coverage
+训练观察范围也影响短窗结果。在 5 秒中段，10 秒起始源、5 秒起始源和训练站点的 5 秒 E/M/L 多起点源，对应 TorClue BER 为 12.68\%、34.61\% 和 13.88\%。同样采用 2 秒起始源时，TorClue 中段 BER 为 42.31\%，LightGBM 27D 为 33.08\%。因此，推理时实际需要的窗口时长与训练阶段需要覆盖的行为范围须分别说明。
+% @zh-end:res-source-coverage
+\end{zhblock}
+
+\subsection{\paperheading{哪些行为改变了判别方向}{Behavioral Evidence Analysis}}
+\label{sec:evidence-analysis}
+% Report matched workload and configuration effects and their observed provenance.
+
+\begin{zhblock}{res-evidence-coverage}
+% @zh-begin:res-evidence-coverage
+证据矩阵涵盖 43 种实采条件。39 个行为量包括访问时长、连接与事件计数、方向内时序和长度统计、窗口内分布及连接间的分配。共有 1{,}494 个单元可由配对访问估计，另有 183 个缺少该项观测。在两侧都有可比样本的 1{,}187 项条件对照中，有 251 项的配对胜率跨过 $0.5$，其中 115 项两侧的置信区间也分别落在 $0.5$ 的两边。其中多项比较涉及同一次访问，同一方向上前、后半窗的事件比例也互为补数。连接组成和代理填充提供了两组可以追溯来源的反转实例。
+% @zh-end:res-evidence-coverage
+\end{zhblock}
+
+\begin{zhblock}{res-connection}
+% @zh-begin:res-connection
+有载荷的外层 TCP 连接数在单文档任务中常常相同。W1 的 1{,}267 对访问中有 634 对计数相等，ToP 的配对胜率为 59.19\%。W2 有 296 对满足 TCP 条件，ToP 更多、相等、Pure 更多的对数分别为 3、15、278。W4m 的 497 对分别为 481、9、7。为检验反转是否来自站点或承载构成，取两个负载共有的 42 个地区、承载与注册域组合，覆盖 21 个注册域。各组合等权后，ToP 的胜率在 W2 为 3.57\%，在 W4m 为 96.43\%。两类任务分批采集，匹配消除了这些组合占比的差异，负载和采集批次的各自作用仍无法分开估计。
+% @zh-end:res-connection
+\end{zhblock}
+
+\begin{zhblock}{res-paths}
+% @zh-begin:res-paths
+四个位置的记录把计数差异对应到具体连接。在持续交互任务的 497 对 TCP 访问中，Pure 和 ToP 各有 486 次访问的全部请求复用了同一应用侧套接字。Pure 的外层连接大多也被复用，ToP 的多条外层连接则可追踪到不同的 Tor 接入端点。两类访问在应用侧的复用情况相近，差异出现在代理外层。逐连接记录能确认接入端点，具体网页请求在这些 Tor 连接之间如何分配仍缺少逐请求标注。Hysteria~2 的观测粒度又不同，在中、后段的 90 个基础配置类别对中，两侧每窗都只有一个可见 UDP 会话。
+% @zh-end:res-paths
+\end{zhblock}
+
+\begin{zhblock}{res-padding}
+% @zh-begin:res-padding
+在同一单文档任务中，关闭 AnyTLS 写入填充使 Pure 的上行相对短载荷占比平均增加 25.52 个百分点，ToP 增加 5.04 个百分点。360 个匹配块的 ToP 配对胜率由 97.22\% 降至 24.44\%，差值 95\% 区间为 $[-79.17,-66.39]$ 个百分点。同组两侧的上行总字节数仍有稳定的 ToP/Pure 区分，说明代理配置主要改变了其中一类证据。
+% @zh-end:res-padding
+\end{zhblock}
+
+\subsection{\paperheading{多尺度视图与尺度表示的消融}{Ablation Study}}
+\label{sec:ablation}
+
+\begin{zhblock}{res-ablation}
+% @zh-begin:res-ablation
+A0 使用原 27 维表示和单个 E 窗。A1 加入多尺度视图。A2 在 A1 上改用通信速率，A3 单独改用相对间隔。A4 同时使用速率和相对间隔，A5 再对间隔统计施加连续支持度衰减，即完整 TorClue。A3 和 A4 在无间隔时仍关闭对应坐标。A1 至 A5 使用相同的源视图、权重规则和线性分类器，各自只用源验证选阈值。
+% @zh-end:res-ablation
+\end{zhblock}
+
+% @zh-begin:res-ablation-table
+% Source: code-results/results/ablation/paper3-torclue-finalization-20261202T074751Z/metrics.csv.
+\begin{table}[!t]
+\caption{W4m 同队列模块消融的 BER（\%）}
+\label{tab:ablation}
+\centering
+\footnotesize
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{5 秒} & \multicolumn{2}{c}{10 秒} \\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+版本 & M & L & M & L \\
+\midrule
+A0 & 24.04 & 25.28 & 26.36 & 10.56 \\
+A1 & 11.77 & 11.19 & 6.34 & 1.91 \\
+A2 & 12.78 & 11.89 & 1.61 & 1.61 \\
+A3 & 12.27 & 12.19 & 6.34 & 2.31 \\
+A4 & 13.48 & 12.70 & 1.61 & 1.51 \\
+\textbf{A5} & \textbf{12.68} & \textbf{11.09} & \textbf{1.81} & \textbf{1.51} \\
+\bottomrule
+\end{tabular}
+\end{table}
+% @zh-end:res-ablation-table
+
+\begin{zhblock}{res-ablation-decisions}
+% @zh-begin:res-ablation-decisions
+多尺度视图贡献了大部分改进。10 秒中段 A0 到 A1 的 BER 降低 20.02 个百分点，95\% 区间为 $[-24.60,-15.26]$。A1 到 A2 再降低 4.73 个百分点，显示速率替换改善了 10 秒中段的原工作点，5 秒上未观察到同样的 BER 优势。A3 与 A4 的配对对照同样支持 10 秒中段的速率收益。A4 到 A5 时，5 秒中、后段 BER 分别降低 0.80 和 1.61 个百分点，10 秒点值差异在 0.20 个百分点内。A1 的 5 秒中段 BER 为 11.77\%，A5 的误报率由 A1 的 3.02\% 降至 0.80\%，召回从 79.48\% 降至 75.45\%。各模块的收益依赖观测时长和所关注的错误类型。
+% @zh-end:res-ablation-decisions
+\end{zhblock}
+
+\subsection{\paperheading{单窗口计算开销}{Computational Efficiency}}
+\label{sec:efficiency}
+
+\begin{zhblock}{res-efficiency}
+% @zh-begin:res-efficiency
+十种方法各在同一批 64 个 5 秒窗口上进行单窗口计时，中、后段各 32 个，预热后重复三次（表~\ref{tab:efficiency}）。CPU 路径用单线程 Xeon Gold 6330，从已解码事件及方法所需的帧长、标记开始。GPU 路径用 RTX 4090，从清理后的逐流字节开始。四个预训练骨干的评分开销包括各自的输入转换、骨干推理与窗口读出。TFE-GNN 的输入构造计入未缓存的图构建。计时从各自输入开始，观察等待和 PCAP 解码在计时之外。
+%
+TorClue 的特征构造中位数为 1.184 ms，线性评分为 0.150 ms，合计中位数为 1.335 ms，每折读出和工作点用约 2.04 kB 的 JSON 存储。LR 13D 和两个 LightGBM 的 CPU 中位耗时更短。模型大小按各实现的保存格式计量，预训练方法包含公开骨干和窗口读出。
+% @zh-end:res-efficiency
+\end{zhblock}
+
+% @zh-begin:res-efficiency-table
+% Source: paper3-torclue-finalization-20261202T074751Z/efficiency/metrics.csv.
+\begin{table}[!t]
+\caption{相同 5 秒目标窗口的计算开销（ms）。输入与评分列为 P50，大小为折内产物中位数。}
+\label{tab:efficiency}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+方法 & 设备 & 输入 & 评分 & 合计 P50 & 合计 P95 & 大小 \\
+\midrule
+LR 13D & CPU & 0.137 & 0.099 & 0.238 & 0.276 & 1.07 kB \\
+LightGBM 13D & CPU & 0.142 & 0.095 & 0.238 & 0.276 & 65.04 kB \\
+LightGBM 27D & CPU & 1.044 & 0.123 & 1.168 & 1.338 & 66.15 kB \\
+NestTor & CPU & 3.834 & 3.164 & 7.033 & 10.305 & 250.85 kB \\
+ET-BERT & GPU & 0.012 & 7.760 & 7.772 & 8.121 & 715.56 MB \\
+TrafficFormer & GPU & 0.012 & 8.388 & 8.400 & 8.922 & 715.56 MB \\
+YaTC & GPU & 0.013 & 9.361 & 9.374 & 10.096 & 27.04 MB \\
+NetMamba & GPU & 0.012 & 2.764 & 2.777 & 2.856 & 26.19 MB \\
+TFE-GNN & GPU & 40.304 & 11.188 & 50.914 & 109.323 & 177.41 MB \\
+\textbf{TorClue} & CPU & 1.184 & 0.150 & 1.335 & 1.566 & 2.04 kB \\
+\bottomrule
+\end{tabular}
+\end{table}
+% @zh-end:res-efficiency-table
+
+\subsection{\paperheading{观测范围与适用条件}{Discussion}}
+\label{sec:discussion}
+
+\begin{zhblock}{res-discussion}
+% @zh-begin:res-discussion
+局部观测的迁移表现随负载和承载改变。W2 的 5 秒起始窗模型迁移到 W4m 时，中段 BER 为 48.59\%。同预算的 W4m 模型迁往 W2 起始窗，BER 为 48.61\%。W4m 的 Hysteria~2 扩展中，5 秒 M/L 的 BER 为 48.39\% 和 49.98\%，两处均有 189/198 个可评分窗口。自然结束核查中，W1 和 W2 分别有 1{,}116 和 145 次不足 10 秒的 Pure 访问符合结束条件。自然结束短窗缺少对应的 ToP 样本，现有结果只能估计该范围内的负类误报。
+% @zh-end:res-discussion
+\end{zhblock}
+
+\begin{zhblock}{res-validity}
+% @zh-begin:res-validity
+本文的主要识别结果来自按站点留出的开发队列。独立批次验证仍缺少符合相同任务和局部窗口核验条件并且具备使用授权的未见队列。实际观察还需给定属于同一访问的外层连接集合，本文从已登记的访问范围执行局部评分。
+% @zh-end:res-validity
+\end{zhblock}

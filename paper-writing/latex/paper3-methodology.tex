@@ -1,122 +1,114 @@
-\section{\paperheading{方法}{Methodology}}
-\label{sec:methodology}
+\section{Methodology}
+\label{sec:method}
 
-\subsection{\paperheading{问题定义}{Problem Formulation}}
-\label{sec:problem-formulation}
-% Define the binary label, client-side bidirectional outer events, and visit/window bounds.
+\subsection{Problem Formulation}
+\label{sec:formulation}
+We consider an observer of the client-to-proxy path for a visit whose encrypted proxy carrier is known. The observer is given the visit's observation scope, which may contain multiple outer TCP connections. Time zero is the first verified client SYN without ACK at the known proxy endpoint. Let $Y=1$ denote Tor-over-Proxy (ToP) and $Y=0$ denote Pure Proxy (Pure). For a budget $T$, the task is to output ToP, Pure, or an unresolved result $\bot$, together with the observation time of any decision.
 
-\begin{zhblock}{method-observation}
-% @zh-begin:method-observation
-观察点位于客户端通往代理服务器的链路。设 $X_{a,T}$ 为从观察时刻 $a$ 开始、时长为 $T$ 的双向外层事件集合，只包含半开区间 $[a,a+T)$ 内的事件。ToP 访问中，Tor 客户端通过代理连接 Tor 接入节点，记为 $y=1$。Pure 访问直接通过同一承载的代理请求目标，记为 $y=0$。数据采集用任务身份和窗内活动核验标签。分类器接收给定观察范围与其所属的外层连接集合，并为整个窗口输出一个分数。
-% @zh-end:method-observation
-\end{zhblock}
+The observer orders outer payload events $e_i=(t_i,d_i,\ell_i)$ by capture time and then by frame order. Direction $d_i$ is uplink ($\uparrow$) or downlink ($\downarrow$), and $\ell_i>0$ counts the TCP sequence bytes newly seen within the observation in the corresponding connection and direction. Frames that contribute zero new payload leave the event sequence unchanged. Connection membership and capture order organize the events. The readouts receive quantized directional relations. We use $[0,T)$ for the timed prefix and allow a local confirmation at time $T$. A prefix at a confirmation frame includes that frame and uses frame order within timestamp ties.
 
-\begin{zhblock}{method-events}
-% @zh-begin:method-events
-每个有载荷的外层事件记为 $(t_i,d_i,\ell_i,k_i)$，依次表示相对观测起点的时间、相对客户端的方向、新增有效载荷字节数和可见连接标识。TCP 在窗内按连接和方向检查序列号区间，扣除窗内已见载荷。UDP 按外层数据报记录载荷，连接标识对应可见的 UDP 会话。时间戳相同的事件按捕获帧序排列。观察时长、事件和可见传输类型均可在关窗后从该观测得到。
-% @zh-end:method-events
-\end{zhblock}
+\subsection{Framework Overview}
+\label{sec:overview}
+TorClue, shown in Fig.~\ref{fig:pipeline}, applies the same identifier-restricted representation to two event supports. The global branch summarizes the observed visit prefix. The local branch retains the two relations observed in a complete pair of exchanges on one connection. The decision module can use local confirmation for an early ToP decision and reads the global evidence at the timer. We can then measure both how well each available item separates the two classes and which decisions change when the items are combined on the same visits.
 
-\subsection{\paperheading{从行为对照到访问评分}{Framework Overview}}
-\label{sec:framework-overview}
-% Connect evidence analysis, feature encoding, and scoring at the observation unit.
-
-\begin{zhblock}{method-overview}
-% @zh-begin:method-overview
-图~\ref{fig:torclue-framework} 对应两条流程。配对行为分析用客户端本地代理入口、客户端外层、代理服务器入站和出站的记录解释判别方向，为表示设计提供依据。TorClue 训练时由源窗构造多个局部视图，使用同一个编码器和分类器。推理时，编码器把一次客户端外层观测汇总为尺度相关向量，分类器依据源验证选定的阈值输出 ToP 或 Pure。
-% @zh-end:method-overview
-\end{zhblock}
-
-% @zh-begin:fig-framework
-\begin{figure}[!t]
+\begin{figure*}[t]
 \centering
-\vspace*{23mm}
-\caption{TorClue 的训练与局部观测推理框架。}
-\label{fig:torclue-framework}
+\includegraphics[width=\textwidth]{../hand-drawn/torclue-pipeline.pdf}
+\caption{The TorClue framework. One restricted representation is applied to the timed global prefix and to each of two confirmed local units. The same-frame variant checks the global prefix at the local confirmation frame. Visits without an early exit wait for the timer readout.}
+\label{fig:pipeline}
+\end{figure*}
+
+\subsection{Identifier-Restricted Behavioral Representation}
+\label{sec:representation}
+Let $S$ be a selected set of observed events. Write $B_d(S)$ for its total new payload bytes in direction $d$, $N_d(S)$ for the number of events in that direction, and $\bar\ell_d=B_d/N_d$. If both directions are present, we retain the uplink share of the two directional means and encode it in eight equal-width bins:
+\begin{equation}
+\begin{aligned}
+ p(S)&=\frac{\bar\ell_\uparrow}{\bar\ell_\uparrow+\bar\ell_\downarrow}
+ =\frac{B_\uparrow N_\downarrow}
+ {B_\uparrow N_\downarrow+B_\downarrow N_\uparrow},\\
+ z(S)&=Q(p(S)),\quad Q(p)=\min\{7,\lfloor 8p\rfloor\}.
+\end{aligned}
+\label{eq:bin}
+\end{equation}
+An observation with a missing direction has no code. Byte totals, event counts, absolute sizes, endpoint identifiers, connection counts, timing measurements, and availability indicators are excluded from the classifier inputs. Timestamps and direction changes determine the observation support and when the resulting code can be read.
+
+The code is invariant to multiplying every length in $S$ by the same positive constant. Each directional mean is also invariant to repeating the entire set of its events an equal number of times, since the corresponding $B_d$ and $N_d$ change by the same factor. This property holds for a fixed support. A change to direction order, deduplication, or segmentation can change the selected support or the directional means. If the two directions instead scale by $a$ and $b$, respectively, then the share becomes $ap/(ap+b(1-p))$, and the code is retained only if that value stays in its original bin. A split that increases $N_d$ at fixed $B_d$ can change the code as well.
+
+The information in a tuple depends on its coordinates jointly. Let $p_B=B_\uparrow/(B_\uparrow+B_\downarrow)$ be the directional byte share. The two exact proportions satisfy
+\begin{equation}
+ \operatorname{logit}(p_B)-\operatorname{logit}(p(S))
+ =\log\frac{N_\uparrow}{N_\downarrow}.
+\label{eq:recovery}
+\end{equation}
+Quantizing both proportions still constrains the count ratio to a range. TorClue uses the mean-length share alone on each selected support, and we measure its residual association with carrier and scale separately.
+
+\subsection{Multi-Granularity Behavioral Evidence}
+\label{sec:evidence}
+\subsubsection{Global prefix}
+Let $S_G(T)=\{e_i:0\le t_i<T\}$ include payload events from all outer connections in the visit. With both directions present and observation through $T$, $z_G(T)=z(S_G(T))$ and the frozen global readout (R1b) is
+\begin{equation}
+ G_T=\mathbf{1}[z_G(T)\ge3]
+     =\mathbf{1}\!\left[\frac{\bar\ell_\uparrow}{\bar\ell_\downarrow}\ge0.6\right].
+\label{eq:global}
+\end{equation}
+The second expression follows from $p\ge 3/8$. The result is $\bot$ if the prefix is truncated before $T$ or has no code.
+
+\subsubsection{Confirmed local units}
+Within each connection, a direction run is a maximal sequence of consecutive payload events with the same direction. A run closes when the connection's next opposite-direction payload is observed. We skip the initially observed run because its starting boundary is unverified in the payload sequence. Two adjacent closed runs form a bidirectional unit. Its confirmation frame is the first event in the run following the second closed run. That frame lies outside the unit being confirmed.
+
+The first completed unit across the visit locks its connection and leading direction. We then wait for the next nonoverlapping unit on that connection, keeping the first lock even if another connection later completes two units. With runs $b_1,b_2,\ldots$ on the selected connection, $U_1=(b_2,b_3)$ and $U_2=(b_4,b_5)$. The first frames of $b_4$ and $b_6$ confirm the respective units. Thus the first confirmation frame can contribute to $U_2$, and the second is outside both units (Fig.~\ref{fig:units}). Let $\tau_L$ be the time of the second confirmation frame. When both units are available, the local code and positive indication are
+\begin{equation}
+ z_L=\min\{z(U_1),z(U_2)\},\qquad L=\mathbf{1}[z_L=0].
+\label{eq:local}
+\end{equation}
+A positive indication requires $p(U_j)<1/8$ in at least one unit, equivalently $\bar\ell_{j,\uparrow}/\bar\ell_{j,\downarrow}<1/7$. The global mean pools each direction in proportion to its event counts. Even pooling just the two units can hide their minimum. For example, with equal per-direction counts across units, mean pairs $(1,8),(7,8)$ and $(4,8),(4,8)$ both yield a pooled share of $1/3$, while the respective minimum bins are 0 and 2.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{../hand-drawn/torclue-evidence-construction.pdf}
+\caption{Evidence construction on a schematic sequence. The first connection to confirm $U_1$ supplies both units. The shaded timed prefix includes all observed connections. The first frame of $b_6$ confirms $U_2$ and is included in the same-frame global prefix.}
+\label{fig:units}
 \end{figure}
-% @zh-end:fig-framework
 
-\subsection{\paperheading{行为差异的配对估计}{Conditional Evidence Modeling}}
-\label{sec:conditional-evidence}
-% Define the condition and support of each evidence cell, paired effects, and provenance.
+\subsection{Evidence-to-Decision Modeling}
+\label{sec:decision}
+Let $A_T=\{X:\tau_L(X)\le T,\,L(X)=1\}$, with unconfirmed visits outside this set. The basic joint rule outputs ToP at $\tau_L$ for visits in $A_T$. For all remaining visits it takes the timed readout $G_T$ and preserves $\bot$ where that evidence is unavailable. A confirmed local code with $L=0$ allows the standalone local readout to predict Pure. In the joint rule it leaves the visit eligible for a timed decision. Decisions of the joint rule are irrevocable.
 
-\begin{zhblock}{method-paired-effect}
-% @zh-begin:method-paired-effect
-对承载、任务、观测范围和配置所确定的条件 $c$，设行为量 $f$ 在 $n$ 对访问的两侧均可计算。第 $j$ 对的差为 $\delta_j=f(x_j^+)-f(x_j^-)$，其中 $+$ 和 $-$ 分别表示 ToP 与 Pure。记 $n_+$ 和 $n_0$ 为差值严格为正和等于零的对数。ToP 的配对胜率及其带方向的表示为
+The same-frame confirmation variant requires $G^*(\tau_L)=1$ at the local confirmation, with $G^*$ applying the frozen global threshold to all outer payload events through the confirming frame. Its early set is $A_T\cap\{G^*(\tau_L)=1\}$. This condition is checked once. Failure to confirm routes the visit to the timer. Algorithm~\ref{alg:torclue} gives the complete path. Source-calibrated experiments can use a separate terminal threshold for each readout, as detailed in Section~\ref{sec:protocol}.
+
+\begin{algorithm}[t]
+\caption{TorClue evidence readout}
+\label{alg:torclue}
+\footnotesize
+\begin{algorithmic}[1]
+\REQUIRE Ordered visit events, budget $T$, policy (basic or same-frame)
+\ENSURE Label and observation time, or $\bot$
+\STATE Track directional totals and complete units by connection.
+\STATE At the first unit confirmation, lock its connection and direction.
+\IF{the locked connection confirms $U_2$ by $T$}
+  \STATE Compute $z_L$ from $U_1,U_2$.
+  \IF{the policy is same-frame}
+    \STATE Compute $G^*(\tau_L)$ through the confirming frame.
+  \ENDIF
+  \IF{$z_L=0$ and either basic policy or $G^*(\tau_L)=1$}
+    \RETURN $(1,\tau_L)$
+  \ENDIF
+\ENDIF
+\IF{the timed prefix is available and bidirectional}
+  \RETURN $(G_T,T)$
+\ENDIF
+\RETURN $\bot$
+\end{algorithmic}
+\end{algorithm}
+
+Holding the terminal rule fixed, the change in positive decisions is confined to $A_T\cap\{G_T\ne1\}$. The changes in recall and false-positive rate, both on full class denominators, are
+\begin{align}
+ \Delta\mathrm{TPR}(T)&=P(A_T,G_T\ne1\mid Y=1),\label{eq:recall-gain}\\
+ \Delta\mathrm{FPR}(T)&=P(A_T,G_T\ne1\mid Y=0).\label{eq:fpr-gain}
+\end{align}
+The increase in mean correct coverage is half the new ToP recall minus half the share of Pure visits in $A_T$ that the timer would have decided correctly:
 \begin{equation}
-  \widehat{\theta}_{cf}=\frac{n_+ + n_0/2}{n},
-  \qquad D_{cf}=2\widehat{\theta}_{cf}-1 .
-  \label{eq:evidence}
+ \Delta C(T)=\frac{\Delta\mathrm{TPR}(T)-P(A_T,G_T=0\mid Y=0)}{2}.
+\label{eq:coverage-gain}
 \end{equation}
-$D_{cf}$ 为正表示较大的 $f$ 值偏向 ToP，为负则偏向 Pure。每个单元同时记录胜、平、负的对数、候选对数、有效对数和实际注册域数。这样，当胜率接近一半时，仍能区分普遍同值与两种顺序各占一半的情形。没有有效对的单元保留为空。
-% @zh-end:method-paired-effect
-\end{zhblock}
-
-\begin{zhblock}{method-common-support}
-% @zh-begin:method-common-support
-比较两个时段时，在同一批访问上改变窗口位置。比较代理配置时，按地区、计划站点、实际注册域、轮次和接续采集身份对齐两种配置下的类别对。不同负载来自不同批次，先在两边共同覆盖的地区、承载和实际注册域组合内估计胜率，再对这些组合等权平均。置信区间由实际注册域聚类自举得到，同一次重采样对比较两侧使用同一组域，取 2{,}000 次重采样的百分位数。两侧胜率分居 $0.5$ 两边时记为方向翻转，并另行标记两侧 95\% 区间均支持各自方向的情形。
-% @zh-end:method-common-support
-\end{zhblock}
-
-\subsection{\paperheading{观测尺度相关的行为表示}{Observation-scale Behavioral Representation}}
-\label{sec:behavioral-representation}
-% Specify the 13 base statistics, 6 directional availability indicators, and 8 marginals.
-
-\begin{zhblock}{method-base}
-% @zh-begin:method-base
-给定方向 $d$ 的载荷字节数 $B_d$、事件数 $N_d$ 和以秒计的观测时长 $T$，TorClue 用 $\log(1+B_d/T)$ 和 $\log(1+N_d/T)$ 表示两个方向的通信速率。它还保留全窗有载荷连接数 $C$ 的 $\log(1+C)$，以及各方向 $\log(1+\ell_i)$ 的均值和总体标准差。相邻间隔 $\Delta t_{d,i}$ 只取自同一连接、同一方向的窗内事件，并在与 $T$ 相同的单位下转换为
-\begin{equation}
-  g_{d,i}=\log\!\left(1+\Delta t_{d,i}N_d/T\right).
-  \label{eq:relative-gap}
-\end{equation}
-各方向分别取 $g_{d,i}$ 的均值和总体标准差。两组速率、连接计数、载荷和间隔统计共组成 13 个基础坐标。无数据的均值和标准差在计算阶段取零。
-% @zh-end:method-base
-\end{zhblock}
-
-\begin{zhblock}{method-marginals}
-% @zh-begin:method-marginals
-额外的八个特征描述事件集中在哪个时段、长度偏向哪一侧。对有事件的方向 $d$，以 $T/2$ 为界，统计落在观察前半段与后半段的事件比例，记为 $\mathbf p_d^t$。再以该方向在本次观察中的平均载荷长度为界，统计长度小于均值和大于等于均值的比例，记为 $\mathbf p_d^\ell$。每个方向有四个比例。各比例均以该方向的事件数为分母。即使一次访问只有几个上行事件，它们的分布也可以与密集的下行事件分别计算。
-% @zh-end:method-marginals
-\end{zhblock}
-
-\begin{zhblock}{method-support}
-% @zh-begin:method-support
-另设六个二值指示量 $\mathbf m$。对每个方向分别记录是否至少有一个事件、是否至少有四个事件、是否在至少四个事件中观察到两条或更多连接。将两个方向的相对分布和基础统计拼接为
-\begin{equation}
-  \Phi(x)=[\,\phi_{13}(x),\,\mathbf m(x),\,\mathbf p^t(x),\,\mathbf p^\ell(x)\,]
-  \in\mathbb R^{27}.
-  \label{eq:encoding}
-\end{equation}
-令 $a_j$ 为坐标 $j$ 的支持权重。若方向 $d$ 有 $m_d$ 个有效间隔，两项间隔统计均使用 $a_j=m_d/(m_d+2)$。方向边际在无事件时取 $a_j=0$，其余可用坐标取 1。源训练折以访问权重乘 $a_j$ 估计各坐标的均值 $\mu_j$ 和尺度 $\sigma_j$，零方差坐标的尺度取 1。分类器使用 $z_j=a_j(\Phi_j-\mu_j)/\sigma_j$。因此，缺少有效间隔时该方向的间隔分量对分数贡献为零。
-% @zh-end:method-support
-\end{zhblock}
-
-\subsection{\paperheading{多尺度局部视图学习}{Multi-scale Local View Learning}}
-\label{sec:local-view-learning}
-
-\begin{zhblock}{method-view-learning}
-% @zh-begin:method-view-learning
-每次源访问给定一个可监督窗口。核心实验的源窗是外层起点后的 10 秒。训练使用完整源窗，并从其中构造时长为 1、2 和 5 秒的视图。每个较短时长使用起点为 0 的视图，另分别使用起点 $\{1,3,5,7,9\}$、$\{2,4,6,8\}$ 和 $\{2.5,5\}$ 秒的视图。所有视图都位于源窗内，沿用其源访问的 ToP/Pure 标签。每次访问总权重为 1，先由可用时长均分，再由同一时长的可用起点均分。模型用这组权重拟合特征变换与分类器，源验证沿用相同取窗与权重规则。
-% @zh-end:method-view-learning
-\end{zhblock}
-
-\subsection{\paperheading{分类与局部推理}{Classification}}
-\label{sec:conditional-classification}
-% Specify training-side transforms, L2 interactions, observable conditions, and scoring.
-
-\begin{zhblock}{method-score}
-% @zh-begin:method-score
-核心 TCP 实验只用起始源窗。可见传输类型在源侧恒定，派生视图的相对起点也未作为条件列。这五折实际使用同一个形式的共享线性读出
-\begin{equation}
- s(X_{a,T})=b+\boldsymbol\beta^\top\mathbf z .
- \label{eq:score}
-\end{equation}
-每折在源训练站点上最小化加权二元逻辑损失，对斜率施加系数为 1 的 $L_2$ 惩罚。验证只用源验证站点，按加权 BER 最小选择阈值 $\tau$，并将平局裁决为最接近零的阈值。
-% @zh-end:method-score
-\end{zhblock}
-
-\begin{zhblock}{method-inference}
-% @zh-begin:method-inference
-当 $s(X_{a,T})\geq\tau$ 时判为 ToP。推理只需当前窗口的事件和时长。训练中的起始、中段和后段标记用于划分实验，标签核验和行为证据矩阵用于离线分析。式~\eqref{eq:score} 可将分数分解为通信速率、连接数、长度、间隔、可用性和两组相对边际的加性贡献。
-% @zh-end:method-inference
-\end{zhblock}
+A Pure visit moved from $\bot$ to ToP contributes to the false-positive increment without changing correct coverage. A ToP visit in $A_T$ already decided correctly by $G_T$ contributes a time saving of $T-\tau_L$. The decomposition counts that saving separately from visits for which the local evidence supplies the only correct decision. The same relations apply to the confirmation variant with its smaller early set.

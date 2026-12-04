@@ -1,77 +1,56 @@
-# TorClue 论文最终定位与组织
+# TorClue 七章论文提纲
 
-2026-12-04
+2026-12-04 · Method Finalization and Manuscript Preparation
 
 **TorClue: When Can Proxy Traffic Reveal the Presence of Tor?**
 
-**定位为有限观测下的证据有效性研究。** 在经过代理的通信中，把 ToP 与 Pure 置于可比载体和观察口径，检验先出现的局部证据和随后积累的整体证据各自支持哪些判断。选用冻结 R1b 和两单元最小档位作为主文的受限探针。基础联合和确认变体进入 RQ3，用于检验提早出现的判别信号能否转化为可比较误报下的增益。 [综合研究报告](../summaries/2026-12-04-torclue-complementary-evidence-finalization-report.md)
+TorClue 研究如何在复杂加密代理承载下表达和利用有限观测中的 Tor 判别证据。以经过验证的客户端外层 TCP SYN 为访问起点，在已知代理路径上区分 ToP 与同承载 Pure。完整框架包含受限表示、整体证据、局部证据和证据到决策建模。 [正式蓝图、数学方法与证据表](torclue-manuscript-reconstruction-blueprint.md)
 
-## 科学问题与贡献
+## 三项贡献
 
-**核心问题。** 从可验证的客户端外层 TCP SYN 开始，在有明确时限和受限输入的同承载 ToP/Pure 识别中，哪些双向行为提供判别信息，其出现时间和逐访问错误重叠如何影响早期决定？
-
-| 论证 | 落到论文的内容 |
-| --- | --- |
-| 背景与已有缺口 | NestTor 已建立外层完整流上的代理条件识别，ECHO 已建立多时点置信度早退。有限预算下，同承载两类访问的正证、漏判、误报和未决需要在同一分母上联立量化。 |
-| 条件依赖 | 连接组成和绝对长度能产生强分离。负载、批次、观测位置和真实配置变化可改变判别方向或固定工作点。 |
-| 可检验的表示 | 用八档均长关系定义整体前缀与双向局部单元，借两种粒度检验现象在原事件集合、不同观察位置和不同承载下如何变化。 |
-| 由证据到决定 | 将局部出现与整体判定逐访问对齐，用不可撤回的联合规则和常规级联测量真实收益、错误增量和时延。 |
-
-1. **条件有效性。** 在实采同承载类别对和真实配置对照中，量化容易主导判别的结构、长度证据如何随观察条件变化，并给出相对表示联合恢复的限制。
-2. **受限证据。** 用数学上可复算的两种均长表示，检验启动局部与整体前缀在同事件控制、共同支持迁移和四视角对齐中的有效性，揭示可确认性对类别覆盖的影响。
-3. **早期决定实证。** 在固定观察预算和完整分母上分解新增正确 ToP、不可逆误报与整体补判，结合普通级联和代表性原生输入方法，界定互补证据转化为技术收益的条件。
+1. 用真实类别对和配置对照揭示连接组织与绝对长度的条件依赖性，并量化联合比例恢复的程度。
+2. 提出统一的多粒度受限行为证据框架，给出首次确认、两类读出、未决状态和逐访问决策分解。
+3. 用四视角、同事件控制与跨条件开发验证量化两类证据的有效时段、完整分母识别能力和观察代价。
 
 ## I. Introduction
 
-从已知代理承载的早期 ToP/Pure 判别展开。用 W4m 的 2 秒逐访问实例说明两次决定可能有不同的错误和确认时点。用连接计数翻转、绝对长度响应和未决差异引出判断证据在时间、承载与输入约束下的有效性问题。介绍两项探针、不可撤回的联合验证及三项贡献。动机随问题展开。
+从共用代理的 ToP/Pure 路径切入，结合 42 块的连接计数反转与 F3 长度工作点变化，提出受限行为证据的科学问题与多粒度假设，介绍 TorClue 和三项贡献。Fig. 1 同时给观察场景和核心动机。
 
 ## II. Background
 
-- **Tor-over-Proxy Communication**。解释 ToP 与同承载 Pure、代理前后视角及可验证外层起点。
-- **Encrypted Traffic Classification**。对照 NestTor 的完整流代理条件分支、ET-BERT 的字节与 BURST、Tracegram 的跨流观测层次。
-- **Early Traffic Identification**。区分固定包预算、固定时间预算、置信度级联和行为确认事件。介绍 ECHO，说明本研究使用共同类型分母和源工作点。
+- **A. Tor-over-Proxy Communication**。介绍 ToP/Pure 与外层、代理入口和出口，定位最接近的 NestTor。
+- **B. Encrypted Traffic Classification**。说明长度及行为、字节预训练、跨流聚合、环境捷径和匹配观察研究。
+- **C. Early Traffic Identification**。比较起始固定事件、定时分类与置信度退出的技术机制，说明 ECHO 的早判交集。
 
 ## III. Methodology
 
-- **A. Problem Formulation**。定义访问、可见外层事件、从 SYN 开始的 $T$、ToP/Pure 标签及未决 $\bot$。预先说明定时判定与同事件确认的观测约束。
-- **B. Identifier-Restricted Behavioral Representation**。用一个公式给出八档方向均长份额。说明共同尺度变化和方向内重复对单一均长关系的含义，再给出联合比例恢复事件计数信息的例子。
-- **C. Local and Global Evidence**。给出 $z_G(T)\ge3$ 和 $\min(z_1,z_2)=0$，画出同一连接的已闭合方向段与确认帧。局部探针的阴性结果用于评价，联合决策中只使用其正证。
-- **D. Complementarity and Decision Timing**。给出 $A_T$、整体补判与未决状态。推导同一末端规则下新增召回和误报由 $A_T\cap\{G_T\ne1\}$ 的类别条件频数决定。把同帧整体复核作为一项机制对照。
+- **A. Problem Formulation**。定义访问、可验证 TCP SYN、窗口边界、已去重的外层事件及三值决定。
+- **B. Framework Overview**。给出四模块和真实信息流。
+- **C. Identifier-Restricted Behavioral Representation**。给出均长份额、共同尺度与等倍复制性质、非对称变换及 R1c 联合恢复。
+- **D. Multi-Granularity Behavioral Evidence**。定义冻结整体 R1b、首确认锁定、同连接两单元和最小档位。
+- **E. Evidence-to-Decision Modeling**。给出基础联合与同帧确认，分解新增召回、误报、正确覆盖和配对时延。
 
 ## IV. Experimental Setup
 
-说明 W1、W2、W4m 的 3,987 个已验收开发访问、W4m 五种 TCP 承载及四种跨负载共同承载。列明站点留出、留一承载、六向跨负载和源训练／校准分离。定义 1–5 秒主预算与 10 秒参照，区分完整分母 TPR、FPR、正确覆盖、未决和已决定部分的指标。设置固定事件、同事件池化、普通级联等受限对照，再说明 ECHO dist–LR、NestTor PAST–HGB、冻结 ET-BERT 池化的访问口径与输入差异。时延统一按回放观察时间度量。
+- **A. Datasets**。W1、W2、W4m 共 3,987 个合格开发访问，配套四视角与 C1 真实配置。
+- **B. Comparison Methods**。C0、F3、R1c 的证据角色，普通置信度级联和 ECHO、NestTor、ET-BERT 的输入及读出。
+- **C. Evaluation Protocol**。站点留出、五种 TCP 留一承载、四共有承载六向跨负载、同事件、应用对齐与配置干预。
+- **D. Evaluation Metrics**。完整分母召回、FPR、正确覆盖和未决，已决定样本的 BER、Macro-F1 和正确决定时延。
 
 ## V. Evaluation
 
-### RQ1 · Conditional Validity of Behavioral Evidence
-
-**问题。** 连接组织和长度产生的判别在改变通信条件后如何变化？正文给出连接计数方向反转、F3 后段固定工作点退化与一项真实配置干预。将排序损失和阈值偏移分开解释。 [阶段证据索引](../summaries/2026-12-03-torclue-research-consolidation.md) · [F3 与真实配置](../summaries/history/2026-12-03-torclue-behavioral-evidence-stability-report.md)
-
-### RQ2 · Effectiveness of Restricted Behavioral Evidence
-
-**问题。** 在限制绝对规模和环境标识后，整体比例和局部极小份额分别依赖什么行为支持？正文给出共同事件下的有序／最小／池化对照、四视角与应用对齐，以及先看到 ToP 证据而 Pure 常未确认的类别不对称。5 秒 R1b 的历史迁移表现按已评分口径表述，早判表一直沿用全分母。 [受限表示](../summaries/history/2026-12-03-torclue-identifier-restricted-representation-report.md) · [R1b 机制](../summaries/history/2026-12-03-torclue-r1b-mechanism-report.md) · [同事件与时间对齐](../summaries/2026-12-04-torclue-early-identification-finalization-report.md)
-
-### RQ3 · Early Identification under Time and False-Alarm Budgets
-
-**问题。** 两种证据的逐访问互补能否在可比较 FPR 下改善识别时间或完整分母正确覆盖？正文顺序是 W4m 2 秒的频数分解、曲线与源工作点、普通级联和代表性横向比较。以留出 SS 展示同受限输入下的早判收益及 ECHO 对照，以 W2→W4m 展示 5 秒冻结 R1b 的工作点优势及 ECHO 的时延表现。由此把局部判别价值、联合决定的净收益与原生输入基线三项结论落到各自的观察条件。 [本轮分析与对照](../summaries/2026-12-04-torclue-complementary-evidence-finalization-report.md)
+| RQ | 正文的科学发现 |
+| --- | --- |
+| RQ1 · Conditional Validity of Behavioral Evidence | 连接计数反转、F3 同分母后段退化及 AnyTLS 真实干预共同说明可分性依赖条件。内外层配对和 R1c 补充说明长度信号来源及联合标识。 |
+| RQ2 · Effectiveness of Restricted Behavioral Representation | 冻结 R1b 在三负载 5 秒起始窗保有可迁移工作点。应用对齐后整体分离保留、局部信号明显衰减，同事件池化和最小档位消融定位局部信息。 |
+| RQ3 · Evidence Availability and Identification Performance | 逐访问重叠量化早到 ToP、补判 Pure 和新增误报。以全分母展示观察曲线和源约束，在 W4m、留出 SS 与六向跨负载上对比普通级联及原生输入工作点。 |
 
 ## VI. Discussion
 
-讨论结果对可确认的新外层连接和已知代理场景意味着什么。说明 2 秒局部证据的早期能力、误报的不可逆累积、Pure 补判依赖时限。用已完成的中后段和 C1 记录解释外推到未知起点、常驻代理和新配置的证据缺口。开发样本的跨条件验证与独立留存语料的正式终评分别解释。
+讨论判别证据在已知起点和已知访问归属下的价值，解释局部确认的类别不对称、不可撤回误报、常驻和未知起点，以及开发验证与独立终评的适用范围。
 
 ## VII. Conclusion
 
-用一段总结随观察条件改变的判别证据、起点可验条件下的两种受限关系，以及从局部正证到整体正确覆盖必须同时考虑的误报与等待。
+总结条件依赖、受限多粒度关系及有限观察下将证据转为决定的代价。
 
-## 正文与附录的证据范围
-
-| 位置 | 实验与图表 |
-| --- | --- |
-| 正文 RQ1 | 一张连接计数方向与 F3 真干预图表，保留至少一个共同支持分母。 |
-| 正文 RQ2 | 一张同事件表示对照表、一项应用对齐或四视角结果，用确认状态图解释局部早到。 |
-| 正文 RQ3 | 2 秒逐访问重叠和配对差值、W4m 时延前沿、最相关的外部工作点，另给出一格跨条件的收益和退化。 |
-| 附录 | 七时限的全指标、六向和留一承载全表、1% 源预算、10 秒扩展、全部分母与聚类区间、来源工作点、次要 C1 对照和联合比例恢复推导。 |
-| 项目档案 | A5 等旧模型对比和已结项的任意位置搜索。稿件 Discussion 只使用直接界定观察范围的已核对结果。 |
-
-论证从条件依赖、有效表示走到联合决定，三个研究问题分别对应这三个环节。正文中的技术比较由同一任务重算结果承接，已冻结的观察条件和数据分母贯穿各节。
+正文图表和原始记录见[蓝图证据表](torclue-manuscript-reconstruction-blueprint.md#7-正文图表与原始证据)。全预算、六向迁移、留一承载、严格源工作点及验证补表对应附录与冻结记录。 [互补报告](../summaries/2026-12-04-torclue-complementary-evidence-finalization-report.md) · [早期识别报告](../summaries/2026-12-04-torclue-early-identification-finalization-report.md)

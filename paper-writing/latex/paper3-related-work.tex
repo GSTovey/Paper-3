@@ -1,35 +1,13 @@
-\section{\paperheading{相关工作}{Related Work}}
-\label{sec:related-work}
+\section{Background}
+\label{sec:background}
 
-\subsection{\paperheading{代理承载下的 Tor 识别}{Tor and Tor-over-Proxy Detection}}
-% Compare detection targets, observation points, and sample units.
+\subsection{Tor-over-Proxy Communication}
+Tor relays traffic through circuits to separate the client from its destination~\cite{dingledine2004tor}. In ToP, an encrypted proxy forwards the client's Tor connections toward Tor entry relays. In Pure Proxy, the same kind of proxy forwards the application's traffic toward its destination. Encapsulation, proxy buffering, and transport segmentation affect how inner activity appears on the outer connection. Across these paths, Xue \emph{et al.} use encapsulated TLS handshakes to detect the presence of obfuscated proxies~\cite{xue2024fingerprinting}. NestTor directly addresses Tor inside a proxy. It models bidirectional flow stages and burst interactions and combines a proxy gate with a proxy-conditioned Tor classifier~\cite{zhou2026nesttor}. Given the proxy condition, our question concerns the evidence remaining in a time-limited visit prefix, which can span more than one outer connection.
 
-\begin{zhblock}{related-tunnels}
-% @zh-begin:related-tunnels
-隧道封装后，内部协议仍可能改变外层报文的长度和收发次序。Xue 等发现，封装的 TLS 握手会在部分混淆代理的外层留下可重复的序列，并据此识别代理流量~\cite{xue2024fingerprinting}。DecETT 面向隧道内的应用识别，在训练中引入具有应用语义的 TLS 流量，学习同一应用在隧道封装前后的联系~\cite{gu2025decett}。这两类工作的判断对象分别是代理和应用，本文固定两侧使用的代理，比较同一应用任务经 Tor 接入与直接经代理访问时留下的差异。
-% @zh-end:related-tunnels
-\end{zhblock}
+\subsection{Encrypted Traffic Classification}
+Encrypted traffic classifiers can use statistics of observable lengths and times or learn representations from packet bytes. Choi \emph{et al.} form local bursts using a timeout and extract statistics for application classification~\cite{choi2025burst}. ET-BERT organizes datagrams into bursts and learns contextual byte representations with masked-token and same-origin prediction~\cite{lin2022bert}. Tracegram uses temporally aware multiple-instance learning to preserve the relationships between flows in a trace~\cite{qu2026tracegram}. TorClue uses observed direction reversals to confirm its local support and compares global and local relations within the same visit.
 
-\begin{zhblock}{related-nested}
-% @zh-begin:related-nested
-SETTDM 将聚合流切分为滑动子窗，把时序统计与残差网络提取的空间特征相结合，识别经过二次加密的 Tor 流量~\cite{li2024settDM}。NestTor 单独估计代理条件下的 Tor 得分，在单条完整双向外层 TCP 流内部提取阶段行为~\cite{zhou2026nesttor}。本文以给定时段内属于同一次访问的多条外层连接为观察单位，并在同承载的配对任务中核查各项行为。TorClue 的输入可以从持续通信中途开始，窗口按自身时长归一化。
-% @zh-end:related-nested
-\end{zhblock}
+The information derived from these observations can also be tied to the capture environment. BiasSeeker identifies dataset-specific shortcut features through packet-byte correlations and category-specific checks. Zhao \emph{et al.} show how data preparation can let classifiers exploit signals that inflate performance in encrypted traffic benchmarks~\cite{wang2026bias,zhao2025sweet}. Razooqi and Pekar pair pre- and post-tunnel flows to examine how WireGuard changes early-flow application fingerprints~\cite{razooqi2026matched}. We use four views and real configuration changes to examine which ToP evidence is visible before and after proxy encapsulation. The representation analysis also checks which restricted statistics can jointly recover signals tied to the observation conditions.
 
-\subsection{\paperheading{加密流量的表示与观测粒度}{Encrypted Traffic Representations}}
-% Cover flow- and trace-level encoding, including learned representations.
-
-\begin{zhblock}{related-representations}
-% @zh-begin:related-representations
-ET-BERT 从未标注流量中学习数据报字节的上下文表示~\cite{lin2022bert}。YaTC 把包内字节和流内包组织成多层次流量矩阵，通过掩码重建学习表示~\cite{zhao2023yet}。NetMamba 采用单向状态空间模型编码流量序列~\cite{wang2024netmamba}。访问级标签还要求界定哪些流属于同一次观察，以及怎样合并这些流。Tracegram 将流作为实例，通过感知时间的聚合模块学习整段轨迹的表示~\cite{qu2026tracegram}。TorClue 在窗口内汇总各方向的通信速率与相对分布，并按可用事件给相邻间隔赋权，使同一模型能评价不同时长的局部观察。
-% @zh-end:related-representations
-\end{zhblock}
-
-\subsection{\paperheading{条件变化与识别依据}{Traffic Classification Across Conditions}}
-% Relate transfer across stages, workloads, and carrier configurations to prior settings.
-
-\begin{zhblock}{related-shift}
-% @zh-begin:related-shift
-加密流量分类的评价对采样单位和输入字段都很敏感。Wickramasinghe 等通过改变流量粒度、输入字段和切分方式，比较分类器对上下文与采集时间的依赖~\cite{wickramasinghe2025sok}。Zhao 等对照按包和按流切分的实验，说明同一条流的包进入训练集和测试集会抬高分类结果~\cite{zhao2025sweet}。BiasSeeker 在多个数据集上用字段与类别的统计关联筛查依赖环境的特征~\cite{wang2026bias}。对 ToP 而言，还可以直接比较固定行为的方向。给定同一承载和站点，分别以 ToP 和普通代理执行同一任务，先比较两次访问的行为值，再检验两者的顺序能否在另一条件下保持。这个量保留了两次访问之间的配对关系。
-% @zh-end:related-shift
-\end{zhblock}
+\subsection{Early Traffic Identification}
+Early traffic identification uses a limited prefix of observations, often the first few payload packets and their directions~\cite{bernaille2006early,bernaille2007encrypted}. The elapsed time to acquire a fixed number of events depends on the traffic. A fixed-time prefix instead gives a common deadline, under which different visits can have different evidence support. ECHO learns nonuniform histogram bins for lengths and timing and uses a confidence cascade with several scheduled exits~\cite{daum2025non}. TorClue uses visible completion of a local exchange as an additional occasion to make a decision. The evaluation pairs each such decision with the result of the terminal global rule and retains unresolved visits in their original class denominators.

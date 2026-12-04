@@ -1,0 +1,87 @@
+%% Draft-only bilingual writing support for Paper #3.
+%% Compile the manuscript with XeLaTeX while this package is enabled.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{bilingual-draft}[2026/10/30 Paper 3 bilingual draft mode]
+
+\RequirePackage{iftex}
+\ifXeTeX
+  \RequirePackage{xeCJK}
+  \IfFontExistsTF{PingFang SC}{%
+    \setCJKmainfont{PingFang SC}%
+    \setCJKsansfont{PingFang SC}%
+    \setCJKmonofont{PingFang SC}%
+  }{% 
+    \setCJKmainfont{Hiragino Sans GB}%
+    \setCJKsansfont{Hiragino Sans GB}%
+    \setCJKmonofont{Hiragino Sans GB}%
+  }
+\else
+  \PackageError{bilingual-draft}{XeLaTeX is required for bilingual draft mode}{Set the editor compiler to XeLaTeX, or remove this draft-only package before a final English build.}
+\fi
+
+\RequirePackage{xcolor}
+\RequirePackage{seqsplit}
+\RequirePackage[most]{tcolorbox}
+
+\definecolor{BilingualZhBack}{RGB}{241,247,252}
+\definecolor{BilingualZhFrame}{RGB}{86,139,178}
+\definecolor{BilingualEnBack}{RGB}{248,248,248}
+\definecolor{BilingualEnFrame}{RGB}{130,130,130}
+\definecolor{BilingualMeta}{RGB}{90,90,90}
+
+\newtcolorbox{zhblock}[1]{%
+  enhanced,
+  breakable,
+  width=\linewidth,
+  colback=BilingualZhBack,
+  colframe=BilingualZhFrame,
+  coltitle=black,
+  fonttitle=\sffamily\small\bfseries,
+  title={中文 | #1},
+  boxrule=0.45pt,
+  arc=0.8mm,
+  boxsep=1mm,
+  left=1.2mm,right=1.2mm,
+  top=0.9mm,bottom=0.9mm,
+  before skip=4pt,after skip=4pt,
+  before upper={\CJKfamily{\CJKrmdefault}},
+}
+
+\newtcolorbox{enblock}[2]{%
+  enhanced,
+  breakable,
+  width=\linewidth,
+  colback=BilingualEnBack,
+  colframe=BilingualEnFrame,
+  coltitle=black,
+  fonttitle=\sffamily\small\bfseries,
+  title={English | #1},
+  boxrule=0.45pt,
+  arc=0.8mm,
+  boxsep=1mm,
+  left=1.2mm,right=1.2mm,
+  top=0.9mm,bottom=0.9mm,
+  before skip=4pt,after skip=4pt,
+  before upper={%
+    \begingroup\scriptsize\color{BilingualMeta}\ttfamily
+    source\_hash=\seqsplit{#2}\par
+    \endgroup
+  },
+}
+
+\newtcolorbox{zhheading}[2]{%
+  enhanced,
+  width=\linewidth,
+  colback=BilingualZhBack,
+  colframe=BilingualZhFrame,
+  coltitle=black,
+  fonttitle=\sffamily\scriptsize\bfseries,
+  title={中文标题 | #1},
+  boxrule=0.45pt,
+  arc=0.8mm,
+  boxsep=0.8mm,
+  left=1.1mm,right=1.1mm,
+  top=0.7mm,bottom=0.7mm,
+  before skip=2pt,after skip=3pt,
+  before upper={\bfseries},
+}

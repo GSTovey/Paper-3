@@ -1,39 +1,25 @@
-\section{\paperheading{引言}{Introduction}}
+\section{Introduction}
 \label{sec:introduction}
 
-% Establish the same-carrier ToP/Pure task and the client-side observation setting.
-% Motivate the study with behavioral evidence that changes across conditions.
-% Workload counts and connection paths: docs/summaries/history/2026-12-01-paper3-connection-composition-review.md.
+A client can use an encrypted proxy to access a web server directly or to reach the Tor network. The proxy endpoint is the same in both cases. An observer of the client-to-proxy path sees the timing, direction, and length of encrypted transport traffic, and must tell whether the visit carries Tor. Prior work shows that complete bidirectional outer flows can support Tor-over-Proxy (ToP) detection~\cite{zhou2026nesttor}. A decision near the beginning of a visit has less behavioral support, and the available support changes with proxy configuration, workload, and observation time.
 
-\begin{zhblock}{intro-observer}
-% @zh-begin:intro-observer
-浏览器可以通过加密代理直接访问网站，也可以先接入 Tor，再由同一代理把 Tor 客户端的连接转发到 Tor 接入节点。前者称为普通代理访问（Pure），后者称为 Tor-over-Proxy（ToP）。两次访问的客户端都与代理服务器通信。从这一段链路判断哪一次使用了 Tor，需要在相同代理承载下辨认内层通信留在外层的行为差异。NestTor 将代理存在性和代理条件下的 Tor 存在性分别建模，在完整双向 TCP 流上检验了后一种判定~\cite{zhou2026nesttor}。一次网页访问可能涉及多条连接，这些连接的数量与分工还取决于应用怎样请求资源。
-% @zh-end:intro-observer
-\end{zhblock}
+Even a strong discriminative signal can change direction across conditions. Figure~\ref{fig:motivation} compares paired ToP and Pure Proxy visits within the same regions, carriers, and registered domains. In the multi-resource page workload, the ToP visit rarely has the larger number of payload-bearing TCP connections. In the repeated single-target workload, the same ordering holds for almost every matched block in the opposite direction. Length statistics offer another strong signal. A length-based classifier nevertheless moves from 3.22\% to 34.43\% balanced error when a late observation is extended from five to ten seconds on the same 646 visits. The extension changes the payloads that contribute to the score, even when the set of visits is held fixed. These observations motivate a study of what remains informative once direct connection and absolute length cues are restricted.
 
-\begin{zhblock}{intro-example}
-% @zh-begin:intro-example
-同一个外层行为可以在不同条件下指向相反的类别。在多资源页面加载与同目标持续交互两种任务共有的 42 个地区、代理承载与注册域组合中，有载荷 TCP 连接数的 ToP 配对胜率分别为 3.57\% 和 96.43\%。改变代理配置也可以改变判别方向。在同一单文档任务的 360 个 AnyTLS 匹配块中，关闭写入填充后，上行相对短载荷占比的胜率由 97.22\% 降至 24.44\%。图~\ref{fig:motivation} 对应这两类条件变化。
-% @zh-end:intro-example
-\end{zhblock}
-
-% @zh-begin:fig-motivation
-\begin{figure}[!b]
+\begin{figure}[t]
 \centering
-\vspace*{23mm}
-\caption{任务和代理配置变化下的行为判别方向。}
+\includegraphics[width=\columnwidth]{../figures-drawing/torclue-motivation.pdf}
+\caption{The Pure Proxy route (top) and Tor-over-Proxy route (bottom) share the observable outer path in (a). In (b), the pairwise ordering by payload-bearing connection count reverses from W2 to W4m over 42 common region--carrier--domain blocks, with equal weight per block and half credit for ties. Whiskers show 95\% intervals.}
 \label{fig:motivation}
 \end{figure}
-% @zh-end:fig-motivation
 
-\begin{zhblock}{intro-questions}
-% @zh-begin:intro-questions
-观测者可以在持续通信开始后才看到流量。此时，训练期出现的启动行为可能已结束，窗口也可能只包含少量有效事件。本文考察三个问题。同一行为在什么条件下改变判别方向（RQ1）？识别方法怎样利用有限双向局部观测构造 ToP 行为表示（RQ2）？当源训练只覆盖起始段时，不同目标起点和时长能支持怎样的识别性能（RQ3）？
-% @zh-end:intro-questions
-\end{zhblock}
+We ask how discriminative evidence of Tor communication can be represented and used under limited observation of encrypted proxy traffic. We study visits whose outer TCP start and proxy carrier are known. Our hypothesis is that relative bidirectional payload behavior retains information at more than one granularity. A whole prefix provides evidence that accumulates over time. A completed exchange can expose a local relation before that global evidence is strong enough to support a decision. To test this hypothesis, we must account for when each relation is available and how their decisions overlap on individual visits.
 
-\begin{zhblock}{intro-approach}
-% @zh-begin:intro-approach
-我们用配对访问估计行为差异，并结合客户端和代理服务器两端的记录解释具体的连接来源。TorClue 从同一源窗内部提取不同起点和时长的训练视图，将载荷与事件计量换算为速率，并按有效间隔数量控制稀疏时序统计的权重。推理时，模型独立处理一个给定时长的局部双向窗口。五种 TCP 承载的整站留出实验中，仅用起始窗监督时，TorClue 在 10 秒中、后段的平衡错误率为 1.81\% 和 1.51\%。中段只观察 5 秒时，该值为 12.68\%，其中 ToP 漏报占主要部分。我们进一步在同一批目标访问上检验不同观测时长，区分识别表现与可评分窗口覆盖的变化。
-% @zh-end:intro-approach
-\end{zhblock}
+We present TorClue, a behavioral evidence framework that applies one restricted directional mean-length representation to both the entire observed prefix and two confirmed units on one outer connection. A timer reads the global evidence, while the local branch can trigger an early ToP decision. TorClue relates those early decisions to the errors, unresolved visits, and decisions of the same global rule. This formulation exposes the price of using an early indication. In a two-second W4m observation, the basic joint readout recovers 78 ToP visits missed by the global readout and adds 15 Pure false positives. A same-frame confirmation rule changes both counts, revealing how complementary evidence translates into identification under a false-positive budget.
+
+We make three contributions.
+\begin{itemize}
+  \item We characterize the conditional validity of ToP evidence using same-carrier visit pairs and real proxy configuration changes. We identify changes in the discriminative behavior of connection organization and absolute length and show that combining relative measurements can recover information about event volume.
+  \item We develop TorClue, which builds global and local evidence from a common restricted bidirectional representation. We define how visible direction reversals establish local evidence and derive the changes in correct decisions, false positives, and observation time from joint decisions on the same visits.
+  \item We evaluate the framework across workloads and carriers, through paired inner and outer views, application-time alignment, same-event controls, and comparisons with standard early and fixed-time readouts. We quantify where the two evidence branches help and how their benefits change with evidence availability and false-positive constraints.
+\end{itemize}
+Section~\ref{sec:background} situates the problem. Sections~\ref{sec:method} and~\ref{sec:setup} present the method and evaluation protocol. Section~\ref{sec:evaluation} addresses the three research questions, and Sections~\ref{sec:discussion} and~\ref{sec:conclusion} discuss their implications and conclude.

@@ -1,31 +1,22 @@
 # TorClue LaTeX sources
 
-The current manuscript starts at [paper3.tex](./paper3.tex). Its six chapter files, `reference.bib` and `bilingual-draft.sty` are stored at this level. Build with XeLaTeX and direct build artifacts to a separate directory. The [draft PDF](./paper3.pdf) includes the Python-generated Figure 3. [Experimental results and figure sources](../../docs/summaries/history/2026-12-02-torclue-method-finalization-report.md)
+The current [IEEEtran manuscript](paper3.tex) is an English seven-section draft with appendices. Its [compiled PDF](paper3.pdf), bibliography, and section sources share this directory. The [manuscript blueprint](../../docs/ideas/torclue-manuscript-reconstruction-blueprint.md) maps each claim, figure, and table to the frozen evidence.
 
-The [historical single-flow draft](./history/single-flow-manuscript/main.tex) and its dedicated `Sections/`, `Figures/`, `Tables/` and `Biography/` are grouped under `history/single-flow-manuscript/`. It shares the `IEEEtran.cls`, bilingual style and bibliography in `latex/`. From the archive directory, set `TEXINPUTS` and `BIBINPUTS` to the absolute path of `latex/` followed by a colon, then build `main.tex` with XeLaTeX. [Research direction transition](../../docs/summaries/history/2026-11-30-paper3-direction-transition-record.md)
+## Build
 
-## Bilingual block format
+From this directory, use XeLaTeX and place its build products outside the source directory.
 
-Keep the source-location comments and the visible draft boxes together:
-
-```latex
-\begin{zhblock}{intro-motivation-01}
-% @zh-begin:intro-motivation-01
-中文段落。
-% @zh-end:intro-motivation-01
-\end{zhblock}
-
-\begin{enblock}{intro-motivation-01}{sha256:<hash-of-the-chinese-block>}
-% @en-begin:intro-motivation-01 source_hash=sha256:<hash-of-the-chinese-block>
-English paragraph.
-% @en-end:intro-motivation-01
-\end{enblock}
+```sh
+torclue_build_dir="$(mktemp -d)"
+latexmk -xelatex -halt-on-error -file-line-error -outdir="$torclue_build_dir" paper3.tex
 ```
 
-The block ID is the stable paragraph name. The English marker stores the SHA-256 hash of the normalized Chinese block so that a Chinese revision can be located and its English counterpart checked. The same marker format is used for headings, figures, tables, abstracts, and biographies.
+The [framework and unit-construction source](../hand-drawn/torclue_evidence_figures.py) renders both method figures. The [evaluation figure source](../figures-drawing/paper3_plot_manuscript_evidence.py) reads the frozen comparison, alignment, and decision tables directly. To rerender figures, run the two Python scripts with Matplotlib installed.
 
-For a section heading, use the `zhheading` box for the Chinese heading and keep the numbered English `\section{...}` active immediately after it. This preserves the IEEE section numbering while showing the Chinese heading during drafting.
+## Evidence and decisions
 
-## Final English cleanup
+The framework uses the frozen timed R1b readout and the two-unit local minimum. The basic joint readout and its same-frame confirmation variant map these two evidence supports to visit decisions. The ordinary confidence cascade uses the same quantized inputs at visible scoring times. ECHO, NestTor, and ET-BERT retain their native representations in the visit protocol. [Unit construction](../../code-results/code/data-processing/paper3_torclue_behavior_units.py) · [Decision evaluation](../../code-results/code/evaluation/paper3_torclue_complementary.py) · [Frozen evidence](../../docs/summaries/2026-12-04-torclue-complementary-evidence-finalization-report.md)
 
-Before submission, remove `\usepackage{bilingual-draft}` from the manuscript entry point, remove the Chinese blocks and their `@zh-*` markers, remove the bilingual box wrappers, and retain the English manuscript with the normal IEEE layout. The original template in Downloads is unchanged.
+## Archived manuscripts
+
+The [multiscale local-view snapshot](history/2026-12-04-torclue-multiscale-manuscript/README.md) includes the former manuscript's source, references, styles, observation-budget figure and data, and the original PDF. The earlier [single-flow draft](history/single-flow-manuscript/main.tex) and its supporting files are indexed in the [research archive](../../docs/history/README.md).

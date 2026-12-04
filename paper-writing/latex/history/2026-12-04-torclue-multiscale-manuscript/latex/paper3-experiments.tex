@@ -1,0 +1,92 @@
+\section{\paperheading{实验设计}{Experiments}}
+\label{sec:experiments}
+
+\subsection{\paperheading{采集任务与配对样本}{Datasets}}
+\label{sec:datasets}
+% Define the visits and closed windows, cohort support, and site-grouped splits.
+
+\begin{zhblock}{exp-tasks}
+% @zh-begin:exp-tasks
+实验使用芝加哥、东京和新加坡的代理服务器。每个类别对包含相同任务、站点和承载的两次受控访问。W1 访问单个文档，W2 读取 HTML 并发加载同源资源，W4m 在持久 HTTP 会话中反复请求同一目标。W4m 核心比较包含 497 对访问、100 个注册域和五种 TCP 承载，即 Shadowsocks、Trojan、VMess+TLS、VLESS+TLS 和 VLESS+REALITY（Vision 关闭）。使用 UDP/QUIC 的 Hysteria~2 在扩展实验中单独报告。
+% @zh-end:exp-tasks
+\end{zhblock}
+
+% @zh-begin:exp-cohort-table
+% Sources: the frozen W4m comparison, the local-observation study, and the C1 evidence matrix.
+\begin{table}[t]
+\caption{数据队列与实际观测设置}
+\label{tab:cohorts}
+\centering
+\footnotesize
+\begin{tabular}{@{}lrl@{}}
+\toprule
+队列 & 访问对 & 用途 \\
+\midrule
+W4m 五 TCP & 497 & 主对照、短窗、时长与消融 \\
+W4m 六承载 & 587 & 早期三窗开发对照 \\
+W1 / W2 & 1{,}267 / 355 & 行为对照与负载扩展 \\
+C1 同配置 & 2{,}157 & 单文档配置对照 \\
+\bottomrule
+\end{tabular}
+\end{table}
+% @zh-end:exp-cohort-table
+
+\begin{zhblock}{exp-windows}
+% @zh-begin:exp-windows
+以核实的外层起始帧为时间原点，核心比较的 10 秒窗口分别为 E 的 $[0,10)$、M 的 $[30,40)$ 和 L 的 $[50,60)$。每个位置有 994 个候选窗口。短窗保持相同起点，将目标时长缩短为 2 或 5 秒，并另取从 13、24、43 秒开始的目标窗。6 秒和 8 秒时长仅在 M、L 以冻结 TorClue 评分。短窗只在捕获完整、有新增载荷且活动经核验时计入分类指标，所有候选窗均进入覆盖率分母。旧六承载开发队列中的 587 对含 90 对 Hysteria~2，主对照和消融以 497 对 TCP 访问为准（表~\ref{tab:cohorts}）。
+% @zh-end:exp-windows
+\end{zhblock}
+
+\begin{zhblock}{exp-config}
+% @zh-begin:exp-config
+配置对照（C1）使用新启进程的单文档访问。其中 AnyTLS 的默认与关闭写入填充共有 360 个完整匹配块，每块在基准及变化后均有一对 ToP/Pure 访问。W1、W2 的短时扩展另核查自然结束，要求应用完成且已发起或传过数据的外层连接在采集器拆除前完成双向 FIN。
+% @zh-end:exp-config
+\end{zhblock}
+
+\subsection{\paperheading{对照方法}{Baselines}}
+\label{sec:baselines}
+% Record each method's native input and the adaptation used to score visits or windows.
+
+\begin{zhblock}{exp-internal-baselines}
+% @zh-begin:exp-internal-baselines
+统计对照包括 13 维逻辑回归（LR 13D）、LightGBM 13D 和 LightGBM 27D~\cite{ke2017lightgbm}。13 维使用原始通信计量与绝对间隔，27 维另含方向可用性和相对边际。树模型使用 160 轮提升、0.05 学习率及最多 15 个叶节点。消融中的 A0 是原 27 维线性方法，使用相同的整站划分。
+% @zh-end:exp-internal-baselines
+\end{zhblock}
+
+\begin{zhblock}{exp-external-baselines}
+% @zh-begin:exp-external-baselines
+横向比较保留六个公开方法的输入表示，并将其预测适配到窗口。NestTor 按原 99 维 PAST 表示编码各流，取窗内均值并拟合原 Tor 分支的梯度提升分类头。ET-BERT、TrafficFormer、YaTC 和 NetMamba 使用公开预训练骨干，将窗内流嵌入取均值后用源窗口标签拟合逻辑回归~\cite{lin2022bert,zhou2025trafficformer,zhao2023yet,wang2024netmamba}。TFE-GNN 用同窗报头和载荷构图，从随机初值训练，按窗聚合各流的 logit 计算监督损失~\cite{zhang2023tfegnn}。10 秒对照的 9 种基线与短窗版本均沿用已登记的配置和工作点。
+% @zh-end:exp-external-baselines
+\end{zhblock}
+
+\subsection{\paperheading{训练、划分与迁移}{Experimental Settings}}
+\label{sec:experimental-settings}
+% Specify within-condition evaluation, E/M/L transfer, and bidirectional W2/W4m transfer.
+% Define shared target samples, source supervision, operating points, and input budgets.
+
+\begin{zhblock}{exp-splits}
+% @zh-begin:exp-splits
+采用按实际注册域分组的五折划分。同一类别对、同一访问的多个窗口及同一物理录制保持同折。每折 60 个站点的起始窗用于训练，20 个站点的起始窗用于源验证，另 20 个站点用于测试。基线以 10 秒 E 作为源输入，TorClue 的派生训练与验证视图全部来自相应 E 窗。各方法按源验证 BER 选定阈值，目标标签用于计算指标。每种时长下，全部方法共享相同的目标窗口。
+% @zh-end:exp-splits
+\end{zhblock}
+
+\begin{zhblock}{exp-transfer}
+% @zh-begin:exp-transfer
+为检验源覆盖的作用，另比较短窗同预算 E 监督和训练站点的 E/M/L 多起点短窗监督。主比较仍采用 10 秒 E 源监督。不同长度的比较同时评价各自可评分队列，以及五种时长均可评分的共同访问。5 秒漏报分析在同次访问、相同起点的 5 秒与 10 秒嵌套窗口上进行。目标最优阈值仅用于事后区分固定工作点的误差和排序差距。
+% @zh-end:exp-transfer
+\end{zhblock}
+
+\subsection{\paperheading{排序与阈值判决指标}{Evaluation Metrics}}
+\label{sec:metrics}
+% Define Macro-F1, precision, recall, FPR, AUROC, BER, paired ranking, and efficiency.
+
+\begin{zhblock}{exp-metrics}
+% @zh-begin:exp-metrics
+AUROC 在各测试折内计算，再按折内正负样本的比较对数加权。Macro-F1 是 ToP 和 Pure 的 F1 等权平均。固定阈值下的平衡错误率为
+\begin{equation}
+  \mathrm{BER}=\tfrac12\bigl(\mathrm{FPR}+\mathrm{FNR}\bigr),
+  \label{eq:ber}
+\end{equation}
+其中 FPR 是 Pure 被判为 ToP 的比例，FNR 是 ToP 被判为 Pure 的比例，ToP 召回率为 $1-\mathrm{FNR}$。阈值指标汇总各折的冻结预测后计算。覆盖率是可评分窗口数占候选窗口数的比例。差值的 95\% 百分位区间用 2{,}000 次站点聚类自举估计，比较双方共享每次抽到的站点。模型效率记录单窗口的输入构造与推理时间，观察时长单独报告。
+% @zh-end:exp-metrics
+\end{zhblock}

@@ -6,18 +6,16 @@
 
 本项目的方法统一命名为 **TorClue**，论文英文题目为 **TorClue: When Can Proxy Traffic Reveal the Presence of Tor?**。正文、图表、代码、实验记录及归档统一使用这一名称。[当前论文稿](./paper-writing/latex/paper3.pdf)
 
-## 当前研究 · 互补行为证据验证与论文定型（2026-12-04）
+## 当前阶段 · Method Finalization and Manuscript Preparation
 
-已知外层 SYN 起点的逐访问验证表明，局部证据能较早补回一部分 ToP，整体证据补足两类判定。基础联合的额外误报在严格预算下限制了实际收益。论文以条件有效性为主线，保留冻结 R1b 和两单元最小档位作为受限探针。
+TorClue 已定型为复杂加密代理承载下的受限行为证据建模框架。从可验证的客户端外层 TCP SYN 开始，在已知代理承载上区分 ToP 与同承载 Pure 访问。框架统一八档双向均长关系、整体前缀、先确认的两单元局部证据及两种联合读出。现有结果进入冻结稿件证据集。
 
-- [当前研究计划](./docs/ideas/2026-12-04-torclue-complementary-evidence-finalization-plan.md)
-- [综合研究报告](./docs/summaries/2026-12-04-torclue-complementary-evidence-finalization-report.md) · [论文最终定位与七章提纲](./docs/ideas/torclue-final-paper-outline.md)
-- [上轮受限早期识别验证](./docs/summaries/2026-12-04-torclue-early-identification-finalization-report.md)
-- [任意位置行为单元结项报告](./docs/summaries/2026-12-03-torclue-behavior-unit-learning-report.md)
-- [阶段综合总结与参照角色](./docs/summaries/2026-12-03-torclue-research-consolidation.md)
-- [历史构想与协议索引](./docs/history/README.md#构想与协议46-份) · [历史总结与证据索引](./docs/history/README.md#总结与证据76-份)
-- [固定窗参照与正式比较](./docs/summaries/history/2026-12-03-torclue-final-scientific-controls-report.md) · [冻结的起始窗 R1b](./docs/summaries/history/2026-12-03-torclue-r1b-mechanism-report.md)
-- [博士论文定位重审](./docs/ideas/2026-12-01-paper3-dissertation-positioning-reassessment.md) · [数据构造交接](./docs/summaries/history/2026-11-11-paper3-capture-data-handoff.md)
+- [论文重构蓝图](./docs/ideas/torclue-manuscript-reconstruction-blueprint.md) · [七章提纲](./docs/ideas/torclue-final-paper-outline.md) · [研究索引](./docs/history/README.md#当前研究入口)
+- [互补行为证据与源工作点](./docs/summaries/2026-12-04-torclue-complementary-evidence-finalization-report.md) · [早期识别、同事件和应用对齐](./docs/summaries/2026-12-04-torclue-early-identification-finalization-report.md)
+- [行为单元形成与任意位置结项](./docs/summaries/2026-12-03-torclue-behavior-unit-learning-report.md) · [阶段综合总结](./docs/summaries/2026-12-03-torclue-research-consolidation.md)
+- [LaTeX 入口和构建](./paper-writing/latex/README.md) · [多尺度局部视图旧稿快照](./paper-writing/latex/history/2026-12-04-torclue-multiscale-manuscript/README.md)
+
+C0、F3、R1c 分别用于连接组织、绝对长度敏感性和联合信息恢复。R1b 表示冻结整体读出，两单元最小档位表示局部受限证据。基础联合和同帧确认用于决策机制验证，普通置信度级联用于同输入内部技术比较，ECHO、NestTor、ET-BERT 用于原生表示访问级对照。A5 等早期方法沿用归档定义。
 
 ## 历史阶段 · 承载变换与通信结构保持（2026-11-30）
 

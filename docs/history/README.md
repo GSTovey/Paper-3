@@ -1,6 +1,6 @@
 # Paper #3 研究档案
 
-**2026-12-01 归档。** 本轮归档低成本迁移、承载与观测条件论证、A1 及连接组成核查的 10 份文档。归档文档的状态、指标和执行命令沿用原记录时点的含义。尚未入库的运行产物与图表以工作区相对路径标注。[当前候选定位](../ideas/2026-12-01-paper3-dissertation-positioning-reassessment.md) · [前一轮方向转换记录](../summaries/history/2026-11-30-paper3-direction-transition-record.md)
+**2026-12-01 归档。** 本轮归档低成本迁移、承载与观测条件论证、A1 及连接组成核查的 10 份文档。归档文档的状态、指标和执行命令沿用原记录时点的含义。尚未入库的运行产物与图表以工作区相对路径标注。[12-01 定位记录](../ideas/2026-12-01-paper3-dissertation-positioning-reassessment.md) · [前一轮方向转换记录](../summaries/history/2026-11-30-paper3-direction-transition-record.md)
 
 `completed_evidence` 标记已完成且按原口径保留的证据。`closed` 标记已结项的方法构想或验证任务。`historical_evaluation` 标记沿用旧协议解释的评价结果。
 
@@ -8,9 +8,14 @@
 
 ## 当前研究入口
 
-互补行为证据验证保留冻结 R1b 和两单元最小档位作为已知起点的受限探针。 [当前研究计划](../ideas/2026-12-04-torclue-complementary-evidence-finalization-plan.md) · [综合研究报告](../summaries/2026-12-04-torclue-complementary-evidence-finalization-report.md) · [论文组织](../ideas/torclue-final-paper-outline.md)
+**Method Finalization and Manuscript Preparation（2026-12-04）。** TorClue 统一已知外层 SYN 起点的受限行为证据构造和决策建模。论文的三个 RQ 分别检验条件依赖、受限表示及证据到识别决定的关系。 [重构蓝图](../ideas/torclue-manuscript-reconstruction-blueprint.md) · [七章提纲](../ideas/torclue-final-paper-outline.md) · [原多尺度稿件快照](../../paper-writing/latex/history/2026-12-04-torclue-multiscale-manuscript/README.md)
 
-可从[上轮受限早期识别验证](../summaries/2026-12-04-torclue-early-identification-finalization-report.md)核对同事件与完整分母证据。 [R1b 受限表示](../summaries/history/2026-12-03-torclue-identifier-restricted-representation-report.md) · [R1b 形成机制](../summaries/history/2026-12-03-torclue-r1b-mechanism-report.md) · [任意位置行为单元结项](../summaries/2026-12-03-torclue-behavior-unit-learning-report.md)
+| 论文角色 | 对象与现行来源 |
+| --- | --- |
+| 条件依赖与输入限制 | C0 连接数量、F3 长度统计和 R1c 联合信息恢复。 [C0 条件块](../summaries/history/2026-12-01-paper3-unified-technical-framework-report.md) · [F3 与配置](../summaries/history/2026-12-03-torclue-behavioral-evidence-stability-report.md) · [R1c 受限表示](../summaries/history/2026-12-03-torclue-identifier-restricted-representation-report.md) |
+| 整体及局部证据 | 冻结 R1b、两单元最小档位。 [R1b 四视角来源](../summaries/history/2026-12-03-torclue-r1b-mechanism-report.md) · [局部、同事件和时间对齐](../summaries/2026-12-04-torclue-early-identification-finalization-report.md) |
+| 决策与比较 | 基础联合、同帧确认、普通置信度级联及 ECHO、NestTor、ET-BERT 原生表示访问适配。 [逐访问及源工作点验证](../summaries/2026-12-04-torclue-complementary-evidence-finalization-report.md) · [联合评价代码](../../code-results/code/evaluation/paper3_torclue_complementary.py) |
+| 历史参照 | A5 等多尺度方法和任意位置行为单元。 [A5 科学对照](../summaries/history/2026-12-03-torclue-final-scientific-controls-report.md) · [任意位置结项](../summaries/2026-12-03-torclue-behavior-unit-learning-report.md) · [阶段综合总结](../summaries/2026-12-03-torclue-research-consolidation.md) |
 
 ## 2026-12-03 · 固定时间窗阶段归档
 

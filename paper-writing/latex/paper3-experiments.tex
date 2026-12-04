@@ -1,92 +1,66 @@
-\section{\paperheading{实验设计}{Experiments}}
-\label{sec:experiments}
+\section{Experimental Setup}
+\label{sec:setup}
 
-\subsection{\paperheading{采集任务与配对样本}{Datasets}}
+\subsection{Datasets}
 \label{sec:datasets}
-% Define the visits and closed windows, cohort support, and site-grouped splits.
+We use controlled visits collected through proxy servers in Chicago, Tokyo, and Singapore. A matched ToP/Pure pair shares the registered target domain, workload, region, and carrier. ToP visits use the encrypted proxy to reach Tor, while Pure visits use the proxy for the corresponding application task. W1 requests one document, W2 loads an HTML document and its same-origin resources, and W4m uses a persistent HTTP session for repeated requests to one target. The W4m TCP cohort spans 100 registered domains under Shadowsocks (SS), Trojan, VMess+TLS, VLESS+TLS, and VLESS+REALITY with Vision disabled. The first four carrier categories are common to the three workloads.
 
-\begin{zhblock}{exp-tasks}
-% @zh-begin:exp-tasks
-实验使用芝加哥、东京和新加坡的代理服务器。每个类别对包含相同任务、站点和承载的两次受控访问。W1 访问单个文档，W2 读取 HTML 并发加载同源资源，W4m 在持久 HTTP 会话中反复请求同一目标。W4m 核心比较包含 497 对访问、100 个注册域和五种 TCP 承载，即 Shadowsocks、Trojan、VMess+TLS、VLESS+TLS 和 VLESS+REALITY（Vision 关闭）。使用 UDP/QUIC 的 Hysteria~2 在扩展实验中单独报告。
-% @zh-end:exp-tasks
-\end{zhblock}
-
-% @zh-begin:exp-cohort-table
-% Sources: the frozen W4m comparison, the local-observation study, and the C1 evidence matrix.
 \begin{table}[t]
-\caption{数据队列与实际观测设置}
+\caption{Accepted visit cohorts for timed replay.}
 \label{tab:cohorts}
 \centering
-\footnotesize
-\begin{tabular}{@{}lrl@{}}
+\small
+\begin{tabular}{@{}llrr@{}}
 \toprule
-队列 & 访问对 & 用途 \\
+Workload & Application task & Pure & ToP \\
 \midrule
-W4m 五 TCP & 497 & 主对照、短窗、时长与消融 \\
-W4m 六承载 & 587 & 早期三窗开发对照 \\
-W1 / W2 & 1{,}267 / 355 & 行为对照与负载扩展 \\
-C1 同配置 & 2{,}157 & 单文档配置对照 \\
+W1 & Single document & 1,257 & 1,264 \\
+W2 & Page and resources & 236 & 236 \\
+W4m & Repeated requests & 497 & 497 \\
+\midrule
+Total && 1,990 & 1,997 \\
 \bottomrule
 \end{tabular}
 \end{table}
-% @zh-end:exp-cohort-table
 
-\begin{zhblock}{exp-windows}
-% @zh-begin:exp-windows
-以核实的外层起始帧为时间原点，核心比较的 10 秒窗口分别为 E 的 $[0,10)$、M 的 $[30,40)$ 和 L 的 $[50,60)$。每个位置有 994 个候选窗口。短窗保持相同起点，将目标时长缩短为 2 或 5 秒，并另取从 13、24、43 秒开始的目标窗。6 秒和 8 秒时长仅在 M、L 以冻结 TorClue 评分。短窗只在捕获完整、有新增载荷且活动经核验时计入分类指标，所有候选窗均进入覆盖率分母。旧六承载开发队列中的 587 对含 90 对 Hysteria~2，主对照和消融以 497 对 TCP 访问为准（表~\ref{tab:cohorts}）。
-% @zh-end:exp-windows
-\end{zhblock}
+Of 4,000 candidate development visits, 3,987 meet the common outer-SYN requirement (Table~\ref{tab:cohorts}). The 13 excluded W1 visits lack a verified anchor. W4m contributes 497 matched pairs, and the four-carrier transfer subset includes 794 W4m visits. For mechanism analyses we align the client before the proxy (pre), the client outer interface, and the proxy's ingress and egress. The two client views share a capture clock. We use conservative clock-offset bounds and validated path attribution for the server views. For the C1 configuration contrasts, controlled W1 visits provide matched blocks by region, site, and round for default and changed settings. They are evaluated on the full target connection, including distinct UDP datagram measurements for the Hysteria~2 contrasts.
 
-\begin{zhblock}{exp-config}
-% @zh-begin:exp-config
-配置对照（C1）使用新启进程的单文档访问。其中 AnyTLS 的默认与关闭写入填充共有 360 个完整匹配块，每块在基准及变化后均有一对 ToP/Pure 访问。W1、W2 的短时扩展另核查自然结束，要求应用完成且已发起或传过数据的外层连接在采集器拆除前完成双向 FIN。
-% @zh-end:exp-config
-\end{zhblock}
+\subsection{Comparison Methods}
+\label{sec:comparators}
+C0 reads only the number of payload-bearing connections. F3 uses the mean and standard deviation of $\log(1+\ell_i)$ within each direction. R1c combines the code of the mean-length share with that of the directional byte share to diagnose information recovery. These evidence probes serve RQ1. In RQ2, the timed R1b rule and fixed 16-event control assess waiting and event-count support. Matched local controls pool the two units, retain their ordered or sorted bins, or keep the minimum or maximum alone. For controlled fitted readouts we reuse the source LightGBM configuration~\cite{ke2017lightgbm}. The minimum rule itself uses Eq.~\eqref{eq:local}.
 
-\subsection{\paperheading{对照方法}{Baselines}}
-\label{sec:baselines}
-% Record each method's native input and the adaptation used to score visits or windows.
+The ordinary confidence cascade receives the same quantized evidence. It scores at scheduled times before the deadline and once at the local confirmation frame. When available, the two local bins accompany the current global bin. At a scheduled time with no local code, a single-bin source head supplies a score. The cascade can exit early for ToP based on source confidence and uses the shared terminal rule at the deadline. The remaining three methods retain their native information and are adapted to the same visit protocol (Table~\ref{tab:comparison-inputs}).
 
-\begin{zhblock}{exp-internal-baselines}
-% @zh-begin:exp-internal-baselines
-统计对照包括 13 维逻辑回归（LR 13D）、LightGBM 13D 和 LightGBM 27D~\cite{ke2017lightgbm}。13 维使用原始通信计量与绝对间隔，27 维另含方向可用性和相对边际。树模型使用 160 轮提升、0.05 学习率及最多 15 个叶节点。消融中的 A0 是原 27 维线性方法，使用相同的整站划分。
-% @zh-end:exp-internal-baselines
-\end{zhblock}
+\begin{table}[t]
+\caption{Inputs and scoring schedules for visit-level comparisons.}
+\label{tab:comparison-inputs}
+\centering
+\footnotesize
+\begin{tabularx}{\columnwidth}{@{}lX@{}}
+\toprule
+Readout & Representation and time of decision \\
+\midrule
+Frozen R1b & Global mean-length bin at the deadline. \\
+Local minimum & Minimum of two bins on the first confirmed connection. \\
+TorClue joint & Local positive early exit, then timed global decision. Same-frame confirmation is one variant. \\
+Confidence cascade & Source scores over the visible global and local bins at scheduled or confirmation times. \\
+ECHO dist--LR & Directional size and relative-time histograms with scheduled confidence exits for either class. \\
+NestTor PAST--HGB & Mean of 99-dimensional PAST features over visible flows, scored at the deadline by the conditional Tor head. \\
+ET-BERT pooled & Mean of frozen flow embeddings from visible packet bytes, scored by a visit LR head at the deadline. \\
+\bottomrule
+\end{tabularx}
+\end{table}
 
-\begin{zhblock}{exp-external-baselines}
-% @zh-begin:exp-external-baselines
-横向比较保留六个公开方法的输入表示，并将其预测适配到窗口。NestTor 按原 99 维 PAST 表示编码各流，取窗内均值并拟合原 Tor 分支的梯度提升分类头。ET-BERT、TrafficFormer、YaTC 和 NetMamba 使用公开预训练骨干，将窗内流嵌入取均值后用源窗口标签拟合逻辑回归~\cite{lin2022bert,zhou2025trafficformer,zhao2023yet,wang2024netmamba}。TFE-GNN 用同窗报头和载荷构图，从随机初值训练，按窗聚合各流的 logit 计算监督损失~\cite{zhang2023tfegnn}。10 秒对照的 9 种基线与短窗版本均沿用已登记的配置和工作点。
-% @zh-end:exp-external-baselines
-\end{zhblock}
+For NestTor we use the PAST feature extractor and the conditional Tor branch's histogram gradient boosting configuration~\cite{zhou2026nesttor}. The proxy condition is given in the task. The ET-BERT adaptation encodes up to the first five payload packets of each visible flow into 128 tokens, pools frozen CLS embeddings, and fits a logistic regression (LR) head at the visit level~\cite{lin2022bert}. ECHO uses its distribution-based LR configuration with ten size and time bins per direction, confidence exits for both classes, and optimized size bins shared across exit times~\cite{daum2025non}. We optimize the size boundaries on five-second prefixes with 200 tree-structured Parzen estimator trials per source fold and choose the default exit confidence on source data. All three use the same outer start, target visits, and time budgets. Their input information differs from that of the restricted cascade.
 
-\subsection{\paperheading{训练、划分与迁移}{Experimental Settings}}
-\label{sec:experimental-settings}
-% Specify within-condition evaluation, E/M/L transfer, and bidirectional W2/W4m transfer.
-% Define shared target samples, source supervision, operating points, and input budgets.
+\subsection{Evaluation Protocol}
+\label{sec:protocol}
+All reported development comparisons use frozen evaluation identities. The W4m site holdout groups visits by actual registered domain. For test fold $j$ of five, $(j+1)\bmod 5$ calibrates the source working point and the other three source folds fit any learned parameters. The folds keep category pairs and capture identities together. We also hold out each of the five W4m TCP carriers while holding out sites, and evaluate all six directed transfers among W1, W2, and W4m on their four common carriers with the same site isolation. Main timed budgets are 1, 1.5, 2, 3, 4, 5, and 10~s. The shared test denominator at each budget includes every accepted visit in that test context. When the stored capture does not reach a timer, the timed decision is unresolved. Prior local decisions stay in the evaluation.
 
-\begin{zhblock}{exp-splits}
-% @zh-begin:exp-splits
-采用按实际注册域分组的五折划分。同一类别对、同一访问的多个窗口及同一物理录制保持同折。每折 60 个站点的起始窗用于训练，20 个站点的起始窗用于源验证，另 20 个站点用于测试。基线以 10 秒 E 作为源输入，TorClue 的派生训练与验证视图全部来自相应 E 窗。各方法按源验证 BER 选定阈值，目标标签用于计算指标。每种时长下，全部方法共享相同的目标窗口。
-% @zh-end:exp-splits
-\end{zhblock}
+The default decision analysis uses the frozen R1b and local thresholds. At source FPR limits of 1\% and 5\%, the trained methods use source calibration only. For a restricted joint policy the integer allowance is $\lfloor\alpha N_{0,\mathrm{src}}\rfloor$ on the full source Pure calibration set. False positives from irrevocable early exits consume that allowance first. A fold is infeasible if those exits exceed it. Otherwise a threshold on the remaining global source scores fits the residual budget. The confidence cascade uses half of the allowance to choose an early confidence threshold. ECHO uses its own source-calibrated exit path. We report achieved FPR on the target visits.
 
-\begin{zhblock}{exp-transfer}
-% @zh-begin:exp-transfer
-为检验源覆盖的作用，另比较短窗同预算 E 监督和训练站点的 E/M/L 多起点短窗监督。主比较仍采用 10 秒 E 源监督。不同长度的比较同时评价各自可评分队列，以及五种时长均可评分的共同访问。5 秒漏报分析在同次访问、相同起点的 5 秒与 10 秒嵌套窗口上进行。目标最优阈值仅用于事后区分固定工作点的误差和排序差距。
-% @zh-end:exp-transfer
-\end{zhblock}
+The mechanism studies keep matched support fixed within each contrast. For length and connection effects we compare common condition blocks, equal-connection windows, or matched intervention arms. For local representation we change how an identical set of payload events is encoded and hold the readout schedule and sample identities fixed. For application alignment we re-anchor offline at the logged request start, use the same eligible pairs at both anchors, and analyze the four views. Earlier migration probes retain their original eligible endpoint, including validated natural endings. We identify those conditional scores separately from the timer-only replay.
 
-\subsection{\paperheading{排序与阈值判决指标}{Evaluation Metrics}}
+\subsection{Evaluation Metrics}
 \label{sec:metrics}
-% Define Macro-F1, precision, recall, FPR, AUROC, BER, paired ranking, and efficiency.
-
-\begin{zhblock}{exp-metrics}
-% @zh-begin:exp-metrics
-AUROC 在各测试折内计算，再按折内正负样本的比较对数加权。Macro-F1 是 ToP 和 Pure 的 F1 等权平均。固定阈值下的平衡错误率为
-\begin{equation}
-  \mathrm{BER}=\tfrac12\bigl(\mathrm{FPR}+\mathrm{FNR}\bigr),
-  \label{eq:ber}
-\end{equation}
-其中 FPR 是 Pure 被判为 ToP 的比例，FNR 是 ToP 被判为 Pure 的比例，ToP 召回率为 $1-\mathrm{FNR}$。阈值指标汇总各折的冻结预测后计算。覆盖率是可评分窗口数占候选窗口数的比例。差值的 95\% 百分位区间用 2{,}000 次站点聚类自举估计，比较双方共享每次抽到的站点。模型效率记录单窗口的输入构造与推理时间，观察时长单独报告。
-% @zh-end:exp-metrics
-\end{zhblock}
+For decision $D_T$ and ground truth $Y$, we report ToP recall $P(D_T=1\mid Y=1)$, Pure FPR $P(D_T=1\mid Y=0)$, Pure correct coverage $P(D_T=0\mid Y=0)$, and unresolved rates $P(D_T=\bot\mid Y=y)$ on the full classes. Mean correct coverage is the average of ToP recall and Pure correct coverage. The lower BER bound averages the two class-specific error proportions. The upper bound additionally counts every unresolved outcome as an error. On the decided subset we report conditional BER, half the sum of its FPR and false-negative rate, and Macro-F1, the unweighted mean of the two F1 scores. When reporting a pairwise win rate, we compare ToP and Pure within each matched pair and give half credit to a tie. Comparative intervals use 2,000 paired site-cluster bootstrap samples. Observation times are measured from the outer SYN in capture replay. Latency quantiles are conditional on the stated outcome, and a paired saving uses visits that both readouts decide correctly.

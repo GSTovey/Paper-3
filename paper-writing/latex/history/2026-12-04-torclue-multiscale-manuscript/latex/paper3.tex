@@ -1,0 +1,75 @@
+% !TeX program = xelatex
+% TorClue manuscript with the frozen W4m comparison and observation-budget results.
+% Give IEEEtran its Times metrics during initialization. The draft uses OpenType below.
+\RequirePackage[T1]{fontenc}
+\documentclass[journal]{IEEEtran}
+
+\usepackage{amsmath,amsfonts}
+\usepackage{graphicx}
+\usepackage{cite}
+\usepackage{booktabs}
+\usepackage{balance}
+\usepackage{xurl}
+\usepackage{bilingual-draft}
+\setmainfont[
+  BoldFont=texgyretermes-bold.otf,
+  ItalicFont=texgyretermes-italic.otf,
+  BoldItalicFont=texgyretermes-bolditalic.otf
+]{texgyretermes-regular.otf}
+\usepackage[unicode,hidelinks]{hyperref}
+\urlstyle{same}
+
+% The Chinese reading copy uses ordinary IEEE paragraphs. The same source
+% retains its bilingual paragraph IDs and can show the original review boxes.
+\newif\ifshowdraftboxes
+\showdraftboxesfalse
+\ifshowdraftboxes
+  \newcommand{\paperheading}[2]{\texorpdfstring{\textup{#1}\space / \space #2}{#1 / #2}}
+\else
+  \renewenvironment{zhblock}[1]{\par\ignorespaces}{\par}
+  \newcommand{\paperheading}[2]{\texorpdfstring{\textup{#1}}{#1}}
+\fi
+\renewcommand{\abstractname}{摘要}
+\renewcommand{\IEEEkeywordsname}{关键词}
+% Chinese table captions use upright glyphs in the IEEE table layout.
+\AddToHook{env/table/begin}{\let\scshape\upshape}
+\AddToHook{env/table*/begin}{\let\scshape\upshape}
+\renewcommand{\tablename}{表}
+\renewcommand{\figurename}{图}
+\renewcommand{\refname}{\texorpdfstring{\textup{参考文献}}{参考文献}}
+\hypersetup{
+  pdftitle={TorClue: When Can Proxy Traffic Reveal the Presence of Tor?},
+  pdfsubject={同承载条件下的 Tor-over-Proxy 识别},
+  pdfdisplaydoctitle=true
+}
+
+\begin{document}
+
+% Use the canonical paper title.
+\title{TorClue：何时能从代理流量中判断是否存在 Tor 通信？\\[0.2em]
+  {\large TorClue: When Can Proxy Traffic Reveal the Presence of Tor?}}
+\author{}
+\maketitle
+
+\begin{abstract}
+% @zh-begin:paper3-abstract
+客户端至加密代理的双向流量可以保留 Tor-over-Proxy（ToP）的行为证据，但单项行为的判别方向会随通信条件改变。在多资源页面加载与同目标持续交互共有的 42 个条件块中，有载荷 TCP 连接数的 ToP 配对胜率由 3.57\% 变为 96.43\%。关闭 AnyTLS 写入填充也使上行相对短载荷占比的判别方向反转。本文提出 TorClue，使用源窗内的多尺度局部视图训练，并以通信速率、相对间隔及其有效支持度编码目标窗口。在五种 TCP 承载的 497 个类别对上，仅用 10 秒起始窗监督，TorClue 在 10 秒中段和后段的平衡错误率分别为 1.81\% 和 1.51\%。中段观测缩短为 5 秒时，Macro-F1 为 87.14\%，ToP 召回率为 75.45\%，普通代理误报率为 0.80\%。中段观测延长至 8 秒后，平衡错误率为 2.41\%。配对分析显示，延长观测的收益在共同可评分窗口上仍然存在。
+% @zh-end:paper3-abstract
+\end{abstract}
+
+\begin{IEEEkeywords}
+Tor-over-Proxy，代理流量识别，加密流量分析，行为特征，跨条件评价
+\end{IEEEkeywords}
+
+\input{paper3-introduction}
+\input{paper3-related-work}
+\input{paper3-methodology}
+\input{paper3-experiments}
+\input{paper3-results}
+\input{paper3-conclusion}
+
+\balance
+\bibliographystyle{IEEEtran}
+\bibliography{reference}
+
+\end{document}
