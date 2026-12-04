@@ -1,0 +1,153 @@
+{
+  "argv": {
+    "output": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/early-evaluation",
+    "previous": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z",
+    "run": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z"
+  },
+  "budget_ms": [
+    500,
+    1000,
+    1500,
+    2000,
+    3000,
+    4000,
+    5000,
+    10000
+  ],
+  "cluster_bootstraps": 2000,
+  "decisions": 614054,
+  "files_sha256": {
+    "contrasts.csv": "78fd741e42a27ac1f9a5acddb1f1c98da45af7624a81f2228dada8fe5cab1a7b",
+    "decision-cdf.csv": "d725b427bb1a219d8cf06e2ac96f7d3c04d32ddf677aa0d04692b11744603c82",
+    "decisions.csv.gz": "21b38cc104cdcea235b659e08662299d2eee6e8f9f1c65158d2868f1df75f7a4",
+    "metrics.csv": "f32bde9595269710fc9df8eb0cc3dd31fa2e92f9ac25172a2d74fc3b8fa3fae7",
+    "source-fits.csv": "68ffc353b0243b994bc550bf5a3b53e3e560f7de40d10a6abbb59cd710bffe7a",
+    "workload-summary.csv": "6dee980ddf92420bd87c84bf47d6300c128d3ca39bc239e22520a021aa54b392"
+  },
+  "finished_utc": "2026-12-04T03:36:36.362791+00:00",
+  "fits": 2070,
+  "inputs_sha256": {
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/stage2-3-earliest/predictions.csv.gz": "163b0db98367d790e19d48b8366cd2ef3b6a6d220f34ef098567e429583b9eb9",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/stage2-3-earliest/source-fits.csv": "2515125c566fbc1d887b5033261949ee0f810d278aaf3ffeb52b8a4429929bbb",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/stage4-peak/predictions.csv.gz": "7d524af849dd6808e990b2fa80059843abd057efcde020e245020a7e81253b58",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/stage4-peak/source-fits.csv": "948c13307f5548e2d718e1d98894c987d83aaaa9be409f5758695220c0273692",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/replay-W1/early.jsonl.gz": "ed91e1834545be5be74d31620b9470eef916cdf16fb6f5a5552868e59b716417",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/replay-W2/early.jsonl.gz": "2f0b23330c6005bc8ca13acae4db20670947703a74ae6e2165d400c1e0ef01c0",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/replay-W4m/early.jsonl.gz": "354ea4a4bae89aff6cc0d5150304286369d91acaac1b3757417f7a4304b0ef28"
+  },
+  "lgb_parameters": {
+    "deterministic": true,
+    "force_col_wise": true,
+    "lambda_l2": 1.0,
+    "learning_rate": 0.05,
+    "min_data_in_bin": 1,
+    "min_data_in_leaf": 5,
+    "num_leaves": 15,
+    "num_threads": 1,
+    "objective": "binary",
+    "seed": 42,
+    "verbosity": -1
+  },
+  "lgb_rounds": 160,
+  "lgb_version": "4.7.0",
+  "lr_l2": 1.0,
+  "natural_stop_used": false,
+  "permutation_and_bootstrap_seed": 13,
+  "prior_prediction_reuses": 125750,
+  "source_cap_ms": 5000,
+  "source_sha256": "acb90817aa57d163d7517bd3d08177cfcf86a9d8ebc6b58070fdd038eef717d6",
+  "started_utc": "2026-12-04T03:30:42.685670+00:00",
+  "status": "complete",
+  "termination_check": {
+    "W1/pure": {
+      "anchors": 1257,
+      "mismatches": 419,
+      "observable_candidates": 1099,
+      "timer_supported": {
+        "500": 1257,
+        "1000": 1257,
+        "1500": 1257,
+        "2000": 1257,
+        "3000": 1209,
+        "4000": 906,
+        "5000": 543,
+        "10000": 28
+      }
+    },
+    "W1/top": {
+      "anchors": 1264,
+      "mismatches": 0,
+      "observable_candidates": 0,
+      "timer_supported": {
+        "500": 1264,
+        "1000": 1264,
+        "1500": 1264,
+        "2000": 1264,
+        "3000": 1264,
+        "4000": 1264,
+        "5000": 1264,
+        "10000": 667
+      }
+    },
+    "W2/pure": {
+      "anchors": 236,
+      "mismatches": 102,
+      "observable_candidates": 152,
+      "timer_supported": {
+        "500": 236,
+        "1000": 236,
+        "1500": 236,
+        "2000": 236,
+        "3000": 234,
+        "4000": 224,
+        "5000": 206,
+        "10000": 71
+      }
+    },
+    "W2/top": {
+      "anchors": 236,
+      "mismatches": 0,
+      "observable_candidates": 0,
+      "timer_supported": {
+        "500": 236,
+        "1000": 236,
+        "1500": 236,
+        "2000": 236,
+        "3000": 236,
+        "4000": 236,
+        "5000": 236,
+        "10000": 224
+      }
+    },
+    "W4m/pure": {
+      "anchors": 497,
+      "mismatches": 2,
+      "observable_candidates": 2,
+      "timer_supported": {
+        "500": 497,
+        "1000": 497,
+        "1500": 497,
+        "2000": 497,
+        "3000": 497,
+        "4000": 497,
+        "5000": 497,
+        "10000": 497
+      }
+    },
+    "W4m/top": {
+      "anchors": 497,
+      "mismatches": 0,
+      "observable_candidates": 0,
+      "timer_supported": {
+        "500": 497,
+        "1000": 497,
+        "1500": 497,
+        "2000": 497,
+        "3000": 497,
+        "4000": 497,
+        "5000": 497,
+        "10000": 497
+      }
+    }
+  }
+}

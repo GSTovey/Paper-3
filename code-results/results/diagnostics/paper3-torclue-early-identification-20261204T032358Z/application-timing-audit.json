@@ -1,0 +1,65 @@
+{
+  "status": "complete",
+  "generated_utc": "2026-12-04T03:43:51.145419+00:00",
+  "criterion": "Five-second first two confirmed units; confirmation relative to previously verified SYN-anchored application and bootstrap timestamps",
+  "sources_sha256": {
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/replay-W1/early.jsonl.gz": "ed91e1834545be5be74d31620b9470eef916cdf16fb6f5a5552868e59b716417",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-r1b-mechanism-20261203T082014Z/replay-W1/anchors.jsonl.gz": "4a4b3e313b15f34547c7b2c4ccd7fd177e9e39437feab65b89daf9aee9d6a61e",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/replay-W2/early.jsonl.gz": "2f0b23330c6005bc8ca13acae4db20670947703a74ae6e2165d400c1e0ef01c0",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-r1b-mechanism-20261203T082014Z/replay-W2/anchors.jsonl.gz": "5512a08d1e9d2e4ad8ee61e109733eedec1230ac3bb25407388204567b7f725a",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/replay-W4m/early.jsonl.gz": "354ea4a4bae89aff6cc0d5150304286369d91acaac1b3757417f7a4304b0ef28",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-r1b-mechanism-20261203T082014Z/replay-W4m/anchors.jsonl.gz": "9ca1942eec4601f19beea539d284878b56fdf6607a1ba86e7c435a4032507c99"
+  },
+  "results": [
+    {
+      "workload": "W1",
+      "condition": "pure",
+      "counts": {
+        "after_request_start": 973,
+        "after_request_start_low_zero": 93
+      }
+    },
+    {
+      "workload": "W1",
+      "condition": "top",
+      "counts": {
+        "before_bootstrap": 1253,
+        "before_bootstrap_low_zero": 1253
+      }
+    },
+    {
+      "workload": "W2",
+      "condition": "pure",
+      "counts": {
+        "after_request_start": 189,
+        "after_request_start_low_zero": 22
+      }
+    },
+    {
+      "workload": "W2",
+      "condition": "top",
+      "counts": {
+        "before_bootstrap": 236,
+        "before_bootstrap_low_zero": 236
+      }
+    },
+    {
+      "workload": "W4m",
+      "condition": "pure",
+      "counts": {
+        "after_request_start": 454,
+        "after_request_start_low_zero": 21
+      }
+    },
+    {
+      "workload": "W4m",
+      "condition": "top",
+      "counts": {
+        "before_bootstrap": 495,
+        "before_bootstrap_low_zero": 494,
+        "after_request_start": 1,
+        "after_request_start_low_zero": 1
+      }
+    }
+  ]
+}

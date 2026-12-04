@@ -1,0 +1,17 @@
+alignment,view,condition,registered,attributed,two_units
+AP0,client_outer,pure,497,497,451
+AP0,client_outer,top,497,497,497
+AP0,pre,pure,497,497,495
+AP0,pre,top,497,497,497
+AP0,vps_egress,pure,497,497,242
+AP0,vps_egress,top,497,497,497
+AP0,vps_ingress,pure,497,497,452
+AP0,vps_ingress,top,497,497,497
+E,client_outer,pure,497,497,454
+E,client_outer,top,497,497,496
+E,pre,pure,497,497,292
+E,pre,top,497,497,496
+E,vps_egress,pure,497,497,261
+E,vps_egress,top,497,497,496
+E,vps_ingress,pure,497,497,456
+E,vps_ingress,top,497,497,496

@@ -1,0 +1,57 @@
+{
+  "argv": {
+    "a1": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-a1-stage-dependence-20261130T172902Z/preflight/window-audit.jsonl.gz",
+    "c1": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-direction-a-mechanism-20261201T084155Z/c1",
+    "limit": "None",
+    "output": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/replay-W1",
+    "prior": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z",
+    "root": "/mnt/data/zcx",
+    "short": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torfacet-short-observation-20261202T025659Z",
+    "w1": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-budgeted-transfer-rq1-20261130T155743Z/coverage/allowed-pairs.jsonl.gz",
+    "workers": "12",
+    "workload": "W1"
+  },
+  "files_sha256": {
+    "early.jsonl.gz": "ed91e1834545be5be74d31620b9470eef916cdf16fb6f5a5552868e59b716417"
+  },
+  "finished_utc": "2026-12-04T03:28:15.649407+00:00",
+  "fixed_windows_verified": 2933,
+  "inputs_sha256": {
+    "/mnt/data/zcx/Tor_crawl/data/recapture-v3/c5-workload-train/registry/development_sites.json": "eb01e88ed8a3500c30357363d130441fb58d072c7670457dab9fde72abf2c21a",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-budgeted-transfer-rq1-20261130T155743Z/coverage/allowed-pairs.jsonl.gz": "1b0f4d9b4bb2872184df56084759a3a7d04cc67aed43c60bb68fefa9dac494ba",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/stage1-W1/observations.jsonl.gz": "2ab410f846d53c0607db3f9578acfdd9291de54096eb8cd90dc7cd5af8d2810f",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/stage1-W1/receipt.json": "d92c12ea22cd84564d06a90565b1b288283392a9c9c1236063f9e4733eeaef2f",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torfacet-short-observation-20261202T025659Z/W1-observations/coverage.json": "51707051e748577d0c9eb4eff0976bb36e4dbba41366672afea36f2419585c7f",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torfacet-short-observation-20261202T025659Z/W1-observations/visits.jsonl.gz": "0a8fa79eedae476dfed8814f44ec3a94a0071bf73e37e2d4ce263d6f9b618a5d",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torfacet-short-observation-20261202T025659Z/W1-observations/windows.jsonl.gz": "6aacff07f7765e36fbf27a1eaae1ed37d957bf234a62f39738457e9bb39fb29a"
+  },
+  "source_sha256": "892bb8782c226b9158018198e07f7af8e1d28972d3f956ac4fb15d430914b604",
+  "started_utc": "2026-12-04T03:27:08.617637+00:00",
+  "status": "complete",
+  "timeline_by_label": {
+    "pure": {
+      "anchors": 1257,
+      "event_reused": 1228,
+      "extra_events": 0,
+      "extra_units": 0,
+      "roster": 1267,
+      "source_allowed": 1257,
+      "terminal_candidates": 1099,
+      "terminal_mismatches": 419,
+      "unit_reused": 974
+    },
+    "top": {
+      "anchors": 1264,
+      "event_reused": 1259,
+      "extra_events": 0,
+      "extra_units": 0,
+      "roster": 1267,
+      "source_allowed": 1259,
+      "terminal_candidates": 0,
+      "terminal_mismatches": 0,
+      "unit_reused": 1255
+    }
+  },
+  "views": 0,
+  "workload": "W1"
+}

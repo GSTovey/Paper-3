@@ -1,0 +1,32 @@
+{
+  "argv": {
+    "evaluation": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/early-evaluation",
+    "output": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/early-states",
+    "run": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z"
+  },
+  "files_sha256": {
+    "carrier-association-by-state.csv": "9228718485646da58127b19c3b75d3fca11b80d0df766fd22b6b283deecea8c6",
+    "context-probes.csv": "518083e4d8361327ce8cb4d1f5c208ed75ff87f594c50f01728fb37ea3628350",
+    "held-carrier-state-errors.csv": "ec92fa090298150634a92d471c4cbda9ccaa79444481e9a7da4afc322455a3b2",
+    "scale-probes.csv": "faef67d0f8025523f0e914fa8092b6abc79a396ed57a0518f056ebc7cfbf1a01",
+    "state-by-connection-choice.csv": "0de67f6f7a3b7005eb97870c7360948599aeb2f658ee4b7ac171820f9bec9592",
+    "state-by-site.csv.gz": "f03eed195e7153498f206d7d2ed2e2f6cf5256ebf81ade06204ec6896fd5576e",
+    "state-distribution.csv": "8f4267109f02428363b1749c0c0528d9fd16bd3fefaaf2c789cb1c9faad21325",
+    "state-true-pairs.csv": "77f9d7f4c7395dd7f0dc8602e93ec3a2149680934f293bb4553b0521d7233d94",
+    "view-state-agreement.csv": "aaa068a047cdf11aea908411217f01c3072ac675a7e3f78e64db200c2dd6aee3",
+    "view-state-distribution.csv": "8799065eea83ada7e71ebed67b2edb2a10e22168a66e8b02dd6a5fd0653b146a",
+    "view-support.csv": "61d9d849050a094d532bc254030c33685f91f92ce5031cf3a05524f15c49fdb8"
+  },
+  "finished_utc": "2026-12-04T03:37:43.648388+00:00",
+  "inputs_sha256": {
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/early-evaluation/decisions.csv.gz": "21b38cc104cdcea235b659e08662299d2eee6e8f9f1c65158d2868f1df75f7a4",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/replay-W1/early.jsonl.gz": "ed91e1834545be5be74d31620b9470eef916cdf16fb6f5a5552868e59b716417",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/replay-W2/early.jsonl.gz": "2f0b23330c6005bc8ca13acae4db20670947703a74ae6e2165d400c1e0ef01c0",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/replay-W4m/early.jsonl.gz": "354ea4a4bae89aff6cc0d5150304286369d91acaac1b3757417f7a4304b0ef28",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/replay-W4m/views.jsonl.gz": "e11eed31bb4abfe6e3ddc6ec891b6be2656ad5a5bbb64ebb935955ef300c1bbf"
+  },
+  "probe_seed": 20261203,
+  "source_sha256": "57d40002fd5cc853e31063af255095cd8a2fe7c01562c48a1ae80fdcebe55af1",
+  "started_utc": "2026-12-04T03:37:30.139654+00:00",
+  "status": "complete"
+}

@@ -6,12 +6,13 @@
 
 本项目的方法统一命名为 **TorClue**，论文英文题目为 **TorClue: When Can Proxy Traffic Reveal the Presence of Tor?**。正文、图表、代码、实验记录及归档统一使用这一名称。[当前论文稿](./paper-writing/latex/paper3.pdf)
 
-## 当前研究 · 双向通信行为单元（2026-12-03）
+## 当前研究 · 受限早期识别最终验证（2026-12-04）
 
-本轮在既有数据上完成双向行为单元的观测、受限表示和跨条件验证。首次确认改善了 W4m 中后段的单位可得性，两单元组成在已知起点保留了早期判别信息。任意位置的固定工作点收益未建立，该技术分支结项。
+本轮完成同时间、同事件、完整分母和跨条件验证。两单元组成保留已知起点的早期证据，其主要判别关系是较小档位。论文定位收敛为复杂代理承载下判别证据的条件有效性研究，方法搜索结项。
 
-- [当前研究计划](./docs/ideas/2026-12-03-torclue-behavior-unit-learning-plan.md)
-- [行为单元研究报告与路线决定](./docs/summaries/2026-12-03-torclue-behavior-unit-learning-report.md)
+- [当前研究计划](./docs/ideas/2026-12-04-torclue-early-identification-finalization-plan.md)
+- [最终验证报告与论文路线决定](./docs/summaries/2026-12-04-torclue-early-identification-finalization-report.md)
+- [任意位置行为单元结项报告](./docs/summaries/2026-12-03-torclue-behavior-unit-learning-report.md)
 - [阶段综合总结与参照角色](./docs/summaries/2026-12-03-torclue-research-consolidation.md)
 - [历史构想与协议索引](./docs/history/README.md#构想与协议46-份) · [历史总结与证据索引](./docs/history/README.md#总结与证据76-份)
 - [固定窗参照与正式比较](./docs/summaries/history/2026-12-03-torclue-final-scientific-controls-report.md) · [冻结的起始窗 R1b](./docs/summaries/history/2026-12-03-torclue-r1b-mechanism-report.md)

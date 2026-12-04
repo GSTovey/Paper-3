@@ -1,0 +1,257 @@
+{
+  "run_id": "paper3-torclue-early-identification-20261204T032358Z",
+  "status": "complete",
+  "timezone": "Asia/Shanghai",
+  "authoritative_run": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z",
+  "approved_behavior_prefixes": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z",
+  "cohort": "W1/W2/W4m, 3987 verified outer SYN anchors. C1 interpretation reuses earlier matched full-connection evaluation.",
+  "role": "Site fold j held out, (j+1)%5 validates, remaining folds fit; event/unit workpoints frozen using 5 s source support.",
+  "full_denominator": "Every admitted SYN-anchored target remains in the denominator; capture censoring produces pending outcomes.",
+  "application_timing_audit": "SHA-verified join by attempt, pair, label, fold, site, PCAP and receipt digest, using accepted SYN-relative bootstrap/request timestamps and the confirmed K=2 prefix within 5 s.",
+  "based_on_repo_revision": "b9dac494adee615342b40a54edeadf405b9652fb",
+  "stages": {
+    "early-evaluation": {
+      "status": "complete",
+      "receipt": "early-evaluation/receipt.json",
+      "receipt_sha256": "341d1d1ebd005bf061a90eb8c4f5d650de0d9b3dc951ad5932e53ba343d4efd4",
+      "source_sha256": "acb90817aa57d163d7517bd3d08177cfcf86a9d8ebc6b58070fdd038eef717d6",
+      "started_utc": "2026-12-04T03:30:42.685670+00:00",
+      "finished_utc": "2026-12-04T03:36:36.362791+00:00",
+      "command_argv": [
+        "env",
+        "PYTHONDONTWRITEBYTECODE=1",
+        "PYTHONNOUSERSITE=1",
+        "OMP_NUM_THREADS=1",
+        "OPENBLAS_NUM_THREADS=1",
+        "MKL_NUM_THREADS=1",
+        "PYTHONPATH=/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/source-earliest:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-r1b-mechanism-20261203T082014Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-identifier-restricted-20261203T073010Z/source/scoring:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-identifier-restricted-20261203T073010Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavioral-evidence-20261203T053437Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-structure-conditioned-20261203T035315Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-scientific-controls-20261203T032305Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-finalization-20261202T074751Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-w4m-horizontal-comparison-20261202T021206Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-w4m-horizontal-comparison-20261202T021206Z/scapy-site:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-unified-framework-20261201T113020Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-direction-a-mechanism-20261201T084155Z/source",
+        "/home/das/anaconda3/envs/zcx-baselines/bin/python",
+        "-u",
+        "-c",
+        "import runpy, sys; sys.path.append('/home/das/anaconda3/envs/bysj/lib/python3.11/site-packages'); sys.argv=sys.argv[1:]; runpy.run_path(sys.argv[0],run_name='__main__')",
+        "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/source/paper3_torclue_early_evaluate.py",
+        "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z",
+        "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z",
+        "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/early-evaluation"
+      ]
+    },
+    "early-state-audit": {
+      "status": "complete",
+      "receipt": "early-state-audit/receipt.json",
+      "receipt_sha256": "17b16971d9d71a959a5b1d709ec70d0738456ec44e941ab2dadd47ca2c726695",
+      "source_sha256": "88b012b5b927a2d20092e8d9aade573a45c666034de35ddf80c8fb47e21ce5d1",
+      "started_utc": "2026-12-04T03:41:43.322066+00:00",
+      "finished_utc": "2026-12-04T03:41:46.347802+00:00",
+      "command_argv": [
+        "env",
+        "PYTHONDONTWRITEBYTECODE=1",
+        "PYTHONNOUSERSITE=1",
+        "OMP_NUM_THREADS=1",
+        "OPENBLAS_NUM_THREADS=1",
+        "MKL_NUM_THREADS=1",
+        "PYTHONPATH=/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/source-earliest:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-r1b-mechanism-20261203T082014Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-identifier-restricted-20261203T073010Z/source/scoring:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-identifier-restricted-20261203T073010Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavioral-evidence-20261203T053437Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-structure-conditioned-20261203T035315Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-scientific-controls-20261203T032305Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-finalization-20261202T074751Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-w4m-horizontal-comparison-20261202T021206Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-w4m-horizontal-comparison-20261202T021206Z/scapy-site:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-unified-framework-20261201T113020Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-direction-a-mechanism-20261201T084155Z/source",
+        "/home/das/anaconda3/envs/zcx-baselines/bin/python",
+        "-u",
+        "-c",
+        "import runpy, sys; sys.path.append('/home/das/anaconda3/envs/bysj/lib/python3.11/site-packages'); sys.argv=sys.argv[1:]; runpy.run_path(sys.argv[0],run_name='__main__')",
+        "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/source-checks/paper3_torclue_early_states.py",
+        "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z",
+        "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/early-evaluation",
+        "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/early-state-audit",
+        "--decision-audit"
+      ]
+    },
+    "early-states": {
+      "status": "complete",
+      "receipt": "early-states/receipt.json",
+      "receipt_sha256": "018bfbfa5bff87436c89b5d455afc4a0c2614fc7d8dd1c85b7b9d3fbf674f55c",
+      "source_sha256": "57d40002fd5cc853e31063af255095cd8a2fe7c01562c48a1ae80fdcebe55af1",
+      "started_utc": "2026-12-04T03:37:30.139654+00:00",
+      "finished_utc": "2026-12-04T03:37:43.648388+00:00",
+      "command_argv": [
+        "env",
+        "PYTHONDONTWRITEBYTECODE=1",
+        "PYTHONNOUSERSITE=1",
+        "OMP_NUM_THREADS=1",
+        "OPENBLAS_NUM_THREADS=1",
+        "MKL_NUM_THREADS=1",
+        "PYTHONPATH=/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/source-earliest:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-r1b-mechanism-20261203T082014Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-identifier-restricted-20261203T073010Z/source/scoring:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-identifier-restricted-20261203T073010Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavioral-evidence-20261203T053437Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-structure-conditioned-20261203T035315Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-scientific-controls-20261203T032305Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-finalization-20261202T074751Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-w4m-horizontal-comparison-20261202T021206Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-w4m-horizontal-comparison-20261202T021206Z/scapy-site:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-unified-framework-20261201T113020Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-direction-a-mechanism-20261201T084155Z/source",
+        "/home/das/anaconda3/envs/zcx-baselines/bin/python",
+        "-u",
+        "-c",
+        "import runpy, sys; sys.path.append('/home/das/anaconda3/envs/bysj/lib/python3.11/site-packages'); sys.argv=sys.argv[1:]; runpy.run_path(sys.argv[0],run_name='__main__')",
+        "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/source/paper3_torclue_early_states.py",
+        "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z",
+        "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/early-evaluation",
+        "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/early-states"
+      ]
+    },
+    "replay-W1": {
+      "status": "complete",
+      "receipt": "replay-W1/receipt.json",
+      "receipt_sha256": "f835bc92400f13fae8ae6d0c4d0490ecd73b2e305beee44a08791191467790e0",
+      "source_sha256": "892bb8782c226b9158018198e07f7af8e1d28972d3f956ac4fb15d430914b604",
+      "started_utc": "2026-12-04T03:27:08.617637+00:00",
+      "finished_utc": "2026-12-04T03:28:15.649407+00:00",
+      "command_argv": [
+        "env",
+        "PYTHONDONTWRITEBYTECODE=1",
+        "PYTHONNOUSERSITE=1",
+        "OMP_NUM_THREADS=1",
+        "OPENBLAS_NUM_THREADS=1",
+        "MKL_NUM_THREADS=1",
+        "PYTHONPATH=/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/source-earliest:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-r1b-mechanism-20261203T082014Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-identifier-restricted-20261203T073010Z/source/scoring:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-identifier-restricted-20261203T073010Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavioral-evidence-20261203T053437Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-structure-conditioned-20261203T035315Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-scientific-controls-20261203T032305Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-finalization-20261202T074751Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-w4m-horizontal-comparison-20261202T021206Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-w4m-horizontal-comparison-20261202T021206Z/scapy-site:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-unified-framework-20261201T113020Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-direction-a-mechanism-20261201T084155Z/source",
+        "/home/das/anaconda3/envs/zcx-baselines/bin/python",
+        "-u",
+        "-c",
+        "import runpy, sys; sys.path.append('/home/das/anaconda3/envs/bysj/lib/python3.11/site-packages'); sys.argv=sys.argv[1:]; runpy.run_path(sys.argv[0],run_name='__main__')",
+        "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/source/paper3_torclue_early_replay.py",
+        "W1",
+        "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/replay-W1",
+        "--prior",
+        "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z",
+        "--root",
+        "/mnt/data/zcx",
+        "--short",
+        "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torfacet-short-observation-20261202T025659Z",
+        "--w1",
+        "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-budgeted-transfer-rq1-20261130T155743Z/coverage/allowed-pairs.jsonl.gz",
+        "--a1",
+        "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-a1-stage-dependence-20261130T172902Z/preflight/window-audit.jsonl.gz",
+        "--c1",
+        "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-direction-a-mechanism-20261201T084155Z/c1",
+        "--workers",
+        "12"
+      ]
+    },
+    "replay-W2": {
+      "status": "complete",
+      "receipt": "replay-W2/receipt.json",
+      "receipt_sha256": "fb13f7de2dfc1a65c39e5f6b1b0d098ba1b8bfa66525de59554a009236aa60f6",
+      "source_sha256": "892bb8782c226b9158018198e07f7af8e1d28972d3f956ac4fb15d430914b604",
+      "started_utc": "2026-12-04T03:27:09.440742+00:00",
+      "finished_utc": "2026-12-04T03:27:34.182457+00:00",
+      "command_argv": [
+        "env",
+        "PYTHONDONTWRITEBYTECODE=1",
+        "PYTHONNOUSERSITE=1",
+        "OMP_NUM_THREADS=1",
+        "OPENBLAS_NUM_THREADS=1",
+        "MKL_NUM_THREADS=1",
+        "PYTHONPATH=/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/source-earliest:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-r1b-mechanism-20261203T082014Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-identifier-restricted-20261203T073010Z/source/scoring:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-identifier-restricted-20261203T073010Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavioral-evidence-20261203T053437Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-structure-conditioned-20261203T035315Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-scientific-controls-20261203T032305Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-finalization-20261202T074751Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-w4m-horizontal-comparison-20261202T021206Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-w4m-horizontal-comparison-20261202T021206Z/scapy-site:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-unified-framework-20261201T113020Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-direction-a-mechanism-20261201T084155Z/source",
+        "/home/das/anaconda3/envs/zcx-baselines/bin/python",
+        "-u",
+        "-c",
+        "import runpy, sys; sys.path.append('/home/das/anaconda3/envs/bysj/lib/python3.11/site-packages'); sys.argv=sys.argv[1:]; runpy.run_path(sys.argv[0],run_name='__main__')",
+        "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/source/paper3_torclue_early_replay.py",
+        "W2",
+        "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/replay-W2",
+        "--prior",
+        "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z",
+        "--root",
+        "/mnt/data/zcx",
+        "--short",
+        "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torfacet-short-observation-20261202T025659Z",
+        "--w1",
+        "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-budgeted-transfer-rq1-20261130T155743Z/coverage/allowed-pairs.jsonl.gz",
+        "--a1",
+        "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-a1-stage-dependence-20261130T172902Z/preflight/window-audit.jsonl.gz",
+        "--c1",
+        "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-direction-a-mechanism-20261201T084155Z/c1",
+        "--workers",
+        "8"
+      ]
+    },
+    "replay-W4m": {
+      "status": "complete",
+      "receipt": "replay-W4m/receipt.json",
+      "receipt_sha256": "dbb26499e4f8e497fa92c1ab7605447852fdbe9e39b0edbca8aa59cd2c60a366",
+      "source_sha256": "892bb8782c226b9158018198e07f7af8e1d28972d3f956ac4fb15d430914b604",
+      "started_utc": "2026-12-04T03:27:08.757431+00:00",
+      "finished_utc": "2026-12-04T03:28:49.747183+00:00",
+      "command_argv": [
+        "env",
+        "PYTHONDONTWRITEBYTECODE=1",
+        "PYTHONNOUSERSITE=1",
+        "OMP_NUM_THREADS=1",
+        "OPENBLAS_NUM_THREADS=1",
+        "MKL_NUM_THREADS=1",
+        "PYTHONPATH=/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/source-earliest:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-r1b-mechanism-20261203T082014Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-identifier-restricted-20261203T073010Z/source/scoring:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-identifier-restricted-20261203T073010Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavioral-evidence-20261203T053437Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-structure-conditioned-20261203T035315Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-scientific-controls-20261203T032305Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-finalization-20261202T074751Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-w4m-horizontal-comparison-20261202T021206Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-w4m-horizontal-comparison-20261202T021206Z/scapy-site:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-unified-framework-20261201T113020Z/source:/mnt/data/zcx/paper3/data/results/main-experiments/paper3-direction-a-mechanism-20261201T084155Z/source",
+        "/home/das/anaconda3/envs/zcx-baselines/bin/python",
+        "-u",
+        "-c",
+        "import runpy, sys; sys.path.append('/home/das/anaconda3/envs/bysj/lib/python3.11/site-packages'); sys.argv=sys.argv[1:]; runpy.run_path(sys.argv[0],run_name='__main__')",
+        "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/source/paper3_torclue_early_replay.py",
+        "W4m",
+        "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/replay-W4m",
+        "--prior",
+        "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z",
+        "--root",
+        "/mnt/data/zcx",
+        "--short",
+        "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torfacet-short-observation-20261202T025659Z",
+        "--w1",
+        "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-budgeted-transfer-rq1-20261130T155743Z/coverage/allowed-pairs.jsonl.gz",
+        "--a1",
+        "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-a1-stage-dependence-20261130T172902Z/preflight/window-audit.jsonl.gz",
+        "--c1",
+        "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-direction-a-mechanism-20261201T084155Z/c1",
+        "--workers",
+        "16"
+      ]
+    }
+  },
+  "local_files_sha256": {
+    "early-evaluation/contrasts.csv": "78fd741e42a27ac1f9a5acddb1f1c98da45af7624a81f2228dada8fe5cab1a7b",
+    "early-evaluation/decision-cdf.csv": "d725b427bb1a219d8cf06e2ac96f7d3c04d32ddf677aa0d04692b11744603c82",
+    "early-evaluation/metrics.csv": "f32bde9595269710fc9df8eb0cc3dd31fa2e92f9ac25172a2d74fc3b8fa3fae7",
+    "early-evaluation/source-fits.csv": "68ffc353b0243b994bc550bf5a3b53e3e560f7de40d10a6abbb59cd710bffe7a",
+    "early-evaluation/workload-summary.csv": "6dee980ddf92420bd87c84bf47d6300c128d3ca39bc239e22520a021aa54b392",
+    "early-state-audit/lower-bin-rule-agreement.csv": "6aa47239c69c698a1ef0a74181ba52d2a765710c55baf633ebfff228a10455cd",
+    "early-state-audit/ordered-held-carrier-errors.csv": "fbff19449be7acbd4779e1b9d1096866b941b87c0826cf0fe3cddece23c23207",
+    "early-states/carrier-association-by-state.csv": "9228718485646da58127b19c3b75d3fca11b80d0df766fd22b6b283deecea8c6",
+    "early-states/context-probes.csv": "518083e4d8361327ce8cb4d1f5c208ed75ff87f594c50f01728fb37ea3628350",
+    "early-states/held-carrier-state-errors.csv": "ec92fa090298150634a92d471c4cbda9ccaa79444481e9a7da4afc322455a3b2",
+    "early-states/scale-probes.csv": "faef67d0f8025523f0e914fa8092b6abc79a396ed57a0518f056ebc7cfbf1a01",
+    "early-states/state-by-connection-choice.csv": "0de67f6f7a3b7005eb97870c7360948599aeb2f658ee4b7ac171820f9bec9592",
+    "early-states/state-distribution.csv": "8f4267109f02428363b1749c0c0528d9fd16bd3fefaaf2c789cb1c9faad21325",
+    "early-states/state-true-pairs.csv": "77f9d7f4c7395dd7f0dc8602e93ec3a2149680934f293bb4553b0521d7233d94",
+    "early-states/view-state-agreement.csv": "aaa068a047cdf11aea908411217f01c3072ac675a7e3f78e64db200c2dd6aee3",
+    "early-states/view-state-distribution.csv": "8799065eea83ada7e71ebed67b2edb2a10e22168a66e8b02dd6a5fd0653b146a",
+    "early-states/view-support.csv": "61d9d849050a094d532bc254030c33685f91f92ce5031cf3a05524f15c49fdb8",
+    "application-timing-audit.json": "899feaf713da6eaf0c4d2b8322a1303a8fdf1c7bb88f3efe9e9030b3e98dfbe6",
+    "figures-verification.json": "eb69992d3d57336183d255a8b8f43e08e8e9c820d84042488fe76be3ef0482cc"
+  },
+  "figure_outputs": {
+    "paper-writing/figures-drawing/2026-12-04-torclue-early-time-performance.pdf": {
+      "sha256": "712c1eb62c7581efcd31e47974f3e1bf25e44eca388267e1b2db46e15111aad4",
+      "pages": [
+        {
+          "width_mm": 188,
+          "height_mm": 121
+        },
+        {
+          "width_mm": 188,
+          "height_mm": 121
+        },
+        {
+          "width_mm": 188,
+          "height_mm": 92.71
+        }
+      ]
+    },
+    "paper-writing/figures-drawing/2026-12-04-torclue-two-unit-states.pdf": {
+      "sha256": "90167ff167872cd9b2962201b2f5ae257979e10bfb36fca05327b6a038399208",
+      "pages": [
+        {
+          "width_mm": 188,
+          "height_mm": 139.7
+        },
+        {
+          "width_mm": 188,
+          "height_mm": 139.7
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "argv": {
+    "a1": "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-a1-stage-dependence-20261130T172902Z/preflight/window-audit.jsonl.gz",
+    "c1": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-direction-a-mechanism-20261201T084155Z/c1",
+    "limit": "None",
+    "output": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/replay-W4m",
+    "prior": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z",
+    "root": "/mnt/data/zcx",
+    "short": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torfacet-short-observation-20261202T025659Z",
+    "w1": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-budgeted-transfer-rq1-20261130T155743Z/coverage/allowed-pairs.jsonl.gz",
+    "workers": "16",
+    "workload": "W4m"
+  },
+  "files_sha256": {
+    "early.jsonl.gz": "354ea4a4bae89aff6cc0d5150304286369d91acaac1b3757417f7a4304b0ef28",
+    "views.jsonl.gz": "e11eed31bb4abfe6e3ddc6ec891b6be2656ad5a5bbb64ebb935955ef300c1bbf"
+  },
+  "finished_utc": "2026-12-04T03:28:49.747183+00:00",
+  "fixed_windows_verified": 1988,
+  "inputs_sha256": {
+    "/mnt/data/zcx/Tor_crawl/data/recapture-v3/c5-workload-train/metadata/accepted_capture_manifest.json": "45ff9f33a83439a55a6083ca4dbf96da45bda1dff5f91855778e3955e718c5d1",
+    "/mnt/data/zcx/Tor_crawl/data/recapture-v3/c5-workload-train/registry/development_sites.json": "eb01e88ed8a3500c30357363d130441fb58d072c7670457dab9fde72abf2c21a",
+    "/mnt/data/zcx/paper3/data/results/diagnostics/paper3-a1-stage-dependence-20261130T172902Z/preflight/window-audit.jsonl.gz": "5de6dcb7b43151d64de033640e446a697fa178c2bafeb184f0c9ff86f0657952",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/stage1-W4m-views-earliest/receipt.json": "4cadc38c64bfbf7d5258d95de69e2010fdccd7ec32c25bda012911d696f5200c",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/stage1-W4m-views-earliest/views.jsonl.gz": "3037065a9952de948218a572de0c88882113074e950f9477c5ed973009bfeae6",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/stage1-W4m/observations.jsonl.gz": "8c7a06d27188ed289f32f3ec23b29e0db1605f7ae1955869d6ebbc4c50a7e9a7",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z/stage1-W4m/receipt.json": "b1845f17e848aa78eccb21f57410210ee3cb30743229bf9729c64288b215c4ff",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torfacet-short-observation-20261202T025659Z/data-W4m/coverage.json": "12ffeb14f74347df424f98da2855232b6ea194f29e45a6747d8636527e9f353a",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torfacet-short-observation-20261202T025659Z/data-W4m/visits.jsonl.gz": "dd8829570a841f4d4fe05f47474838b28c750e9f634e14c1db4012d78d570e52",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torfacet-short-observation-20261202T025659Z/data-W4m/windows.jsonl.gz": "476e3bb0d69663236c1b5fd917bdb50b03d3a0a82154f8de158afa6635e062c5"
+  },
+  "source_sha256": "892bb8782c226b9158018198e07f7af8e1d28972d3f956ac4fb15d430914b604",
+  "started_utc": "2026-12-04T03:27:08.757431+00:00",
+  "status": "complete",
+  "timeline_by_label": {
+    "pure": {
+      "anchors": 497,
+      "event_reused": 471,
+      "extra_events": 0,
+      "extra_units": 0,
+      "roster": 497,
+      "source_allowed": 497,
+      "terminal_candidates": 2,
+      "terminal_mismatches": 2,
+      "unit_reused": 496
+    },
+    "top": {
+      "anchors": 497,
+      "event_reused": 497,
+      "extra_events": 0,
+      "extra_units": 0,
+      "roster": 497,
+      "source_allowed": 497,
+      "terminal_candidates": 0,
+      "terminal_mismatches": 0,
+      "unit_reused": 497
+    }
+  },
+  "views": 7952,
+  "workload": "W4m"
+}

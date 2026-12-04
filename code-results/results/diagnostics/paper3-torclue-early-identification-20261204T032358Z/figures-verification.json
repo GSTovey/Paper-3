@@ -1,0 +1,95 @@
+{
+  "status": "pass",
+  "source": "paper-writing/figures-drawing/paper3_plot_torclue_early_identification.py",
+  "source_sha256": "0d60dce656ecd372fc1499cae9f108342b839e717d8b9895bac3191678d2867d",
+  "outputs": {
+    "paper-writing/figures-drawing/2026-12-04-torclue-early-time-performance.pdf": {
+      "sha256": "712c1eb62c7581efcd31e47974f3e1bf25e44eca388267e1b2db46e15111aad4",
+      "pages": [
+        {
+          "width_mm": 188.0,
+          "height_mm": 121.0
+        },
+        {
+          "width_mm": 188.0,
+          "height_mm": 121.0
+        },
+        {
+          "width_mm": 188.0,
+          "height_mm": 92.71
+        }
+      ]
+    },
+    "paper-writing/figures-drawing/2026-12-04-torclue-two-unit-states.pdf": {
+      "sha256": "90167ff167872cd9b2962201b2f5ae257979e10bfb36fca05327b6a038399208",
+      "pages": [
+        {
+          "width_mm": 188.0,
+          "height_mm": 139.7
+        },
+        {
+          "width_mm": 188.0,
+          "height_mm": 139.7
+        }
+      ]
+    }
+  },
+  "alignments": {
+    "states-1-alignment": {
+      "status": null,
+      "summary": {
+        "fail": 0,
+        "warn": 0,
+        "comparisons": 7,
+        "exemptions": 0
+      },
+      "sha256": "2bd8cf41f136907dc4dde82deff1ab19c0305a4a6e9654d1e7f0d966329da88e"
+    },
+    "states-2-alignment": {
+      "status": null,
+      "summary": {
+        "fail": 0,
+        "warn": 0,
+        "comparisons": 7,
+        "exemptions": 0
+      },
+      "sha256": "2bd8cf41f136907dc4dde82deff1ab19c0305a4a6e9654d1e7f0d966329da88e"
+    },
+    "time-1-alignment": {
+      "status": null,
+      "summary": {
+        "fail": 0,
+        "warn": 0,
+        "comparisons": 7,
+        "exemptions": 0
+      },
+      "sha256": "94cfdb781b71a1364b138618d4878560aed1a09aadff9da6c11d56645dbdc465"
+    },
+    "time-2-alignment": {
+      "status": null,
+      "summary": {
+        "fail": 0,
+        "warn": 0,
+        "comparisons": 7,
+        "exemptions": 0
+      },
+      "sha256": "94cfdb781b71a1364b138618d4878560aed1a09aadff9da6c11d56645dbdc465"
+    },
+    "time-3-alignment": {
+      "status": null,
+      "summary": {
+        "fail": 0,
+        "warn": 0,
+        "comparisons": 1,
+        "exemptions": 0
+      },
+      "sha256": "6f3c225b026cb817bd65fad0f81ca304309320a8df997724743db1c970135924"
+    }
+  },
+  "minimum_font_pt": 6,
+  "collision_findings": {
+    "fail": 0,
+    "warn": 0
+  },
+  "visual_review": "All five pages inspected; vector PDF source and 300 dpi QA previews generated in Python."
+}

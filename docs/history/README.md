@@ -6,9 +6,13 @@
 
 配套文件见 [单向单流旧稿](../../paper-writing/latex/history/single-flow-manuscript/main.tex)、[旧绘图与脚本](../../paper-writing/figures-drawing/history/)、[单向单流原型](../../code-results/code/history/single-flow-prototypes/) 和 [已结项运行](../../code-results/results/history/)。
 
+## 当前研究入口
+
+受限早期识别最终验证已完成，保留两单元在已知起点的局部表示证据。 [研究计划](../ideas/2026-12-04-torclue-early-identification-finalization-plan.md) · [实测报告与论文定位](../summaries/2026-12-04-torclue-early-identification-finalization-report.md) · [R1b 受限表示](../summaries/history/2026-12-03-torclue-identifier-restricted-representation-report.md) · [R1b 形成机制](../summaries/history/2026-12-03-torclue-r1b-mechanism-report.md) · [任意位置行为单元结项](../summaries/2026-12-03-torclue-behavior-unit-learning-report.md)
+
 ## 2026-12-03 · 固定时间窗阶段归档
 
-本轮将已结束的方案和执行报告移入各自的历史目录，原口径沿用各文档当时的定义。当前研究入口为[行为单元计划](../ideas/2026-12-03-torclue-behavior-unit-learning-plan.md)及[阶段综合总结](../summaries/2026-12-03-torclue-research-consolidation.md)。原始证据、运行路径和代码仍可通过原报告查阅。
+本轮将已结束的方案和执行报告移入各自的历史目录，原口径沿用各文档当时的定义。行为单元阶段见[原计划](../ideas/2026-12-03-torclue-behavior-unit-learning-plan.md)及[阶段综合总结](../summaries/2026-12-03-torclue-research-consolidation.md)。原始证据、运行路径和代码仍可通过原报告查阅。
 
 ## 已归档的研究证据
 
