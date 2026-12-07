@@ -8,7 +8,7 @@
 
 ## 当前研究任务
 
-以[双向通信行为单元计划](./docs/ideas/2026-12-03-torclue-behavior-unit-learning-plan.md)和[执行报告](./docs/summaries/2026-12-03-torclue-behavior-unit-learning-report.md)为当前研究入口。使用既有数据，优先核对 W4m 任意位置、W1/W2 共同口径及 C1 干预。方向段和单元只用观察范围内的可见事件确认。真实阶段、应用时钟、离线状态、绝对长度和规模等强标识仅用于证据核查，推理遵循既有受限输入规则。首次确认和两单元组成留作观测与已知起点参照，任意位置行为单元方法分支结项。[阶段综合总结](./docs/summaries/2026-12-03-torclue-research-consolidation.md)
+当前处于 **Manuscript Refinement and Scientific Validation**。以[论文重构蓝图](./docs/ideas/torclue-manuscript-reconstruction-blueprint.md)、[七章提纲](./docs/ideas/torclue-final-paper-outline.md)和[投稿前综合报告](./docs/summaries/2026-12-07-torclue-manuscript-refinement-report.md)为入口，沿用冻结的既有数据与结果。方向段和单元只用观察范围内的可见事件确认。真实阶段、应用时钟、离线状态、绝对长度和规模等强标识仅用于证据核查，推理遵循既有受限输入规则。[方案归档](./docs/history/README.md#方案归档)
 
 ## 1. 根目录规则
 

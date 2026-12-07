@@ -1,0 +1,11 @@
+{
+  "behavior": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavior-units-20261203T091408Z",
+  "cohort": "w4m",
+  "early": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z",
+  "expected": 994,
+  "finished_utc": "2026-12-07T03:06:25.039794+00:00",
+  "mechanism": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-r1b-mechanism-20261203T082014Z",
+  "started_utc": "2026-12-07T03:05:50.874251+00:00",
+  "status": "complete",
+  "visits": 994
+}

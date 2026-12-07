@@ -1,0 +1,489 @@
+{
+  "echo_tpe_archived": {
+    "archived_run_elapsed_s": 355.500999,
+    "sum_trial_elapsed_s": 1482.328146,
+    "trial_duration_s_p50": 1.521373,
+    "trial_duration_s_p95": 2.0838858999999994,
+    "trials": 1000
+  },
+  "finished_utc": "2026-12-07T03:21:10.738811+00:00",
+  "matched_pairs": 50,
+  "methods": {
+    "ECHO-dist-LR": {
+      "affinity": [
+        23
+      ],
+      "device": "CPU",
+      "encoder_checkpoint": null,
+      "finished_utc": "2026-12-07T03:13:20.930485+00:00",
+      "method": "ECHO-dist-LR",
+      "models": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-refinement-20261207T030304Z/frozen-models",
+      "platform": "Linux-6.12.35+deb13-amd64-x86_64-with-glibc2.41",
+      "previous": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-complementary-evidence-20261204T072942Z",
+      "python": "3.10.20",
+      "repeats": 3,
+      "rss_scope": "fresh per-method worker, all five source folds and applicable clocks",
+      "sample": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-refinement-20261207T030304Z/efficiency/sample.pkl",
+      "started_utc": "2026-12-07T03:13:19.898261+00:00",
+      "status": "complete",
+      "threadpools": [
+        {
+          "architecture": "SkylakeX",
+          "filepath": "$CONDA_ENVS_PATH/zcx-etbert/lib/python3.10/site-packages/numpy.libs/libopenblas64_p-r0-742d56dc.3.20.so",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libopenblas",
+          "threading_layer": "pthreads",
+          "user_api": "blas",
+          "version": "0.3.20"
+        },
+        {
+          "architecture": "SkylakeX",
+          "filepath": "$CONDA_ENVS_PATH/zcx-etbert/lib/python3.10/site-packages/scipy.libs/libscipy_openblas-68440149.so",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "threading_layer": "pthreads",
+          "user_api": "blas",
+          "version": "0.3.28"
+        },
+        {
+          "filepath": "$CONDA_ENVS_PATH/zcx-etbert/lib/python3.10/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "prefix": "libgomp",
+          "user_api": "openmp",
+          "version": null
+        },
+        {
+          "filepath": "$CONDA_ENVS_PATH/zcx-etbert/lib/libgomp.so.1.0.0",
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "prefix": "libgomp",
+          "user_api": "openmp",
+          "version": null
+        }
+      ],
+      "traced_scope": "Python/NumPy allocations excluding native backend activations and preloaded decoded inputs",
+      "verified": 300
+    },
+    "ET-BERT-pooled": {
+      "affinity": [
+        23
+      ],
+      "device": "CPU",
+      "encoder_checkpoint": "10fa968465cc952098e6218658b580cfe53f59db49b63d6f2fa0652365ea4f0b",
+      "finished_utc": "2026-12-07T03:21:05.556390+00:00",
+      "method": "ET-BERT-pooled",
+      "models": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-refinement-20261207T030304Z/frozen-models",
+      "platform": "Linux-6.12.35+deb13-amd64-x86_64-with-glibc2.41",
+      "previous": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-complementary-evidence-20261204T072942Z",
+      "python": "3.10.20",
+      "repeats": 3,
+      "rss_scope": "fresh per-method worker, all five source folds and applicable clocks",
+      "sample": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-refinement-20261207T030304Z/efficiency/sample.pkl",
+      "started_utc": "2026-12-07T03:13:50.252824+00:00",
+      "status": "complete",
+      "threadpools": [
+        {
+          "architecture": "SkylakeX",
+          "filepath": "$CONDA_ENVS_PATH/zcx-etbert/lib/python3.10/site-packages/numpy.libs/libopenblas64_p-r0-742d56dc.3.20.so",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libopenblas",
+          "threading_layer": "pthreads",
+          "user_api": "blas",
+          "version": "0.3.20"
+        },
+        {
+          "architecture": "SkylakeX",
+          "filepath": "$CONDA_ENVS_PATH/zcx-etbert/lib/python3.10/site-packages/scipy.libs/libscipy_openblas-68440149.so",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "threading_layer": "pthreads",
+          "user_api": "blas",
+          "version": "0.3.28"
+        },
+        {
+          "filepath": "$CONDA_ENVS_PATH/zcx-etbert/lib/python3.10/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "prefix": "libgomp",
+          "user_api": "openmp",
+          "version": null
+        },
+        {
+          "filepath": "$CONDA_ENVS_PATH/zcx-etbert/lib/libgomp.so.1.0.0",
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "prefix": "libgomp",
+          "user_api": "openmp",
+          "version": null
+        },
+        {
+          "filepath": "$CONDA_ENVS_PATH/zcx-etbert/lib/python3.10/site-packages/torch/lib/libgomp-a34b3233.so.1",
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "prefix": "libgomp",
+          "user_api": "openmp",
+          "version": null
+        }
+      ],
+      "traced_scope": "Python/NumPy allocations excluding native backend activations and preloaded decoded inputs",
+      "verified": 300
+    },
+    "NestTor-PAST-HGB": {
+      "affinity": [
+        23
+      ],
+      "device": "CPU",
+      "encoder_checkpoint": null,
+      "finished_utc": "2026-12-07T03:13:46.489201+00:00",
+      "method": "NestTor-PAST-HGB",
+      "models": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-refinement-20261207T030304Z/frozen-models",
+      "platform": "Linux-6.12.35+deb13-amd64-x86_64-with-glibc2.41",
+      "previous": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-complementary-evidence-20261204T072942Z",
+      "python": "3.10.20",
+      "repeats": 3,
+      "rss_scope": "fresh per-method worker, all five source folds and applicable clocks",
+      "sample": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-refinement-20261207T030304Z/efficiency/sample.pkl",
+      "started_utc": "2026-12-07T03:13:28.860851+00:00",
+      "status": "complete",
+      "threadpools": [
+        {
+          "architecture": "SkylakeX",
+          "filepath": "$CONDA_ENVS_PATH/zcx-etbert/lib/python3.10/site-packages/numpy.libs/libopenblas64_p-r0-742d56dc.3.20.so",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libopenblas",
+          "threading_layer": "pthreads",
+          "user_api": "blas",
+          "version": "0.3.20"
+        },
+        {
+          "architecture": "SkylakeX",
+          "filepath": "$CONDA_ENVS_PATH/zcx-etbert/lib/python3.10/site-packages/scipy.libs/libscipy_openblas-68440149.so",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "threading_layer": "pthreads",
+          "user_api": "blas",
+          "version": "0.3.28"
+        },
+        {
+          "filepath": "$CONDA_ENVS_PATH/zcx-etbert/lib/python3.10/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "prefix": "libgomp",
+          "user_api": "openmp",
+          "version": null
+        },
+        {
+          "filepath": "$CONDA_ENVS_PATH/zcx-etbert/lib/libgomp.so.1.0.0",
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "prefix": "libgomp",
+          "user_api": "openmp",
+          "version": null
+        }
+      ],
+      "traced_scope": "Python/NumPy allocations excluding native backend activations and preloaded decoded inputs",
+      "verified": 300
+    },
+    "R1b-frozen": {
+      "affinity": [
+        23
+      ],
+      "device": "CPU",
+      "encoder_checkpoint": null,
+      "finished_utc": "2026-12-07T03:11:07.303449+00:00",
+      "method": "R1b-frozen",
+      "models": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-refinement-20261207T030304Z/frozen-models",
+      "platform": "Linux-6.12.35+deb13-amd64-x86_64-with-glibc2.41",
+      "previous": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-complementary-evidence-20261204T072942Z",
+      "python": "3.10.20",
+      "repeats": 3,
+      "rss_scope": "fresh per-method worker, all five source folds and applicable clocks",
+      "sample": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-refinement-20261207T030304Z/efficiency/sample.pkl",
+      "started_utc": "2026-12-07T03:10:57.716227+00:00",
+      "status": "complete",
+      "threadpools": [
+        {
+          "architecture": "SkylakeX",
+          "filepath": "$CONDA_ENVS_PATH/zcx-etbert/lib/python3.10/site-packages/numpy.libs/libopenblas64_p-r0-742d56dc.3.20.so",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libopenblas",
+          "threading_layer": "pthreads",
+          "user_api": "blas",
+          "version": "0.3.20"
+        },
+        {
+          "architecture": "SkylakeX",
+          "filepath": "$CONDA_ENVS_PATH/zcx-etbert/lib/python3.10/site-packages/scipy.libs/libscipy_openblas-68440149.so",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "threading_layer": "pthreads",
+          "user_api": "blas",
+          "version": "0.3.28"
+        },
+        {
+          "filepath": "$CONDA_ENVS_PATH/zcx-etbert/lib/python3.10/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "prefix": "libgomp",
+          "user_api": "openmp",
+          "version": null
+        },
+        {
+          "filepath": "$CONDA_ENVS_PATH/zcx-etbert/lib/libgomp.so.1.0.0",
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "prefix": "libgomp",
+          "user_api": "openmp",
+          "version": null
+        }
+      ],
+      "traced_scope": "Python/NumPy allocations excluding native backend activations and preloaded decoded inputs",
+      "verified": 300
+    },
+    "TCP-event-extraction": {
+      "affinity": [
+        23
+      ],
+      "device": "CPU",
+      "encoder_checkpoint": null,
+      "finished_utc": "2026-12-07T03:13:25.189681+00:00",
+      "method": "TCP-event-extraction",
+      "models": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-refinement-20261207T030304Z/frozen-models",
+      "platform": "Linux-6.12.35+deb13-amd64-x86_64-with-glibc2.41",
+      "previous": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-complementary-evidence-20261204T072942Z",
+      "python": "3.10.20",
+      "repeats": 3,
+      "rss_scope": "fresh per-method worker, all five source folds and applicable clocks",
+      "sample": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-refinement-20261207T030304Z/efficiency/sample.pkl",
+      "started_utc": "2026-12-07T03:13:24.614328+00:00",
+      "status": "complete",
+      "threadpools": [
+        {
+          "architecture": "SkylakeX",
+          "filepath": "$CONDA_ENVS_PATH/zcx-etbert/lib/python3.10/site-packages/numpy.libs/libopenblas64_p-r0-742d56dc.3.20.so",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libopenblas",
+          "threading_layer": "pthreads",
+          "user_api": "blas",
+          "version": "0.3.20"
+        },
+        {
+          "architecture": "SkylakeX",
+          "filepath": "$CONDA_ENVS_PATH/zcx-etbert/lib/python3.10/site-packages/scipy.libs/libscipy_openblas-68440149.so",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "threading_layer": "pthreads",
+          "user_api": "blas",
+          "version": "0.3.28"
+        },
+        {
+          "filepath": "$CONDA_ENVS_PATH/zcx-etbert/lib/python3.10/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "prefix": "libgomp",
+          "user_api": "openmp",
+          "version": null
+        },
+        {
+          "filepath": "$CONDA_ENVS_PATH/zcx-etbert/lib/libgomp.so.1.0.0",
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "prefix": "libgomp",
+          "user_api": "openmp",
+          "version": null
+        }
+      ],
+      "traced_scope": "Python/NumPy allocations excluding native backend activations and preloaded decoded inputs",
+      "verified": 300
+    },
+    "TorClue-basic": {
+      "affinity": [
+        23
+      ],
+      "device": "CPU",
+      "encoder_checkpoint": null,
+      "finished_utc": "2026-12-07T03:11:33.147023+00:00",
+      "method": "TorClue-basic",
+      "models": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-refinement-20261207T030304Z/frozen-models",
+      "platform": "Linux-6.12.35+deb13-amd64-x86_64-with-glibc2.41",
+      "previous": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-complementary-evidence-20261204T072942Z",
+      "python": "3.10.20",
+      "repeats": 3,
+      "rss_scope": "fresh per-method worker, all five source folds and applicable clocks",
+      "sample": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-refinement-20261207T030304Z/efficiency/sample.pkl",
+      "started_utc": "2026-12-07T03:11:24.001552+00:00",
+      "status": "complete",
+      "threadpools": [
+        {
+          "architecture": "SkylakeX",
+          "filepath": "$CONDA_ENVS_PATH/zcx-etbert/lib/python3.10/site-packages/numpy.libs/libopenblas64_p-r0-742d56dc.3.20.so",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libopenblas",
+          "threading_layer": "pthreads",
+          "user_api": "blas",
+          "version": "0.3.20"
+        },
+        {
+          "architecture": "SkylakeX",
+          "filepath": "$CONDA_ENVS_PATH/zcx-etbert/lib/python3.10/site-packages/scipy.libs/libscipy_openblas-68440149.so",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "threading_layer": "pthreads",
+          "user_api": "blas",
+          "version": "0.3.28"
+        },
+        {
+          "filepath": "$CONDA_ENVS_PATH/zcx-etbert/lib/python3.10/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "prefix": "libgomp",
+          "user_api": "openmp",
+          "version": null
+        },
+        {
+          "filepath": "$CONDA_ENVS_PATH/zcx-etbert/lib/libgomp.so.1.0.0",
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "prefix": "libgomp",
+          "user_api": "openmp",
+          "version": null
+        }
+      ],
+      "traced_scope": "Python/NumPy allocations excluding native backend activations and preloaded decoded inputs",
+      "verified": 300
+    },
+    "confidence-cascade": {
+      "affinity": [
+        23
+      ],
+      "device": "CPU",
+      "encoder_checkpoint": null,
+      "finished_utc": "2026-12-07T03:11:47.497832+00:00",
+      "method": "confidence-cascade",
+      "models": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-refinement-20261207T030304Z/efficiency",
+      "platform": "Linux-6.12.35+deb13-amd64-x86_64-with-glibc2.41",
+      "previous": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-complementary-evidence-20261204T072942Z",
+      "python": "3.10.20",
+      "repeats": 3,
+      "rss_scope": "fresh per-method worker, all five source folds and applicable clocks",
+      "sample": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-refinement-20261207T030304Z/efficiency/sample.pkl",
+      "started_utc": "2026-12-07T03:11:37.322589+00:00",
+      "status": "complete",
+      "threadpools": [
+        {
+          "architecture": "SkylakeX",
+          "filepath": "$CONDA_ENVS_PATH/zcx-etbert/lib/python3.10/site-packages/numpy.libs/libopenblas64_p-r0-742d56dc.3.20.so",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libopenblas",
+          "threading_layer": "pthreads",
+          "user_api": "blas",
+          "version": "0.3.20"
+        },
+        {
+          "architecture": "SkylakeX",
+          "filepath": "$CONDA_ENVS_PATH/zcx-etbert/lib/python3.10/site-packages/scipy.libs/libscipy_openblas-68440149.so",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "threading_layer": "pthreads",
+          "user_api": "blas",
+          "version": "0.3.28"
+        },
+        {
+          "filepath": "$CONDA_ENVS_PATH/zcx-etbert/lib/python3.10/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "prefix": "libgomp",
+          "user_api": "openmp",
+          "version": null
+        },
+        {
+          "filepath": "$CONDA_ENVS_PATH/zcx-etbert/lib/libgomp.so.1.0.0",
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "prefix": "libgomp",
+          "user_api": "openmp",
+          "version": null
+        }
+      ],
+      "traced_scope": "Python/NumPy allocations excluding native backend activations and preloaded decoded inputs",
+      "verified": 300
+    },
+    "two-units-minimum": {
+      "affinity": [
+        23
+      ],
+      "device": "CPU",
+      "encoder_checkpoint": null,
+      "finished_utc": "2026-12-07T03:11:19.841048+00:00",
+      "method": "two-units-minimum",
+      "models": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-refinement-20261207T030304Z/frozen-models",
+      "platform": "Linux-6.12.35+deb13-amd64-x86_64-with-glibc2.41",
+      "previous": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-complementary-evidence-20261204T072942Z",
+      "python": "3.10.20",
+      "repeats": 3,
+      "rss_scope": "fresh per-method worker, all five source folds and applicable clocks",
+      "sample": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-refinement-20261207T030304Z/efficiency/sample.pkl",
+      "started_utc": "2026-12-07T03:11:11.276358+00:00",
+      "status": "complete",
+      "threadpools": [
+        {
+          "architecture": "SkylakeX",
+          "filepath": "$CONDA_ENVS_PATH/zcx-etbert/lib/python3.10/site-packages/numpy.libs/libopenblas64_p-r0-742d56dc.3.20.so",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libopenblas",
+          "threading_layer": "pthreads",
+          "user_api": "blas",
+          "version": "0.3.20"
+        },
+        {
+          "architecture": "SkylakeX",
+          "filepath": "$CONDA_ENVS_PATH/zcx-etbert/lib/python3.10/site-packages/scipy.libs/libscipy_openblas-68440149.so",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "threading_layer": "pthreads",
+          "user_api": "blas",
+          "version": "0.3.28"
+        },
+        {
+          "filepath": "$CONDA_ENVS_PATH/zcx-etbert/lib/python3.10/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "prefix": "libgomp",
+          "user_api": "openmp",
+          "version": null
+        },
+        {
+          "filepath": "$CONDA_ENVS_PATH/zcx-etbert/lib/libgomp.so.1.0.0",
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "prefix": "libgomp",
+          "user_api": "openmp",
+          "version": null
+        }
+      ],
+      "traced_scope": "Python/NumPy allocations excluding native backend activations and preloaded decoded inputs",
+      "verified": 300
+    }
+  },
+  "regions": 3,
+  "runtime_ratios": "Per-visit median baseline/joint ratio with paired site-cluster bootstrap",
+  "sites": 40,
+  "status": "complete"
+}

@@ -1,5 +1,6 @@
 """Render the manuscript's motivation, alignment, and decision figures from frozen tables."""
 
+import argparse
 import csv
 from pathlib import Path
 
@@ -19,6 +20,7 @@ DIAGNOSTICS = RESULTS / 'diagnostics'
 JOINT = DIAGNOSTICS / 'paper3-torclue-complementary-evidence-20261204T072942Z/internal'
 OUTER = DIAGNOSTICS / 'paper3-torclue-r1b-mechanism-20261203T082014Z/verification/matched-threshold.csv'
 LOCAL = DIAGNOSTICS / 'paper3-torclue-early-identification-20261204T032358Z/early-states/view-state-distribution.csv'
+REFINEMENT = DIAGNOSTICS / 'paper3-torclue-refinement-20261207T030304Z/mechanism/mechanism-metrics.csv'
 INK = '#19252F'
 BLUE = '#245D78'
 AMBER = '#9A4F24'
@@ -117,15 +119,33 @@ def grouped_bars(axes, values, labels):
     axes.set_xticks(range(len(labels)), labels)
 
 
+def native_alignment():
+    common = [row for row in rows(REFINEMENT) if row['study'] == 'alignment' and row['cohort'] == 'global'
+              and row['support'] == 'common' and row['profile'] == 'as-frozen' and int(float(row['budget_ms'])) == 5000]
+    methods = ('R1b-frozen', 'ECHO-dist-LR', 'NestTor-PAST-HGB')
+    results = []
+    for origin in ('E', 'AP'):
+        by_method = []
+        for method in methods:
+            row, = [row for row in common if row['position'] == origin and row['method'] == method]
+            assert int(float(row['n'])) == 990 and float(row['balanced_pending']) == 0
+            by_method.append(float(row['ber_decided']))
+        results.append(by_method)
+    return results
+
+
 def alignment():
-    figure, (left, right) = plt.subplots(1, 2, figsize=(7.06, 2.14))
-    figure.subplots_adjust(left=.093, right=.985, bottom=.22, top=.76, wspace=.31)
-    style_axes(left, '(a)  Global prefix, frozen R1b BER')
-    style_axes(right, '(b)  Local minimum bin equals zero')
-    grouped_bars(left, global_alignment(), ('Pre', 'Client\nouter', 'VPS\ningress', 'VPS\negress'))
-    grouped_bars(right, local_alignment(), ('Pre\nToP', 'Pre\nPure', 'Outer\nToP', 'Outer\nPure'))
-    left.set(ylim=(0, .16), yticks=(0, .05, .1, .15))
-    right.set(ylim=(0, 1.03), yticks=(0, .25, .5, .75, 1))
+    figure, (global_ax, local_ax, native_ax) = plt.subplots(1, 3, figsize=(7.06, 2.21))
+    figure.subplots_adjust(left=.071, right=.986, bottom=.215, top=.756, wspace=.32)
+    style_axes(global_ax, '(a)  Global R1b BER')
+    style_axes(local_ax, '(b)  Local zero-bin rate')
+    style_axes(native_ax, '(c)  Client outer BER')
+    grouped_bars(global_ax, global_alignment(), ('Pre', 'Client\nouter', 'VPS\nin', 'VPS\nout'))
+    grouped_bars(local_ax, local_alignment(), ('Pre\nToP', 'Pre\nPure', 'Outer\nToP', 'Outer\nPure'))
+    grouped_bars(native_ax, native_alignment(), ('R1b', 'ECHO', 'NestTor'))
+    global_ax.set(ylim=(0, .16), yticks=(0, .05, .10, .15))
+    local_ax.set(ylim=(0, 1.03), yticks=(0, .25, .50, .75, 1))
+    native_ax.set(ylim=(0, .245), yticks=(0, .05, .10, .15, .20))
     figure.legend([Rectangle((0, 0), 1, 1, color=c) for c in (BLUE, AMBER)],
                   ['Outer SYN alignment', 'Application-start alignment'], loc='upper center',
                   ncol=2, frameon=False, bbox_to_anchor=(.53, .997), handlelength=1.5)
@@ -183,6 +203,9 @@ def decision():
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--alignment-only', action='store_true')
+    args = parser.parse_args()
     plt.rcParams.update({
         'font.family': 'serif', 'font.serif': ['Times New Roman', 'Liberation Serif'],
         'pdf.fonttype': 42, 'font.size': 9, 'axes.titlesize': 9, 'axes.labelsize': 8.6,
@@ -190,8 +213,9 @@ def main():
         'axes.linewidth': .63, 'text.color': INK, 'axes.labelcolor': INK,
         'xtick.color': INK, 'ytick.color': INK,
     })
-    for function, name in ((motivation, 'torclue-motivation'), (alignment, 'torclue-alignment'),
-                           (decision, 'torclue-decision-performance')):
+    figures = ((alignment, 'torclue-alignment'),) if args.alignment_only else (
+        (motivation, 'torclue-motivation'), (alignment, 'torclue-alignment'), (decision, 'torclue-decision-performance'))
+    for function, name in figures:
         figure = function()
         figure.savefig(OUT / f'{name}.pdf', metadata={'Creator': 'TorClue paper figures'})
         plt.close(figure)

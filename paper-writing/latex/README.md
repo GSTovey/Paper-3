@@ -19,4 +19,4 @@ The framework uses the frozen timed R1b readout and the two-unit local minimum. 
 
 ## Archived manuscripts
 
-The [multiscale local-view snapshot](history/2026-12-04-torclue-multiscale-manuscript/README.md) includes the former manuscript's source, references, styles, observation-budget figure and data, and the original PDF. The earlier [single-flow draft](history/single-flow-manuscript/main.tex) and its supporting files are indexed in the [research archive](../../docs/history/README.md).
+The [pre-refinement snapshot](history/2026-12-07-torclue-reconstruction-manuscript/README.md) preserves the English draft and its illustrations at `04673a3`. The [multiscale local-view snapshot](history/2026-12-04-torclue-multiscale-manuscript/README.md) retains the preceding manuscript. The [research archive](../../docs/history/README.md) indexes both and the earlier single-flow draft.

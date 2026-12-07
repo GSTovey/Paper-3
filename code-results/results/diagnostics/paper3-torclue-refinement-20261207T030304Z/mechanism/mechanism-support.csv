@@ -1,0 +1,15 @@
+study,cohort,budget_ms,registered,common,unit
+alignment,global,1000.0,495,424,true-pair
+alignment,global,2000.0,495,489,true-pair
+alignment,global,5000.0,495,495,true-pair
+alignment,local,1000.0,237,14,true-pair
+alignment,local,2000.0,237,160,true-pair
+alignment,local,5000.0,237,237,true-pair
+position-span,late-all,,646,627,visit
+position-span,late-constant-connections,,409,397,visit
+configuration,anytls-pad-off,1000.0,360,323,matched-block
+configuration,anytls-pad-off,2000.0,360,355,matched-block
+configuration,anytls-pad-off,5000.0,360,41,matched-block
+configuration,anytls-pad-shift,1000.0,359,334,matched-block
+configuration,anytls-pad-shift,2000.0,359,353,matched-block
+configuration,anytls-pad-shift,5000.0,359,39,matched-block

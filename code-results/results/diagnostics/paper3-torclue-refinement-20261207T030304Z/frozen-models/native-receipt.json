@@ -1,0 +1,12 @@
+{
+  "archived_etbert_fits": 315,
+  "completed_utc": "2026-12-07T03:12:00.014571+00:00",
+  "estimators": 70,
+  "etbert_at_limit": 6,
+  "matched_score_rows": 301203,
+  "sklearn": "1.3.2",
+  "source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-complementary-evidence-20261204T072942Z",
+  "source_seed": 13,
+  "started_utc": "2026-12-07T03:08:44.229349+00:00",
+  "status": "complete"
+}

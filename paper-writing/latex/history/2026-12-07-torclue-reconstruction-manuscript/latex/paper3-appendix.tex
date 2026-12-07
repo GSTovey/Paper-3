@@ -1,0 +1,110 @@
+\appendices
+\section{Notation and Information Recovery}
+\label{app:notation}
+
+\noindent\begin{tabularx}{\columnwidth}{@{}lX@{}}
+\toprule
+Symbol & Meaning \\
+\midrule
+$X,Y,T$ & Visit, class label, and observation budget \\
+$B_d,N_d$ & New payload bytes and event count in direction $d$ \\
+$p,z$ & Directional mean-length share and its quantized bin \\
+$S_G(T),G_T$ & Timed event support and global readout \\
+$U_1,U_2,\tau_L$ & Two complete units and second confirmation time \\
+$z_L,L$ & Minimum local bin and positive indication \\
+$G^*,A_T$ & Same-frame global readout and early positive set \\
+$D_T,\bot$ & Joint decision and unresolved outcome \\
+\bottomrule
+\end{tabularx}
+\par\medskip
+Let $o(p)=p/(1-p)$. The identities $o(p_B)=B_\uparrow/B_\downarrow$ and $o(p)= (B_\uparrow/N_\uparrow)/(B_\downarrow/N_\downarrow)$ imply $o(p_B)/o(p)=N_\uparrow/N_\downarrow$. If the two observed bins bound $p_B$ within $[l_B,u_B]$ and $p$ within $[l_p,u_p]$, monotonicity bounds the ratio between $o(l_B)/o(u_p)$ and $o(u_B)/o(l_p)$, with the corresponding one-sided limits at zero or one. Thus even a coarse pair of relative bins can constrain directional counts. In the standalone local probe, carrier remains predictable from the two bins. On 950 scored W4m visits at five seconds, a site-held-out classifier of the unordered pair reaches 54.50\% balanced accuracy for five carriers, with 20\% as the class-balanced chance rate.
+
+\section{Complete Budget and Transfer Summaries}
+\label{app:transfer}
+
+Table~\ref{tab:all-budgets} includes all seven evaluation budgets. Its unresolved rate is the mean of the two full-class unresolved rates. Table~\ref{tab:all-workloads} lists the six transfers at two seconds. Table~\ref{tab:all-carriers} reports the matched source-cap comparisons. The stronger SS result coexists with a smaller gain on VMess and identical achieved rates on the other three held carriers at this working point.
+
+\par\medskip\noindent
+\begin{minipage}{\columnwidth}
+\centering
+\captionof{table}{W4m default readouts on all 994 visits. Each cell is mean correct coverage / Pure FPR / mean unresolved rate (\%).}
+\label{tab:all-budgets}
+\footnotesize
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+Budget (s) & Frozen R1b & Local minimum & Basic joint & Same-frame \\
+\midrule
+1 & 49.60/7.85/6.24 & 14.89/0.80/84.71 & 51.91/8.65/6.24 & 49.60/7.85/6.24 \\
+1.5 & 68.11/3.82/2.82 & 59.96/1.81/39.03 & 81.59/5.63/2.82 & 68.41/3.82/2.82 \\
+2 & 87.12/3.22/0.60 & 79.58/3.02/18.81 & 93.46/6.24/0.60 & 87.53/3.22/0.60 \\
+3 & 96.78/2.62/0.10 & 87.02/3.82/10.97 & 96.28/6.44/0.10 & 96.78/2.62/0.10 \\
+4 & 98.39/3.02/0.00 & 90.14/4.02/7.75 & 96.38/7.04/0.00 & 98.39/3.02/0.00 \\
+5 & 98.19/3.42/0.00 & 93.36/4.23/4.43 & 96.18/7.65/0.00 & 98.19/3.42/0.00 \\
+10 & 96.78/6.44/0.00 & 97.69/4.23/0.10 & 94.67/10.66/0.00 & 96.78/6.44/0.00 \\
+\bottomrule
+\end{tabular}
+\end{minipage}\par\medskip
+
+\par\medskip\noindent
+\begin{minipage}{\columnwidth}
+\centering
+\captionof{table}{Two-second workload transfers. Entries give ToP recall / Pure FPR (\%) on full target denominators.}
+\label{tab:all-workloads}
+\footnotesize
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Transfer & Visits & Frozen R1b & Basic joint \\
+\midrule
+W1$\to$W2 & 472 & 79.24 / 2.54 & 93.22 / 8.90 \\
+W1$\to$W4m & 794 & 78.59 / 3.27 & 94.21 / 5.79 \\
+W2$\to$W1 & 2521 & 90.74 / 4.77 & 97.47 / 10.42 \\
+W2$\to$W4m & 794 & 78.59 / 3.27 & 94.21 / 5.79 \\
+W4m$\to$W1 & 2521 & 90.74 / 4.77 & 97.47 / 10.42 \\
+W4m$\to$W2 & 472 & 79.24 / 2.54 & 93.22 / 8.90 \\
+\bottomrule
+\end{tabular}
+\end{minipage}\par\medskip
+
+\par\medskip\noindent
+\begin{minipage}{\columnwidth}
+\centering
+\captionof{table}{Carrier holdouts at two seconds with a 5\% source FPR cap. Entries give ToP recall / Pure FPR (\%) on the target.}
+\label{tab:all-carriers}
+\footnotesize
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Carrier & Visits & Source R1b & Same-frame \\
+\midrule
+SS & 200 & 73.00 / 4.00 & 91.00 / 4.00 \\
+Trojan & 200 & 53.00 / 0.00 & 53.00 / 0.00 \\
+VMess+TLS & 198 & 68.69 / 6.06 & 75.76 / 6.06 \\
+VLESS+TLS & 196 & 52.04 / 2.04 & 52.04 / 2.04 \\
+VLESS+REALITY & 200 & 62.00 / 3.00 & 62.00 / 3.00 \\
+\bottomrule
+\end{tabular}
+\end{minipage}\par\medskip
+
+\section{Additional Configuration Contrasts}
+\label{app:configuration}
+
+The C1 contrasts use full-connection support and the source trained on the default arm. The four changes have 360, 359, 359, and 359 matched blocks. Table~\ref{tab:additional-config} records the outcomes on their respective eligible supports. The Hysteria~2 setting with Brutal also changes the bandwidth limit, so its effect is interpreted for the joint change. The short TCP decisions above are evaluated on their own timed supports.
+
+\par\medskip\noindent
+\begin{minipage}{\columnwidth}
+\centering
+\captionof{table}{Full-connection C1 BER before and after each configuration change (\%).}
+\label{tab:additional-config}
+\footnotesize
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Configuration change & F3 & R1b \\
+\midrule
+AnyTLS padding disabled & 0.69 / 7.22 & 9.86 / 5.56 \\
+AnyTLS padding size changed & 0.70 / 8.50 & 9.89 / 16.85 \\
+Hysteria~2 Salamander & 13.79 / 19.08 & 22.70 / 22.14 \\
+Hysteria~2 Brutal and 10 Mbps & 13.79 / 14.07 & 22.70 / 22.14 \\
+\bottomrule
+\end{tabular}
+\end{minipage}\par\medskip

@@ -3,7 +3,7 @@
 
 \subsection{RQ1. Conditional Validity of Behavioral Evidence}
 \label{sec:rq1}
-\emph{How do communication conditions affect the discriminative evidence of Tor-over-Proxy traffic?}
+\emph{How do communication conditions affect the validity of behavioral evidence?}
 
 \subsubsection{Connection organization changes the direction of evidence}
 Across the 42 matched region--carrier--domain blocks in Fig.~\ref{fig:motivation}, the ToP win rate by payload-bearing TCP connection count is 3.57\% in W2 and 96.43\% in W4m. In W2, Pure visits can open multiple connections to fetch same-origin resources concurrently. W4m Pure visits normally reuse a proxy connection for repeated requests to one target. The W4m path records associate the extra ToP connections with distinct Tor entry endpoints. These observations explain how the outer count follows the connection organization of both classes. The common-block comparison varies workloads and capture batches together. It establishes a reversal across conditions.
@@ -12,30 +12,34 @@ Across the 42 matched region--carrier--domain blocks in Fig.~\ref{fig:motivation
 Even when both classes have exactly one outer connection, F3 reaches 1.47\% and 2.63\% BER in five-second W4m middle and late windows, respectively. On the same 646 late visits that support all tested durations, its BER increases from 3.22\% at five seconds to 34.43\% at ten seconds, a difference of 31.21 percentage points (95\% CI 28.17--34.01). Table~\ref{tab:length} includes the analogous increase on 409 windows with unchanged connection counts. This control identifies a change within the observed payload support. In a separate five-second starting-window transfer from W4m to W1, F3 has 94.59\% AUROC and 38.05\% BER at the source working point. The diagnostic target-optimal BER is 5.00\%, showing how a shifted score boundary can impair deployment even when the target ranking retains information.
 
 \begin{table}[t]
-\caption{F3 error under changes in time support and proxy configuration. BER is in percent.}
+\caption{BER (\%) before and after changes in time support or proxy settings. The C1 rows use identical matched blocks for both methods with default-arm site-fold readouts and full-connection inputs.}
 \label{tab:length}
 \centering
 \footnotesize
-\begin{tabular}{@{}lrrr@{}}
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\columnwidth}{@{}>{\raggedright\arraybackslash}Xrrr@{}}
 \toprule
-Matched diagnostic & Support & Before & After \\
+Matched diagnostic & Support & F3 & R1b \\
 \midrule
-W4m late, 5 to 10 s & 646 visits & 3.22 & 34.43 \\
-\quad Unchanged connection count & 409 visits & 3.37 & 34.32 \\
-AnyTLS, padding disabled & 360 blocks & 0.69 & 7.22 \\
-AnyTLS, padding size changed & 359 blocks & 0.70 & 8.50 \\
+W4m late, 5 to 10 s & 646 visits & $3.22\to34.43$ & \textemdash \\
+\quad Unchanged conn. count & 409 visits & $3.37\to34.32$ & \textemdash \\
+\midrule
+AnyTLS padding disabled & 360 blocks & $0.69\to7.22$ & $9.86\to5.56$ \\
+AnyTLS padding size changed & 359 blocks & $0.70\to8.50$ & $9.89\to16.85$ \\
+Hysteria~2 Salamander & 359 blocks & $13.79\to19.08$ & $22.70\to22.14$ \\
+Hysteria~2 Brutal + bandwidth & 359 blocks & $13.79\to14.07$ & $22.70\to22.14$ \\
 \bottomrule
-\end{tabular}
+\end{tabularx}
 \end{table}
 
-Paired views reveal which length differences are present before the outer carrier. Among 99 middle-window pairs with one outer connection per visit and uplink support in all four views, the directional paired effect $2\theta-1$ for uplink mean length is $+0.98$ before the proxy and $+0.96$ at the client outer view, where $\theta$ is the paired win rate. With common downlink support it falls from $+0.394$ to $+0.091$ across those views. In the separate full-connection C1 contrasts, disabling AnyTLS padding shifts the ToP win rate of the uplink short-payload share from 97.22\% to 24.44\%. We define short payloads relative to the uplink mean of that observation. The change in both this relative statistic and F3 error illustrates how real padding settings affect the visible distribution.
+Paired views reveal which length differences are present before the outer carrier. Among 99 middle-window pairs with one outer connection per visit and uplink support in all four views, the directional paired effect $2\theta-1$ for uplink mean length is $+0.98$ before the proxy and $+0.96$ at the client outer view, where $\theta$ is the paired win rate. With common downlink support it falls from $+0.394$ to $+0.091$ across those views. Disabling AnyTLS padding shifts the ToP win rate for the uplink short-payload fraction from 97.22\% to 24.44\%. This fraction counts the share of uplink events shorter than the uplink mean. On these full-connection blocks, F3 error increases and the default-arm R1b error decreases. Changing padding size increases error for both. In the Hysteria~2 runs, F3 responds more to Salamander than to the joint Brutal and bandwidth change, while the R1b shifts are small.
 
 \subsubsection{Relative coordinates can jointly expose event scale}
 The R1c probe shows a separate source of condition information. In the three-workload five-second starting windows, the two quantized shares in Eq.~\eqref{eq:recovery} predict the log directional event-count ratio with a site-held-out $R^2$ of 0.858, compared with 0.467 for the single global mean-length bin on the same diagnostic cohort. The R1c pair also predicts log total event count with $R^2=0.505$. The recovery relationship motivates measuring the full representation's information before adding features to the readout.
 
-\subsection{RQ2. Effectiveness of Restricted Behavioral Representation}
+\subsection{RQ2. Discriminative Information in Restricted Representations}
 \label{sec:rq2}
-\emph{How effectively does TorClue preserve discriminative information under restricted behavioral representations?}
+\emph{What discriminative information is retained by restricted behavioral representations?}
 
 \subsubsection{A single global relation supports early cross-workload decisions}
 The three workloads have 15 source-fold estimates for the original five-second starting-window probe. All gave the boundary $z_G\ge3$. Applying this rule to the eligible scored windows of the six transfers over four carriers yields mean BER of 1.18\% and worst-case BER of 2.02\%. Fitting the same $L_2$ logistic regression to the exact ratio gives 3.27\% and 6.42\%, respectively, while retaining stronger score ranking. Here binning supports a transferable working point. This probe includes validated natural endings in its original window eligibility. The timer-only validation below retains truncated captures in its denominators and evaluates them as unresolved when they lack a timed decision.
@@ -43,7 +47,7 @@ The three workloads have 15 source-fold estimates for the original five-second s
 \begin{figure*}[t]
 \centering
 \includegraphics[width=\textwidth]{../figures-drawing/torclue-alignment.pdf}
-\caption{Alignment changes the two evidence supports differently. Panel (a) compares frozen global BER across four views on 495 matched W4m pairs with support at both anchors. Panel (b) shows the share of visits with a zero local minimum among 237 pairs confirmed at both anchors across the four views. Both analyses use five-second windows.}
+\caption{Five-second application alignment in W4m. (a) Frozen R1b BER across four views on 495 pairs. (b) The share with a zero local minimum among 237 pairs that confirm at both anchors across all views. (c) BER with the default frozen readouts in the client outer view on the same 495 pairs as (a).}
 \label{fig:alignment}
 \end{figure*}
 
@@ -73,9 +77,12 @@ Minimum bin only & 2.25 & 2.41 \\
 \subsubsection{The local signal concentrates near startup}
 Of the 1,985 ToP visits that confirm by five seconds across the three workloads, 1,984 complete the two units before the logged end of Tor bootstrap. The 1,616 confirmed Pure visits complete the units after their application request starts. Figure~\ref{fig:alignment}b uses 237 W4m pairs that support both anchors across all views. At the client outer view, only the ToP zero-minimum count changes substantially, from 236 to zero after alignment. The Pure count is 21 at both anchors. Before the proxy, the ToP count falls from 194 to one, and the Pure count falls from 77 to zero. This local evidence depends strongly on where observation begins. The global five-second separation remains detectable after the same re-anchoring operation, on the larger support for the global statistic.
 
+\subsubsection{Residual Associations in Restricted Representations}
+The unordered pair of unit bins predicts the carrier with 54.50\% balanced accuracy across the five W4m carriers, compared with a 20\% uniform-class reference. The site-held-out probe uses the 950 visits with two available units at five seconds. On this support, out-of-fold predictions from the unordered pair give $R^2=0.658$ and 0.540 for log absolute uplink and downlink mean lengths, 0.474 for log event count in the two units, and 0.734 for the log number of connections visible by confirmation. These values characterize the joint two-unit state. The normalization in Eq.~\eqref{eq:bin} guarantees invariance to a common multiplicative change on fixed event support. In measured traffic, carriers and connection organization can still shape the relative means and affect which units are confirmed. The residual association complements the algebraic recovery result in RQ1 and explains why the full set of inputs and their support matter when defining a restricted readout.
+
 \subsection{RQ3. Evidence Availability and Identification Performance}
 \label{sec:rq3}
-\emph{How do evidence availability and complementarity affect identification under limited observation?}
+\emph{How does evidence availability affect identification under limited observation?}
 
 \subsubsection{Complementarity is a property of individual visits}
 For a two-second budget, Table~\ref{tab:overlap} accounts for both decisions on each W4m visit. Local positive evidence appears before the timer for 378 ToP visits that the global rule also gets right, saving a paired median of 0.639~s. It supplies the correct ToP decision for 78 more visits, with a median confirmation time of 1.514~s. It also changes 15 correct global Pure decisions to ToP. Global evidence supplies correct Pure decisions on another 135 visits whose local evidence remains unconfirmed. These cells account for the gains and errors in Eqs.~\eqref{eq:recall-gain}--\eqref{eq:coverage-gain}.
@@ -125,14 +132,47 @@ Same-frame confirmation & 2.21 & 41.85 & 69.22 & 2.000 \\
 Confidence cascade & 3.02 & 61.97 & 78.87 & 1.500 \\
 ECHO dist--LR & 2.62 & 95.37 & 95.98 & 1.000 \\
 NestTor PAST--HGB & 1.61 & 97.38 & 97.48 & 2.000 \\
-ET-BERT pooled & 1.41 & 0.20 & 48.99 & 2.000 \\
+ET-BERT pooled adaptation & 1.41 & 0.20 & 48.99 & 2.000 \\
 \bottomrule
 \end{tabular}
 \end{table}
 
 \subsubsection{Cross-condition readouts and native-input baselines}
-ECHO and NestTor retain strong detection under the two-second W4m protocol. At the 1\% source cap, NestTor reaches higher recall at the timer. ECHO gives correct ToP decisions at a one-second median with 95.37\% recall. The frozen pooled ET-BERT adaptation recovers few ToP visits at that source working point. These rows compare methods with their respective inputs. The same-bin cascade separates input availability from the choice of decision mechanism.
+ECHO and NestTor give strong detection under the two-second W4m protocol. At the 1\% source cap, NestTor reaches 97.38\% recall at the timer, and ECHO reaches 95.37\% recall with a one-second median for correct ToP decisions. ET-BERT pooled adaptation has target AUROC 0.506 and broadly overlapping source and target class scores. Its default threshold yields high recall along with 79.68\% target FPR. Controlling source false positives moves the cut into the upper tail, where just one of the 497 target ToP visits is retained. The W4m source heads converge within the archived LR limit. Appendix~\ref{app:etbert} gives the distribution and the six saturation cases from W1 source fits.
 
 When SS is held out, same-frame confirmation reaches 91\% recall at two seconds versus 73\% for source-fitted R1b, at the same observed 4\% FPR under the source 5\% cap. Under the source 1\% cap, same-frame confirmation and NestTor both yield zero false positives on 100 Pure visits. Their recall is 79\% and 82\%, respectively, and confirmation advances all 73 shared correct ToP decisions by a paired median of 0.424~s. ECHO reaches 95\% recall at a one-second median and one false positive in that setting. The main confirmation benefit across the five carrier holdouts occurs on SS, with a smaller increase on VMess (Appendix~\ref{app:transfer}).
 
 Across the six workload transfers at two seconds, the default basic joint readout adds 6.72--15.62 recall points and 2.52--6.36 FPR points over frozen R1b. Under the source 5\% cap, every transfer has at least one source fold where the basic early exits exceed the available budget. The same-frame variant increases target recall relative to source-fitted R1b in four directions and reduces it in two. At five seconds on W2$\to$W4m, all 794 target visits receive a decision. Frozen R1b and NestTor achieve 99.75\% and 100\% recall, while their target FPRs are 3.78\% and 61.96\%. R1b's mean correct coverage is 28.97 points higher (95\% CI 26.45--31.52). ECHO retains 99.75\% recall with zero observed Pure false positives and a correct-ToP median of one second. Together these cases show both the value of a restricted global working point and the higher early performance possible with native length and timing evidence.
+
+\subsubsection{Frozen readouts respond differently to changes in support}
+At five seconds, re-anchoring the same 495 W4m pairs changes ECHO's BER from 0.81\% to 21.21\% and NestTor's from 0.10\% to 3.64\%, while R1b remains near 2\% (Fig.~\ref{fig:alignment}c). The paired increases are 20.40 points for ECHO (95\% CI 17.20--23.75) and 3.54 points for NestTor (2.32--4.86). ECHO's terminal score still has within-fold AUROC 1.000 on the application-aligned windows. Of the 210 aligned ToP visits it classifies as Pure, 209 exit before the deadline and 196 have a final score that would clear the original terminal threshold. Thus the early-exit path can lose correct decisions even when the full window remains discriminative. At two seconds on 489 jointly scored pairs, alignment changes R1b BER from 12.07\% to 2.56\%, while ECHO changes from 1.53\% to 21.98\% and NestTor from 1.94\% to 3.27\%.
+
+Moving the origin to 30 or 50~s has a larger effect. In the 627 visits scored by all four methods at all positions and both budgets, the five-second late window yields BER of 50.00\% for ECHO, 51.04\% for NestTor, 3.01\% for F3, and 28.13\% for R1b. Extending the late window to ten seconds raises F3 BER to 34.77\% and lowers R1b BER to 22.14\%. At the longer budget ECHO still predicts Pure on every late visit, despite an increase in its terminal within-fold AUROC from 0.843 to 0.918. NestTor's late score ranks near chance. The comparison on the 409 visits with unchanged connection count preserves these qualitative responses.
+
+In the two-second AnyTLS comparison, the 355 commonly scored blocks show lower BER after disabling padding for ECHO (15.35\% to 9.30\%) and R1b (13.94\% to 3.94\%), while F3 BER increases from 31.83\% to 43.94\%. NestTor changes from 28.03\% to 26.06\%, with a 5.61-point decrease to a 1.05-point increase in its paired interval. On the 353 common blocks with changed padding size, the respective BERs for ECHO, R1b, F3, and NestTor are 26.35\%, 21.67\%, 50.28\%, and 29.18\%. The NestTor terminal scores under both interventions retain within-fold AUROC above 0.99 despite high FPR at the frozen W4m cut. These finite-window results capture how distinct W4m inputs and policies respond to an AnyTLS change. At five seconds, the common support shrinks to 41 and 39 blocks for the two interventions.
+
+\subsubsection{Processing time and state}
+On the 100 common W4m visits, the basic joint readout takes a median 0.032~ms with event inputs at two seconds (Table~\ref{tab:efficiency}). Its feature and score medians are 0.0314 and 0.0006~ms. Including a full-budget replay of the shared TCP sequence processing gives 0.156~ms, compared with 0.477~ms for ECHO and 7.155~ms for NestTor. The median paired ECHO-to-joint time ratio is 9.04 with event inputs (95\% CI 8.46--9.59) and 3.02 with TCP replay (2.62--3.20). TCP replay thus accounts for much of the joint path's measured time. The confidence cascade uses the same evidence and spends additional CPU time on its fitted readout. ET-BERT spends most of its CPU time producing the frozen embeddings.
+
+\begin{table}[t]
+\caption{Single-thread processing at the two-second budget on 100 matched W4m visits. Latency is P50/P95 in ms. Throughput includes shared TCP replay from endpoint-resolved frames.}
+\label{tab:efficiency}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Readout & Event input & With TCP replay & Visits/s \\
+\midrule
+Frozen R1b & 0.023/0.047 & 0.144/0.295 & 6,095 \\
+Local minimum & 0.023/0.036 & 0.147/0.279 & 6,087 \\
+TorClue basic joint & 0.032/0.050 & 0.156/0.296 & 5,752 \\
+Confidence cascade & 0.306/0.449 & 0.459/0.568 & 2,235 \\
+ECHO dist--LR & 0.287/0.567 & 0.477/0.741 & 2,013 \\
+NestTor PAST--HGB & 6.991/11.342 & 7.155/11.552 & 135 \\
+ET-BERT pooled adaptation & 346.105/645.512 & 346.255/645.765 & 2.8 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+In the tested streaming implementation, the median retained behavioral state is 280~B for R1b and 872~B for the basic joint readout, excluding the shared TCP state. These readouts require only fixed rules. The confidence cascade has the same median behavioral state as the joint readout and a median serialized two-second fold artifact of 420,411~B. The native paths buffer their inputs under the measured implementations, and the ET-BERT encoder tensors alone occupy 504~MiB. These observations distinguish the resources used by a visit's evidence from the memory needed to keep the scoring model resident.

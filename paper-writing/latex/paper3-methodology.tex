@@ -30,9 +30,9 @@ Let $S$ be a selected set of observed events. Write $B_d(S)$ for its total new p
 \end{aligned}
 \label{eq:bin}
 \end{equation}
-An observation with a missing direction has no code. Byte totals, event counts, absolute sizes, endpoint identifiers, connection counts, timing measurements, and availability indicators are excluded from the classifier inputs. Timestamps and direction changes determine the observation support and when the resulting code can be read.
+An observation with a missing direction has no code. The readouts receive the resulting bins. The input restriction therefore applies to the information supplied explicitly to the readout, including the exclusion of absolute payload lengths, byte totals, event and connection counts, endpoint identifiers, and timing values. Connection membership, event direction, and timestamps determine the observation support and when a code is available.
 
-The code is invariant to multiplying every length in $S$ by the same positive constant. Each directional mean is also invariant to repeating the entire set of its events an equal number of times, since the corresponding $B_d$ and $N_d$ change by the same factor. This property holds for a fixed support. A change to direction order, deduplication, or segmentation can change the selected support or the directional means. If the two directions instead scale by $a$ and $b$, respectively, then the share becomes $ap/(ap+b(1-p))$, and the code is retained only if that value stays in its original bin. A split that increases $N_d$ at fixed $B_d$ can change the code as well.
+For a fixed support $S$, multiplying all event lengths by a common positive factor leaves $p$ and $z$ unchanged. Replicating all events within a direction by the same multiplicity also leaves its mean unchanged because $B_d$ and $N_d$ scale together. If uplink and downlink lengths scale by $a$ and $b$ respectively, the share becomes $ap/(ap+b(1-p))$. The code is retained when this value stays in its original bin. Segmentation can increase $N_d$ at fixed $B_d$ and change the code. Changes to event order or deduplication can also change the selected support. These invariances concern transformations of the supplied events. In observed traffic, carrier and scale can remain statistically associated with the normalized and quantized relation.
 
 The information in a tuple depends on its coordinates jointly. Let $p_B=B_\uparrow/(B_\uparrow+B_\downarrow)$ be the directional byte share. The two exact proportions satisfy
 \begin{equation}
@@ -40,7 +40,7 @@ The information in a tuple depends on its coordinates jointly. Let $p_B=B_\uparr
  =\log\frac{N_\uparrow}{N_\downarrow}.
 \label{eq:recovery}
 \end{equation}
-Quantizing both proportions still constrains the count ratio to a range. TorClue uses the mean-length share alone on each selected support, and we measure its residual association with carrier and scale separately.
+Quantizing both proportions still constrains the count ratio to a range. TorClue encodes the mean-length share on each support. Section~\ref{sec:rq2} tests how much carrier and scale information remains predictable from the two local codes jointly.
 
 \subsection{Multi-Granularity Behavioral Evidence}
 \label{sec:evidence}
@@ -53,7 +53,7 @@ Let $S_G(T)=\{e_i:0\le t_i<T\}$ include payload events from all outer connection
 \end{equation}
 The second expression follows from $p\ge 3/8$. The result is $\bot$ if the prefix is truncated before $T$ or has no code.
 
-\subsubsection{Confirmed local units}
+\subsubsection{Startup-sensitive local behavioral evidence}
 Within each connection, a direction run is a maximal sequence of consecutive payload events with the same direction. A run closes when the connection's next opposite-direction payload is observed. We skip the initially observed run because its starting boundary is unverified in the payload sequence. Two adjacent closed runs form a bidirectional unit. Its confirmation frame is the first event in the run following the second closed run. That frame lies outside the unit being confirmed.
 
 The first completed unit across the visit locks its connection and leading direction. We then wait for the next nonoverlapping unit on that connection, keeping the first lock even if another connection later completes two units. With runs $b_1,b_2,\ldots$ on the selected connection, $U_1=(b_2,b_3)$ and $U_2=(b_4,b_5)$. The first frames of $b_4$ and $b_6$ confirm the respective units. Thus the first confirmation frame can contribute to $U_2$, and the second is outside both units (Fig.~\ref{fig:units}). Let $\tau_L$ be the time of the second confirmation frame. When both units are available, the local code and positive indication are
@@ -61,7 +61,7 @@ The first completed unit across the visit locks its connection and leading direc
  z_L=\min\{z(U_1),z(U_2)\},\qquad L=\mathbf{1}[z_L=0].
 \label{eq:local}
 \end{equation}
-A positive indication requires $p(U_j)<1/8$ in at least one unit, equivalently $\bar\ell_{j,\uparrow}/\bar\ell_{j,\downarrow}<1/7$. The global mean pools each direction in proportion to its event counts. Even pooling just the two units can hide their minimum. For example, with equal per-direction counts across units, mean pairs $(1,8),(7,8)$ and $(4,8),(4,8)$ both yield a pooled share of $1/3$, while the respective minimum bins are 0 and 2.
+A positive indication requires $p(U_j)<1/8$ in at least one unit, equivalently $\bar\ell_{j,\uparrow}/\bar\ell_{j,\downarrow}<1/7$. Selection of the first complete unit ties this branch to payload exchanges near the observed start. The global mean pools each direction in proportion to its event counts. Even pooling just the two units can hide their minimum. For example, with equal per-direction counts across units, mean pairs $(1,8),(7,8)$ and $(4,8),(4,8)$ both yield a pooled share of $1/3$, while the respective minimum bins are 0 and 2.
 
 \begin{figure}[t]
 \centering
@@ -112,3 +112,8 @@ The increase in mean correct coverage is half the new ToP recall minus half the 
 \label{eq:coverage-gain}
 \end{equation}
 A Pure visit moved from $\bot$ to ToP contributes to the false-positive increment without changing correct coverage. A ToP visit in $A_T$ already decided correctly by $G_T$ contributes a time saving of $T-\tau_L$. The decomposition counts that saving separately from visits for which the local evidence supplies the only correct decision. The same relations apply to the confirmation variant with its smaller early set.
+
+\subsubsection{Computation and state}
+TCP event extraction tracks connection generations and the union of seen sequence intervals in each direction. With $r$ disjoint intervals in a direction, the replay's sorted list takes $O(\log(r+1))$ to locate a payload interval and up to $O(r)$ more to merge overlaps and update the list. Processing $P$ payload frames can therefore take $O(P^2)$ time in the worst case. Tracking $C$ connections with $R$ retained intervals across them takes $O(C+R)$ state. This cost precedes behavioral scoring.
+
+Given ordered payload events, the global branch updates four counters $(B_\uparrow,B_\downarrow,N_\uparrow,N_\downarrow)$ in constant time and space. In the local branch, an incremental implementation keeps the current run and the counters needed for a candidate unit on each seen connection. With constant expected time for connection lookup, each event updates one such record, using $O(C)$ local state before the first confirmation. After that confirmation the selected connection suffices for the remaining unit, so the local behavioral state is constant. Quantizing a completed support, computing the minimum of two bins, and applying the fixed decision rules each take constant time. The three bits of a bin describe the readout input. The working state also includes the counters and TCP tracking described above.

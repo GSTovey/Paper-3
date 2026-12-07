@@ -59,7 +59,7 @@ C1 沿用已验收的目标连接全程及真实配置匹配块，和上述 5 �
 | ECHO，ICNP 2025 | 已用非均匀量化与多时点置信度级联改善时延。TorClue 本轮只检验一次行为确认时的决定及两类完整分母，已确认观测单位的局部收益与代价。 [ECHO 原论文](https://arxiv.org/html/2406.01852) |
 | ET-BERT，WWW 2022，Choi 等，ICTC 2025 | 已用 BURST 或空闲门限聚合加密流量行为，分别用于片段预训练和局部统计。TorClue 的证据来自同一原始事件的整体／分单元量化及最小关系消融。 [ET-BERT §3.2](https://arxiv.org/pdf/2202.06335#page=3) · [Burst 特征提取原文](https://d2j16w31g89z0j.cloudfront.net/site/ictc2025/abs/P05-8.pdf) |
 | BiasSeeker 和 WireGuard 匹配视角研究，2026 年预印本 | 前者发现原始字节中的环境捷径，后者用隧道前后同流量检验表征迁移。本文实证聚焦限制强标识以后，识别局部信号保留的程度、终止与时限的覆盖代价以及嵌套 ToP 的适用边界。 [BiasSeeker](https://arxiv.org/abs/2601.10180) · [WireGuard 匹配视角](https://arxiv.org/abs/2608.30000) |
-| NestTor，TNSM 2026 | 已建立同任务的双向交互与承载变换基础，以单个双向 TCP 流的代理门控和代理条件读出给出判定。TorClue 的新增证据在于受限前缀中判别证据随时点、确认条件和承载变化的可比较范围。 [NestTor 论文与公开实现](https://github.com/das-lab/JA4Tor) |
+| NestTor，TNSM 2026 | 已建立同任务的双向交互与承载变换基础，以单个双向 TCP 流的代理门控和代理条件读出给出判定。TorClue 的新增证据在于受限前缀中判别证据随时点、确认条件和承载变化的可比较范围。 [作者公开实现](https://github.com/GSTovey/NestTor) · [论文](https://doi.org/10.1109/TNSM.2026.3743261) |
 
 **科学问题。** 在限制强标识的前提下，复杂代理外层何时仍能观察到 ToP 的判别证据，这些证据的可得性、类别差异和工作点如何随观察时点、负载和承载变化？
 

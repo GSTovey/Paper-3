@@ -1,0 +1,25 @@
+\section{Introduction}
+\label{sec:introduction}
+
+A client can use an encrypted proxy to access a web server directly or to reach the Tor network. The proxy endpoint is the same in both cases. An observer of the client-to-proxy path sees the timing, direction, and length of encrypted transport traffic, and must tell whether the visit carries Tor. Prior work shows that complete bidirectional outer flows can support Tor-over-Proxy (ToP) detection~\cite{zhou2026nesttor}. A decision near the beginning of a visit has less behavioral support, and the available support changes with proxy configuration, workload, and observation time.
+
+Even a strong discriminative signal can change direction across conditions. Figure~\ref{fig:motivation} compares paired ToP and Pure Proxy visits within the same regions, carriers, and registered domains. In the multi-resource page workload, the ToP visit rarely has the larger number of payload-bearing TCP connections. In the repeated single-target workload, the same ordering holds for almost every matched block in the opposite direction. Length statistics offer another strong signal. A length-based classifier nevertheless moves from 3.22\% to 34.43\% balanced error when a late observation is extended from five to ten seconds on the same 646 visits. The extension changes the payloads that contribute to the score, even when the set of visits is held fixed. These observations motivate a study of what remains informative once direct connection and absolute length cues are restricted.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{../figures-drawing/torclue-motivation.pdf}
+\caption{The Pure Proxy route (top) and Tor-over-Proxy route (bottom) share the observable outer path in (a). In (b), the pairwise ordering by payload-bearing connection count reverses from W2 to W4m over 42 common region--carrier--domain blocks, with equal weight per block and half credit for ties. Whiskers show 95\% intervals.}
+\label{fig:motivation}
+\end{figure}
+
+We ask how discriminative evidence of Tor communication can be represented and used under limited observation of encrypted proxy traffic. We study visits whose outer TCP start and proxy carrier are known. Our hypothesis is that relative bidirectional payload behavior retains information at more than one granularity. A whole prefix provides evidence that accumulates over time. A completed exchange can expose a local relation before that global evidence is strong enough to support a decision. To test this hypothesis, we must account for when each relation is available and how their decisions overlap on individual visits.
+
+We present TorClue, a behavioral evidence framework that applies one restricted directional mean-length representation to both the entire observed prefix and two confirmed units on one outer connection. A timer reads the global evidence, while the local branch can trigger an early ToP decision. TorClue relates those early decisions to the errors, unresolved visits, and decisions of the same global rule. This formulation exposes the price of using an early indication. In a two-second W4m observation, the basic joint readout recovers 78 ToP visits missed by the global readout and adds 15 Pure false positives. A same-frame confirmation rule changes both counts, revealing how complementary evidence translates into identification under a false-positive budget.
+
+We make three contributions.
+\begin{itemize}
+  \item We characterize the conditional validity of ToP evidence using same-carrier visit pairs and real proxy configuration changes. We identify changes in the discriminative behavior of connection organization and absolute length and show that combining relative measurements can recover information about event volume.
+  \item We develop TorClue, which builds global and local evidence from a common restricted bidirectional representation. We define how visible direction reversals establish local evidence and derive the changes in correct decisions, false positives, and observation time from joint decisions on the same visits.
+  \item We evaluate the framework across workloads and carriers, through paired inner and outer views, application-time alignment, same-event controls, and comparisons with standard early and fixed-time readouts. We quantify where the two evidence branches help and how their benefits change with evidence availability and false-positive constraints.
+\end{itemize}
+Section~\ref{sec:background} situates the problem. Sections~\ref{sec:method} and~\ref{sec:setup} present the method and evaluation protocol. Section~\ref{sec:evaluation} addresses the three research questions, and Sections~\ref{sec:discussion} and~\ref{sec:conclusion} discuss their implications and conclude.

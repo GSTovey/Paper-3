@@ -16,7 +16,7 @@
 | Wright、Monrose 与 Masson，JMLR 2006 | 已研究隧道中多条 TCP 通信合并后的协议行为识别。固定在可见连接内组段，并以同访问四视角判断聚合、分段与可分性的变化。 [原论文](https://www.jmlr.org/papers/v7/wright06a.html) |
 | Lin 等，WWW 2022 | ET-BERT 从单会话流组织时间相邻的请求侧或响应侧数据报，使用同源 BURST 片段预训练。TorClue 的证据问题集中在边界确认和量化关系，采用轻量读出作可归因比较。 [原论文 §3.2](https://arxiv.org/pdf/2202.06335#page=3) |
 | Mangla 等，TNSM 2019 | eMIMIC 从方向和载荷启发式重建视频 HTTP 事务，并使用明文事务校验。这里保留传输层单元，仅用已有应用时间核对事件组织与类间差异。 [原论文 §IV-A](https://tarunmangla.github.io/files/emimic_tnsm19.pdf#page=4) |
-| Zhou 等，TNSM 2026 | NestTor 是同任务近邻，已分析双向交互、阶段演进和 Burst 耦合，用完整双向 TCP 流的代理门控与代理条件读出识别 ToP。本阶段需要检验任意起点、按边界停止及去强标识后的同事件和跨条件增量。 [作者公开实现与论文入口](https://github.com/das-lab/JA4Tor) |
+| Zhou 等，TNSM 2026 | NestTor 是同任务近邻，已分析双向交互、阶段演进和 Burst 耦合，用完整双向 TCP 流的代理门控与代理条件读出识别 ToP。本阶段需要检验任意起点、按边界停止及去强标识后的同事件和跨条件增量。 [作者公开实现](https://github.com/GSTovey/NestTor) · [论文](https://doi.org/10.1109/TNSM.2026.3743261) |
 
 可检验的增量落在任意位置确认完整单元、受限的单元关系及相同事件集合上的跨条件表现。现有 BURST 文献提供构造和比较依据。
 

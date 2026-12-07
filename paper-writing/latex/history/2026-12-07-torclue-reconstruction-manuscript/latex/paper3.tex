@@ -1,0 +1,51 @@
+% !TeX program = xelatex
+\RequirePackage[T1]{fontenc}
+\documentclass[journal]{IEEEtran}
+
+\usepackage{fontspec}
+\setmainfont[
+  BoldFont=texgyretermes-bold.otf,
+  ItalicFont=texgyretermes-italic.otf,
+  BoldItalicFont=texgyretermes-bolditalic.otf
+]{texgyretermes-regular.otf}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{cite}
+\usepackage{booktabs,tabularx}
+\usepackage{capt-of}
+\usepackage{algorithm,algorithmic}
+\usepackage{xurl}
+\usepackage[unicode,hidelinks]{hyperref}
+\urlstyle{same}
+\hypersetup{
+  pdftitle={TorClue: When Can Proxy Traffic Reveal the Presence of Tor?},
+  pdfsubject={Restricted bidirectional evidence for Tor-over-Proxy identification},
+  pdfdisplaydoctitle=true
+}
+
+\begin{document}
+\title{TorClue: When Can Proxy Traffic Reveal the Presence of Tor?}
+\author{}
+\maketitle
+
+\begin{abstract}
+An encrypted proxy can obscure the presence of Tor while preserving behavioral differences in the outer traffic. The validity of those differences depends on the communication conditions and the time available for observation. We present TorClue, a framework for identifying Tor-over-Proxy (ToP) from a verified outer TCP start on a known proxy carrier. TorClue encodes the relation between directional mean payload lengths in both a timed visit prefix and two confirmed local exchanges. It relates early local decisions to the timed global readout so that recovered ToP visits, added false positives, and unresolved visits can be counted together. Across 42 matched condition blocks, the ToP paired win rate by connection count changes from 3.57\% to 96.43\% between two workloads. With restricted inputs, the frozen global rule attains 1.18\% mean balanced error across six scored five-second workload transfers. On 994 W4m visits at two seconds, the basic joint rule recovers 78 ToP visits and advances 378 shared correct ToP decisions by a paired median of 0.639~s. It adds 15 Pure false positives. Same-frame confirmation trades part of that gain for fewer false positives. These results identify which evidence survives restricted observation and when its availability translates into earlier decisions.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Tor-over-Proxy, encrypted traffic classification, early identification, behavioral evidence, proxy traffic.
+\end{IEEEkeywords}
+
+\input{paper3-introduction}
+\input{paper3-related-work}
+\input{paper3-methodology}
+\input{paper3-experiments}
+\input{paper3-results}
+\input{paper3-discussion}
+\input{paper3-conclusion}
+\input{paper3-appendix}
+
+\IEEEtriggeratref{8}
+\bibliographystyle{IEEEtran}
+\bibliography{reference}
+\end{document}

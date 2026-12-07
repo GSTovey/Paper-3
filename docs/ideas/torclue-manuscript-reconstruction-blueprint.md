@@ -1,6 +1,6 @@
 # TorClue 论文重构蓝图
 
-2026-12-04 · Method Finalization and Manuscript Preparation
+2026-12-07 · Manuscript Refinement and Scientific Validation
 
 **TorClue: When Can Proxy Traffic Reveal the Presence of Tor?**
 
@@ -12,13 +12,13 @@
 
 TorClue 将受限双向行为表示、整体和局部证据构造、证据确认及访问级决策组织为一个框架。任务是在已知代理承载、可验证客户端外层 TCP SYN 和访问范围的条件下，区分经该代理接入 Tor 的访问与同承载的普通代理访问。研究单位是访问，一次访问可含多个外层连接。运行时依据外层可见事件，四视角和应用时钟用于离线解释。中途截获、常驻会话、自动访问归组及真实实时部署的适用性在 Discussion 说明。
 
-全文从三个已建立的关系推进。连接组织和绝对载荷长度的有效性随通信条件变化。限制这些输入后，方向均长关系在整体前缀与完整局部交互中分别保留了可检验的判别信息。把证据逐访问对齐后，可以区分提前决定、新增正确 ToP、被改判的 Pure 和仍未决的访问。现有实验冻结，稿件使用已经验收的开发结果。
+全文从三个已建立的关系推进。连接组织、绝对载荷长度和相对表示的有效性随通信条件变化。限制显式输入后，方向均长关系在整体前缀与完整局部交互中保留不同时间范围的判别信息，同时存在承载和规模的统计关联。逐访问对齐后可以区分提前决定、新增正确 ToP、被改判的 Pure 和仍未决访问。固定工作点的条件复核与同主机资源实测说明识别与计算的适用范围。 [投稿前补强计划](2026-12-07-torclue-manuscript-refinement-plan.md) · [综合研究报告](../summaries/2026-12-07-torclue-manuscript-refinement-report.md)
 
 ## 2. 三项正式贡献
 
-1. **揭示判别证据的条件依赖性。** 我们使用同承载真实类别对、共同支持和真实配置干预，量化连接组织与绝对长度证据随负载和批次、观察位置、时长及承载配置发生的变化，并通过联合比例恢复实证说明输入约束需要检查整个表示。
+1. **揭示判别证据的条件依赖性。** 使用同承载真实类别对、共同支持和真实配置干预，量化连接组织、绝对长度和相对表示随通信条件的变化。联合比例的代数恢复和实测的残余关联说明，输入约束需要考虑整个表示及其事件支持。
 2. **提出 TorClue 行为证据建模框架。** 我们在统一的受限均长关系上构造整体前缀证据与由可见方向翻转确认的局部证据，并推导局部提前确认如何改变固定整体规则的召回、误报与正确覆盖。创新主张落在多粒度受限证据及其决策关系的建模。
-3. **量化有限观察中的识别收益和代价。** 我们使用匹配的四视角、应用对齐、同事件消融和跨条件验证，定位两种证据的有效时段。通过完整分母、逐访问决定、相同受限输入级联以及代表性原生输入方法，估计早判收益及其随误报预算变化的范围。
+3. **量化有限观察中的识别收益和代价。** 用四视角、同事件、时钟变化和真实配置确定证据的有效范围，以完整分母、同输入级联和原生表示对照估计早判收益。用单线程同访问基准量化处理时间、事件提取贡献与模型和增量状态资源。
 
 ## 3. TorClue 模块与术语
 
@@ -66,7 +66,7 @@ p(S)=\frac{\bar\ell_\uparrow}{\bar\ell_\uparrow+\bar\ell_\downarrow}
 \qquad z(S)=\min\bigl(7,\lfloor 8p(S)\rfloor\bigr).
 $$
 
-两方向的载荷共同乘以 $c>0$ 时，分子分母同乘 $c$。在固定支持内把方向 $d$ 的全部事件等次数复制，也使该方向 $B_d,N_d$ 同乘，均长保持。后一性质描述已确定的事件集合，方向序、连接、去重或确认帧改变时应重新构造支持。方向尺度分别乘以 $a,b>0$ 时，$p'=ap/(ap+b(1-p))$，只有仍落在同一量化区间时档位保持。只增加一个方向的分段数而保持其字节总量，可以改变均长。共同尺度不变性与实采数据中的载荷尺度、承载及覆盖相关性可以同时成立。
+两方向的载荷共同乘以 $c>0$ 时，分子分母同乘 $c$。在固定支持内把方向 $d$ 的全部事件等次数复制，也使该方向 $B_d,N_d$ 同乘，均长保持。后一性质描述已确定的事件集合，方向序、连接、去重或确认帧改变时应重新构造支持。方向尺度分别乘以 $a,b>0$ 时，$p'=ap/(ap+b(1-p))$，只有仍落在同一量化区间时档位保持。只增加一个方向的分段数而保持其字节总量，可以改变均长。显式输入约束针对读出，固定事件支持上的数学不变性与实采数据中的载荷尺度、承载及覆盖相关性可以同时成立。
 
 R1c 的联合恢复给出明确约束。对字节份额 $p_B=B_\uparrow/(B_\uparrow+B_\downarrow)$，有 $\operatorname{logit}(p_B)-\operatorname{logit}(p)=\log(N_\uparrow/N_\downarrow)$。精确比例可恢复事件数比，量化后仍限制其区间。正文用站点折外 $R^2=0.858$ 的既有诊断支撑输入选择。 [联合恢复与辅助预测](../../code-results/results/diagnostics/paper3-torclue-identifier-restricted-20261203T073010Z/probe/auxiliary-recovery.csv)
 
@@ -112,8 +112,8 @@ $C$ 是两类完整分母正确覆盖的等权均值。Pure 从未决转成 ToP 
 | I. Introduction | 用 ToP/Pure 共用外层代理切入。以 W2/W4m 的连接计数方向反转提出科学问题，结合 F3 的绝对长度工作点劣化解释限制输入的动机。随后呈现假设、四模块与三项贡献。 |
 | II. Background | A. Tor-over-Proxy Communication 定义 ToP/Pure、外层可见行为和四视角。B. Encrypted Traffic Classification 讨论统计与字节表示、Tracegram 及输入捷径。C. Early Traffic Identification 讨论固定事件、固定时间和置信度退出。 |
 | III. Methodology | A. Problem Formulation 定义访问、时钟、输入和输出。B. Framework Overview 给出完整信息流。C. Identifier-Restricted Behavioral Representation 给出编码与数学性质。D. Multi-Granularity Behavioral Evidence 定义全局前缀与首次局部确认。E. Evidence-to-Decision Modeling 给出完整算法和逐访问分解。 |
-| IV. Experimental Setup | A. Datasets 介绍 W1、W2、W4m、真实类别对、采集视角和 C1。B. Comparison Methods 列清各对照的原生输入和访问适配。C. Evaluation Protocol 定义站点折、承载留出、跨负载、同事件及干预。D. Evaluation Metrics 定义 BER、Macro-F1、召回、FPR、正确覆盖、未决和观察时间。 |
-| V. Evaluation | A. Conditional Validity of Behavioral Evidence。B. Effectiveness of Restricted Behavioral Representation。C. Evidence Availability and Identification Performance。各节由对照推进到科学发现。 |
+| IV. Experimental Setup | A. Datasets 介绍 W1、W2、W4m、真实类别对、采集视角和 C1。B. Comparison Methods 列出原生输入和访问适配。C. Evaluation Protocol 定义站点折、承载留出、跨负载、同事件、冻结方法条件验证及单核资源评价。D. Evaluation Metrics 区分固定工作点、折内排序、完整分母、观察时延和计算耗时。 |
+| V. Evaluation | A. Conditional Validity of Behavioral Evidence。B. Discriminative Information in Restricted Representations。C. Evidence Availability and Identification Performance。各节由同条件证据推进到机制和效率结论。 |
 | VI. Discussion | 解释已知新连接场景的观察价值、类别相关可得性、不可撤回误报、应用时钟与 PCAP 时钟的含义，以及未验证起点、常驻代理、配置和独立终评适用范围。 |
 | VII. Conclusion | 概括条件依赖、受限双向关系与有限观察下证据确认的收益和代价。 |
 
@@ -121,9 +121,9 @@ $C$ 是两类完整分母正确覆盖的等权均值。Pure 从未决转成 ToP 
 
 | RQ | 主要发现与证据口径 |
 | --- | --- |
-| **RQ1. How do communication conditions affect the discriminative evidence of Tor-over-Proxy traffic?** | W2/W4m 的 42 个共有地区、承载、实际注册域块（21 个域）中，有载荷连接数的 ToP 配对胜率由 3.57% 升至 96.43%。负载和批次共同变化。W4m 后段 646 个同预算访问中，F3 从 5 秒的 3.22% BER 升至 10 秒的 34.43%，保持连接数时亦出现同方向变化。AnyTLS 关闭填充的 360 个匹配块中，F3 从 0.69% 变为 7.22% BER，上行相对短载荷占比的配对胜率从 97.22% 变为 24.44%。R1c 揭示相对量也能联合恢复事件规模。 |
-| **RQ2. How effectively does TorClue preserve discriminative information under restricted behavioral representations?** | 冻结 R1b 的历史 5 秒已评分六向跨负载平均/最差 BER 为 1.18%/2.02%。同 495 真对中客户端外层按 SYN/应用对齐的 BER 为 1.82%/1.72%；在同 237 真对的局部对齐诊断中，外层 ToP 最小档位为零的次数从 236 降至 0，Pure 均为 21。2 秒同时间的 807 个可评分访问上，有序两单元与各时限整体读出的条件 BER 为 2.11%/9.96%。5 秒、950 个共同访问上，同一两单元事件池化为 34.00% BER，最小档位为 2.41%，有序为 2.30%。 |
-| **RQ3. How do evidence availability and complementarity affect identification under limited observation?** | W4m 2 秒、每类 497 次访问时，基础联合补回 78 个 ToP，新增 15 个 Pure 误报，378 个双方均正确的 ToP 提前，中位节省 0.639 秒。平均正确覆盖 87.12%→93.46%，FPR 3.22%→6.24%。目标 FPR 同为 3.02% 的源 5% 预算比较中，同帧确认召回 66.80%，源拟合 R1b 为 61.77%。更严格预算下普通级联取得更好的短窗结果；原生 ECHO 和 NestTor 在代表性 W4m 工作点给出更高召回。SS 和 W2→W4m 分别说明局部确认与冻结整体规则在哪些条件下取得具体收益。 |
+| **RQ1. How do communication conditions affect the validity of behavioral evidence?** | 42 个共同地区、承载、域名块的连接数 ToP 胜率由 3.57% 升至 96.43%。W4m 后段 646 次同访问中，F3 从 5 秒的 3.22% BER 升至 10 秒的 34.43%，连接数不变子集同向。真实配置的完整生命周期控制及有限时间复核给出表示差异。R1c 样本外恢复方向事件数比，$R^2=0.858$。 |
+| **RQ2. What discriminative information is retained by restricted behavioral representations?** | 冻结 R1b 的历史五秒已评分平均迁移 BER 为 1.18%。495 个配对中应用对齐的外层 BER 为 1.72%；237 个局部配对的 ToP 零档从 236 到 0。950 个访问的同事件池化与最小档位 BER 为 34.00% 和 2.41%。无序状态可预测五类承载（54.50% 平衡准确率）及四项对数规模。 |
+| **RQ3. How does evidence availability affect identification under limited observation?** | W4m 两秒、每类 497 次访问时，联合补回 78 个 ToP，新增 15 个 Pure 误报，378 个双方均正确的 ToP 节省 0.639 秒中位观察时间。外部方法在相同应用对齐、位置跨度及真实 AnyTLS 干预中出现不同的排序和工作点变化。2 秒效率基准中，Basic Joint 加共同 TCP 重放的处理 P50 为 0.156 ms，ECHO 为 0.477 ms。 |
 
 历史 5 秒迁移和对齐按各自资格及已评分分母解释。早期决定曲线在每个预算保留全部 3,987 个合格访问中的当组分母，录制不足作为未决。相同 FPR 用实测目标比例描述，源预算按源折单独解释。主要差值使用共同站点聚类重采样。 [互补研究](../summaries/2026-12-04-torclue-complementary-evidence-finalization-report.md) · [同事件与应用对齐](../summaries/2026-12-04-torclue-early-identification-finalization-report.md)
 
@@ -139,7 +139,7 @@ $C$ 是两类完整分母正确覆盖的等权均值。Pure 从未决转成 ToP 
 | Fig. 4 与 Table IV · RQ2 | 把按两种起点对齐的整体和局部证据并列，标明各自真对分母。表内给出同事件组成消融，跨负载结果在相邻正文写明。 | [整体四视角](../../code-results/results/diagnostics/paper3-torclue-r1b-mechanism-20261203T082014Z/verification/matched-threshold.csv) · [局部四视角](../../code-results/results/diagnostics/paper3-torclue-early-identification-20261204T032358Z/early-states/view-state-distribution.csv) · [共同支持消融](../../code-results/results/diagnostics/paper3-torclue-early-identification-20261204T032358Z/early-evaluation/contrasts.csv) · [三负载迁移](../../code-results/results/diagnostics/paper3-torclue-identifier-restricted-20261203T073010Z/load/metrics.csv) |
 | Table V、Fig. 5、Table VI · RQ3 | 2 秒逐访问重叠；完整分母性能与观察时长；源 1% 代表性横向比较及实测 FPR。正文点明 SS 和 W2→W4m。 | [联合交叉表](../../code-results/results/diagnostics/paper3-torclue-complementary-evidence-20261204T072942Z/internal/complementarity.csv) · [全分母与时延](../../code-results/results/diagnostics/paper3-torclue-complementary-evidence-20261204T072942Z/internal/metrics.csv) · [配对区间](../../code-results/results/diagnostics/paper3-torclue-complementary-evidence-20261204T072942Z/internal/contrasts.csv) · [外部指标](../../code-results/results/diagnostics/paper3-torclue-complementary-evidence-20261204T072942Z/external/metrics.csv) · [ECHO 指标](../../code-results/results/diagnostics/paper3-torclue-complementary-evidence-20261204T072942Z/echo/metrics.csv) |
 
-附录保留时限和跨条件表、类内覆盖及评分口径、源侧工作点与可行折、R1c 的联合恢复推导和 C1 其余配置。全方法时延、配对区间及前沿继续追溯原运行。 [复现清单](../../code-results/results/diagnostics/paper3-torclue-complementary-evidence-20261204T072942Z/reproduction.json) · [性能与时延原图](../../paper-writing/figures-drawing/2026-12-04-torclue-complementary-evidence-frontier.pdf)
+Table III 包含四项全连接 C1，Fig. 4 新增冻结原生适配的客户端外层结果。Table VII 给出共同输入的资源实测，Table VIII 仅保留三个固定目标，源依赖的六向结果另表。附录保留全预算与留一承载、ET-BERT 分数与迭代说明以及 R1c 代数推导。 [机制指标与共同分母](../../code-results/results/diagnostics/paper3-torclue-refinement-20261207T030304Z/mechanism/mechanism-metrics.csv) · [效率原始汇总](../../code-results/results/diagnostics/paper3-torclue-refinement-20261207T030304Z/efficiency/metrics.csv)
 
 ## 8. 定向查新与最近工作
 
@@ -147,7 +147,7 @@ $C$ 是两类完整分母正确覆盖的等权均值。Pure 从未决转成 ToP 
 
 | 工作与已核实的机制 | 对 TorClue 创新表述的约束与实质区别 |
 | --- | --- |
-| **NestTor，TNSM 2026，方法和评价章节。** 由一个双向外层 TCP 流的阶段、方向及突发关系建立代理门控与 Tor 条件分支，最终按 AND 组合。 | 最接近同承载 ToP 标签。TorClue 以可验证起点的访问前缀为单位，建立受限关系及其局部确认、逐访问重叠与未决的联系。实验复用其 Tor 条件分支。 [原文及作者实现](https://github.com/das-lab/JA4Tor) · [出版记录](https://doi.org/10.1109/TNSM.2026.3743261) |
+| **NestTor，TNSM 2026，方法和评价章节。** 由一个双向外层 TCP 流的阶段、方向及突发关系建立代理门控与 Tor 条件分支，最终按 AND 组合。 | 最接近同承载 ToP 标签。TorClue 以可验证起点的访问前缀为单位，建立受限关系及其局部确认、逐访问重叠与未决的联系。实验复用其 Tor 条件分支。 [作者公开实现](https://github.com/GSTovey/NestTor) · [论文](https://doi.org/10.1109/TNSM.2026.3743261) |
 | **ECHO，ICNP 2025，第 3–7 节。** 双向包长、相对时间直方图，优化非均匀大小分箱并用多时点置信度退出。 | 早退、分箱和置信度级联已有技术先例。TorClue 的提前证据由本连接可见方向翻转确认，明确衡量它如何改变同一访问的整体判定。 [原文](https://arxiv.org/html/2406.01852) · [实现](https://github.com/echo-traffic/ECHO_traffic_classification) |
 | **ET-BERT，WWW 2022，第 3.2–3.4 节。** 在 BURST 上做字节 bigram 表示、掩码建模及同源预测，再适配流或数据报任务。 | Burst 和多层流量表征已有先例。TorClue 的局部对照保留严格相同的载荷事件并比较池化与分单元均长关系。项目对照是冻结编码器的访问池化头。 [原文](https://arxiv.org/pdf/2202.06335#page=3) |
 | **Choi 等，ICTC 2025，第 III 节。** 以空闲门限分割 Burst，在局部间隔上提取包级统计以识别应用。 | TorClue 以双向翻转闭合两个非重叠单元，在同一确认点验证局部正证与访问整体决定的关系。 [会刊原文](https://d2j16w31g89z0j.cloudfront.net/site/ictc2025/abs/P05-8.pdf) |
@@ -167,4 +167,4 @@ $C$ 是两类完整分母正确覆盖的等权均值。Pure 从未决转成 ToP 
 | P4 · 全文 | 继承 IEEEtran、参考文献键、匹配和分组的事实。将启动阶段主分析、四视角和 C1 诊断写入 Setup/Evaluation，补独立 Discussion 与 Conclusion，最后完成英文 Abstract。 |
 | P5 · 闭环 | 逐条检查三条 RQ、三项贡献、符号、算法、图表、脚本和来源。检查 PDF 的图表文字、公式、交叉引用和版面。独立终评属于单独的证据资格。 |
 
-原多尺度局部视图稿件的 LaTeX、参考文献、图表源、数据与已有编译产物见[归档快照](../../paper-writing/latex/history/2026-12-04-torclue-multiscale-manuscript/README.md)。在原 IEEE 稿件入口 `paper-writing/latex/paper3.tex` 构建英文七章稿。沿用仍适用的实验素材和引文，旧方法的 E/M/L 性能及计算效率保留在原实验与稿件快照。
+在原 IEEE 稿件入口 `paper-writing/latex/paper3.tex` 构建英文七章稿。研究、修改和定稿核对的状态见[投稿前验证报告](../summaries/2026-12-07-torclue-manuscript-refinement-report.md)。[本轮修改前的完整英文稿](../../paper-writing/latex/history/2026-12-07-torclue-reconstruction-manuscript/README.md)及[原多尺度稿](../../paper-writing/latex/history/2026-12-04-torclue-multiscale-manuscript/README.md)均可重编译。

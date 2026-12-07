@@ -1,0 +1,27 @@
+{
+  "archived_syn_policy_rows_matched": 15904,
+  "budgets_ms": [
+    1000,
+    2000,
+    5000
+  ],
+  "c1_policy_rows": 38844,
+  "f3_origin": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavioral-evidence-20261203T053437Z",
+  "finished_utc": "2026-12-07T03:15:29.729680+00:00",
+  "new_inputs": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-refinement-20261207T030304Z",
+  "original_w4m": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-complementary-evidence-20261204T072942Z",
+  "position_budgets_ms": [
+    5000,
+    10000
+  ],
+  "positions_s": {
+    "E": 0,
+    "L": 50,
+    "M": 30
+  },
+  "seed": 13,
+  "site_bootstrap_replicates": 2000,
+  "started_utc": "2026-12-07T03:12:43.495434+00:00",
+  "status": "complete",
+  "w4m_policy_rows": 66526
+}

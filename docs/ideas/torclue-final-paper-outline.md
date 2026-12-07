@@ -1,16 +1,16 @@
 # TorClue 七章论文提纲
 
-2026-12-04 · Method Finalization and Manuscript Preparation
+2026-12-07 · Manuscript Refinement and Scientific Validation
 
 **TorClue: When Can Proxy Traffic Reveal the Presence of Tor?**
 
-TorClue 研究如何在复杂加密代理承载下表达和利用有限观测中的 Tor 判别证据。以经过验证的客户端外层 TCP SYN 为访问起点，在已知代理路径上区分 ToP 与同承载 Pure。完整框架包含受限表示、整体证据、局部证据和证据到决策建模。 [正式蓝图、数学方法与证据表](torclue-manuscript-reconstruction-blueprint.md)
+TorClue 研究如何在复杂加密代理承载下表达和利用有限观测中的 Tor 判别证据。以经过验证的客户端外层 TCP SYN 为访问起点，在已知代理路径上区分 ToP 与同承载 Pure。框架统一受限表示、整体及局部行为证据、证据确认和决策建模。 [数学方法与证据](torclue-manuscript-reconstruction-blueprint.md) · [投稿前验证报告](../summaries/2026-12-07-torclue-manuscript-refinement-report.md)
 
 ## 三项贡献
 
-1. 用真实类别对和配置对照揭示连接组织与绝对长度的条件依赖性，并量化联合比例恢复的程度。
-2. 提出统一的多粒度受限行为证据框架，给出首次确认、两类读出、未决状态和逐访问决策分解。
-3. 用四视角、同事件控制与跨条件开发验证量化两类证据的有效时段、完整分母识别能力和观察代价。
+1. 通过真实类别对、固定读出和承载干预说明连接组织、长度和相对表示的条件依赖，明确联合代数恢复及残余承载与尺度关联。
+2. 提出 TorClue 的多粒度受限行为证据建模框架，以统一的双向均长关系表达整体前缀和局部完整单元，建立证据获取、确认及逐访问决策规则。
+3. 在共同支持、完整分母与冻结源工作点下量化证据可得性、识别效果及时间成本，并实测单线程 CPU 上的处理开销和状态占用。
 
 ## I. Introduction
 
@@ -26,24 +26,24 @@ TorClue 研究如何在复杂加密代理承载下表达和利用有限观测中
 
 - **A. Problem Formulation**。定义访问、可验证 TCP SYN、窗口边界、已去重的外层事件及三值决定。
 - **B. Framework Overview**。给出四模块和真实信息流。
-- **C. Identifier-Restricted Behavioral Representation**。给出均长份额、共同尺度与等倍复制性质、非对称变换及 R1c 联合恢复。
+- **C. Identifier-Restricted Behavioral Representation**。给出显式输入限制、固定支持上的均长份额不变性、非对称变换、R1c 联合恢复及统计关联。
 - **D. Multi-Granularity Behavioral Evidence**。定义冻结整体 R1b、首确认锁定、同连接两单元和最小档位。
-- **E. Evidence-to-Decision Modeling**。给出基础联合与同帧确认，分解新增召回、误报、正确覆盖和配对时延。
+- **E. Evidence-to-Decision Modeling**。给出基础联合与同帧确认，分解召回、误报、正确覆盖和配对时延。分析 TCP 去重、连接组织、增量统计和读出的开销。
 
 ## IV. Experimental Setup
 
 - **A. Datasets**。W1、W2、W4m 共 3,987 个合格开发访问，配套四视角与 C1 真实配置。
 - **B. Comparison Methods**。C0、F3、R1c 的证据角色，普通置信度级联和 ECHO、NestTor、ET-BERT 的输入及读出。
-- **C. Evaluation Protocol**。站点留出、五种 TCP 留一承载、四共有承载六向跨负载、同事件、应用对齐与配置干预。
-- **D. Evaluation Metrics**。完整分母召回、FPR、正确覆盖和未决，已决定样本的 BER、Macro-F1 和正确决定时延。
+- **C. Evaluation Protocol**。站点留出、五种 TCP 留一承载、四共有承载六向跨负载、同事件、冻结原生模型的应用对齐和位置跨度对照，以及 C1 AnyTLS 限时配置干预。
+- **D. Evaluation Metrics**。完整分母召回、FPR、正确覆盖和未决，已决定样本的 BER、Macro-F1、正确决定时间，以及同主机热态处理时延、吞吐、增量状态和模型常驻资源。
 
 ## V. Evaluation
 
 | RQ | 正文的科学发现 |
 | --- | --- |
-| RQ1 · Conditional Validity of Behavioral Evidence | 连接计数反转、F3 同分母后段退化及 AnyTLS 真实干预共同说明可分性依赖条件。内外层配对和 R1c 补充说明长度信号来源及联合标识。 |
-| RQ2 · Effectiveness of Restricted Behavioral Representation | 冻结 R1b 在三负载 5 秒起始窗保有可迁移工作点。应用对齐后整体分离保留、局部信号明显衰减，同事件池化和最小档位消融定位局部信息。 |
-| RQ3 · Evidence Availability and Identification Performance | 逐访问重叠量化早到 ToP、补判 Pure 和新增误报。以全分母展示观察曲线和源约束，在 W4m、留出 SS 与六向跨负载上对比普通级联及原生输入工作点。 |
+| RQ1 · Conditional Validity of Behavioral Evidence | How do communication conditions affect the validity of behavioral evidence? 连接反转、共同分母后段嵌套窗、C1 全连接 F3/R1b 对照、四视角与 R1c 联合恢复共同解释表示的条件依赖。 |
+| RQ2 · Discriminative Information in Restricted Representations | What discriminative information is retained by restricted behavioral representations? 冻结 R1b 的起始窗迁移与应用对齐、局部最小档位和同事件控制定位两种证据。无序两单元的承载与对数尺度预测量化残余关联。 |
+| RQ3 · Evidence Availability and Identification Performance | How does evidence availability affect identification under limited observation? 逐访问重叠解释短窗收益与误报，主结果涵盖源约束和六向跨负载，补充 ECHO、NestTor 条件响应和同主机资源开销。 |
 
 ## VI. Discussion
 
@@ -51,6 +51,6 @@ TorClue 研究如何在复杂加密代理承载下表达和利用有限观测中
 
 ## VII. Conclusion
 
-总结条件依赖、受限多粒度关系及有限观察下将证据转为决定的代价。
+总结多粒度关系保留的信息、逐访问互补及已测量的计算优势，将适用条件和相应识别效果写入结论与摘要。
 
 正文图表和原始记录见[蓝图证据表](torclue-manuscript-reconstruction-blueprint.md#7-正文图表与原始证据)。全预算、六向迁移、留一承载、严格源工作点及验证补表对应附录与冻结记录。 [互补报告](../summaries/2026-12-04-torclue-complementary-evidence-finalization-report.md) · [早期识别报告](../summaries/2026-12-04-torclue-early-identification-finalization-report.md)

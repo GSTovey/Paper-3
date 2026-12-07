@@ -1,0 +1,165 @@
+{
+  "budgets_ms": [
+    1000,
+    2000,
+    5000
+  ],
+  "cells": [
+    {
+      "carrier": "ss",
+      "eligible_pairs": 17,
+      "fold": 0,
+      "selected_pairs": 2
+    },
+    {
+      "carrier": "trojan",
+      "eligible_pairs": 17,
+      "fold": 0,
+      "selected_pairs": 2
+    },
+    {
+      "carrier": "vless",
+      "eligible_pairs": 17,
+      "fold": 0,
+      "selected_pairs": 2
+    },
+    {
+      "carrier": "vless-reality",
+      "eligible_pairs": 17,
+      "fold": 0,
+      "selected_pairs": 2
+    },
+    {
+      "carrier": "vmess",
+      "eligible_pairs": 16,
+      "fold": 0,
+      "selected_pairs": 2
+    },
+    {
+      "carrier": "ss",
+      "eligible_pairs": 18,
+      "fold": 1,
+      "selected_pairs": 2
+    },
+    {
+      "carrier": "trojan",
+      "eligible_pairs": 20,
+      "fold": 1,
+      "selected_pairs": 2
+    },
+    {
+      "carrier": "vless",
+      "eligible_pairs": 16,
+      "fold": 1,
+      "selected_pairs": 2
+    },
+    {
+      "carrier": "vless-reality",
+      "eligible_pairs": 18,
+      "fold": 1,
+      "selected_pairs": 2
+    },
+    {
+      "carrier": "vmess",
+      "eligible_pairs": 18,
+      "fold": 1,
+      "selected_pairs": 2
+    },
+    {
+      "carrier": "ss",
+      "eligible_pairs": 18,
+      "fold": 2,
+      "selected_pairs": 2
+    },
+    {
+      "carrier": "trojan",
+      "eligible_pairs": 17,
+      "fold": 2,
+      "selected_pairs": 2
+    },
+    {
+      "carrier": "vless",
+      "eligible_pairs": 16,
+      "fold": 2,
+      "selected_pairs": 2
+    },
+    {
+      "carrier": "vless-reality",
+      "eligible_pairs": 16,
+      "fold": 2,
+      "selected_pairs": 2
+    },
+    {
+      "carrier": "vmess",
+      "eligible_pairs": 19,
+      "fold": 2,
+      "selected_pairs": 2
+    },
+    {
+      "carrier": "ss",
+      "eligible_pairs": 19,
+      "fold": 3,
+      "selected_pairs": 2
+    },
+    {
+      "carrier": "trojan",
+      "eligible_pairs": 18,
+      "fold": 3,
+      "selected_pairs": 2
+    },
+    {
+      "carrier": "vless",
+      "eligible_pairs": 19,
+      "fold": 3,
+      "selected_pairs": 2
+    },
+    {
+      "carrier": "vless-reality",
+      "eligible_pairs": 18,
+      "fold": 3,
+      "selected_pairs": 2
+    },
+    {
+      "carrier": "vmess",
+      "eligible_pairs": 17,
+      "fold": 3,
+      "selected_pairs": 2
+    },
+    {
+      "carrier": "ss",
+      "eligible_pairs": 18,
+      "fold": 4,
+      "selected_pairs": 2
+    },
+    {
+      "carrier": "trojan",
+      "eligible_pairs": 15,
+      "fold": 4,
+      "selected_pairs": 2
+    },
+    {
+      "carrier": "vless",
+      "eligible_pairs": 17,
+      "fold": 4,
+      "selected_pairs": 2
+    },
+    {
+      "carrier": "vless-reality",
+      "eligible_pairs": 17,
+      "fold": 4,
+      "selected_pairs": 2
+    },
+    {
+      "carrier": "vmess",
+      "eligible_pairs": 20,
+      "fold": 4,
+      "selected_pairs": 2
+    }
+  ],
+  "eligible_pairs": 438,
+  "sampled_utc": "2026-12-07T03:10:54.003711+00:00",
+  "sampled_visits": 100,
+  "seed": 13,
+  "source": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-refinement-20261207T030304Z/w4m.pkl",
+  "status": "complete"
+}

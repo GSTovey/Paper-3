@@ -8,13 +8,14 @@
 
 ## 当前研究入口
 
-**Method Finalization and Manuscript Preparation（2026-12-04）。** TorClue 统一已知外层 SYN 起点的受限行为证据构造和决策建模。论文的三个 RQ 分别检验条件依赖、受限表示及证据到识别决定的关系。 [重构蓝图](../ideas/torclue-manuscript-reconstruction-blueprint.md) · [七章提纲](../ideas/torclue-final-paper-outline.md) · [原多尺度稿件快照](../../paper-writing/latex/history/2026-12-04-torclue-multiscale-manuscript/README.md)
+**Manuscript Refinement and Scientific Validation（2026-12-07）。** TorClue 的三个 RQ 分别检验条件依赖、受限表示及证据到识别决定的关系。本轮新增同条件外部方法验证与同主机计算开销，并更新了英文七章稿。 [重构蓝图](../ideas/torclue-manuscript-reconstruction-blueprint.md) · [七章提纲](../ideas/torclue-final-paper-outline.md) · [综合研究报告](../summaries/2026-12-07-torclue-manuscript-refinement-report.md) · [补强前快照](../../paper-writing/latex/history/2026-12-07-torclue-reconstruction-manuscript/README.md)
 
 | 论文角色 | 对象与现行来源 |
 | --- | --- |
 | 条件依赖与输入限制 | C0 连接数量、F3 长度统计和 R1c 联合信息恢复。 [C0 条件块](../summaries/history/2026-12-01-paper3-unified-technical-framework-report.md) · [F3 与配置](../summaries/history/2026-12-03-torclue-behavioral-evidence-stability-report.md) · [R1c 受限表示](../summaries/history/2026-12-03-torclue-identifier-restricted-representation-report.md) |
 | 整体及局部证据 | 冻结 R1b、两单元最小档位。 [R1b 四视角来源](../summaries/history/2026-12-03-torclue-r1b-mechanism-report.md) · [局部、同事件和时间对齐](../summaries/2026-12-04-torclue-early-identification-finalization-report.md) |
 | 决策与比较 | 基础联合、同帧确认、普通置信度级联及 ECHO、NestTor、ET-BERT 原生表示访问适配。 [逐访问及源工作点验证](../summaries/2026-12-04-torclue-complementary-evidence-finalization-report.md) · [联合评价代码](../../code-results/code/evaluation/paper3_torclue_complementary.py) |
+| 冻结方法条件与资源实测 | 应用起点、窗口位置和跨度、AnyTLS 实际配置，以及七种方法在 W4m 共同访问上的 CPU 计时。 [机制结果](../../code-results/results/diagnostics/paper3-torclue-refinement-20261207T030304Z/mechanism/mechanism-metrics.csv) · [资源开销](../../code-results/results/diagnostics/paper3-torclue-refinement-20261207T030304Z/efficiency/metrics.csv) |
 | 历史参照 | A5 等多尺度方法和任意位置行为单元。 [A5 科学对照](../summaries/history/2026-12-03-torclue-final-scientific-controls-report.md) · [任意位置结项](../summaries/2026-12-03-torclue-behavior-unit-learning-report.md) · [阶段综合总结](../summaries/2026-12-03-torclue-research-consolidation.md) |
 
 ## 方案归档
@@ -60,7 +61,7 @@
 
 ## 文档目录
 
-### 构想与协议（51 份）
+### 构想与协议（52 份）
 
 | 日期 | 档案 | 用途标记 |
 | --- | --- | --- |
@@ -115,8 +116,9 @@
 | 2026-12-03 | [双向通信行为单元研究计划](../ideas/history/2026-12-03-torclue-behavior-unit-learning-plan.md) | 任意位置路线结项。[执行报告](../summaries/2026-12-03-torclue-behavior-unit-learning-report.md) |
 | 2026-12-04 | [受限早期识别验证方案](../ideas/history/2026-12-04-torclue-early-identification-finalization-plan.md) | 已完成已知起点验证。[执行报告](../summaries/2026-12-04-torclue-early-identification-finalization-report.md) |
 | 2026-12-04 | [互补行为证据验证方案](../ideas/history/2026-12-04-torclue-complementary-evidence-finalization-plan.md) | 已完成逐访问验证和论文定型。[执行报告](../summaries/2026-12-04-torclue-complementary-evidence-finalization-report.md) |
+| 2026-12-07 | [TorClue 投稿前科学验证与论文修改计划](../ideas/2026-12-07-torclue-manuscript-refinement-plan.md) | 冻结比较、效率测量与七章稿完善 |
 
-### 总结与证据（76 份）
+### 总结与证据（77 份）
 
 | 日期 | 档案 | 用途标记 |
 | --- | --- | --- |
@@ -196,3 +198,4 @@
 | 2026-12-03 | [TorClue · 强标识受限的行为表示学习](../summaries/history/2026-12-03-torclue-identifier-restricted-representation-report.md) | 历史实验与科学证据 |
 | 2026-12-03 | [TorClue · R1b 的形成机制与有效时间范围](../summaries/history/2026-12-03-torclue-r1b-mechanism-report.md) | 历史实验与科学证据 |
 | 2026-12-03 | [TorClue 结构条件化行为证据学习总结](../summaries/history/2026-12-03-torclue-structure-conditioned-behavior-report.md) | 历史实验与科学证据 |
+| 2026-12-07 | [TorClue 投稿前科学验证与论文完善](../summaries/2026-12-07-torclue-manuscript-refinement-report.md) | 本轮机制、效率、正式稿件和核对 |
