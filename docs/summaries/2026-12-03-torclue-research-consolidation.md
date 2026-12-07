@@ -37,4 +37,4 @@ F3 进一步说明绝对载荷长度的观察边界。W4m 后段从 5 秒延长�
 
 可继承的数据为经过验收的 W4m、W1、W2、C1 以及同访问的四视角记录。访问身份、真对、站点折和真实配置由原清单绑定。研究使用开发队列，独立终评资格与本次开发结果分别解释。 [原数据及配对交接](history/2026-11-11-paper3-capture-data-handoff.md) · [已归档方案和报告](../history/README.md)
 
-任意位置行为单元研究已结项。首次确认改善中后段的完整单元支持。已知起点将两单元分开量化有同事件收益，中后段与跨条件未建立相对固定时间 R1b 的稳定工作点收益。下一轮只核对已知起点的同时间早判与完整分母价值。 [行为单元实验与路线决定](2026-12-03-torclue-behavior-unit-learning-report.md) · [受限早期识别最终验证计划](../ideas/2026-12-04-torclue-early-identification-finalization-plan.md)
+任意位置行为单元研究已结项。首次确认改善中后段的完整单元支持。已知起点将两单元分开量化有同事件收益，中后段与跨条件未建立相对固定时间 R1b 的稳定工作点收益。下一轮只核对已知起点的同时间早判与完整分母价值。 [行为单元实验与路线决定](2026-12-03-torclue-behavior-unit-learning-report.md) · [受限早期识别最终验证计划](../ideas/history/2026-12-04-torclue-early-identification-finalization-plan.md)

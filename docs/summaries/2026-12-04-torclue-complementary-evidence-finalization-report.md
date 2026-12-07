@@ -9,7 +9,7 @@
 
 ## P0 · 两种证据在哪里互补
 
-沿用原 4,000 次开发访问名单。3,987 次通过共同 SYN 锚点，W1 为 2,521、W2 为 472、W4m 为 994。W4m 五种 TCP 承载都进入域内站点留出和留一承载。跨负载使用 SS、Trojan、VMess、VLESS 四种共同承载，W4m 在迁移中为 794 次。每次访问在各时限均留在其类别分母。录制量不足时定时分支未决，已发生的局部决定保留。时间来自统一的外层捕获回放。 [上一轮锚点与源折](2026-12-04-torclue-early-identification-finalization-report.md) · [研究计划](../ideas/2026-12-04-torclue-complementary-evidence-finalization-plan.md)
+沿用原 4,000 次开发访问名单。3,987 次通过共同 SYN 锚点，W1 为 2,521、W2 为 472、W4m 为 994。W4m 五种 TCP 承载都进入域内站点留出和留一承载。跨负载使用 SS、Trojan、VMess、VLESS 四种共同承载，W4m 在迁移中为 794 次。每次访问在各时限均留在其类别分母。录制量不足时定时分支未决，已发生的局部决定保留。时间来自统一的外层捕获回放。 [上一轮锚点与源折](2026-12-04-torclue-early-identification-finalization-report.md) · [研究计划](../ideas/history/2026-12-04-torclue-complementary-evidence-finalization-plan.md)
 
 每条局部记录对应最早规则选出的同连接两个完整双向行为单元。保持原方向段闭合、连接选择和确认帧。局部正向信号是 $\min_j z_j=0$，其中 $z_j=\min(7,\lfloor8p_j\rfloor)$，$p_j$ 为上行均长占双向均长之和的份额，等价于某单元上下行均长比小于 $1/7$。固定时间整体规则使用相同八档量化并以 $z_G\ge3$ 判 ToP，等价于均长比 $\ge0.6$。逐访问对齐复用了已有确认时间、前缀事件指纹、标签、预测、站点折和承载。每时限源训练的 R1b 同时保留，W4m 站点留出 2 秒两条整体规则的决定一致。 [逐访问匿名联合表](../../code-results/results/diagnostics/paper3-torclue-complementary-evidence-20261204T072942Z/internal/joint-decisions.csv.gz) · [按负载、承载及类别的全交叉表](../../code-results/results/diagnostics/paper3-torclue-complementary-evidence-20261204T072942Z/internal/complementarity.csv)
 

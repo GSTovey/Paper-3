@@ -2,7 +2,7 @@
 
 2026-12-01 · 依据 Paper#3 的 `cb7e630` 及已归档的开发和评价记录。
 
-**建议保留“识别依据的有效性”这一科学定位，当前不以 A、B、C 构成的评价方法立项。** 同一外层行为确实能在两个实采条件下给出相反结论。配对排序、共同支持上的差异分解、缺乏支持时的最坏情形界，都有直接可用的统计方法。四视角记录能核实一部分连接的通信来源，尚未证明这些信息能收窄一个对外层行为有意义的判别界，也没有核实可独立检验这一增量的实采队列。[博士论文定位重审](2026-12-01-paper3-dissertation-positioning-reassessment.md) · [连接组成核查](../summaries/history/2026-12-01-paper3-connection-composition-review.md)
+**建议保留“识别依据的有效性”这一科学定位，当前不以 A、B、C 构成的评价方法立项。** 同一外层行为确实能在两个实采条件下给出相反结论。配对排序、共同支持上的差异分解、缺乏支持时的最坏情形界，都有直接可用的统计方法。四视角记录能核实一部分连接的通信来源，尚未证明这些信息能收窄一个对外层行为有意义的判别界，也没有核实可独立检验这一增量的实采队列。[博士论文定位重审](2026-12-01-paper3-dissertation-positioning-reassessment.md) · [连接组成核查](../../summaries/history/2026-12-01-paper3-connection-composition-review.md)
 
 ## 1. 最接近的流量评价研究
 
@@ -33,7 +33,7 @@ $$
 
 $\gamma$ 的符号给出方向，$|\gamma|$ 给出净排序优势的强度。两个条件的 $\gamma$ 异号才涉及反向，同号而绝对值缩小表示减弱。应同时给出胜、平、负和分母。$d=0.5$ 既可能是全平，也可能是正反胜数相抵。它也不能判定全部通信信息的可分性。常规 AUROC 独立抽取一个正例和一个负例。协变量调整 ROC 可以在同一协变量水平比较两类分布，但未必保留这两次访问的联合分布。Lu、Zhang、Ding 已给出同形的净胜概率，并研究仅知有序边际分布时的锐界。本文配对来自两条实采记录，其联合分布由采集设计定义，不能赋予同一个体潜在结果的因果解释。[Janes、Longton、Pepe，第 2–4 节](https://research.fredhutch.org/content/dam/research/diagnostic-biomarkers-center/software/Janes_et_al_SJ9-1.pdf) · [Lu、Zhang、Ding，式 1 及定理](https://arxiv.org/pdf/1907.10287)
 
-以全程指向登记代理端点的有载荷外层 TCP 连接数为 $g$，方向固定为“ToP 更多”。下表仅将已有整数频数同分计半。W1 为四种基础 TCP，W2、W4m 为五种 TCP，均用各自完整运行的分母。[连接组成核查，第 3 节](../summaries/history/2026-12-01-paper3-connection-composition-review.md)
+以全程指向登记代理端点的有载荷外层 TCP 连接数为 $g$，方向固定为“ToP 更多”。下表仅将已有整数频数同分计半。W1 为四种基础 TCP，W2、W4m 为五种 TCP，均用各自完整运行的分母。[连接组成核查，第 3 节](../../summaries/history/2026-12-01-paper3-connection-composition-review.md)
 
 | 开发负载 | 原类别对 | ToP 更多 | 平 | Pure 更多 | 配对排序概率 |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -41,7 +41,7 @@ $\gamma$ 的符号给出方向，$|\gamma|$ 给出净排序优势的强度。两
 | W2，网页及同源资源 | 296 | 3 | 15 | 278 | 0.0355 |
 | W4m，多站点批次中的同目标持久交互 | 497 | 481 | 9 | 7 | 0.9769 |
 
-只取共有四种 TCP，W2 仍有 222/236 对为 Pure 更多，W4m 有 384/397 对为 ToP 更多。进一步固定为芝加哥、同承载、同实际注册域的 8 个共有组合，W2 的 8 对全部为 Pure 更多，W4m 的 8 对全部为 ToP 更多。W1 在同八格中有 14 个原类别对，部分是重复访问。这份对照排除了八格内部承载、站点构成不同造成的解释。负载与采集批次仍一同变化，固定站点不能分离二者的作用。A 已足以陈述一条有边界的测量发现，分组净胜概率本身缺少方法独立性。[原对照频数与匹配条件](../summaries/history/2026-12-01-paper3-connection-composition-review.md)
+只取共有四种 TCP，W2 仍有 222/236 对为 Pure 更多，W4m 有 384/397 对为 ToP 更多。进一步固定为芝加哥、同承载、同实际注册域的 8 个共有组合，W2 的 8 对全部为 Pure 更多，W4m 的 8 对全部为 ToP 更多。W1 在同八格中有 14 个原类别对，部分是重复访问。这份对照排除了八格内部承载、站点构成不同造成的解释。负载与采集批次仍一同变化，固定站点不能分离二者的作用。A 已足以陈述一条有边界的测量发现，分组净胜概率本身缺少方法独立性。[原对照频数与匹配条件](../../summaries/history/2026-12-01-paper3-connection-composition-review.md)
 
 ## 3. 方向 B　共同支持能把结论推广到哪里
 
@@ -66,13 +66,13 @@ $$
 
 记上下界为 $L_e$、$U_e$。对无约束格分别赋全负或全胜即可达到两端，因此这是该信息条件下的锐界。单环境有支持的格仍贡献该侧的已知项。比较两个环境时可用 $[L_1-U_0,\ U_1-L_0]$，若有跨环境联立约束，则应在同一可行集上取差的极值。只知两类边际、却缺原配对的格，可在相容联合分布上给界。连目标权重也未知时，只报告明确的设计权重或在有依据的权重范围上求界。将缺格剔除后重新归一化，会换成重叠总体。源数据向无标签新总体搬运 AUC 还需目标协变量在源端有支持，并假定给定协变量后结局分布可迁移。负载与批次绑定不能提供这一保证。[Chan，一般化的部分识别](https://arxiv.org/pdf/1608.04341) · [Lu 等，有序边际的锐界](https://arxiv.org/pdf/1907.10287) · [Li 等，目标总体 AUC 的识别条件 A1–A2](https://pmc.ncbi.nlm.nih.gov/articles/PMC10188769/)
 
-**八个共有组合说明了这种界能多答什么。** 仅固定这些已记录的配对结果，其余格暂不使用任何信息。设这八个组合在指定目标总体中的权重之和为 $m$。八格内 W4m 取 1、W2 取 0，与八格内部权重无关。于是目标差 $D_{\mathrm{W4m}}-D_{\mathrm{W2}}$ 的范围是 $[2m-1,1]$。只有 $m>1/2$，这份有限记录才能保证该目标差严格为正。现有采集没有给出八格在实际部署中的权重，8/296 和 8/497 都不能充当 $m$。这条界将八格的实测结果视为固定值。推广到同条件的新运行时，八格的抽样误差还须单独计入。[八格原始分母](../summaries/history/2026-12-01-paper3-connection-composition-review.md)
+**八个共有组合说明了这种界能多答什么。** 仅固定这些已记录的配对结果，其余格暂不使用任何信息。设这八个组合在指定目标总体中的权重之和为 $m$。八格内 W4m 取 1、W2 取 0，与八格内部权重无关。于是目标差 $D_{\mathrm{W4m}}-D_{\mathrm{W2}}$ 的范围是 $[2m-1,1]$。只有 $m>1/2$，这份有限记录才能保证该目标差严格为正。现有采集没有给出八格在实际部署中的权重，8/296 和 8/497 都不能充当 $m$。这条界将八格的实测结果视为固定值。推广到同条件的新运行时，八格的抽样误差还须单独计入。[八格原始分母](../../summaries/history/2026-12-01-paper3-connection-composition-review.md)
 
 B 可输出两个有效范围。$\mathcal V_g^+=\{(e,q): L_e(q)>1/2\}$ 收录所有相容补全下仍为 ToP 占优的环境和目标组成，$\mathcal V_g^-=\{(e,q): U_e(q)<1/2\}$ 收录 Pure 占优的组合。每项附目标权重、已支持质量及决定上下界的缺格。识别界给出即使格内均值已知仍不能排除的值。有限站点与访问的抽样不确定性另行报告。对重复站点的估计应按实际域名成组保留两类、各窗口和两环境记录。C4 保留整个会话。对多个条件一起声称方向成立，应使用能同时覆盖这些对照的区间。对于依据开发样本挑选的方向，可在独立确认集中检验预先选好的对照。固定为“ToP 更多”时，需要计入抽样误差后的下界高于 ½。固定为“Pure 更多”时，需要上界低于 ½。认定反转时，两个条件的区间须分居 ½ 两侧。声称“近似无方向”需预先给出等价容差。B 能回答外推问题，其基本估计与界已有方法覆盖。
 
 ## 4. 方向 C　通信来源能否给出额外的数学约束
 
-W4m 五种 TCP 的 497 次 ToP 运行中，起始窗的多条有载荷外层连接均可沿客户端与 VPS 的记录追到彼此不同的 Tor 接入端点。Pure 的中窗有 481 次可将单一有载荷连接贯通到应用请求套接字。Hysteria 2 则有 78 次可复核的 ToP 运行在一个全程外层 UDP 会话中通往两个或三个接入目标。一个外层连接可代表的通信关系随承载而异。现有控制事件能核实多首跳活动，尚不能将每个已核实端口逐一绑定到特定电路身份或网页请求。[连接组成核查，第 1–2 节](../summaries/history/2026-12-01-paper3-connection-composition-review.md)
+W4m 五种 TCP 的 497 次 ToP 运行中，起始窗的多条有载荷外层连接均可沿客户端与 VPS 的记录追到彼此不同的 Tor 接入端点。Pure 的中窗有 481 次可将单一有载荷连接贯通到应用请求套接字。Hysteria 2 则有 78 次可复核的 ToP 运行在一个全程外层 UDP 会话中通往两个或三个接入目标。一个外层连接可代表的通信关系随承载而异。现有控制事件能核实多首跳活动，尚不能将每个已核实端口逐一绑定到特定电路身份或网页请求。[连接组成核查，第 1–2 节](../../summaries/history/2026-12-01-paper3-connection-composition-review.md)
 
 **只计实际承载本次应用请求的外层连接，原来的类别排序还成立吗？** 这一角色在两类中使用相同定义，避免把“连向 Tor”直接写进统计量。外部观察者可用的行为只来自 `client_outer`。同次访问的 `pre`、`vps_ingress`、`vps_egress` 和端侧日志用于离线核验。用它们对连接角色形成约束，允许一对多及未定归属。
 
@@ -83,13 +83,13 @@ I_E(q)=\left[\min_{a\in\mathcal A_E}D_{e,g_a}(q),\quad
               \max_{a\in\mathcal A_E}D_{e,g_a}(q)\right].
 $$
 
-对包含无记录条件格的更大目标，另按 B 保留其未知质量。无任何相容赋值时应标出证据冲突。对已有的**外层总连接数**，任意 $a$ 都给出同一 $g$，所以角色信息对这个已经观测的计数排序不会收窄任何界。对**请求相关连接数**，若原先两个方向都与记录相容，而核验后的界能排除一个方向，便给出了原方法无法作出的判断。还须用独立真值核对真实赋值仍在集合内。未经核实的连接继续进入可行集。现有材料只确认了其中一些端点和套接字关系，尚无这一收窄结果。[已有角色核验与未决关系](../summaries/history/2026-12-01-paper3-connection-composition-review.md)
+对包含无记录条件格的更大目标，另按 B 保留其未知质量。无任何相容赋值时应标出证据冲突。对已有的**外层总连接数**，任意 $a$ 都给出同一 $g$，所以角色信息对这个已经观测的计数排序不会收窄任何界。对**请求相关连接数**，若原先两个方向都与记录相容，而核验后的界能排除一个方向，便给出了原方法无法作出的判断。还须用独立真值核对真实赋值仍在集合内。未经核实的连接继续进入可行集。现有材料只确认了其中一些端点和套接字关系，尚无这一收窄结果。[已有角色核验与未决关系](../../summaries/history/2026-12-01-paper3-connection-composition-review.md)
 
 端侧归属已有 VisitTrace 等先例。在受约束的离散潜变量或可行匹配上取极值，也已有通用方法。要超出这些工作，须给出一条可独立核对的**通信约束**，说明它在复用、后台连接、重连或缺失视角下何时有效，并证明它改变了哪项判别结论。对两类分别使用任务标签推断角色，或让同一条日志既生成约束又裁判其正确性，均不能完成这项验证。已知真值的小型构造可以核对数学界和求解器。真实外层连接是否承载指定请求，需要独立归属证据。[Huang、Yang，VisitTrace，第 5.1 节](https://arxiv.org/pdf/2609.02140v2) · [Finkelstein 等，离散测量误差下的部分识别](https://proceedings.mlr.press/v161/finkelstein21b.html) · [Morucci、Rudin，可行匹配的极值](https://arxiv.org/pdf/2009.02776)
 
 ## 5. 现有样本能比较什么
 
-冻结的是六个具体配置。下表的 W2 列为三地共享开发清单中的完整类别对，W4m 列为 A1 三个 10 秒窗均合格的共同队列。两列的纳入条件不同。跨承载共用支持要另按条件键求交，单列对数不能相加充当交集。[冻结配置与地区交集，第 2、5 节](history/2026-12-01-paper3-carrier-scope-reassessment.md) · [A1 共同队列](../summaries/history/2026-12-01-paper3-A1-stage-dependence-report.md)
+冻结的是六个具体配置。下表的 W2 列为三地共享开发清单中的完整类别对，W4m 列为 A1 三个 10 秒窗均合格的共同队列。两列的纳入条件不同。跨承载共用支持要另按条件键求交，单列对数不能相加充当交集。[冻结配置与地区交集，第 2、5 节](2026-12-01-paper3-carrier-scope-reassessment.md) · [A1 共同队列](../../summaries/history/2026-12-01-paper3-A1-stage-dependence-report.md)
 
 | 核心承载 | W2 类别对 | W4m A1 类别对 |
 | --- | ---: | ---: |
@@ -102,11 +102,11 @@ $$
 
 | 对照 | 可以回答 | 可比范围与缺口 |
 | --- | --- | --- |
-| W1、W2、W4m 全程 | 同承载、同条件块内的配对方向。已有八个共有组合可复核跨批次反向。 | 完整捕获随任务长短而变，W1 的 Pure 对统一 10 秒跨度支持不足。W2 共享清单中 96 次复用访问按原身份计一次。W3、W5 仅有 Pure，可量化负类行为，缺少对内排序的另一侧。[采集交接](../summaries/history/2026-11-11-paper3-capture-data-handoff.md) · [迁移 RQ1 的观测时长](../summaries/history/2026-12-01-paper3-budgeted-transfer-rq1-report.md) |
-| W2、W4m 跨承载 | W2 的 VLESS/TLS 与 VLESS/REALITY 有 8／6／6 个共同地区－站点条件，可比较这两套实采栈。Trojan 与基础 Hy2 仅 3／2／3。顺序为芝加哥、东京、新加坡。 | W2 六核心全交集为 1／2／2，W4m 六核心全交集为 0。REALITY 对照还伴随客户端握手特征、目标及批次变化。跨 TCP/QUIC 须先约定同义行为。把 UDP 会话填为零条 TCP 连接会改变问题。[逐对支持和配置属性](history/2026-12-01-paper3-carrier-scope-reassessment.md) |
-| W4m 观测阶段 | 同一 587 对可比较 E、M、L。三个窗分别为 [0,10)、[30,40)、[50,60) 秒。Hy2 中、后窗两类的外层会话数全为 1，起始窗则有正负相抵。 | 同一运行的窗口相依。596 个候选对中有 9 个 Hy2 对因起始帧条件被排除。起始窗含引导和应用，中后窗的事件量也随阶段变化。TCP 窗口特征的高 AUROC 与全程配对概率各有其分母。[A1 阶段记录](../summaries/history/2026-12-01-paper3-A1-stage-dependence-report.md) · [计数分布](../summaries/history/2026-12-01-paper3-A1-discriminative-evidence-review.md) |
-| C1 配置干预与多视角来源 | AnyTLS 填充、Hy2 混淆等有登记对照，两项三臂子实验各有 359 个完整匹配条件块。历史芝加哥 W1 台账的 4,483 条候选连接里，3,987 条已解析、350 条有歧义、146 条未解析。 | C1 六臂按专项使用，AnyTLS 不计入核心六栈。Hy2 拥塞控制与带宽一同改变。W1 的连接级解析数不能充当类别对数，也不能推定其他负载的归属率。[C1 登记，第 4 节](history/2026-12-01-paper3-carrier-scope-reassessment.md) · [W1 归属分母](../summaries/history/2026-11-30-paper3-carrier-transformation-stage1-report.md) |
-| C4 常驻与新启 | C4 共 473 个会话，原清单可按地区、承载、站点顺序等对上 175 个会话对。历史评价可对照会话级候选流。 | 每会话连续 12 站。既有输出缺 A1 同时长的有载荷连接数和角色，不能据此判定起始与常驻的同指标反转。175 对是清单覆盖，实际已用及受保护范围见下节。[承载范围，第 5 节](history/2026-12-01-paper3-carrier-scope-reassessment.md) · [C4 历史单位](../summaries/history/2026-12-01-paper3-connection-composition-review.md) |
+| W1、W2、W4m 全程 | 同承载、同条件块内的配对方向。已有八个共有组合可复核跨批次反向。 | 完整捕获随任务长短而变，W1 的 Pure 对统一 10 秒跨度支持不足。W2 共享清单中 96 次复用访问按原身份计一次。W3、W5 仅有 Pure，可量化负类行为，缺少对内排序的另一侧。[采集交接](../../summaries/history/2026-11-11-paper3-capture-data-handoff.md) · [迁移 RQ1 的观测时长](../../summaries/history/2026-12-01-paper3-budgeted-transfer-rq1-report.md) |
+| W2、W4m 跨承载 | W2 的 VLESS/TLS 与 VLESS/REALITY 有 8／6／6 个共同地区－站点条件，可比较这两套实采栈。Trojan 与基础 Hy2 仅 3／2／3。顺序为芝加哥、东京、新加坡。 | W2 六核心全交集为 1／2／2，W4m 六核心全交集为 0。REALITY 对照还伴随客户端握手特征、目标及批次变化。跨 TCP/QUIC 须先约定同义行为。把 UDP 会话填为零条 TCP 连接会改变问题。[逐对支持和配置属性](2026-12-01-paper3-carrier-scope-reassessment.md) |
+| W4m 观测阶段 | 同一 587 对可比较 E、M、L。三个窗分别为 [0,10)、[30,40)、[50,60) 秒。Hy2 中、后窗两类的外层会话数全为 1，起始窗则有正负相抵。 | 同一运行的窗口相依。596 个候选对中有 9 个 Hy2 对因起始帧条件被排除。起始窗含引导和应用，中后窗的事件量也随阶段变化。TCP 窗口特征的高 AUROC 与全程配对概率各有其分母。[A1 阶段记录](../../summaries/history/2026-12-01-paper3-A1-stage-dependence-report.md) · [计数分布](../../summaries/history/2026-12-01-paper3-A1-discriminative-evidence-review.md) |
+| C1 配置干预与多视角来源 | AnyTLS 填充、Hy2 混淆等有登记对照，两项三臂子实验各有 359 个完整匹配条件块。历史芝加哥 W1 台账的 4,483 条候选连接里，3,987 条已解析、350 条有歧义、146 条未解析。 | C1 六臂按专项使用，AnyTLS 不计入核心六栈。Hy2 拥塞控制与带宽一同改变。W1 的连接级解析数不能充当类别对数，也不能推定其他负载的归属率。[C1 登记，第 4 节](2026-12-01-paper3-carrier-scope-reassessment.md) · [W1 归属分母](../../summaries/history/2026-11-30-paper3-carrier-transformation-stage1-report.md) |
+| C4 常驻与新启 | C4 共 473 个会话，原清单可按地区、承载、站点顺序等对上 175 个会话对。历史评价可对照会话级候选流。 | 每会话连续 12 站。既有输出缺 A1 同时长的有载荷连接数和角色，不能据此判定起始与常驻的同指标反转。175 对是清单覆盖，实际已用及受保护范围见下节。[承载范围，第 5 节](2026-12-01-paper3-carrier-scope-reassessment.md) · [C4 历史单位](../../summaries/history/2026-12-01-paper3-connection-composition-review.md) |
 
 ## 6. 独立验证来源
 
@@ -114,10 +114,10 @@ $$
 
 | 来源 | 核实结果与可用身份 |
 | --- | --- |
-| W1/W2/W4m、C1、跨地区参考及 A1 开发折 | 可作方法构思、历史反例或配置复核。开发折已反复用于选题和比较。跨地区参考已有采集用途，未核实为本问题的独立验证。A4 补采按实际供体身份计。[数据用途](../summaries/history/2026-11-11-paper3-capture-data-handoff.md) |
-| C6、S0/S1 及 C4 | C6、S0/S1 已在 2026-11-25 的 G2-A4 开封并评分。C4 的 212 个会话已用于 G3，其中四种 TCP 的子集又用于 Stage 3。另 261 个涉及保护站点。G3 未读取的记录只证明该次运行未读，其他使用、与已开封站点的重合及真值口径均未获独立资格确认。本轮仅核对既有台账。[开封记录](../summaries/history/2026-11-25-paper3-g2-a4-execution-handoff.md) · [C4 使用审计](../summaries/history/2026-11-25-paper3-project-structure-and-chronology-audit.md) |
-| 历史 Vast、正式重抓库 `dataset_2610` | Vast 已用于历史开发诊断。`dataset_2610` 的 PCAP 和 metadata 可派生流记录。同次访问的 pre/post 描述路径前后。其存在不证明同条件 ToP/Pure 的新配对或请求角色真值。原库的时间、节点、站点及既有使用均约束可比范围。[正式重抓库审计](../summaries/history/2026-11-01-paper3-recapture-dataset-audit.md) · [采集交接](../summaries/history/2026-11-11-paper3-capture-data-handoff.md) |
-| NestTor、TorVerse 原对照 | NestTor 的个体流未逐请求或时间配对。TorVerse 有按站点、外层承载、采集序号匹配的 1,200 对，是回查既有匹配排序的具体来源。已报告的是 bag 分数。TorVerse 代码镜像的 `vastbench/torsift_presence/pipeline.py` 从 Vast 的 `Tor_proxy_family` 提取配对身份，Paper#3 历史诊断亦使用该源库。尚未证实逐次采集互斥或具备独立请求角色真值。两者可作历史对照。[Vast 来源登记](../summaries/history/2026-11-11-paper3-capture-data-handoff.md) · [两篇原文入口](2026-12-01-paper3-dissertation-positioning-reassessment.md) |
+| W1/W2/W4m、C1、跨地区参考及 A1 开发折 | 可作方法构思、历史反例或配置复核。开发折已反复用于选题和比较。跨地区参考已有采集用途，未核实为本问题的独立验证。A4 补采按实际供体身份计。[数据用途](../../summaries/history/2026-11-11-paper3-capture-data-handoff.md) |
+| C6、S0/S1 及 C4 | C6、S0/S1 已在 2026-11-25 的 G2-A4 开封并评分。C4 的 212 个会话已用于 G3，其中四种 TCP 的子集又用于 Stage 3。另 261 个涉及保护站点。G3 未读取的记录只证明该次运行未读，其他使用、与已开封站点的重合及真值口径均未获独立资格确认。本轮仅核对既有台账。[开封记录](../../summaries/history/2026-11-25-paper3-g2-a4-execution-handoff.md) · [C4 使用审计](../../summaries/history/2026-11-25-paper3-project-structure-and-chronology-audit.md) |
+| 历史 Vast、正式重抓库 `dataset_2610` | Vast 已用于历史开发诊断。`dataset_2610` 的 PCAP 和 metadata 可派生流记录。同次访问的 pre/post 描述路径前后。其存在不证明同条件 ToP/Pure 的新配对或请求角色真值。原库的时间、节点、站点及既有使用均约束可比范围。[正式重抓库审计](../../summaries/history/2026-11-01-paper3-recapture-dataset-audit.md) · [采集交接](../../summaries/history/2026-11-11-paper3-capture-data-handoff.md) |
+| NestTor、TorVerse 原对照 | NestTor 的个体流未逐请求或时间配对。TorVerse 有按站点、外层承载、采集序号匹配的 1,200 对，是回查既有匹配排序的具体来源。已报告的是 bag 分数。TorVerse 代码镜像的 `vastbench/torsift_presence/pipeline.py` 从 Vast 的 `Tor_proxy_family` 提取配对身份，Paper#3 历史诊断亦使用该源库。尚未证实逐次采集互斥或具备独立请求角色真值。两者可作历史对照。[Vast 来源登记](../../summaries/history/2026-11-11-paper3-capture-data-handoff.md) · [两篇原文入口](2026-12-01-paper3-dissertation-positioning-reassessment.md) |
 | 项目外原始资料 | ISCXTor2016 的发布口径是 Tor 应用流量，GTT23 在 Tor 出口记录电路侧轨迹。发布材料未给出本题同外层代理的两类访问和角色真值。VisitTrace 的独立浏览器归属可作“如何验证连接标注”的对照，任务标签和路径均不同。三个来源均未证实同时具备同承载 ToP/Pure 类别对和相应角色真值。[ISCXTor2016 发布方](https://www.unb.ca/cic/datasets/tor.html) · [GTT23 原文](https://arxiv.org/abs/2404.07892) · [VisitTrace 原文](https://arxiv.org/pdf/2609.02140v2) |
 
 **在核查的来源中，尚无可用于新方法独立实采终评的队列。** 求解器是否正确、连接角色是否属实、结论能否跨批次成立，是三项不同的检验。前者可用可枚举的完整联合表验证端点可达。后两者需要记录约束生成与真值核验的不同依据，并能追溯其采集和历史用途。封存材料保持原用途，不能预支为已具备的证据。

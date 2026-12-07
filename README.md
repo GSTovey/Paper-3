@@ -10,7 +10,7 @@
 
 TorClue 已定型为复杂加密代理承载下的受限行为证据建模框架。从可验证的客户端外层 TCP SYN 开始，在已知代理承载上区分 ToP 与同承载 Pure 访问。框架统一八档双向均长关系、整体前缀、先确认的两单元局部证据及两种联合读出。现有结果进入冻结稿件证据集。
 
-- [论文重构蓝图](./docs/ideas/torclue-manuscript-reconstruction-blueprint.md) · [七章提纲](./docs/ideas/torclue-final-paper-outline.md) · [研究索引](./docs/history/README.md#当前研究入口)
+- [论文重构蓝图](./docs/ideas/torclue-manuscript-reconstruction-blueprint.md) · [七章提纲](./docs/ideas/torclue-final-paper-outline.md) · [研究索引](./docs/history/README.md#当前研究入口) · [方案归档](./docs/history/README.md#方案归档)
 - [互补行为证据与源工作点](./docs/summaries/2026-12-04-torclue-complementary-evidence-finalization-report.md) · [早期识别、同事件和应用对齐](./docs/summaries/2026-12-04-torclue-early-identification-finalization-report.md)
 - [行为单元形成与任意位置结项](./docs/summaries/2026-12-03-torclue-behavior-unit-learning-report.md) · [阶段综合总结](./docs/summaries/2026-12-03-torclue-research-consolidation.md)
 - [LaTeX 入口和构建](./paper-writing/latex/README.md) · [多尺度局部视图旧稿快照](./paper-writing/latex/history/2026-12-04-torclue-multiscale-manuscript/README.md)

@@ -1,6 +1,6 @@
 # Paper #3 研究档案
 
-**2026-12-01 归档。** 本轮归档低成本迁移、承载与观测条件论证、A1 及连接组成核查的 10 份文档。归档文档的状态、指标和执行命令沿用原记录时点的含义。尚未入库的运行产物与图表以工作区相对路径标注。[12-01 定位记录](../ideas/2026-12-01-paper3-dissertation-positioning-reassessment.md) · [前一轮方向转换记录](../summaries/history/2026-11-30-paper3-direction-transition-record.md)
+**2026-12-01 归档。** 本轮归档低成本迁移、承载与观测条件论证、A1 及连接组成核查的 10 份文档。归档文档的状态、指标和执行命令沿用原记录时点的含义。尚未入库的运行产物与图表以工作区相对路径标注。[12-01 定位记录](../ideas/history/2026-12-01-paper3-dissertation-positioning-reassessment.md) · [前一轮方向转换记录](../summaries/history/2026-11-30-paper3-direction-transition-record.md)
 
 `completed_evidence` 标记已完成且按原口径保留的证据。`closed` 标记已结项的方法构想或验证任务。`historical_evaluation` 标记沿用旧协议解释的评价结果。
 
@@ -17,9 +17,13 @@
 | 决策与比较 | 基础联合、同帧确认、普通置信度级联及 ECHO、NestTor、ET-BERT 原生表示访问适配。 [逐访问及源工作点验证](../summaries/2026-12-04-torclue-complementary-evidence-finalization-report.md) · [联合评价代码](../../code-results/code/evaluation/paper3_torclue_complementary.py) |
 | 历史参照 | A5 等多尺度方法和任意位置行为单元。 [A5 科学对照](../summaries/history/2026-12-03-torclue-final-scientific-controls-report.md) · [任意位置结项](../summaries/2026-12-03-torclue-behavior-unit-learning-report.md) · [阶段综合总结](../summaries/2026-12-03-torclue-research-consolidation.md) |
 
+## 方案归档
+
+2026-12-04 补归档五份已结束的方案和论证。博士论文候选定位及 A/B/C 评价路线保留为立项历史。任意位置、已知起点早期识别和互补证据的执行方案各有结果报告，见下方[文档目录](#文档目录)。
+
 ## 2026-12-03 · 固定时间窗阶段归档
 
-本轮将已结束的方案和执行报告移入各自的历史目录，原口径沿用各文档当时的定义。行为单元阶段见[原计划](../ideas/2026-12-03-torclue-behavior-unit-learning-plan.md)及[阶段综合总结](../summaries/2026-12-03-torclue-research-consolidation.md)。原始证据、运行路径和代码仍可通过原报告查阅。
+本轮将已结束的方案和执行报告移入各自的历史目录，原口径沿用各文档当时的定义。行为单元阶段见[原计划](../ideas/history/2026-12-03-torclue-behavior-unit-learning-plan.md)及[阶段综合总结](../summaries/2026-12-03-torclue-research-consolidation.md)。原始证据、运行路径和代码仍可通过原报告查阅。
 
 ## 已归档的研究证据
 
@@ -56,7 +60,7 @@
 
 ## 文档目录
 
-### 构想与协议（46 份）
+### 构想与协议（51 份）
 
 | 日期 | 档案 | 用途标记 |
 | --- | --- | --- |
@@ -95,18 +99,22 @@
 | 2026-12-01 | [代表性承载机制重审](../ideas/history/2026-12-01-paper3-carrier-scope-reassessment.md) | 实采配置核验与数据适用范围 |
 | 2026-12-01 | [观测条件与 ToP 可识别性研究论证](../ideas/history/2026-12-01-paper3-observation-condition-reassessment.md) | 历史候选论证 |
 | 2026-12-01 | [A1 观测阶段依赖性验证](../ideas/history/2026-12-01-paper3-A1-stage-dependence-plan.md) | 已执行协议 |
-
 | 2026-12-01 | [Paper#3 方向 A · 候选方法冻结与机制验证](../ideas/history/2026-12-01-paper3-direction-A-mechanism-validation-plan.md) | 历史方案或规程 |
 | 2026-12-01 | [Paper#3 方向 A 延伸与技术研究策略调整](../ideas/history/2026-12-01-paper3-direction-A-methodology-design.md) | 历史方案或规程 |
 | 2026-12-01 | [Paper#3 方向 A · 结构化行为表示与条件判别原型开发](../ideas/history/2026-12-01-paper3-direction-A-prototype-plan.md) | 历史方案或规程 |
 | 2026-12-01 | [Paper#3 方向 A · 原型迭代与增强型行为表示](../ideas/history/2026-12-01-paper3-direction-A-prototype-refinement.md) | 历史方案或规程 |
 | 2026-12-01 | [Paper#3 · 证据驱动技术闭环验证协议](../ideas/history/2026-12-01-paper3-evidence-driven-closure-plan.md) | 历史方案或规程 |
 | 2026-12-01 | [Paper#3 · 统一技术框架构建](../ideas/history/2026-12-01-paper3-unified-technical-framework.md) | 历史方案或规程 |
+| 2026-12-01 | [博士论文候选定位重审](../ideas/history/2026-12-01-paper3-dissertation-positioning-reassessment.md) | 已由正式论文蓝图接替，保留立项时的三篇工作关系 |
+| 2026-12-01 | [判别证据有效性专项查新与立项论证](../ideas/history/2026-12-01-paper3-evidence-validity-literature-review.md) | A/B/C 评价路线未立项，保留论证和文献记录 |
 | 2026-12-02 | [TorClue 短时局部观察与识别改进计划](../ideas/history/2026-12-02-torclue-short-observation-refinement-plan.md) | 历史方案或规程 |
 | 2026-12-03 | [TorClue · 行为判别依据的稳定性与机制溯源计划](../ideas/history/2026-12-03-torclue-behavioral-evidence-stability-plan.md) | 历史方案或规程 |
 | 2026-12-03 | [TorClue · 强标识受限的行为表示学习计划](../ideas/history/2026-12-03-torclue-identifier-restricted-representation-plan.md) | 历史方案或规程 |
 | 2026-12-03 | [TorClue · R1b 溯源执行补充](../ideas/history/2026-12-03-torclue-r1b-mechanism-execution-addendum.md) | 历史方案或规程 |
 | 2026-12-03 | [TorClue 结构条件化行为证据学习计划](../ideas/history/2026-12-03-torclue-structure-conditioned-behavior-plan.md) | 历史方案或规程 |
+| 2026-12-03 | [双向通信行为单元研究计划](../ideas/history/2026-12-03-torclue-behavior-unit-learning-plan.md) | 任意位置路线结项。[执行报告](../summaries/2026-12-03-torclue-behavior-unit-learning-report.md) |
+| 2026-12-04 | [受限早期识别验证方案](../ideas/history/2026-12-04-torclue-early-identification-finalization-plan.md) | 已完成已知起点验证。[执行报告](../summaries/2026-12-04-torclue-early-identification-finalization-report.md) |
+| 2026-12-04 | [互补行为证据验证方案](../ideas/history/2026-12-04-torclue-complementary-evidence-finalization-plan.md) | 已完成逐访问验证和论文定型。[执行报告](../summaries/2026-12-04-torclue-complementary-evidence-finalization-report.md) |
 
 ### 总结与证据（76 份）
 

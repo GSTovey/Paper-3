@@ -2,7 +2,7 @@
 
 2026-12-04
 
-本轮判断，两个已确认双向单元的组成能否在限制强标识后，以更短等待提供可迁移的 Tor-over-Proxy 判别。任意位置方法分支已结项。验证范围为既有 W1、W2、W4m 与 C1 开发记录。 [原路线与保留证据](../summaries/2026-12-03-torclue-research-consolidation.md)
+本轮判断，两个已确认双向单元的组成能否在限制强标识后，以更短等待提供可迁移的 Tor-over-Proxy 判别。任意位置方法分支已结项。验证范围为既有 W1、W2、W4m 与 C1 开发记录。 [原路线与保留证据](../../summaries/2026-12-03-torclue-research-consolidation.md)
 
 ## 观察时间与完整分母
 
@@ -31,4 +31,4 @@ W4m 同负载和留一承载使用五个 TCP 承载，W1、W2、W4m 的六个有
 
 同事件表示收益、同时间完整分母、跨条件稳定性共同决定论文定位。条件内的早判或组成价值分别保留实证适用范围。最终查新区分已有方向段构造、有限前缀分类、环境捷径证据与本轮观察、表示和匹配对照的技术结果。研究决定将记录在本轮综合报告。
 
-执行结果与结项决定见[最终验证报告](../summaries/2026-12-04-torclue-early-identification-finalization-report.md)。
+执行结果与结项决定见[最终验证报告](../../summaries/2026-12-04-torclue-early-identification-finalization-report.md)。

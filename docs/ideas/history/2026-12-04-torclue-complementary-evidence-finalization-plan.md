@@ -2,7 +2,7 @@
 
 2026-12-04
 
-本轮检验从已验收的客户端外层 TCP SYN 开始，局部启动证据能否在可比较的误报水平下提前正确识别 ToP。方法去留以逐访问联合决定、普通提前退出控制和新生成的同预算外部比较为依据。沿用既有数据和受限输入，不扩大采集或任意位置识别范围。 [上轮同时间验证](../summaries/2026-12-04-torclue-early-identification-finalization-report.md) · [行为单元执行报告](../summaries/2026-12-03-torclue-behavior-unit-learning-report.md) · [阶段证据](../summaries/2026-12-03-torclue-research-consolidation.md)
+本轮检验从已验收的客户端外层 TCP SYN 开始，局部启动证据能否在可比较的误报水平下提前正确识别 ToP。方法去留以逐访问联合决定、普通提前退出控制和新生成的同预算外部比较为依据。沿用既有数据和受限输入，不扩大采集或任意位置识别范围。 [上轮同时间验证](../../summaries/2026-12-04-torclue-early-identification-finalization-report.md) · [行为单元执行报告](../../summaries/2026-12-03-torclue-behavior-unit-learning-report.md) · [阶段证据](../../summaries/2026-12-03-torclue-research-consolidation.md)
 
 ## P0 · 证据和逐访问重叠
 
