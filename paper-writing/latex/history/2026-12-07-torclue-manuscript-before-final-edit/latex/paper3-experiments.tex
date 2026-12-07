@@ -1,0 +1,70 @@
+\section{Experimental Setup}
+\label{sec:setup}
+
+\subsection{Datasets}
+\label{sec:datasets}
+We use controlled visits collected through proxy servers in Chicago, Tokyo, and Singapore. A matched ToP/Pure pair shares the registered target domain, workload, region, and carrier. ToP visits use the encrypted proxy to reach Tor, while Pure visits use the proxy for the corresponding application task. W1 requests one document, W2 loads an HTML document and its same-origin resources, and W4m uses a persistent HTTP session for repeated requests to one target. The W4m TCP cohort spans 100 registered domains under Shadowsocks (SS), Trojan, VMess+TLS, VLESS+TLS, and VLESS+REALITY with Vision disabled. The first four carrier categories are common to the three workloads.
+
+\begin{table}[t]
+\caption{Accepted visit cohorts for timed replay.}
+\label{tab:cohorts}
+\centering
+\small
+\begin{tabular}{@{}llrr@{}}
+\toprule
+Workload & Application task & Pure & ToP \\
+\midrule
+W1 & Single document & 1,257 & 1,264 \\
+W2 & Page and resources & 236 & 236 \\
+W4m & Repeated requests & 497 & 497 \\
+\midrule
+Total && 1,990 & 1,997 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Of 4,000 candidate development visits, 3,987 meet the common outer-SYN requirement (Table~\ref{tab:cohorts}). The 13 excluded W1 visits lack a verified anchor. W4m contributes 497 matched pairs, and the four-carrier transfer subset includes 794 W4m visits. For mechanism analyses we align the client before the proxy (pre), the client outer interface, and the proxy's ingress and egress. The client views share a clock. We use conservative clock-offset bounds and validated path attribution for the server views. In the C1 intervention dataset, controlled W1 visits form matched blocks by region, site, and round, with one ToP and one Pure visit for each setting. Full-connection analyses cover AnyTLS and the UDP-based Hysteria~2. The timed intervention study uses the target connections of AnyTLS.
+
+\subsection{Comparison Methods}
+\label{sec:comparators}
+C0 reads only the number of payload-bearing connections. F3 uses the mean and standard deviation of $\log(1+\ell_i)$ within each direction. R1c combines the code of the mean-length share with that of the directional byte share to diagnose information recovery. These evidence probes serve RQ1. In RQ2, the timed R1b rule and fixed 16-event control assess waiting and event-count support. Matched local controls pool the two units, retain their ordered or sorted bins, or keep the minimum or maximum alone. For controlled fitted readouts we reuse the source LightGBM configuration~\cite{ke2017lightgbm}. The minimum rule itself uses Eq.~\eqref{eq:local}.
+
+The ordinary confidence cascade receives the same quantized evidence. It scores at scheduled times before the deadline and once at the local confirmation frame. When available, the two local bins accompany the current global bin. At a scheduled time with no local code, a single-bin source head supplies a score. The cascade can exit early for ToP based on source confidence and uses the shared terminal rule at the deadline. The remaining three methods retain their native information and are adapted to the same visit protocol (Table~\ref{tab:comparison-inputs}).
+
+\begin{table}[t]
+\caption{Inputs and scoring schedules for visit-level comparisons.}
+\label{tab:comparison-inputs}
+\centering
+\footnotesize
+\begin{tabularx}{\columnwidth}{@{}lX@{}}
+\toprule
+Readout & Representation and time of decision \\
+\midrule
+Frozen R1b & Global mean-length bin at the deadline. \\
+Local minimum & Minimum of two bins on the first confirmed connection. \\
+TorClue joint & Local positive early exit, then timed global decision. Same-frame confirmation is one variant. \\
+Confidence cascade & Source scores over the visible global and local bins at scheduled or confirmation times. \\
+ECHO dist--LR & Directional size and relative-time histograms with scheduled confidence exits for either class. \\
+NestTor PAST--HGB & Mean of 99-dimensional PAST features over visible flows, scored at the deadline by the conditional Tor head. \\
+ET-BERT pooled adaptation & Mean of frozen flow embeddings from visible packet bytes, scored by a visit LR head at the deadline. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+For NestTor we use the PAST feature extractor and the conditional Tor branch's histogram gradient boosting configuration~\cite{zhou2026nesttor}. The proxy condition is given in the task. The ET-BERT pooled adaptation encodes up to the first five payload packets of each visible flow into 128 tokens, pools frozen CLS embeddings, and scores them with a visit-level logistic regression (LR) head~\cite{lin2022bert}. ECHO uses its distribution-based LR configuration with ten size and time bins per direction and confidence exits for both classes~\cite{daum2025non}. Its existing size boundaries were selected on five-second source prefixes with 200 tree-structured Parzen estimator trials per fold, and are shared across exit times. The three adaptations share the anchored visits and budgets in the main timed evaluation.
+
+\subsection{Evaluation Protocol}
+\label{sec:protocol}
+All reported development comparisons use frozen evaluation identities. The W4m site holdout groups visits by actual registered domain. For test fold $j$ of five, $(j+1)\bmod 5$ calibrates the source working point and the other three source folds fit any learned parameters. The folds keep category pairs and capture identities together. We also hold out each of the five W4m TCP carriers while holding out sites, and evaluate all six directed transfers among W1, W2, and W4m on their four common carriers with the same site isolation. Main timed budgets are 1, 1.5, 2, 3, 4, 5, and 10~s. The shared test denominator at each budget includes every accepted visit in that test context. When the stored capture does not reach a timer, the timed decision is unresolved. Prior local decisions stay in the evaluation.
+
+The default decision analysis uses the frozen R1b and local thresholds. At source FPR limits of 1\% and 5\%, the trained methods use source calibration only. For a restricted joint policy the integer allowance is $\lfloor\alpha N_{0,\mathrm{src}}\rfloor$ on the full source Pure calibration set. False positives from irrevocable early exits consume that allowance first. A fold is infeasible if those exits exceed it. Otherwise a threshold on the remaining global source scores fits the residual budget. The confidence cascade uses half of the allowance to choose an early confidence threshold. ECHO uses its own source-calibrated exit path. We report achieved FPR on the target visits.
+
+The mechanism studies change the observation while keeping the source readout fixed. For alignment, the existing 495 global-support pairs and 237 local-support pairs define the W4m populations. We build new inputs at 1, 2, and 5~s from the SYN or logged application request start. ECHO recomputes its directional length and relative-time histograms from each anchor. NestTor constructs and pools PAST over the flows visible within that window. For position and span, windows start at 0, 30, and 50~s, with 5 and 10~s budgets. The late-window cohorts comprise 646 visits supporting the original five-span experiment and its 409-visit subset with unchanged connection counts. For AnyTLS, we replay the accepted target connections at 1, 2, and 5~s and score both arms with the same W4m source readout for each fold and budget. The first target SYN defines time zero, with the capture available through the earlier of teardown and capture stop.
+
+The native input construction changes across these conditions. The existing source fold memberships, ECHO bin edges and confidence cuts, NestTor parameters and cuts, and original F3 model remain fixed. We check the recovered estimators against their archived source and held-out outputs before rescoring. We summarize the registered support and the visits or blocks on which all methods in a contrast can decide. The application clock serves only to align the offline comparison. Earlier migration and whole-connection probes retain their own endpoint eligibility, including verified natural endings.
+
+For the computation benchmark, we sample 50 matched W4m pairs with an event before one second and valid recording span through five seconds, taking two pairs per carrier and site-fold stratum. All seven paths use their default readouts on one pinned thread of an Intel Xeon Gold 6330 with models preloaded. We test 1, 2, and 5~s budgets. We time native feature construction and scoring from decoded event inputs and also measure the shared TCP sequence tracking and payload-event replay separately. Summing these times per visit estimates computation from endpoint-resolved TCP frames. Capture I/O, dissection, and arrival waiting fall outside that measurement. Cold preload, fitted model sizes, live behavioral state, and buffered native inputs have separate measurements.
+
+\subsection{Evaluation Metrics}
+\label{sec:metrics}
+For decision $D_T$ and ground truth $Y$, we report ToP recall $P(D_T=1\mid Y=1)$, Pure FPR $P(D_T=1\mid Y=0)$, Pure correct coverage $P(D_T=0\mid Y=0)$, and unresolved rates $P(D_T=\bot\mid Y=y)$ on the full classes. Mean correct coverage is the average of ToP recall and Pure correct coverage. The lower BER bound averages the two class-specific error proportions. The upper bound additionally counts every unresolved outcome as an error. On the decided subset we report conditional BER, half the sum of its FPR and false-negative rate, and Macro-F1, the unweighted mean of the two F1 scores. Within-fold AUROC in the mechanism experiments weights each fold by its number of scored positive--negative pairs. The ECHO ranking uses the terminal score, and the decision includes its early-exit policy. Comparative intervals use 2,000 paired site-cluster bootstrap samples. Observation times are relative to the chosen origin in the capture, and a paired saving uses visits that both readouts decide correctly. Computation latency is measured separately in wall-clock time, with P50 and P95 across visits and throughput from total warm processing time.

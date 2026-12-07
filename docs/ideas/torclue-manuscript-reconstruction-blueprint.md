@@ -1,6 +1,6 @@
 # TorClue 论文重构蓝图
 
-2026-12-07 · Manuscript Refinement and Scientific Validation
+2026-12-07 · Scientific Content Frozen
 
 **TorClue: When Can Proxy Traffic Reveal the Presence of Tor?**
 
@@ -12,13 +12,13 @@
 
 TorClue 将受限双向行为表示、整体和局部证据构造、证据确认及访问级决策组织为一个框架。任务是在已知代理承载、可验证客户端外层 TCP SYN 和访问范围的条件下，区分经该代理接入 Tor 的访问与同承载的普通代理访问。研究单位是访问，一次访问可含多个外层连接。运行时依据外层可见事件，四视角和应用时钟用于离线解释。中途截获、常驻会话、自动访问归组及真实实时部署的适用性在 Discussion 说明。
 
-全文从三个已建立的关系推进。连接组织、绝对载荷长度和相对表示的有效性随通信条件变化。限制显式输入后，方向均长关系在整体前缀与完整局部交互中保留不同时间范围的判别信息，同时存在承载和规模的统计关联。逐访问对齐后可以区分提前决定、新增正确 ToP、被改判的 Pure 和仍未决访问。固定工作点的条件复核与同主机资源实测说明识别与计算的适用范围。 [投稿前补强计划](2026-12-07-torclue-manuscript-refinement-plan.md) · [综合研究报告](../summaries/2026-12-07-torclue-manuscript-refinement-report.md)
+全文从三个已建立的关系推进。连接组织、绝对载荷长度和相对表示的有效性随通信条件变化。限制显式输入后，整体前缀保留应用对齐后的早期判别能力，局部单元保留启动敏感的正证，同时存在承载和规模的统计关联。逐访问对齐后可以区分提前决定、新增正确 ToP、被改判的 Pure 和仍未决访问。工作点复核与同主机资源实测给出识别与计算的适用范围。实验、模型、数据划分和方法流程全部冻结。[综合研究报告](../summaries/2026-12-07-torclue-manuscript-refinement-report.md)
 
 ## 2. 三项正式贡献
 
 1. **揭示判别证据的条件依赖性。** 使用同承载真实类别对、共同支持和真实配置干预，量化连接组织、绝对长度和相对表示随通信条件的变化。联合比例的代数恢复和实测的残余关联说明，输入约束需要考虑整个表示及其事件支持。
-2. **提出 TorClue 行为证据建模框架。** 我们在统一的受限均长关系上构造整体前缀证据与由可见方向翻转确认的局部证据，并推导局部提前确认如何改变固定整体规则的召回、误报与正确覆盖。创新主张落在多粒度受限证据及其决策关系的建模。
-3. **量化有限观察中的识别收益和代价。** 用四视角、同事件、时钟变化和真实配置确定证据的有效范围，以完整分母、同输入级联和原生表示对照估计早判收益。用单线程同访问基准量化处理时间、事件提取贡献与模型和增量状态资源。
+2. **提出 TorClue 行为证据建模框架。** 用统一的受限双向均长关系构造整体前缀和由可见方向翻转确认的局部证据。五秒整体读出在应用对齐后保持低 BER，局部正证支撑 SYN 起始窗的提前决定。逐访问分解给出召回、误报与正确覆盖的变化。
+3. **量化有限观察中的识别收益和代价。** 用完整分母量化提前决定和额外误报，以单线程共同输入说明处理成本。两秒预算计入共同 TCP 重放后，ECHO 与基础联合读出的配对耗时中位比为 3.02。
 
 ## 3. TorClue 模块与术语
 
@@ -139,7 +139,7 @@ $C$ 是两类完整分母正确覆盖的等权均值。Pure 从未决转成 ToP 
 | Fig. 4 与 Table IV · RQ2 | 把按两种起点对齐的整体和局部证据并列，标明各自真对分母。表内给出同事件组成消融，跨负载结果在相邻正文写明。 | [整体四视角](../../code-results/results/diagnostics/paper3-torclue-r1b-mechanism-20261203T082014Z/verification/matched-threshold.csv) · [局部四视角](../../code-results/results/diagnostics/paper3-torclue-early-identification-20261204T032358Z/early-states/view-state-distribution.csv) · [共同支持消融](../../code-results/results/diagnostics/paper3-torclue-early-identification-20261204T032358Z/early-evaluation/contrasts.csv) · [三负载迁移](../../code-results/results/diagnostics/paper3-torclue-identifier-restricted-20261203T073010Z/load/metrics.csv) |
 | Table V、Fig. 5、Table VI · RQ3 | 2 秒逐访问重叠；完整分母性能与观察时长；源 1% 代表性横向比较及实测 FPR。正文点明 SS 和 W2→W4m。 | [联合交叉表](../../code-results/results/diagnostics/paper3-torclue-complementary-evidence-20261204T072942Z/internal/complementarity.csv) · [全分母与时延](../../code-results/results/diagnostics/paper3-torclue-complementary-evidence-20261204T072942Z/internal/metrics.csv) · [配对区间](../../code-results/results/diagnostics/paper3-torclue-complementary-evidence-20261204T072942Z/internal/contrasts.csv) · [外部指标](../../code-results/results/diagnostics/paper3-torclue-complementary-evidence-20261204T072942Z/external/metrics.csv) · [ECHO 指标](../../code-results/results/diagnostics/paper3-torclue-complementary-evidence-20261204T072942Z/echo/metrics.csv) |
 
-Table III 包含四项全连接 C1，Fig. 4 新增冻结原生适配的客户端外层结果。Table VII 给出共同输入的资源实测，Table VIII 仅保留三个固定目标，源依赖的六向结果另表。附录保留全预算与留一承载、ET-BERT 分数与迭代说明以及 R1c 代数推导。 [机制指标与共同分母](../../code-results/results/diagnostics/paper3-torclue-refinement-20261207T030304Z/mechanism/mechanism-metrics.csv) · [效率原始汇总](../../code-results/results/diagnostics/paper3-torclue-refinement-20261207T030304Z/efficiency/metrics.csv)
+Table III 保留全连接 C1 结果与后段 F3 的原支持。Fig. 4(c) 显示 ECHO 两秒终点排序在应用对齐后下降，五秒终点 AUROC 仍为 1.000。Section V-C.4 中的 Table VII 汇总两种对齐预算、后段跨度变化与两项 AnyTLS 干预下的共同支持 BER。Table VIII 给出共同输入的资源实测，Table IX 汇总三个固定目标，源依赖的六向结果另表。附录保留全预算与留一承载、ET-BERT 分数与迭代说明以及 R1c 代数推导。[机制指标与共同分母](../../code-results/results/diagnostics/paper3-torclue-refinement-20261207T030304Z/mechanism/mechanism-metrics.csv) · [效率原始汇总](../../code-results/results/diagnostics/paper3-torclue-refinement-20261207T030304Z/efficiency/metrics.csv)
 
 ## 8. 定向查新与最近工作
 
@@ -155,6 +155,8 @@ Table III 包含四项全连接 C1，Fig. 4 新增冻结原生适配的客户端
 | **BiasSeeker，IWQoS 2026，第 III–V 节；Sugar，SIGCOMM 2025。** 前者从数据相关性定位和分类型验证字节捷径，后者检验预训练流量分类受数据准备及环境线索影响的情况。 | TorClue 对连接组织、绝对长度、相对比例组合和证据可得性分别建立同承载对照，给出限制之后仍可保留的早期判别关系。 [BiasSeeker 原文](https://arxiv.org/html/2601.10180) · [Sugar 出版原文](https://doi.org/10.1145/3718958.3750498) |
 | **Bernaille 等，CoNEXT 2006，及 Bernaille 与 Teixeira，PAM 2007。** 初始少量包的大小和方向用于早期识别，包含加密应用。 | 固定事件预算已有成熟先例。TorClue 在同时间及同事件下检验按完整方向单元划分的作用，另在全分母保留达不到确认条件的访问。 [CoNEXT 原文](https://who.rocq.inria.fr/Renata.Teixeira/bernaille-conext06.pdf) · [PAM 作者页](https://who.rocq.inria.fr/Renata.Teixeira/bernaill/earlyclassif.html) |
 | **Xue 等，USENIX Security 2024；Razooqi 与 Pekar，CNSM 2026。** 前者用封装 TLS 握手识别外层代理，后者用同流内外匹配及早期统计评价 WireGuard 下应用类别迁移。 | 封装后证据与内外配对已有先例。TorClue 在已知代理的两类访问间识别内层 Tor，并考察同时可用的证据、可确认性与源工作点。 [代理指纹原文](https://www.usenix.org/conference/usenixsecurity24/presentation/xue-fingerprinting) · [WireGuard 作者稿](https://arxiv.org/pdf/2608.30000) · [CNSM 官方议程](https://cnsm-conf.org/2026/program.html) |
+| **YaTC、NetMamba、TrafficFormer。** 分别使用多层流表示的掩码学习、单向状态空间序列建模和字节对分词的突发预训练。 | 已有方法学习报文、突发和流上下文。TorClue 直接检验双向均长档位在整体与局部支持上的判别能力和可得性。[YaTC](https://doi.org/10.1609/aaai.v37i4.25674) · [NetMamba](https://doi.org/10.1109/ICNP61940.2024.10858569) · [TrafficFormer](https://ieeexplore.ieee.org/document/11023272) |
+| **Alice 等，IMC 2020；Wu 等，USENIX Security 2023。** 分析 Shadowsocks 和其他全加密代理的外层可识别性。 | 这些研究以外层代理为识别对象。TorClue 的两类访问共用已知代理承载，标签区别在于代理内部是否承载 Tor。[Shadowsocks](https://doi.org/10.1145/3419394.3423644) · [全加密流量](https://www.usenix.org/conference/usenixsecurity23/presentation/wu-mingshi) |
 
 ## 9. 写作顺序与旧稿继承
 
@@ -167,4 +169,4 @@ Table III 包含四项全连接 C1，Fig. 4 新增冻结原生适配的客户端
 | P4 · 全文 | 继承 IEEEtran、参考文献键、匹配和分组的事实。将启动阶段主分析、四视角和 C1 诊断写入 Setup/Evaluation，补独立 Discussion 与 Conclusion，最后完成英文 Abstract。 |
 | P5 · 闭环 | 逐条检查三条 RQ、三项贡献、符号、算法、图表、脚本和来源。检查 PDF 的图表文字、公式、交叉引用和版面。独立终评属于单独的证据资格。 |
 
-在原 IEEE 稿件入口 `paper-writing/latex/paper3.tex` 构建英文七章稿。研究、修改和定稿核对的状态见[投稿前验证报告](../summaries/2026-12-07-torclue-manuscript-refinement-report.md)。[本轮修改前的完整英文稿](../../paper-writing/latex/history/2026-12-07-torclue-reconstruction-manuscript/README.md)及[原多尺度稿](../../paper-writing/latex/history/2026-12-04-torclue-multiscale-manuscript/README.md)均可重编译。
+在原 IEEE 稿件入口 `paper-writing/latex/paper3.tex` 构建现行七章英文稿。[定稿 PDF](../../paper-writing/latex/paper3.pdf)与[内容定稿前快照](../../paper-writing/latex/history/2026-12-07-torclue-manuscript-before-final-edit/README.md)对应该轮修改。[投稿前验证报告](../summaries/2026-12-07-torclue-manuscript-refinement-report.md)保留冻结实验结果及其分母。

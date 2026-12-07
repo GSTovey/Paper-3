@@ -1,6 +1,6 @@
 # TorClue 七章论文提纲
 
-2026-12-07 · Manuscript Refinement and Scientific Validation
+2026-12-07 · Scientific Content Frozen
 
 **TorClue: When Can Proxy Traffic Reveal the Presence of Tor?**
 
@@ -9,8 +9,8 @@ TorClue 研究如何在复杂加密代理承载下表达和利用有限观测中
 ## 三项贡献
 
 1. 通过真实类别对、固定读出和承载干预说明连接组织、长度和相对表示的条件依赖，明确联合代数恢复及残余承载与尺度关联。
-2. 提出 TorClue 的多粒度受限行为证据建模框架，以统一的双向均长关系表达整体前缀和局部完整单元，建立证据获取、确认及逐访问决策规则。
-3. 在共同支持、完整分母与冻结源工作点下量化证据可得性、识别效果及时间成本，并实测单线程 CPU 上的处理开销和状态占用。
+2. 提出 TorClue 的多粒度受限行为证据建模框架，以统一的双向均长关系表达整体前缀和局部完整单元。五秒整体读出在应用对齐后维持低 BER，局部正证支撑 SYN 起始窗的提前决定。
+3. 按访问量化联合决定的提前收益与误报代价。两秒单线程测试计入共同 TCP 重放后，ECHO 与 Basic Joint 的配对处理时间中位比为 3.02。
 
 ## I. Introduction
 
@@ -18,8 +18,8 @@ TorClue 研究如何在复杂加密代理承载下表达和利用有限观测中
 
 ## II. Background
 
-- **A. Tor-over-Proxy Communication**。介绍 ToP/Pure 与外层、代理入口和出口，定位最接近的 NestTor。
-- **B. Encrypted Traffic Classification**。说明长度及行为、字节预训练、跨流聚合、环境捷径和匹配观察研究。
+- **A. Tor-over-Proxy Communication**。介绍 ToP/Pure、外层代理识别研究及其类别定义，定位最接近的 NestTor。
+- **B. Encrypted Traffic Classification**。联系长度与行为统计、YaTC 的多层流表示、NetMamba 与 TrafficFormer 的序列预训练、跨流聚合及环境捷径。
 - **C. Early Traffic Identification**。比较起始固定事件、定时分类与置信度退出的技术机制，说明 ECHO 的早判交集。
 
 ## III. Methodology

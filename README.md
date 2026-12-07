@@ -4,14 +4,15 @@
 
 ## 论文命名
 
-本项目的方法统一命名为 **TorClue**，论文英文题目为 **TorClue: When Can Proxy Traffic Reveal the Presence of Tor?**。正文、图表、代码、实验记录及归档统一使用这一名称。[当前论文稿](./paper-writing/latex/paper3.pdf)
+本项目的方法统一命名为 **TorClue**，论文英文题目为 **TorClue: When Can Proxy Traffic Reveal the Presence of Tor?**。正文、图表、代码、实验记录及归档统一使用这一名称。[定稿 PDF](./paper-writing/latex/paper3.pdf)
 
-## 当前阶段 · Manuscript Refinement and Scientific Validation
+## 当前阶段 · Scientific Content Frozen
 
-TorClue 是复杂加密代理承载下的多粒度受限行为证据建模框架。从可验证的客户端外层 TCP SYN 开始，在已知代理承载上区分 ToP 与同承载 Pure 访问。本轮完成冻结外部方法的应用对齐、观察位置与跨度、AnyTLS 配置复核，以及七种读出的共同访问 CPU 效率验证。这些结果已纳入英文七章稿。
+TorClue 是复杂加密代理承载下的多粒度受限行为证据建模框架。从可验证的客户端外层 TCP SYN 开始，在已知代理承载上区分 ToP 与同承载 Pure 访问。实验、模型、数据划分和方法流程已冻结。英文七章稿集中呈现应用对齐后的整体证据、启动敏感的局部证据、联合决定的误报代价和实测处理开销。
 
 - [论文重构蓝图](./docs/ideas/torclue-manuscript-reconstruction-blueprint.md) · [七章提纲](./docs/ideas/torclue-final-paper-outline.md) · [研究索引](./docs/history/README.md#当前研究入口) · [方案归档](./docs/history/README.md#方案归档)
 - [投稿前验证计划](./docs/ideas/2026-12-07-torclue-manuscript-refinement-plan.md) · [综合研究报告](./docs/summaries/2026-12-07-torclue-manuscript-refinement-report.md) · [补强前英文稿快照](./paper-writing/latex/history/2026-12-07-torclue-reconstruction-manuscript/README.md)
+- [内容定稿前快照](./paper-writing/latex/history/2026-12-07-torclue-manuscript-before-final-edit/README.md)
 - [互补行为证据与源工作点](./docs/summaries/2026-12-04-torclue-complementary-evidence-finalization-report.md) · [早期识别、同事件和应用对齐](./docs/summaries/2026-12-04-torclue-early-identification-finalization-report.md)
 - [行为单元形成与任意位置结项](./docs/summaries/2026-12-03-torclue-behavior-unit-learning-report.md) · [阶段综合总结](./docs/summaries/2026-12-03-torclue-research-consolidation.md)
 - [LaTeX 入口和构建](./paper-writing/latex/README.md) · [多尺度局部视图旧稿快照](./paper-writing/latex/history/2026-12-04-torclue-multiscale-manuscript/README.md)

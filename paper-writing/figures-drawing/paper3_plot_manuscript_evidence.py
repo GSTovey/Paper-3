@@ -9,7 +9,7 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 from matplotlib.patches import FancyArrowPatch, Rectangle
-from matplotlib.ticker import FixedLocator, NullLocator, PercentFormatter
+from matplotlib.ticker import FixedLocator, FormatStrFormatter, NullLocator, PercentFormatter
 
 from paper3_plot_torclue_complementary_frontier import filter_rows, read
 
@@ -119,18 +119,17 @@ def grouped_bars(axes, values, labels):
     axes.set_xticks(range(len(labels)), labels)
 
 
-def native_alignment():
+def echo_terminal_alignment():
     common = [row for row in rows(REFINEMENT) if row['study'] == 'alignment' and row['cohort'] == 'global'
-              and row['support'] == 'common' and row['profile'] == 'as-frozen' and int(float(row['budget_ms'])) == 5000]
-    methods = ('R1b-frozen', 'ECHO-dist-LR', 'NestTor-PAST-HGB')
+              and row['support'] == 'common' and row['profile'] == 'as-frozen' and row['method'] == 'ECHO-dist-LR']
     results = []
     for origin in ('E', 'AP'):
-        by_method = []
-        for method in methods:
-            row, = [row for row in common if row['position'] == origin and row['method'] == method]
-            assert int(float(row['n'])) == 990 and float(row['balanced_pending']) == 0
-            by_method.append(float(row['ber_decided']))
-        results.append(by_method)
+        by_budget = []
+        for budget, pairs in ((2000, 489), (5000, 495)):
+            row, = [row for row in common if row['position'] == origin and int(float(row['budget_ms'])) == budget]
+            assert int(float(row['n'])) == 2 * pairs and float(row['balanced_pending']) == 0
+            by_budget.append(float(row['within_fold_auroc']))
+        results.append(by_budget)
     return results
 
 
@@ -139,13 +138,14 @@ def alignment():
     figure.subplots_adjust(left=.071, right=.986, bottom=.215, top=.756, wspace=.32)
     style_axes(global_ax, '(a)  Global R1b BER')
     style_axes(local_ax, '(b)  Local zero-bin rate')
-    style_axes(native_ax, '(c)  Client outer BER')
+    style_axes(native_ax, '(c)  ECHO terminal AUROC')
     grouped_bars(global_ax, global_alignment(), ('Pre', 'Client\nouter', 'VPS\nin', 'VPS\nout'))
     grouped_bars(local_ax, local_alignment(), ('Pre\nToP', 'Pre\nPure', 'Outer\nToP', 'Outer\nPure'))
-    grouped_bars(native_ax, native_alignment(), ('R1b', 'ECHO', 'NestTor'))
+    grouped_bars(native_ax, echo_terminal_alignment(), ('2 s', '5 s'))
     global_ax.set(ylim=(0, .16), yticks=(0, .05, .10, .15))
     local_ax.set(ylim=(0, 1.03), yticks=(0, .25, .50, .75, 1))
-    native_ax.set(ylim=(0, .245), yticks=(0, .05, .10, .15, .20))
+    native_ax.set(ylim=(0, 1.03), yticks=(0, .25, .50, .75, 1))
+    native_ax.yaxis.set_major_formatter(FormatStrFormatter('%.2f'))
     figure.legend([Rectangle((0, 0), 1, 1, color=c) for c in (BLUE, AMBER)],
                   ['Outer SYN alignment', 'Application-start alignment'], loc='upper center',
                   ncol=2, frameon=False, bbox_to_anchor=(.53, .997), handlelength=1.5)

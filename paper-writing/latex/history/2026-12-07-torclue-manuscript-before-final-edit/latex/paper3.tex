@@ -1,0 +1,51 @@
+% !TeX program = xelatex
+\RequirePackage[T1]{fontenc}
+\documentclass[journal]{IEEEtran}
+
+\usepackage{fontspec}
+\setmainfont[
+  BoldFont=texgyretermes-bold.otf,
+  ItalicFont=texgyretermes-italic.otf,
+  BoldItalicFont=texgyretermes-bolditalic.otf
+]{texgyretermes-regular.otf}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{cite}
+\usepackage{booktabs,tabularx}
+\usepackage{capt-of}
+\usepackage{algorithm,algorithmic}
+\usepackage{xurl}
+\usepackage[unicode,hidelinks]{hyperref}
+\urlstyle{same}
+\hypersetup{
+  pdftitle={TorClue: When Can Proxy Traffic Reveal the Presence of Tor?},
+  pdfsubject={Restricted bidirectional evidence for Tor-over-Proxy identification},
+  pdfdisplaydoctitle=true
+}
+
+\begin{document}
+\title{TorClue: When Can Proxy Traffic Reveal the Presence of Tor?}
+\author{}
+\maketitle
+
+\begin{abstract}
+Encrypted proxies preserve behavioral evidence of Tor, but the value of that evidence changes with the carrier and observation window. We present TorClue, a multi-granularity behavioral evidence modeling framework for identifying Tor-over-Proxy (ToP) visits from a verified outer TCP start. TorClue encodes the relation between directional mean payload lengths over a timed global prefix and two confirmed local units, then uses their availability to make a visit-level decision. The representation is invariant to a common rescaling on fixed support, and the observed unit codes retain associations with carrier and traffic scale. On 495 matched W4m pairs, moving the five-second origin to application start changes balanced error from 1.82\% to 1.72\% for the frozen global rule, from 0.81\% to 21.21\% for ECHO, and from 0.10\% to 3.64\% for NestTor. Local positive evidence concentrates near startup. At two seconds on 994 SYN-anchored visits, the joint readout recovers 78 additional ToP visits, advances 378 shared correct ToP decisions by a median of 0.639~s, and adds 15 Pure false positives. On 100 common visits, its median single-thread processing time from endpoint-resolved TCP frames is 0.156~ms, compared with 0.477~ms for ECHO. The results connect each representation's useful observation range to its decision and computation costs.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Tor-over-Proxy, encrypted traffic classification, early identification, behavioral evidence, proxy traffic.
+\end{IEEEkeywords}
+
+\input{paper3-introduction}
+\input{paper3-related-work}
+\input{paper3-methodology}
+\input{paper3-experiments}
+\input{paper3-results}
+\input{paper3-discussion}
+\input{paper3-conclusion}
+\input{paper3-appendix}
+
+\IEEEtriggeratref{7}
+\bibliographystyle{IEEEtran}
+\bibliography{reference}
+\end{document}

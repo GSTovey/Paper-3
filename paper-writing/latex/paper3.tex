@@ -29,7 +29,7 @@
 \maketitle
 
 \begin{abstract}
-Encrypted proxies preserve behavioral evidence of Tor, but the value of that evidence changes with the carrier and observation window. We present TorClue, a multi-granularity behavioral evidence modeling framework for identifying Tor-over-Proxy (ToP) visits from a verified outer TCP start. TorClue encodes the relation between directional mean payload lengths over a timed global prefix and two confirmed local units, then uses their availability to make a visit-level decision. The representation is invariant to a common rescaling on fixed support, and the observed unit codes retain associations with carrier and traffic scale. On 495 matched W4m pairs, moving the five-second origin to application start changes balanced error from 1.82\% to 1.72\% for the frozen global rule, from 0.81\% to 21.21\% for ECHO, and from 0.10\% to 3.64\% for NestTor. Local positive evidence concentrates near startup. At two seconds on 994 SYN-anchored visits, the joint readout recovers 78 additional ToP visits, advances 378 shared correct ToP decisions by a median of 0.639~s, and adds 15 Pure false positives. On 100 common visits, its median single-thread processing time from endpoint-resolved TCP frames is 0.156~ms, compared with 0.477~ms for ECHO. The results connect each representation's useful observation range to its decision and computation costs.
+We propose TorClue, a multi-granularity framework for modeling restricted behavioral evidence to identify Tor-over-Proxy (ToP) visits from a verified outer TCP SYN. TorClue quantizes the relation between directional mean payload lengths over a timed whole-visit prefix and over two confirmed local units. On 495 matched pairs in a repeated-request workload, moving the five-second observation origin to application start leaves balanced error nearly unchanged for the frozen global rule (1.82\% to 1.72\%), while error rises for the fixed ECHO and NestTor adaptations. The local positive cue is concentrated near startup. Among 237 matched pairs that support both origins, its ToP hits fall from 236 to zero after alignment. At two seconds on 994 SYN-anchored visits, the joint rule recovers 78 additional ToP visits and advances 378 shared correct ToP decisions by a median of 0.639~s, with 15 additional Pure Proxy false positives. On 100 common visits, median single-thread processing from endpoint-resolved TCP frames takes 0.156~ms for the joint rule and 0.477~ms for ECHO. The global and local supports provide evidence at different points in the visit, and the joint rule converts that evidence into early decisions at low measured cost.
 \end{abstract}
 
 \begin{IEEEkeywords}
@@ -45,7 +45,7 @@ Tor-over-Proxy, encrypted traffic classification, early identification, behavior
 \input{paper3-conclusion}
 \input{paper3-appendix}
 
-\IEEEtriggeratref{7}
+\IEEEtriggeratref{22}
 \bibliographystyle{IEEEtran}
 \bibliography{reference}
 \end{document}

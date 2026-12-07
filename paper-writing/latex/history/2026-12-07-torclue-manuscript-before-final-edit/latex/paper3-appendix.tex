@@ -1,0 +1,109 @@
+\appendices
+\section{Notation and Information Recovery}
+\label{app:notation}
+
+\noindent\begin{tabularx}{\columnwidth}{@{}lX@{}}
+\toprule
+Symbol & Meaning \\
+\midrule
+$X,Y,T$ & Visit, class label, and observation budget \\
+$B_d,N_d$ & New payload bytes and event count in direction $d$ \\
+$p,z$ & Directional mean-length share and its quantized bin \\
+$S_G(T),G_T$ & Timed event support and global readout \\
+$U_1,U_2,\tau_L$ & Two complete units and second confirmation time \\
+$z_L,L$ & Minimum local bin and positive indication \\
+$G^*,A_T$ & Same-frame global readout and early positive set \\
+$D_T,\bot$ & Joint decision and unresolved outcome \\
+\bottomrule
+\end{tabularx}
+\par\medskip
+Let $o(p)=p/(1-p)$. The identities $o(p_B)=B_\uparrow/B_\downarrow$ and $o(p)= (B_\uparrow/N_\uparrow)/(B_\downarrow/N_\downarrow)$ imply $o(p_B)/o(p)=N_\uparrow/N_\downarrow$. If the two observed bins bound $p_B$ within $[l_B,u_B]$ and $p$ within $[l_p,u_p]$, monotonicity bounds the ratio between $o(l_B)/o(u_p)$ and $o(u_B)/o(l_p)$, with the corresponding one-sided limits at zero or one. Thus even a coarse pair of relative bins can constrain directional counts.
+
+\section{Complete Budget and Transfer Summaries}
+\label{app:transfer}
+
+At two seconds, frozen R1b and the basic joint readout use the same rules for every source workload. Table~\ref{tab:all-workloads} reports the result for each target once. Table~\ref{tab:source-transfers} shows all six directions for readouts with distinct source fits or working points. Table~\ref{tab:all-budgets} includes all seven main budgets, with unresolved rates averaged over the two classes. Table~\ref{tab:all-carriers} gives the source-cap comparisons by held carrier.
+
+\par\medskip\noindent
+\begin{minipage}{\columnwidth}
+\centering
+\captionof{table}{Two-second frozen decisions by target workload. Entries give ToP recall / Pure FPR (\%) on full target denominators.}
+\label{tab:all-workloads}
+\footnotesize
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Target & Visits & Frozen R1b & Basic joint \\
+\midrule
+W1 & 2,521 & 90.74 / 4.77 & 97.47 / 10.42 \\
+W2 & 472 & 79.24 / 2.54 & 93.22 / 8.90 \\
+W4m & 794 & 78.59 / 3.27 & 94.21 / 5.79 \\
+\bottomrule
+\end{tabular}
+\end{minipage}\par\medskip
+
+\par\medskip\noindent
+\begin{minipage}{\columnwidth}
+\centering
+\captionof{table}{Source-dependent transfers at 2 s under a 5\% source FPR cap. Entries give target recall / FPR (\%) on the denominators in Table~\ref{tab:all-workloads}.}
+\label{tab:source-transfers}
+\footnotesize
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Direction & Source-fitted R1b & Same-frame confirmation \\
+\midrule
+W1$\to$W2 & 50.42 / 1.27 & 58.90 / 1.69 \\
+W1$\to$W4m & 48.61 / 1.26 & 58.44 / 1.26 \\
+W2$\to$W1 & 69.62 / 4.46 & 62.26 / 3.26 \\
+W2$\to$W4m & 62.47 / 3.02 & 56.42 / 2.52 \\
+W4m$\to$W1 & 75.00 / 4.14 & 80.14 / 4.14 \\
+W4m$\to$W2 & 62.71 / 2.54 & 68.22 / 2.97 \\
+\bottomrule
+\end{tabular}
+\end{minipage}\par\medskip
+
+\par\medskip\noindent
+\begin{minipage}{\columnwidth}
+\centering
+\captionof{table}{W4m default readouts on all 994 visits. Each cell is mean correct coverage / Pure FPR / mean unresolved rate (\%).}
+\label{tab:all-budgets}
+\footnotesize
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+Budget (s) & Frozen R1b & Local minimum & Basic joint & Same-frame \\
+\midrule
+1 & 49.60/7.85/6.24 & 14.89/0.80/84.71 & 51.91/8.65/6.24 & 49.60/7.85/6.24 \\
+1.5 & 68.11/3.82/2.82 & 59.96/1.81/39.03 & 81.59/5.63/2.82 & 68.41/3.82/2.82 \\
+2 & 87.12/3.22/0.60 & 79.58/3.02/18.81 & 93.46/6.24/0.60 & 87.53/3.22/0.60 \\
+3 & 96.78/2.62/0.10 & 87.02/3.82/10.97 & 96.28/6.44/0.10 & 96.78/2.62/0.10 \\
+4 & 98.39/3.02/0.00 & 90.14/4.02/7.75 & 96.38/7.04/0.00 & 98.39/3.02/0.00 \\
+5 & 98.19/3.42/0.00 & 93.36/4.23/4.43 & 96.18/7.65/0.00 & 98.19/3.42/0.00 \\
+10 & 96.78/6.44/0.00 & 97.69/4.23/0.10 & 94.67/10.66/0.00 & 96.78/6.44/0.00 \\
+\bottomrule
+\end{tabular}
+\end{minipage}\par\medskip
+
+\par\medskip\noindent
+\begin{minipage}{\columnwidth}
+\centering
+\captionof{table}{Carrier holdouts at two seconds with a 5\% source FPR cap. Entries give ToP recall / Pure FPR (\%) on the target.}
+\label{tab:all-carriers}
+\footnotesize
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Carrier & Visits & Source R1b & Same-frame \\
+\midrule
+SS & 200 & 73.00 / 4.00 & 91.00 / 4.00 \\
+Trojan & 200 & 53.00 / 0.00 & 53.00 / 0.00 \\
+VMess+TLS & 198 & 68.69 / 6.06 & 75.76 / 6.06 \\
+VLESS+TLS & 196 & 52.04 / 2.04 & 52.04 / 2.04 \\
+VLESS+REALITY & 200 & 62.00 / 3.00 & 62.00 / 3.00 \\
+\bottomrule
+\end{tabular}
+\end{minipage}\par\medskip
+
+\section{ET-BERT Pooled Readout}
+\label{app:etbert}
+
+At two seconds, the pooled LR scores yield AUROC 0.499 for the source calibration sets and 0.506 for the target holdouts. The 1\% source FPR cap selects the upper tail of closely overlapping score distributions. The default thresholds give 90.95\% target recall at 79.68\% FPR, whereas the strict thresholds give 0.20\% recall at 1.41\% FPR on the same full denominators. Six of 315 archived LR fits reach 1,000 iterations, all with W1 as source. Those are test-indexed source folds 2 at 3 and 4~s, 3 at 1.5, 2, and 3~s, and 4 at 3~s. Every W4m site-holdout fit stays below the iteration limit.

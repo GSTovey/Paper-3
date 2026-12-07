@@ -1,6 +1,6 @@
 # TorClue LaTeX sources
 
-The current [IEEEtran manuscript](paper3.tex) is an English seven-section draft with appendices. Its [compiled PDF](paper3.pdf), bibliography, and section sources share this directory. The [manuscript blueprint](../../docs/ideas/torclue-manuscript-reconstruction-blueprint.md) maps each claim, figure, and table to the frozen evidence.
+The current [IEEEtran manuscript](paper3.tex) incorporates the final scientific content in seven English sections with appendices. Its [compiled PDF](paper3.pdf), bibliography, and section sources share this directory. The [manuscript blueprint](../../docs/ideas/torclue-manuscript-reconstruction-blueprint.md) maps each claim, figure, and table to the frozen evidence.
 
 ## Build
 
@@ -19,4 +19,4 @@ The framework uses the frozen timed R1b readout and the two-unit local minimum. 
 
 ## Archived manuscripts
 
-The [pre-refinement snapshot](history/2026-12-07-torclue-reconstruction-manuscript/README.md) preserves the English draft and its illustrations at `04673a3`. The [multiscale local-view snapshot](history/2026-12-04-torclue-multiscale-manuscript/README.md) retains the preceding manuscript. The [research archive](../../docs/history/README.md) indexes both and the earlier single-flow draft.
+The [snapshot before the final edit](history/2026-12-07-torclue-manuscript-before-final-edit/README.md) preserves the manuscript and figures at `1ede55d`. The [pre-refinement snapshot](history/2026-12-07-torclue-reconstruction-manuscript/README.md) preserves the draft at `04673a3`. The [research archive](../../docs/history/README.md) also indexes the earlier manuscript stages.

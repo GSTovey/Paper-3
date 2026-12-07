@@ -12,7 +12,7 @@ Across the 42 matched region--carrier--domain blocks in Fig.~\ref{fig:motivation
 Even when both classes have exactly one outer connection, F3 reaches 1.47\% and 2.63\% BER in five-second W4m middle and late windows, respectively. On the same 646 late visits that support all tested durations, its BER increases from 3.22\% at five seconds to 34.43\% at ten seconds, a difference of 31.21 percentage points (95\% CI 28.17--34.01). Table~\ref{tab:length} includes the analogous increase on 409 windows with unchanged connection counts. This control identifies a change within the observed payload support. In a separate five-second starting-window transfer from W4m to W1, F3 has 94.59\% AUROC and 38.05\% BER at the source working point. The diagnostic target-optimal BER is 5.00\%, showing how a shifted score boundary can impair deployment even when the target ranking retains information.
 
 \begin{table}[t]
-\caption{BER (\%) before and after changes in time support or proxy settings. The C1 rows use identical matched blocks for both methods with default-arm site-fold readouts and full-connection inputs.}
+\caption{BER (\%) before and after changes in time support or proxy settings. The C1 rows use identical matched blocks for both methods with default-arm site-fold readouts and full-connection inputs. Table~\ref{tab:mechanism-stress} gives the late-window comparison on common scored visits.}
 \label{tab:length}
 \centering
 \footnotesize
@@ -47,11 +47,11 @@ The three workloads have 15 source-fold estimates for the original five-second s
 \begin{figure*}[t]
 \centering
 \includegraphics[width=\textwidth]{../figures-drawing/torclue-alignment.pdf}
-\caption{Five-second application alignment in W4m. (a) Frozen R1b BER across four views on 495 pairs. (b) The share with a zero local minimum among 237 pairs that confirm at both anchors across all views. (c) BER with the default frozen readouts in the client outer view on the same 495 pairs as (a).}
+\caption{Application-time alignment in W4m. (a) Five-second frozen R1b BER across four views on 495 pairs. (b) The five-second share with a zero local minimum among 237 pairs that confirm at both origins across all views. (c) ECHO's client-outer terminal AUROC at 2 and 5 s on 489 and 495 commonly scored pairs, respectively.}
 \label{fig:alignment}
 \end{figure*}
 
-In W4m, the raw five-second window mixes the ToP bootstrap period with application activity. Re-anchoring at the logged application request start changes the client-outer BER from 1.82\% to 1.72\% on the same 495 matched pairs with four-view support. The paired ordering is 100\% at both anchors, and strong ordering is present before the proxy at both. Applying the same 0.6 boundary before the proxy gives 14.14\% and 4.24\% BER at the two anchors, showing how numerical separation and a fixed boundary depend on the view (Fig.~\ref{fig:alignment}a). Across the 447 pairs with shared support for both anchors and the mid- and late-visit windows, the latter windows give 29.19\% and 28.30\% client-outer BER. The global signal persists after application alignment in the early interval and weakens during sustained communication.
+In W4m, the SYN-anchored five-second window can cover both Tor bootstrap and application activity. Moving the origin to the logged request start leaves the five-second client-outer R1b BER nearly unchanged and preserves the ordering of all 495 matched pairs (Fig.~\ref{fig:alignment}a, Table~\ref{tab:mechanism-stress}). Applying the same 0.6 boundary before the proxy gives 14.14\% and 4.24\% BER at the two anchors. Thus the effect of a fixed cut depends on the observation view. Across the 447 pairs with shared support for both anchors and the middle and late windows, those later windows give 29.19\% and 28.30\% client-outer BER. The global signal persists across early alignment and weakens during sustained communication.
 
 \subsubsection{Local separation survives the same-event control}
 At two seconds, both the ordered two-unit readout and the timed global readout can score 807 W4m visits. Their conditional BER is 2.11\% and 9.96\%, respectively. The comparison holds time fixed while varying the support. Pooling exactly the events in those two units gives 32.44\% BER. At five seconds, the size of the common two-unit support rises to 950 visits. The ordered and unordered representations remain close, and the minimum bin alone gives 2.41\% BER, compared with 34.00\% for pooling and 40.47\% for keeping only the maximum (Table~\ref{tab:composition}). These controls isolate information in the low-valued unit from effects of elapsed time, choice of events, or a larger code.
@@ -92,10 +92,11 @@ For a two-second budget, Table~\ref{tab:overlap} accounts for both decisions on 
 \label{tab:overlap}
 \centering
 \footnotesize
-\begin{tabular}{@{}lrrrrrr@{}}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrr@{\hspace{12pt}}rrr@{}}
 \toprule
-& \multicolumn{3}{c}{True ToP} & \multicolumn{3}{c}{True Pure} \\
-\cmidrule(lr){2-4}\cmidrule(l){5-7}
+& \multicolumn{3}{c@{\hspace{12pt}}}{True ToP} & \multicolumn{3}{c@{}}{True Pure} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
 Local status & ToP & Pure & $\bot$ & ToP & Pure & $\bot$ \\
 \midrule
 Positive & 378 & 78 & 0 & 0 & 15 & 0 \\
@@ -144,12 +145,41 @@ When SS is held out, same-frame confirmation reaches 91\% recall at two seconds 
 
 Across the six workload transfers at two seconds, the default basic joint readout adds 6.72--15.62 recall points and 2.52--6.36 FPR points over frozen R1b. Under the source 5\% cap, every transfer has at least one source fold where the basic early exits exceed the available budget. The same-frame variant increases target recall relative to source-fitted R1b in four directions and reduces it in two. At five seconds on W2$\to$W4m, all 794 target visits receive a decision. Frozen R1b and NestTor achieve 99.75\% and 100\% recall, while their target FPRs are 3.78\% and 61.96\%. R1b's mean correct coverage is 28.97 points higher (95\% CI 26.45--31.52). ECHO retains 99.75\% recall with zero observed Pure false positives and a correct-ToP median of one second. Together these cases show both the value of a restricted global working point and the higher early performance possible with native length and timing evidence.
 
-\subsubsection{Frozen readouts respond differently to changes in support}
-At five seconds, re-anchoring the same 495 W4m pairs changes ECHO's BER from 0.81\% to 21.21\% and NestTor's from 0.10\% to 3.64\%, while R1b remains near 2\% (Fig.~\ref{fig:alignment}c). The paired increases are 20.40 points for ECHO (95\% CI 17.20--23.75) and 3.54 points for NestTor (2.32--4.86). ECHO's terminal score still has within-fold AUROC 1.000 on the application-aligned windows. Of the 210 aligned ToP visits it classifies as Pure, 209 exit before the deadline and 196 have a final score that would clear the original terminal threshold. Thus the early-exit path can lose correct decisions even when the full window remains discriminative. At two seconds on 489 jointly scored pairs, alignment changes R1b BER from 12.07\% to 2.56\%, while ECHO changes from 1.53\% to 21.98\% and NestTor from 1.94\% to 3.27\%.
+\subsubsection{Frozen readouts under changes in observation and carrier}
+\label{sec:mechanism-stress}
+Application-time alignment is an offline control. We move the observation origin to the logged request start and keep the model and its working points fixed to examine when discriminative evidence is available and how it depends on the origin. The primary identification task remains anchored at the observed outer SYN. Table~\ref{tab:mechanism-stress} collects the matched alignment, late-window, and configuration comparisons.
 
-Moving the origin to 30 or 50~s has a larger effect. In the 627 visits scored by all four methods at all positions and both budgets, the five-second late window yields BER of 50.00\% for ECHO, 51.04\% for NestTor, 3.01\% for F3, and 28.13\% for R1b. Extending the late window to ten seconds raises F3 BER to 34.77\% and lowers R1b BER to 22.14\%. At the longer budget ECHO still predicts Pure on every late visit, despite an increase in its terminal within-fold AUROC from 0.843 to 0.918. NestTor's late score ranks near chance. The comparison on the 409 visits with unchanged connection count preserves these qualitative responses.
+\begin{table}[t]
+\caption{Mechanism stress summary. Paired rows give BER (\%) before and after each change on common scored support. AnyTLS uses a 2 s budget. Dashes mark unavailable frozen comparisons.}
+\label{tab:mechanism-stress}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabularx}{\columnwidth}{@{}>{\raggedright\arraybackslash}Xlrrrr@{}}
+\toprule
+Condition (support) & Setting & R1b & ECHO & NestTor & F3 \\
+\midrule
+2 s alignment (489 pairs) & SYN & 12.07 & 1.53 & 1.94 & \textemdash \\
+ & Request start & 2.56 & 21.98 & 3.27 & \textemdash \\
+\addlinespace[2pt]
+5 s alignment (495 pairs) & SYN & 1.82 & 0.81 & 0.10 & \textemdash \\
+ & Request start & 1.72 & 21.21 & 3.64 & \textemdash \\
+\addlinespace[2pt]
+Late window (627 visits) & 5 s & 28.13 & 50.00 & 51.04 & 3.01 \\
+ & 10 s & 22.14 & 50.00 & 50.43 & 34.77 \\
+\addlinespace[2pt]
+AnyTLS (355 blocks) & Default & 13.94 & 15.35 & 28.03 & 31.83 \\
+ & Padding off & 3.94 & 9.30 & 26.06 & 43.94 \\
+\addlinespace[2pt]
+AnyTLS (353 blocks) & Default & 14.02 & 15.72 & 28.19 & 31.44 \\
+ & Size changed & 21.67 & 26.35 & 29.18 & 50.28 \\
+\bottomrule
+\end{tabularx}
+\end{table}
 
-In the two-second AnyTLS comparison, the 355 commonly scored blocks show lower BER after disabling padding for ECHO (15.35\% to 9.30\%) and R1b (13.94\% to 3.94\%), while F3 BER increases from 31.83\% to 43.94\%. NestTor changes from 28.03\% to 26.06\%, with a 5.61-point decrease to a 1.05-point increase in its paired interval. On the 353 common blocks with changed padding size, the respective BERs for ECHO, R1b, F3, and NestTor are 26.35\%, 21.67\%, 50.28\%, and 29.18\%. The NestTor terminal scores under both interventions retain within-fold AUROC above 0.99 despite high FPR at the frozen W4m cut. These finite-window results capture how distinct W4m inputs and policies respond to an AnyTLS change. At five seconds, the common support shrinks to 41 and 39 blocks for the two interventions.
+At two seconds, ECHO's within-fold terminal AUROC falls from 0.9995 to 0.7557 after application alignment, indicating a loss of score discrimination within that window (Fig.~\ref{fig:alignment}c). At five seconds, the aligned terminal score still reaches AUROC 1.000, yet the frozen decision policy loses recall. Of the 210 aligned ToP visits classified as Pure, 209 exit incorrectly before the deadline, and 196 have a terminal score that would pass the original threshold. R1b retains low BER at both five-second origins, while NestTor has a smaller BER increase than ECHO. The terminal score can remain discriminative even when a change in observation origin reduces the effectiveness of the early working points.
+
+Extending the late window on the same 627 visits raises F3 BER and lowers R1b BER. ECHO still decides Pure on every visit even as its terminal AUROC rises from 0.843 to 0.918, while the NestTor score ranks near chance. The qualitative pattern persists when the connection count is fixed. In the AnyTLS control, disabling padding decreases error for R1b and ECHO and increases it for F3. Changing the padding size raises error for all three. NestTor retains within-fold AUROC above 0.99 under both interventions, alongside a high false-positive rate at the frozen W4m cut. These responses show how a change can affect ranking, the transfer of a source working point, or both.
 
 \subsubsection{Processing time and state}
 On the 100 common W4m visits, the basic joint readout takes a median 0.032~ms with event inputs at two seconds (Table~\ref{tab:efficiency}). Its feature and score medians are 0.0314 and 0.0006~ms. Including a full-budget replay of the shared TCP sequence processing gives 0.156~ms, compared with 0.477~ms for ECHO and 7.155~ms for NestTor. The median paired ECHO-to-joint time ratio is 9.04 with event inputs (95\% CI 8.46--9.59) and 3.02 with TCP replay (2.62--3.20). TCP replay thus accounts for much of the joint path's measured time. The confidence cascade uses the same evidence and spends additional CPU time on its fitted readout. ET-BERT spends most of its CPU time producing the frozen embeddings.
@@ -176,3 +206,5 @@ ET-BERT pooled adaptation & 346.105/645.512 & 346.255/645.765 & 2.8 \\
 \end{table}
 
 In the tested streaming implementation, the median retained behavioral state is 280~B for R1b and 872~B for the basic joint readout, excluding the shared TCP state. These readouts require only fixed rules. The confidence cascade has the same median behavioral state as the joint readout and a median serialized two-second fold artifact of 420,411~B. The native paths buffer their inputs under the measured implementations, and the ET-BERT encoder tensors alone occupy 504~MiB. These observations distinguish the resources used by a visit's evidence from the memory needed to keep the scoring model resident.
+
+The archived ECHO size-bin search used 200 TPE trials per source fold, for 1,000 trials and a summed 1,482.33 worker-seconds over five folds. This is an offline optimization cost. The table reports warm execution with the resulting classifiers and bins already loaded.

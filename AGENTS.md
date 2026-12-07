@@ -8,7 +8,7 @@
 
 ## 当前研究任务
 
-当前处于 **Manuscript Refinement and Scientific Validation**。以[论文重构蓝图](./docs/ideas/torclue-manuscript-reconstruction-blueprint.md)、[七章提纲](./docs/ideas/torclue-final-paper-outline.md)和[投稿前综合报告](./docs/summaries/2026-12-07-torclue-manuscript-refinement-report.md)为入口，沿用冻结的既有数据与结果。方向段和单元只用观察范围内的可见事件确认。真实阶段、应用时钟、离线状态、绝对长度和规模等强标识仅用于证据核查，推理遵循既有受限输入规则。[方案归档](./docs/history/README.md#方案归档)
+当前处于 **Scientific Content Frozen**。实验、模型、数据划分和方法流程已冻结，以[定稿 PDF](./paper-writing/latex/paper3.pdf)、[论文重构蓝图](./docs/ideas/torclue-manuscript-reconstruction-blueprint.md)、[七章提纲](./docs/ideas/torclue-final-paper-outline.md)和[投稿前综合报告](./docs/summaries/2026-12-07-torclue-manuscript-refinement-report.md)为入口。方向段和单元只用观察范围内的可见事件确认。真实阶段、应用时钟、离线状态、绝对长度和规模等强标识仅用于证据核查，推理遵循既有受限输入规则。[方案归档](./docs/history/README.md#方案归档)
 
 ## 1. 根目录规则
 

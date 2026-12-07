@@ -8,7 +8,7 @@
 
 ## 当前研究入口
 
-**Manuscript Refinement and Scientific Validation（2026-12-07）。** TorClue 的三个 RQ 分别检验条件依赖、受限表示及证据到识别决定的关系。本轮新增同条件外部方法验证与同主机计算开销，并更新了英文七章稿。 [重构蓝图](../ideas/torclue-manuscript-reconstruction-blueprint.md) · [七章提纲](../ideas/torclue-final-paper-outline.md) · [综合研究报告](../summaries/2026-12-07-torclue-manuscript-refinement-report.md) · [补强前快照](../../paper-writing/latex/history/2026-12-07-torclue-reconstruction-manuscript/README.md)
+**Scientific Content Frozen（2026-12-07）。** TorClue 的实验、模型、数据划分和方法流程已冻结。英文稿保留三个 RQ，机制汇总表并列展示应用对齐、后段跨度与真实配置的共同支持结果。[定稿英文稿](../../paper-writing/latex/paper3.pdf) · [重构蓝图](../ideas/torclue-manuscript-reconstruction-blueprint.md) · [七章提纲](../ideas/torclue-final-paper-outline.md) · [综合研究报告](../summaries/2026-12-07-torclue-manuscript-refinement-report.md) · [内容定稿前快照](../../paper-writing/latex/history/2026-12-07-torclue-manuscript-before-final-edit/README.md)
 
 | 论文角色 | 对象与现行来源 |
 | --- | --- |
