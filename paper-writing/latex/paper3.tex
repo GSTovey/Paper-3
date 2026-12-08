@@ -13,13 +13,14 @@
 \usepackage{cite}
 \usepackage{booktabs,tabularx}
 \usepackage{capt-of}
+\usepackage{needspace}
 \usepackage{algorithm,algorithmic}
 \usepackage{xurl}
 \usepackage[unicode,hidelinks]{hyperref}
 \urlstyle{same}
 \hypersetup{
   pdftitle={TorClue: When Can Proxy Traffic Reveal the Presence of Tor?},
-  pdfsubject={Restricted bidirectional evidence for Tor-over-Proxy identification},
+  pdfsubject={Multi-granularity behavioral evidence for Tor-over-Proxy identification},
   pdfdisplaydoctitle=true
 }
 
@@ -29,7 +30,7 @@
 \maketitle
 
 \begin{abstract}
-We propose TorClue, a multi-granularity framework for modeling restricted behavioral evidence to identify Tor-over-Proxy (ToP) visits from a verified outer TCP SYN. TorClue quantizes the relation between directional mean payload lengths over a timed whole-visit prefix and over two confirmed local units. On 495 matched pairs in a repeated-request workload, moving the five-second observation origin to application start leaves balanced error nearly unchanged for the frozen global rule (1.82\% to 1.72\%), while error rises for the fixed ECHO and NestTor adaptations. The local positive cue is concentrated near startup. Among 237 matched pairs that support both origins, its ToP hits fall from 236 to zero after alignment. At two seconds on 994 SYN-anchored visits, the joint rule recovers 78 additional ToP visits and advances 378 shared correct ToP decisions by a median of 0.639~s, with 15 additional Pure Proxy false positives. On 100 common visits, median single-thread processing from endpoint-resolved TCP frames takes 0.156~ms for the joint rule and 0.477~ms for ECHO. The global and local supports provide evidence at different points in the visit, and the joint rule converts that evidence into early decisions at low measured cost.
+An encrypted proxy can carry ordinary web traffic and connections to Tor over the same client-facing path. Identifying Tor-over-Proxy (ToP) from a short observation is difficult because changes in workload and observation time can alter the signals on which classifiers rely. We find that the discriminative value of encrypted traffic depends on how behavioral information is organized and when it is observed. We propose TorClue, a multi-granularity framework that encodes the relationship between uplink and downlink payload lengths over the visit prefix and within individual exchanges. The global branch provides a decision at a fixed deadline, and the local branch can identify ToP as soon as two exchanges are confirmed. We evaluate TorClue on 3,987 visits across three workloads. In the repeated-request workload, the five-second global branch maintains less than 2\% balanced error when observation moves from connection start to application start, while the local cue is concentrated at startup. With a two-second budget, the joint rule raises ToP recall by 15.69 percentage points over the global rule and increases the false-positive rate by 3.02 points. Its median paired processing time is about one-third of ECHO's on a single CPU thread. These results connect the timing of behavioral evidence to the accuracy and cost of early identification.
 \end{abstract}
 
 \begin{IEEEkeywords}
@@ -47,7 +48,7 @@ Tor-over-Proxy, encrypted traffic classification, early identification, behavior
 \input{paper3-conclusion}
 \input{paper3-appendix}
 
-\IEEEtriggeratref{21}
+\IEEEtriggeratref{19}
 \bibliographystyle{IEEEtran}
 \bibliography{reference}
 \end{document}

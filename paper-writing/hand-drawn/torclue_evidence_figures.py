@@ -1,142 +1,130 @@
-"""Draw TorClue's framework and a schematic of its frozen confirmation rule."""
+"""Draw the TorClue framework and plot two archived W4m visit prefixes."""
 
+import argparse
+import json
 from pathlib import Path
+import sys
 
 import matplotlib
-matplotlib.use('Agg')
+matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyArrowPatch, Rectangle
 
+HERE = Path(__file__).resolve().parent
+PLOTS = HERE.parent / "figures-drawing"
+sys.path.insert(0, str(PLOTS))
 
-INK = '#19252F'
-MUTED = '#4A5B65'
-LINE = '#667C87'
-BLUE = '#245D78'
-BLUE_LIGHT = '#EAF3F7'
-AMBER = '#8B4C24'
-AMBER_LIGHT = '#FCF0E6'
-GRAY_LIGHT = '#F1F4F4'
+from torclue_plot_style import (
+    COLUMN, TEXT, GRID, INK, METHODS, MUTED, PURE, TOP, configure, panel_tag, save,
+)
 
 
-def canvas(width, height):
-    plt.rcParams.update({
-        'font.family': 'serif', 'font.serif': ['Times New Roman', 'Liberation Serif'],
-        'mathtext.fontset': 'stix', 'pdf.fonttype': 42, 'text.color': INK,
-    })
-    figure = plt.figure(figsize=(width, height))
-    axes = figure.add_axes((0, 0, 1, 1), xlim=(0, width), ylim=(0, height))
-    axes.set_axis_off()
-    return figure, axes
+def box(axis, bounds, fill, edge=MUTED):
+    axis.add_patch(Rectangle(bounds[:2], *bounds[2:], fc=fill, ec=edge, lw=.72))
 
 
-def panel(axes, bounds, fill, edge=LINE):
-    x, y, width, height = bounds
-    axes.add_patch(Rectangle((x, y), width, height, facecolor=fill, edgecolor=edge, linewidth=.8))
+def label(axis, x, y, text, *, size=8.5, color=INK, bold=False):
+    axis.text(x, y, text, fontsize=size, color=color, weight="bold" if bold else "normal",
+              va="center", linespacing=1.1)
 
 
-def label(axes, x, y, text, *, size=10, bold=False, color=INK, align='left'):
-    axes.text(x, y, text, fontsize=size, weight='bold' if bold else 'normal',
-              color=color, ha=align, va='center', linespacing=1.06)
+def arrow(axis, start, end, color=MUTED):
+    axis.add_patch(FancyArrowPatch(start, end, arrowstyle="-|>", mutation_scale=7,
+                                  lw=.85, color=color, shrinkA=0, shrinkB=0))
 
 
-def arrow(axes, start, end, *, color=LINE, scale=8):
-    axes.add_patch(FancyArrowPatch(start, end, arrowstyle='-|>', mutation_scale=scale,
-                                  linewidth=.9, color=color, shrinkA=0, shrinkB=0))
+def pipeline():
+    height = 1.81
+    figure = plt.figure(figsize=(TEXT, height))
+    axis = figure.add_axes((0, 0, 1, 1), xlim=(0, TEXT), ylim=(0, height))
+    axis.set_axis_off()
+    global_color = METHODS["R1b-frozen"][1]
+    local_color = METHODS["two-units-minimum"][1]
+    joint_color = METHODS["TorClue-basic"][1]
+    confirmation = METHODS["TorClue-confirmed"][1]
 
+    box(axis, (.055, .16, 1.62, 1.45), "#f3f5f6")
+    label(axis, .17, 1.45, "Outer payload events", size=10, bold=True)
+    label(axis, .17, 1.23, "Timed from the client SYN")
+    arrow(axis, (.18, .98), (1.52, .98))
+    for x, displacement in ((.30, .08), (.46, -.12), (.64, .12), (.83, -.07),
+                            (1.02, -.08), (1.19, .15), (1.35, -.10)):
+        axis.plot((x, x), (.98, .98 + displacement), color=MUTED, lw=1.35)
+    label(axis, .17, .66, "Quantized directional relation")
+    label(axis, .17, .42, r"$z(S)=Q(p(S))$", size=10.4)
 
-def draw_pipeline():
-    figure, axes = canvas(7.06, 2.31)
-    panel(axes, (.10, .16, 1.70, 2.00), GRAY_LIGHT)
-    panel(axes, (2.17, 1.26, 2.07, .90), BLUE_LIGHT, BLUE)
-    panel(axes, (2.17, .16, 2.07, .90), AMBER_LIGHT, AMBER)
-    panel(axes, (4.60, .16, 2.36, 2.00), '#F7F9F9')
-    panel(axes, (4.79, 1.30, 1.96, .48), 'white', BLUE)
-    panel(axes, (4.79, .52, 1.96, .48), 'white', AMBER)
+    box(axis, (1.98, .96, 2.25, .65), "#eef5f4", global_color)
+    box(axis, (1.98, .16, 2.25, .65), "#f9f2e9", local_color)
+    label(axis, 2.10, 1.47, "TorClue-Global", size=10, color=global_color, bold=True)
+    label(axis, 2.10, 1.27, r"All outer events in $[0,T)$")
+    label(axis, 2.10, 1.08, r"At $T$, read $G_T$ from $z_G(T)$")
+    label(axis, 2.10, .67, "TorClue-Local", size=10, color=local_color, bold=True)
+    label(axis, 2.10, .47, r"Confirmed exchanges $U_1,U_2$")
+    label(axis, 2.10, .28, r"At $\tau_L$, read $z_L=\min\{z(U_1),z(U_2)\}$")
 
-    label(axes, .23, 1.92, 'Identifier-restricted\nrepresentation', size=11, bold=True)
-    label(axes, .23, 1.54, 'Verified outer SYN', size=9.5)
-    arrow(axes, (.25, 1.30), (1.63, 1.30), scale=7)
-    for x, height, tint in ((.36, .10, BLUE), (.52, -.11, AMBER), (.65, -.08, AMBER),
-                            (.86, .15, BLUE), (1.03, -.13, AMBER), (1.17, .09, BLUE),
-                            (1.34, .14, BLUE), (1.51, -.09, AMBER)):
-        axes.plot((x, x), (1.30, 1.30 + height), color=tint, linewidth=2)
-    label(axes, .23, 1.04, 'Outer payload events', size=9.4)
-    axes.plot((.22, 1.67), (.87, .87), color=LINE, linewidth=.5)
-    label(axes, .23, .69, 'Shared encoder on support $S$', size=9.3)
-    label(axes, .23, .41, r'$p(S)\;\longmapsto\;Q(p(S))$', size=11)
+    axis.plot((1.675, 1.81, 1.81), (.88, .88, 1.27), color=MUTED, lw=.85)
+    axis.plot((1.81, 1.81), (.88, .48), color=MUTED, lw=.85)
+    arrow(axis, (1.81, 1.27), (1.98, 1.27), global_color)
+    arrow(axis, (1.81, .48), (1.98, .48), local_color)
+    arrow(axis, (4.23, 1.27), (4.55, 1.27), global_color)
+    arrow(axis, (4.23, .48), (4.55, .48), local_color)
 
-    axes.plot((1.80, 1.97, 1.97), (1.28, 1.28, 1.65), color=LINE, linewidth=.9)
-    axes.plot((1.97, 1.97), (.62, 1.28), color=LINE, linewidth=.9)
-    arrow(axes, (1.97, 1.65), (2.17, 1.65), color=BLUE)
-    arrow(axes, (1.97, .62), (2.17, .62), color=AMBER)
-    label(axes, 2.31, 1.99, 'Global evidence', size=11, bold=True, color=BLUE)
-    label(axes, 2.31, 1.73, r'All outer events before $T$', size=9.6)
-    label(axes, 2.31, 1.45, r'$G_T=\mathbf{1}[z_G(T)\geq 3]$', size=11)
-    label(axes, 2.31, .90, 'Local evidence', size=11, bold=True, color=AMBER)
-    label(axes, 2.31, .65, 'Two complete units on the first', size=9.4)
-    label(axes, 2.31, .50, 'confirmed connection', size=9.4)
-    label(axes, 2.31, .32, r'$z_L=\min\{z(U_1),z(U_2)\}$', size=10.8)
-
-    arrow(axes, (4.24, 1.54), (4.79, 1.54), color=BLUE)
-    arrow(axes, (4.24, .76), (4.79, .76), color=AMBER)
-    label(axes, 4.76, 2.00, 'Evidence-to-decision', size=11, bold=True)
-    label(axes, 4.93, 1.62, 'Timed readout', size=9.6, bold=True)
-    label(axes, 4.93, 1.44, r'At $T$: ToP, Pure, or pending', size=9.4)
-    label(axes, 4.93, .84, 'Early positive decision', size=9.6, bold=True)
-    label(axes, 4.93, .66, r'ToP at $\tau_L$ if $z_L=0$', size=9.5)
-    arrow(axes, (5.02, 1.01), (5.02, 1.28), scale=7)
-    label(axes, 5.15, 1.14, 'No early exit', color=MUTED, size=9)
-    label(axes, 4.79, .35, r'Same-frame check $G^*(\tau_L)=1$', size=9.0)
+    box(axis, (4.55, .16, 2.55, 1.45), "#f5f7f9", joint_color)
+    label(axis, 4.68, 1.47, "TorClue", size=10, color=joint_color, bold=True)
+    label(axis, 4.68, 1.24, r"Timed decision: $G_T$ or unresolved")
+    arrow(axis, (4.72, .80), (4.72, 1.10))
+    label(axis, 4.83, .96, "No early exit", size=8, color=MUTED)
+    label(axis, 4.68, .67, r"Early ToP at $\tau_L$ if $z_L=0$")
+    label(axis, 4.68, .39, r"TorClue-Confirm also requires $G^*(\tau_L)=1$",
+          color=confirmation, size=8.2)
     return figure
 
 
-def bracket(axes, first, last, y, text):
-    axes.plot((first, first, last, last), (y-.05, y, y, y-.05), color=MUTED, linewidth=.75)
-    label(axes, (first+last)/2, y+.10, text, size=9.0, align='center')
-
-
-def draw_construction():
-    figure, axes = canvas(3.45, 1.93)
-    left, budget, first_confirm, second_confirm = .32, 3.14, 1.62, 2.43
-    axes.add_patch(Rectangle((left, .36), budget-left, .98, facecolor=BLUE_LIGHT, edgecolor='none'))
-    arrow(axes, (left, .34), (3.34, .34), scale=7)
-    axes.plot((left, budget), (1.13, 1.13), color=LINE, linewidth=.7)
-    axes.plot((left, budget), (.59, .59), color=LINE, linewidth=.7)
-    for x, y, high in ((first_confirm, 1.07, 1.72), (second_confirm, .35, 1.72), (budget, .32, 1.40)):
-        axes.plot((x, x), (y, high), color=LINE, linestyle=(0, (2, 2)), linewidth=.75)
-    runs = [(.47, .78, '#DCE2E3', r'$b_1$'), (.83, 1.10, '#B4D2E0', r'$b_2$'),
-            (1.22, 1.47, '#EECCAD', r'$b_3$'), (1.62, 1.88, '#B4D2E0', r'$b_4$'),
-            (2.00, 2.29, '#EECCAD', r'$b_5$')]
-    for start, end, fill, name in runs:
-        axes.add_patch(Rectangle((start, 1.00), end-start, .26, facecolor=fill, edgecolor=LINE, linewidth=.55))
-        label(axes, (start+end)/2, 1.13, name, size=9.2, align='center')
-    axes.plot((.52, 1.11, 1.74, 2.08, 2.71, 2.89), [.59]*6,
-              linestyle='', marker='o', markersize=2.8, color=BLUE)
-    axes.plot((first_confirm, second_confirm), [1.13, 1.13], linestyle='',
-              marker='D', markersize=3.4, color=INK)
-    bracket(axes, .83, 1.47, 1.40, r'$U_1$')
-    bracket(axes, 1.62, 2.29, 1.40, r'$U_2$')
-
-    label(axes, first_confirm, 1.81, r'$U_1$ confirmed', align='center', size=8.7)
-    label(axes, second_confirm+.06, 1.81, r'$U_2$ confirmed', align='center', size=8.7)
-    label(axes, .17, 1.13, 'A', size=8.5, bold=True)
-    label(axes, .17, .59, 'B', size=8.5, bold=True)
-    label(axes, 2.52, 1.13, r'$b_6$', size=8.6)
-    label(axes, .57, .86, 'Skipped', size=8.4, color=MUTED, align='center')
-    label(axes, 1.68, .78, 'Global prefix includes A and B', size=8.4, color=BLUE, align='center')
-    label(axes, left, .16, 'SYN', size=8.5, align='center')
-    label(axes, second_confirm-.04, .16, r'$\tau_L$', size=9.0, align='center')
-    label(axes, budget, .16, r'$T$', size=9.0, align='center')
+def construction():
+    example = json.loads((PLOTS / "torclue-matched-example.json").read_text(encoding="utf-8"))
+    figure, axes = plt.subplots(2, 1, figsize=(COLUMN, 2.77), sharex=True, sharey=True)
+    figure.subplots_adjust(left=.21, right=.961, top=.89, bottom=.19, hspace=.38)
+    time_scale = 1_000_000_000
+    assert example["budget_ns"] == 2 * time_scale
+    assert [visit["label"] for visit in example["visits"]] == ["top", "pure"]
+    for axis, tag, color, title, visit in zip(
+        axes, "ab", (TOP, PURE), ("ToP", "Pure Proxy"), example["visits"],
+    ):
+        units = zip(visit["unit_start_ns"], visit["confirmed_ns"])
+        for j, (start, end) in enumerate(units, 1):
+            left, right = start / time_scale, end / time_scale
+            axis.axvspan(left, right, color=color, alpha=.10, zorder=0)
+            axis.axvline(right, color=color, lw=.65, ls="--", zorder=1)
+            axis.text((left + right) / 2, 1350, rf"$U_{j}$", ha="center", va="center",
+                      fontsize=8.3, color=color)
+            axis.plot(right, -1450, marker="D", color=color, ms=2.7, clip_on=True)
+        axis.axhline(0, color=GRID, lw=.8, zorder=0)
+        axis.axvline(2, color=MUTED, lw=.72, ls=":", zorder=1)
+        for t, signed_payload, selected in visit["events"]:
+            axis.vlines(t / time_scale, 0, signed_payload, color=color if selected else "#9da5ab",
+                        lw=.87 if selected else .65, zorder=3 if selected else 2)
+        axis.set(xlim=(0, 2.015), ylim=(-1530, 1540), yticks=(-1000, 0, 1000))
+        panel_tag(axis, tag, title, y=1.045)
+        u1, u2 = visit["unit_bins"]
+        axis.text(.998, 1.045, rf"$z_G={visit['global_bin']}$, $z(U_1),z(U_2)=({u1},{u2})$",
+                  transform=axis.transAxes, ha="right", va="bottom", fontsize=8)
+    axes[1].set(xticks=(0, .5, 1, 1.5, 2), xlabel="Time from SYN (s)")
+    figure.supylabel("New payload (B)", x=.023, y=.54, fontsize=8.5)
     return figure
 
 
 def main():
-    destination = Path(__file__).resolve().parent
-    for figure, name in ((draw_pipeline(), 'torclue-pipeline'),
-                         (draw_construction(), 'torclue-evidence-construction')):
-        figure.savefig(destination / f'{name}.pdf', metadata={'Creator': 'TorClue paper figures'})
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--output-dir", type=Path, default=HERE)
+    args = parser.parse_args()
+    args.output_dir.mkdir(parents=True, exist_ok=True)
+    configure()
+    for make, filename in ((pipeline, "torclue-pipeline.pdf"),
+                           (construction, "torclue-evidence-construction.pdf")):
+        figure = make()
+        save(figure, args.output_dir / filename)
         plt.close(figure)
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     main()

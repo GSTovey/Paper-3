@@ -1,0 +1,97 @@
+{
+  "source": "paper3-torclue-refinement-20261207T030304Z/w4m.pkl",
+  "replay": "paper3-torclue-early-identification-20261204T032358Z/replay-W4m/early.jsonl.gz",
+  "replay_sha256": "354ea4a4bae89aff6cc0d5150304286369d91acaac1b3757417f7a4304b0ef28",
+  "window": "W4m SYN-anchored client outer events",
+  "budget_ns": 2000000000,
+  "selection": "Matched pair nearest the class medians of two-unit confirmation time among correctly classified pairs in which the two unit spans each last at least 42 ms and both visits have at most 250 events.",
+  "carrier": "vless-reality",
+  "event_columns": [
+    "relative_time_ns",
+    "signed_new_payload_bytes",
+    "on_selected_connection"
+  ],
+  "visits": [
+    {
+      "label": "top",
+      "attempt_sha256": "45157ed08438ef8abfe1bb25bc7c0bc5ee29792e89b691af31028615537339f4",
+      "global_bin": 3,
+      "unit_bins": [
+        3,
+        0
+      ],
+      "unit_start_ns": [
+        536000000,
+        1015959000
+      ],
+      "confirmed_ns": [
+        1015959000,
+        1378351000
+      ],
+      "events": [
+        [243766000, 506, 0],
+        [249462000, 506, 1],
+        [524142000, -99, 0],
+        [524193000, -1288, 0],
+        [526369000, 80, 0],
+        [526662000, 48, 0],
+        [527612000, 1288, 0],
+        [527621000, 298, 0],
+        [536000000, -99, 1],
+        [536047000, -1288, 1],
+        [536953000, 80, 1],
+        [537123000, 48, 1],
+        [537855000, 1288, 1],
+        [537861000, 297, 1],
+        [1015959000, -1200, 1],
+        [1017714000, 102, 1],
+        [1017839000, 55, 1],
+        [1378351000, -101, 1],
+        [1379452000, -182, 1],
+        [1379634000, -1288, 1],
+        [1490515000, -717, 1],
+        [1493279000, 1288, 1],
+        [1493287000, 812, 1],
+        [1857871000, -1288, 1],
+        [1857873000, -298, 1],
+        [1860016000, 1288, 1],
+        [1860020000, 298, 1],
+        [1959414000, 558, 1]
+      ]
+    },
+    {
+      "label": "pure",
+      "attempt_sha256": "5e2ae71e7f3da7bba42f9da121b4821d409a5debc7e6607960c5afae6814e6de",
+      "global_bin": 2,
+      "unit_bins": [
+        3,
+        1
+      ],
+      "unit_start_ns": [
+        533416000,
+        806645000
+      ],
+      "confirmed_ns": [
+        806645000,
+        1071101000
+      ],
+      "events": [
+        [248110000, 506, 1],
+        [533416000, -1288, 1],
+        [533417000, -99, 1],
+        [535617000, 80, 1],
+        [535916000, 60, 1],
+        [548869000, 1288, 1],
+        [548874000, 318, 1],
+        [806645000, -1208, 1],
+        [806693000, -1288, 1],
+        [806861000, -1288, 1],
+        [807022000, -1240, 1],
+        [809345000, 102, 1],
+        [812827000, 407, 1],
+        [1071101000, -1288, 1],
+        [1071102000, -339, 1]
+      ]
+    }
+  ]
+}

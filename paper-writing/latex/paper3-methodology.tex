@@ -5,22 +5,22 @@
 \label{sec:formulation}
 We consider an observer of the client-to-proxy path for a visit whose encrypted proxy carrier is known. The observer is given the visit's observation scope, which may contain multiple outer TCP connections. Time zero is the first verified client SYN without ACK at the known proxy endpoint. Let $Y=1$ denote Tor-over-Proxy (ToP) and $Y=0$ denote Pure Proxy (Pure). For a budget $T$, the task is to output ToP, Pure, or an unresolved result $\bot$, together with the observation time of any decision.
 
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{../hand-drawn/torclue-pipeline.pdf}
+\caption{TorClue builds global and local evidence from the same directional relation. TorClue-Confirm reads the global bin again at the local confirmation frame.}
+\label{fig:pipeline}
+\end{figure*}
+
 The observer orders outer payload events $e_i=(t_i,d_i,\ell_i)$ by capture time and then by frame order. Direction $d_i$ is uplink ($\uparrow$) or downlink ($\downarrow$), and $\ell_i>0$ counts the TCP sequence bytes newly seen within the observation in the corresponding connection and direction. Frames that contribute zero new payload leave the event sequence unchanged. Connection membership and capture order organize the events. The readouts receive quantized directional relations. We use $[0,T)$ for the timed prefix and allow a local confirmation at time $T$. A prefix at a confirmation frame includes that frame and uses frame order within timestamp ties.
 
 \subsection{Framework Overview}
 \label{sec:overview}
-TorClue, shown in Fig.~\ref{fig:pipeline}, applies the same identifier-restricted representation to two event supports. The global branch summarizes the observed visit prefix. The local branch retains the two relations observed in a complete pair of exchanges on one connection. The decision module can use local confirmation for an early ToP decision and reads the global evidence at the timer. We can then measure both how well each available item separates the two classes and which decisions change when the items are combined on the same visits.
+TorClue uses one directional statistic at two granularities (Fig.~\ref{fig:pipeline}). TorClue-Global summarizes the events that accumulate across the whole visit prefix. TorClue-Local preserves the two relationships within the first pair of completed exchanges on one outer connection. The joint rule uses these different observation scopes to make an early decision when local evidence is available and a timed decision otherwise.
 
-\begin{figure*}[t]
-\centering
-\includegraphics[width=\textwidth]{../hand-drawn/torclue-pipeline.pdf}
-\caption{The TorClue framework. One restricted representation is applied to the timed global prefix and to each of two confirmed local units. The same-frame variant checks the global prefix at the local confirmation frame. Visits without an early exit wait for the timer readout.}
-\label{fig:pipeline}
-\end{figure*}
-
-\subsection{Identifier-Restricted Behavioral Representation}
+\subsection{Bidirectional Behavioral Representation}
 \label{sec:representation}
-Let $S$ be a selected set of observed events. Write $B_d(S)$ for its total new payload bytes in direction $d$, $N_d(S)$ for the number of events in that direction, and $\bar\ell_d=B_d/N_d$. If both directions are present, we retain the uplink share of the two directional means and encode it in eight equal-width bins:
+Let $S$ be a selected set of observed events. Write $B_d(S)$ for its total new payload bytes in direction $d$, $N_d(S)$ for the number of events in that direction, and $\bar\ell_d=B_d/N_d$. When both directions are present, we quantize the uplink share of the two directional means into eight equal-width bins.
 \begin{equation}
 \begin{aligned}
  p(S)&=\frac{\bar\ell_\uparrow}{\bar\ell_\uparrow+\bar\ell_\downarrow}
@@ -30,7 +30,7 @@ Let $S$ be a selected set of observed events. Write $B_d(S)$ for its total new p
 \end{aligned}
 \label{eq:bin}
 \end{equation}
-An observation with a missing direction has no code. The readouts receive the resulting bins. The input restriction therefore applies to the information supplied explicitly to the readout, including the exclusion of absolute payload lengths, byte totals, event and connection counts, endpoint identifiers, and timing values. Connection membership, event direction, and timestamps determine the observation support and when a code is available.
+A code is available once both directions have contributed payload. The classifiers receive only the quantized relationships. Endpoint and connection information associates events with the visit, and capture order, direction, and timestamps determine which events form each prefix or unit.
 
 For a fixed support $S$, multiplying all event lengths by a common positive factor leaves $p$ and $z$ unchanged. Replicating all events within a direction by the same multiplicity also leaves its mean unchanged because $B_d$ and $N_d$ scale together. If uplink and downlink lengths scale by $a$ and $b$ respectively, the share becomes $ap/(ap+b(1-p))$. The code is retained when this value stays in its original bin. Segmentation can increase $N_d$ at fixed $B_d$ and change the code. Changes to event order or deduplication can also change the selected support. These invariances concern transformations of the supplied events. In observed traffic, carrier and scale can remain statistically associated with the normalized and quantized relation.
 
@@ -44,8 +44,8 @@ Quantizing both proportions still constrains the count ratio to a range. TorClue
 
 \subsection{Multi-Granularity Behavioral Evidence}
 \label{sec:evidence}
-\subsubsection{Global prefix}
-Let $S_G(T)=\{e_i:0\le t_i<T\}$ include payload events from all outer connections in the visit. With both directions present and observation through $T$, $z_G(T)=z(S_G(T))$ and the frozen global readout (R1b) is
+\subsubsection{Global Behavior}
+Let $S_G(T)=\{e_i:0\le t_i<T\}$ include payload events from all outer connections in the visit. With both directions present and observation through $T$, $z_G(T)=z(S_G(T))$ and the default TorClue-Global decision is
 \begin{equation}
  G_T=\mathbf{1}[z_G(T)\ge3]
      =\mathbf{1}\!\left[\frac{\bar\ell_\uparrow}{\bar\ell_\downarrow}\ge0.6\right].
@@ -53,7 +53,7 @@ Let $S_G(T)=\{e_i:0\le t_i<T\}$ include payload events from all outer connection
 \end{equation}
 The second expression follows from $p\ge 3/8$. The result is $\bot$ if the prefix is truncated before $T$ or has no code.
 
-\subsubsection{Startup-sensitive local behavioral evidence}
+\subsubsection{Local Exchanges}
 Within each connection, a direction run is a maximal sequence of consecutive payload events with the same direction. A run closes when the connection's next opposite-direction payload is observed. We skip the initially observed run because its starting boundary is unverified in the payload sequence. Two adjacent closed runs form a bidirectional unit. Its confirmation frame is the first event in the run following the second closed run. That frame lies outside the unit being confirmed.
 
 The first completed unit across the visit locks its connection and leading direction. We then wait for the next nonoverlapping unit on that connection, keeping the first lock even if another connection later completes two units. With runs $b_1,b_2,\ldots$ on the selected connection, $U_1=(b_2,b_3)$ and $U_2=(b_4,b_5)$. The first frames of $b_4$ and $b_6$ confirm the respective units. Thus the first confirmation frame can contribute to $U_2$, and the second is outside both units (Fig.~\ref{fig:units}). Let $\tau_L$ be the time of the second confirmation frame. When both units are available, the local code and positive indication are
@@ -61,36 +61,36 @@ The first completed unit across the visit locks its connection and leading direc
  z_L=\min\{z(U_1),z(U_2)\},\qquad L=\mathbf{1}[z_L=0].
 \label{eq:local}
 \end{equation}
-A positive indication requires $p(U_j)<1/8$ in at least one unit, equivalently $\bar\ell_{j,\uparrow}/\bar\ell_{j,\downarrow}<1/7$. Selection of the first complete unit ties this branch to payload exchanges near the observed start. The global mean pools each direction in proportion to its event counts. Even pooling just the two units can hide their minimum. For example, with equal per-direction counts across units, mean pairs $(1,8),(7,8)$ and $(4,8),(4,8)$ both yield a pooled share of $1/3$, while the respective minimum bins are 0 and 2.
+A positive indication requires $p(U_j)<1/8$ in at least one unit, equivalently $\bar\ell_{j,\uparrow}/\bar\ell_{j,\downarrow}<1/7$. Selecting the first complete exchange ties this branch to the observed start. The global mean pools each direction in proportion to its event count. Pooling can hide a low-valued unit even when the event set is held fixed. With equal per-direction counts across units, mean pairs $(1,8),(7,8)$ and $(4,8),(4,8)$ both yield a pooled share of $1/3$, while the respective minimum bins are 0 and 2. Figure~\ref{fig:units} shows the two granularities on a captured visit pair.
 
 \begin{figure}[t]
 \centering
 \includegraphics[width=\columnwidth]{../hand-drawn/torclue-evidence-construction.pdf}
-\caption{Evidence construction on a schematic sequence. The first connection to confirm $U_1$ supplies both units. The shaded timed prefix includes all observed connections. The first frame of $b_6$ confirms $U_2$ and is included in the same-frame global prefix.}
+\caption{Two-second prefixes of a matched W4m pair over VLESS+REALITY. Positive and negative stems denote uplink and downlink payloads. Colored stems mark the connection selected for the local units. Shading extends from the first event of each unit to its confirming reversal, marked by a diamond. The whole prefix also includes events from other connections (gray).}
 \label{fig:units}
 \end{figure}
 
-\subsection{Evidence-to-Decision Modeling}
+\subsection{Decision Rules}
 \label{sec:decision}
-Let $A_T=\{X:\tau_L(X)\le T,\,L(X)=1\}$, with unconfirmed visits outside this set. The basic joint rule outputs ToP at $\tau_L$ for visits in $A_T$. For all remaining visits it takes the timed readout $G_T$ and preserves $\bot$ where that evidence is unavailable. A confirmed local code with $L=0$ allows the standalone local readout to predict Pure. In the joint rule it leaves the visit eligible for a timed decision. Decisions of the joint rule are irrevocable.
+Let $A_T=\{X:\tau_L(X)\le T,\,L(X)=1\}$, the visits with a positive local indication by the deadline. The TorClue joint rule outputs ToP at $\tau_L$ for visits in $A_T$. All other visits receive the timed decision $G_T$, including $\bot$ if the global evidence is unavailable. When evaluated by itself, TorClue-Local predicts Pure if it confirms two units with $L=0$. A joint decision, once issued, is final.
 
-The same-frame confirmation variant requires $G^*(\tau_L)=1$ at the local confirmation, with $G^*$ applying the frozen global threshold to all outer payload events through the confirming frame. Its early set is $A_T\cap\{G^*(\tau_L)=1\}$. This condition is checked once. Failure to confirm routes the visit to the timer. Algorithm~\ref{alg:torclue} gives the complete path. Source-calibrated experiments can use a separate terminal threshold for each readout, as detailed in Section~\ref{sec:protocol}.
+TorClue-Confirm also requires $G^*(\tau_L)=1$, where $G^*$ applies the global threshold to the outer events through the confirming frame. The early set is $A_T\cap\{G^*(\tau_L)=1\}$. The confirmation check runs once. Visits still awaiting a label proceed to the timer (Algorithm~\ref{alg:torclue}). Section~\ref{sec:protocol} describes the variants that calibrate a terminal threshold on source data.
 
 \begin{algorithm}[t]
-\caption{TorClue evidence readout}
+\caption{TorClue joint decision}
 \label{alg:torclue}
 \footnotesize
 \begin{algorithmic}[1]
-\REQUIRE Ordered visit events, budget $T$, policy (basic or same-frame)
+\REQUIRE Ordered visit events, budget $T$, TorClue or TorClue-Confirm
 \ENSURE Label and observation time, or $\bot$
 \STATE Track directional totals and complete units by connection.
 \STATE At the first unit confirmation, lock its connection and direction.
 \IF{the locked connection confirms $U_2$ by $T$}
   \STATE Compute $z_L$ from $U_1,U_2$.
-  \IF{the policy is same-frame}
+  \IF{using TorClue-Confirm}
     \STATE Compute $G^*(\tau_L)$ through the confirming frame.
   \ENDIF
-  \IF{$z_L=0$ and either basic policy or $G^*(\tau_L)=1$}
+  \IF{$z_L=0$ and either using TorClue or $G^*(\tau_L)=1$}
     \RETURN $(1,\tau_L)$
   \ENDIF
 \ENDIF

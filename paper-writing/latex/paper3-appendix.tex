@@ -7,7 +7,7 @@
 Symbol & Meaning \\
 \midrule
 $X,Y,T$ & Visit, class label, and observation budget \\
-$B_d,N_d$ & New payload bytes and event count in direction $d$ \\
+$B_d,N_d$ & New payload bytes and event count for $d$ \\
 $p,z$ & Directional mean-length share and its quantized bin \\
 $S_G(T),G_T$ & Timed event support and global readout \\
 $U_1,U_2,\tau_L$ & Two complete units and second confirmation time \\
@@ -22,17 +22,17 @@ Let $o(p)=p/(1-p)$. The identities $o(p_B)=B_\uparrow/B_\downarrow$ and $o(p)= (
 \section{Complete Budget and Transfer Summaries}
 \label{app:transfer}
 
-At two seconds, frozen R1b and the basic joint readout use the same rules for every source workload. Table~\ref{tab:all-workloads} reports the result for each target once. Table~\ref{tab:source-transfers} shows all six directions for readouts with distinct source fits or working points. Table~\ref{tab:all-budgets} includes all seven main budgets, with unresolved rates averaged over the two classes. Table~\ref{tab:all-carriers} gives the source-cap comparisons by held carrier.
+Tables~\ref{tab:all-workloads} and~\ref{tab:source-transfers} give the two-second workload results for fixed rules and source-calibrated classifiers, respectively. Table~\ref{tab:all-budgets} gives unresolved rates across budgets. Figure~\ref{fig:cumulative} shows the accumulation of correct ToP decisions within a single replay. Table~\ref{tab:all-carriers} gives the carrier holdouts at the 5\% source FPR cap.
 
 \par\medskip\noindent
 \begin{minipage}{\columnwidth}
 \centering
-\captionof{table}{Two-second frozen decisions by target workload. Entries give ToP recall / Pure FPR (\%) on full target denominators.}
+\captionof{table}{Two-second decisions by target workload with default thresholds. Entries give ToP recall / Pure FPR (\%) on full target denominators.}
 \label{tab:all-workloads}
 \footnotesize
 \begin{tabular}{@{}lrrr@{}}
 \toprule
-Target & Visits & Frozen R1b & Basic joint \\
+Target & Visits & TorClue-Global & TorClue \\
 \midrule
 W1 & 2,521 & 90.74 / 4.77 & 97.47 / 10.42 \\
 W2 & 472 & 79.24 / 2.54 & 93.22 / 8.90 \\
@@ -49,7 +49,7 @@ W4m & 794 & 78.59 / 3.27 & 94.21 / 5.79 \\
 \footnotesize
 \begin{tabular}{@{}lrr@{}}
 \toprule
-Direction & Source-fitted R1b & Same-frame confirmation \\
+Direction & TorClue-Global (cal.) & TorClue-Confirm \\
 \midrule
 W1$\to$W2 & 50.42 / 1.27 & 58.90 / 1.69 \\
 W1$\to$W4m & 48.61 / 1.26 & 58.44 / 1.26 \\
@@ -64,22 +64,21 @@ W4m$\to$W2 & 62.71 / 2.54 & 68.22 / 2.97 \\
 \par\medskip\noindent
 \begin{minipage}{\columnwidth}
 \centering
-\captionof{table}{W4m default readouts on all 994 visits. Each cell is mean correct coverage / Pure FPR / mean unresolved rate (\%).}
+\captionof{table}{Mean unresolved rate (\%) in W4m on all 994 visits.}
 \label{tab:all-budgets}
 \footnotesize
-\scriptsize
-\setlength{\tabcolsep}{2pt}
+\setlength{\tabcolsep}{2.8pt}
 \begin{tabular}{@{}rrrrr@{}}
 \toprule
-Budget (s) & Frozen R1b & Local minimum & Basic joint & Same-frame \\
+Budget (s) & TorClue-Global & TorClue-Local & TorClue & TorClue-Confirm \\
 \midrule
-1 & 49.60/7.85/6.24 & 14.89/0.80/84.71 & 51.91/8.65/6.24 & 49.60/7.85/6.24 \\
-1.5 & 68.11/3.82/2.82 & 59.96/1.81/39.03 & 81.59/5.63/2.82 & 68.41/3.82/2.82 \\
-2 & 87.12/3.22/0.60 & 79.58/3.02/18.81 & 93.46/6.24/0.60 & 87.53/3.22/0.60 \\
-3 & 96.78/2.62/0.10 & 87.02/3.82/10.97 & 96.28/6.44/0.10 & 96.78/2.62/0.10 \\
-4 & 98.39/3.02/0.00 & 90.14/4.02/7.75 & 96.38/7.04/0.00 & 98.39/3.02/0.00 \\
-5 & 98.19/3.42/0.00 & 93.36/4.23/4.43 & 96.18/7.65/0.00 & 98.19/3.42/0.00 \\
-10 & 96.78/6.44/0.00 & 97.69/4.23/0.10 & 94.67/10.66/0.00 & 96.78/6.44/0.00 \\
+1 & 6.24 & 84.71 & 6.24 & 6.24 \\
+1.5 & 2.82 & 39.03 & 2.82 & 2.82 \\
+2 & 0.60 & 18.81 & 0.60 & 0.60 \\
+3 & 0.10 & 10.97 & 0.10 & 0.10 \\
+4 & 0.00 & 7.75 & 0.00 & 0.00 \\
+5 & 0.00 & 4.43 & 0.00 & 0.00 \\
+10 & 0.00 & 0.10 & 0.00 & 0.00 \\
 \bottomrule
 \end{tabular}
 \end{minipage}\par\medskip
@@ -92,13 +91,93 @@ Budget (s) & Frozen R1b & Local minimum & Basic joint & Same-frame \\
 \footnotesize
 \begin{tabular}{@{}lrrr@{}}
 \toprule
-Carrier & Visits & Source R1b & Same-frame \\
+Carrier & Visits & TorClue-Global (cal.) & TorClue-Confirm \\
 \midrule
 SS & 200 & 73.00 / 4.00 & 91.00 / 4.00 \\
 Trojan & 200 & 53.00 / 0.00 & 53.00 / 0.00 \\
 VMess+TLS & 198 & 68.69 / 6.06 & 75.76 / 6.06 \\
 VLESS+TLS & 196 & 52.04 / 2.04 & 52.04 / 2.04 \\
 VLESS+REALITY & 200 & 62.00 / 3.00 & 62.00 / 3.00 \\
+\bottomrule
+\end{tabular}
+\end{minipage}\par\medskip
+
+\par\medskip\noindent
+\begin{minipage}{\columnwidth}
+\centering
+\includegraphics[width=\columnwidth]{../figures-drawing/torclue-cumulative-decisions.pdf}
+\captionof{figure}{Correct ToP decisions over time within the 2 s W4m replay. The denominator is 497 ToP visits. A timer-only decision is counted at the deadline.}
+\label{fig:cumulative}
+\end{minipage}\par\medskip
+
+\section{Performance Under Proxy Interventions}
+\label{app:mechanism}
+
+Table~\ref{tab:c1-timed} gives the error levels behind Fig.~\ref{fig:conditions}b. Table~\ref{tab:c1-full} uses full-connection inputs and thresholds fitted to the corresponding default carrier. Each contrast holds the set of matched blocks fixed across both arms.
+
+\par\medskip\noindent
+\begin{minipage}{\columnwidth}
+\centering
+\captionof{table}{AnyTLS BER (\%) at 2 s using the same W4m classifiers before and after each padding change.}
+\label{tab:c1-timed}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+& \multicolumn{2}{c@{}}{Default to changed} \\
+\cmidrule(l){2-3}
+Method & Padding off (355) & Size changed (353) \\
+\midrule
+TorClue-Global & $13.94\to3.94$ & $14.02\to21.67$ \\
+ECHO & $15.35\to9.30$ & $15.72\to26.35$ \\
+NestTor & $28.03\to26.06$ & $28.19\to29.18$ \\
+Length Statistics & $31.83\to43.94$ & $31.44\to50.28$ \\
+\bottomrule
+\end{tabular}
+\end{minipage}\par\medskip
+
+\par\medskip\noindent
+\begin{minipage}{\columnwidth}
+\centering
+\captionof{table}{Full-connection BER (\%) before and after each intervention, with decision thresholds fitted on the default arm.}
+\label{tab:c1-full}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Intervention & Blocks & Length Statistics & Global bin \\
+\midrule
+AnyTLS padding off & 360 & $0.69\to7.22$ & $9.86\to5.56$ \\
+AnyTLS size changed & 359 & $0.70\to8.50$ & $9.89\to16.85$ \\
+Hysteria~2 Salamander & 359 & $13.79\to19.08$ & $22.70\to22.14$ \\
+Hysteria~2 Brutal + bandwidth & 359 & $13.79\to14.07$ & $22.70\to22.14$ \\
+\bottomrule
+\end{tabular}
+\end{minipage}\par\medskip
+
+\section{Detailed Computation Measurements}
+\label{app:efficiency}
+
+Table~\ref{tab:efficiency} distinguishes scoring from decoded events and from endpoint-resolved TCP frames. The archived ECHO histogram search used 200 trials per source fold, for 1,000 trials and 1,482.33 cumulative worker-seconds. The timed comparison uses the resulting histogram boundaries and classifiers already loaded.
+
+\par\medskip\noindent
+\begin{minipage}{\columnwidth}
+\centering
+\captionof{table}{Warm CPU time in ms (P50/P95) at 2 s on 100 W4m visits. Throughput includes TCP replay.}
+\label{tab:efficiency}
+\footnotesize
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Method & Event input & TCP replay incl. & Visits/s \\
+\midrule
+TorClue & 0.032/0.050 & 0.156/0.296 & 5,752 \\
+TorClue-Global & 0.023/0.047 & 0.144/0.295 & 6,095 \\
+TorClue-Local & 0.023/0.036 & 0.147/0.279 & 6,087 \\
+Confidence Cascade & 0.306/0.449 & 0.459/0.568 & 2,235 \\
+ECHO & 0.287/0.567 & 0.477/0.741 & 2,013 \\
+NestTor & 6.991/11.342 & 7.155/11.552 & 135 \\
+ET-BERT & 346.105/645.512 & 346.255/645.765 & 2.8 \\
 \bottomrule
 \end{tabular}
 \end{minipage}\par\medskip
