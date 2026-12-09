@@ -1,0 +1,76 @@
+% !TeX program = xelatex
+% Chinese edition of paper3.tex.
+\RequirePackage[T1]{fontenc}
+\documentclass[journal]{IEEEtran}
+
+\usepackage{fontspec,xeCJK}
+\setmainfont[
+  BoldFont=texgyretermes-bold.otf,
+  ItalicFont=texgyretermes-italic.otf,
+  BoldItalicFont=texgyretermes-bolditalic.otf
+]{texgyretermes-regular.otf}
+\setCJKmainfont[
+  BoldFont=FandolSong-Bold.otf,
+  ItalicFont=FandolKai-Regular.otf,
+  BoldItalicFont=FandolHei-Bold.otf,
+  SmallCapsFont=FandolSong-Regular.otf
+]{FandolSong-Regular.otf}
+\setCJKsansfont[BoldFont=FandolHei-Bold.otf]{FandolHei-Regular.otf}
+\setCJKmonofont{FandolFang-Regular.otf}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{cite}
+\usepackage{booktabs,tabularx}
+\usepackage{siunitx}
+\usepackage{capt-of}
+\usepackage{needspace}
+\usepackage{algorithm,algorithmic}
+\usepackage{xurl}
+\usepackage[unicode,hidelinks]{hyperref}
+\urlstyle{same}
+\renewcommand{\abstractname}{摘要}
+\renewcommand{\IEEEkeywordsname}{关键词}
+\renewcommand{\figurename}{图}
+\renewcommand{\tablename}{表}
+\renewcommand{\appendixname}{附录}
+\renewcommand{\refname}{参考文献}
+\floatname{algorithm}{算法}
+\renewcommand{\algorithmicrequire}{\textbf{输入}}
+\renewcommand{\algorithmicensure}{\textbf{输出}}
+\renewcommand{\algorithmicif}{\textbf{若}}
+\renewcommand{\algorithmicthen}{\textbf{则}}
+\renewcommand{\algorithmicendif}{\textbf{条件结束}}
+\renewcommand{\algorithmicreturn}{\textbf{返回}}
+\hypersetup{
+  pdftitle={TorClue：何时能从代理流量中判断是否存在 Tor 通信？},
+  pdfsubject={用于识别代理承载 Tor 通信的两种粒度的行为证据},
+  pdfdisplaydoctitle=true
+}
+
+\begin{document}
+\title{TorClue：何时能从代理流量中判断是否存在 Tor 通信？}
+\author{}
+\maketitle
+
+\begin{abstract}
+加密代理既可转发普通网络请求，也可承载通往 Tor 的连接。外层观察者需要利用当前可见的流量行为判断代理承载的通信。汇总载荷事件可能掩盖单次交换的方向不对称性，改变观察起点也可能使呈现这种不对称性的类别发生翻转。TorClue 分别在访问前缀和两个已确认的交换单元内计算上行平均载荷长度占双向平均载荷长度之和的比例，并进行量化。局部规则可以在整体分支的截止时刻之前识别代理承载的 Tor 通信（Tor-over-Proxy，ToP）。我们在三个负载的 3,987 次访问上开展评价。对重复请求访问，分别从外层 SYN 与记录的应用开始时刻观察 5~s，整体规则的平衡错误率均低于 2\%。在两个起点都能确认两次交换的 237 对访问上，离线对齐到应用开始后，局部统计量的类别排序翻转。从 SYN 开始观察两秒时，联合规则相对整体规则的召回率提高 15.69 个百分点，误报率增加 3.02 个百分点。源侧误报率上限设为 1\% 时，ECHO 和 NestTor 的召回率高于 TorClue-Confirm。TorClue 固定规则的行为状态大小中位数为 872~B，可用于量化在交换完成后提前判决的收益及其引入的错误。
+\end{abstract}
+
+\begin{IEEEkeywords}
+Tor-over-Proxy，加密流量分类，早期识别，行为证据，代理流量。
+\end{IEEEkeywords}
+
+\input{paper3-zh-introduction}
+\input{paper3-zh-related-work}
+\input{paper3-zh-methodology}
+\input{paper3-zh-experiments}
+\input{paper3-zh-results}
+\input{paper3-zh-discussion}
+\raggedbottom
+\input{paper3-zh-conclusion}
+\input{paper3-zh-appendix}
+
+\IEEEtriggeratref{25}
+\bibliographystyle{IEEEtran}
+\bibliography{reference}
+\end{document}

@@ -33,32 +33,30 @@ METHODS = {
 }
 
 RESULT_COLORS = {
-    "TorClue-basic": "#245b91",
-    "R1b-frozen": "#157d76",
-    "two-units-minimum": "#9d6415",
-    "TorClue-confirmed": "#754b90",
-    "ECHO-dist-LR": "#b64e3e",
-    "NestTor-PAST-HGB": "#517238",
-    "F3": "#636a72",
+    "TorClue-basic": "#63448c",
+    "R1b-frozen": "#8e73b3",
+    "two-units-minimum": "#b48b45",
+    "TorClue-confirmed": "#432e65",
+    "ECHO-dist-LR": "#4e7d9a",
+    "NestTor-PAST-HGB": "#607c73",
+    "ET-BERT-pooled": "#6e7087",
+    "F3": "#73737e",
 }
 RESULT_METHODS = {
     method: (name, RESULT_COLORS.get(method, color), line, marker)
     for method, (name, color, line, marker) in METHODS.items()
 }
-CLASS_COLORS = {"top": "#3e71a4", "pure": "#a94f64"}
-ORIGIN_COLORS = {"E": "#416b8d", "AP0": "#965a32"}
-OTHER_CONNECTION = "#616b75"
+CLASS_COLORS = {"top": "#7956a4", "pure": "#a29eab"}
+ORIGIN_COLORS = {"E": "#667d91", "AP0": "#8b60a1"}
+OTHER_CONNECTION = "#85838e"
 OPEN_METHODS = {"R1b-frozen", "ECHO-dist-LR"}
 
-FREQUENCY = LinearSegmentedColormap.from_list(
-    "frequency", ["#fbfdfd", "#91b6c8", "#22496d"], N=256,
+PURPLE_SCALE = LinearSegmentedColormap.from_list(
+    "torclue-purple", ["#f8f6fb", "#c3aedb", "#7956a4", "#432e65"], N=256,
 )
-PERFORMANCE = LinearSegmentedColormap.from_list(
-    "performance", ["#fbfcfc", "#98b6b5", "#1b4a53"], N=256,
-)
-ERROR = LinearSegmentedColormap.from_list(
-    "error", ["#fcfaf7", "#cfaa7c", "#774527"], N=256,
-)
+STRUCTURALLY_EMPTY = "#e4e4e8"
+BAR_HATCHES = {"ECHO-dist-LR": "///", "NestTor-PAST-HGB": "..", "F3": "xx",
+               "TorClue-confirmed": "///"}
 
 
 def configure(*, results=False):
@@ -120,10 +118,18 @@ def method_marks(method):
     }
 
 
-def method_legend(figure, methods, *, top=1, columns=None, center=0.53, lines=True):
+def method_bar_style(method):
+    return {
+        "facecolor": RESULT_METHODS[method][1],
+        "edgecolor": "#39343f",
+        "linewidth": .55,
+        "hatch": BAR_HATCHES.get(method, ""),
+    }
+
+
+def method_legend(figure, methods, *, top=1, columns=None, center=0.53):
     handles = [
-        Line2D([], [], label=RESULT_METHODS[method][0],
-               **(method_marks(method) if lines else method_marks(method) | {"linestyle": "none"}))
+        Line2D([], [], label=RESULT_METHODS[method][0], **method_marks(method))
         for method in methods
     ]
     figure.legend(handles=handles, ncol=columns or len(handles), loc="upper center",

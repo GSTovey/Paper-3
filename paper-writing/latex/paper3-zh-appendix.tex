@@ -1,0 +1,286 @@
+\appendices
+\section{符号与信息恢复}
+\label{app:notation}
+
+\noindent\begin{tabularx}{\columnwidth}{@{}lX@{}}
+\toprule
+符号 & 含义 \\
+\midrule
+$X,Y,T$ & 访问、类别标签和观察预算 \\
+$r\in\{u,d\}$ & 方向，$u$ 为上行，$d$ 为下行 \\
+$B_r,N_r$ & 方向 $r$ 的新增载荷字节数和事件数 \\
+$p,z$ & 上行均长在双向均长之和中的占比及其量化档位 \\
+$S_G(T),G_T$ & 定时前缀的事件集合和整体判决 \\
+$U_1,U_2,\tau_L$ & 两个完整单元及第二次确认时刻 \\
+$z_L,L$ & 最小局部档位和正向指示 \\
+$G^*,A_T$ & 确认时的整体判决和提前判正的访问集合 \\
+$D_T,\bot$ & 联合判决和未决结果 \\
+\bottomrule
+\end{tabularx}
+\par\medskip
+令 $o(p)=p/(1-p)$。由 $o(p_B)=B_u/B_d$ 和 $o(p)=(B_u/N_u)/(B_d/N_d)$ 可得 $o(p_B)/o(p)=N_u/N_d$。若两个可见档位分别将 $p_B$ 和 $p$ 限定在 $[l_B,u_B]$ 和 $[l_p,u_p]$，根据单调性，该比值介于 $o(l_B)/o(u_p)$ 与 $o(u_B)/o(l_p)$ 之间，并在端点为零或一时取相应的单侧极限。因此，即便两个相对量都经过粗粒度量化，它们仍然会约束方向事件数之比。
+
+\section{各预算及迁移的完整结果}
+\label{app:transfer}
+
+表~\ref{tab:all-workloads} 和表~\ref{tab:source-transfers} 分别报告使用固定阈值和在源侧校准时，两秒预算下的负载比较结果。表~\ref{tab:all-budgets} 给出未决率，图~\ref{fig:cumulative} 给出单次回放内累积的 ToP 正确判决。表~\ref{tab:all-carriers} 给出源侧误报率上限为 5\% 时的承载留出结果。
+
+\par\medskip\noindent
+\begin{minipage}{\columnwidth}
+\centering
+\captionof{table}{默认规则在各目标负载上的两秒判决。表中数值为全部目标访问上的 ToP 召回率 / 纯代理误报率（\%）。}
+\label{tab:all-workloads}
+\footnotesize
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+目标负载 & 访问数 & TorClue-Global & TorClue \\
+\midrule
+W1 & 2,521 & 90.74 / 4.77 & 97.47 / 10.42 \\
+W2 & 472 & 79.24 / 2.54 & 93.22 / 8.90 \\
+W4m & 794 & 78.59 / 3.27 & 94.21 / 5.79 \\
+\bottomrule
+\end{tabular}
+\end{minipage}\par\medskip
+
+\par\medskip\noindent
+\begin{minipage}{\columnwidth}
+\centering
+\captionof{table}{源侧误报率上限为 5\% 时的 2~s 负载迁移结果。表中数值为表~\ref{tab:all-workloads} 所列目标访问上的召回率 / 误报率（\%）。}
+\label{tab:source-transfers}
+\footnotesize
+\begin{tabular}{@{}lrr@{}}
+\toprule
+迁移方向 & TorClue-Global（校准） & TorClue-Confirm \\
+\midrule
+W1$\to$W2 & 50.42 / 1.27 & 58.90 / 1.69 \\
+W1$\to$W4m & 48.61 / 1.26 & 58.44 / 1.26 \\
+W2$\to$W1 & 69.62 / 4.46 & 62.26 / 3.26 \\
+W2$\to$W4m & 62.47 / 3.02 & 56.42 / 2.52 \\
+W4m$\to$W1 & 75.00 / 4.14 & 80.14 / 4.14 \\
+W4m$\to$W2 & 62.71 / 2.54 & 68.22 / 2.97 \\
+\bottomrule
+\end{tabular}
+\end{minipage}\par\medskip
+
+\par\medskip\noindent
+\begin{minipage}{\columnwidth}
+\centering
+\captionof{table}{W4m 全部 994 次访问上对类别取平均后的未决率（\%）。}
+\label{tab:all-budgets}
+\footnotesize
+\setlength{\tabcolsep}{2.8pt}
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+预算（s） & TorClue-Global & TorClue-Local & TorClue & TorClue-Confirm \\
+\midrule
+1 & 6.24 & 84.71 & 6.24 & 6.24 \\
+1.5 & 2.82 & 39.03 & 2.82 & 2.82 \\
+2 & 0.60 & 18.81 & 0.60 & 0.60 \\
+3 & 0.10 & 10.97 & 0.10 & 0.10 \\
+4 & 0.00 & 7.75 & 0.00 & 0.00 \\
+5 & 0.00 & 4.43 & 0.00 & 0.00 \\
+10 & 0.00 & 0.10 & 0.00 & 0.00 \\
+\bottomrule
+\end{tabular}
+\end{minipage}\par\medskip
+
+\par\medskip\noindent
+\begin{minipage}{\columnwidth}
+\centering
+\captionof{table}{源侧误报率上限为 5\% 时的 2~s 承载留出结果。表中数值为目标侧召回率 / 误报率（\%）。}
+\label{tab:all-carriers}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+承载 & 访问数 & TorClue-Global（校准） & TorClue-Confirm \\
+\midrule
+SS & 200 & 73.00 / 4.00 & 91.00 / 4.00 \\
+Trojan & 200 & 53.00 / 0.00 & 53.00 / 0.00 \\
+VMess+TLS & 198 & 68.69 / 6.06 & 75.76 / 6.06 \\
+VLESS+TLS & 196 & 52.04 / 2.04 & 52.04 / 2.04 \\
+VLESS+REALITY & 200 & 62.00 / 3.00 & 62.00 / 3.00 \\
+\bottomrule
+\end{tabular}
+\end{minipage}\par\medskip
+
+在留出 Shadowsocks、源侧误报率上限为 1\% 时，TorClue-Confirm 和 NestTor 的召回率分别为 79\% 和 82\%，在 100 次纯代理访问上均没有误报。TorClue-Confirm 提前判定了两种方法都能正确分类的全部 73 次 ToP 访问，提前时间的中位数为 0.424~s。ECHO 的召回率为 95\%，判决时间中位数为一秒，并产生一次误报。
+
+\par\medskip\noindent
+\begin{minipage}{\columnwidth}
+\centering
+\includegraphics[width=\columnwidth]{../figures-drawing/torclue-cumulative-decisions.pdf}
+\captionof{figure}{W4m 单次 2~s 回放中对 497 次 ToP 访问的累积正确判决。竖虚线为定时截止时刻。插图放大了 TorClue-Global 和 TorClue-Confirm 相近的终点。}
+\label{fig:cumulative}
+\end{minipage}\par\medskip
+
+\section{长度统计与代理配置}
+\label{app:mechanism}
+
+\paragraph{连接不变时的长度统计}
+在仅有一条外层连接的 W4m 访问中，长度统计在五秒中段和后段窗口的 BER 分别为 1.47\% 和 2.63\%。在连接身份不变的后段窗口长度对照中，纯代理上行对数载荷长度的标准差中位数增加 1.21，均值下降 0.70。两个时间片内均有上行事件的 278 次纯代理访问中，片内离散程度变化与片间均值差异的方差分量中位数分别为 0.98 和 0.26。在五秒 W4m$\to$W1 迁移中，长度得分的 AUROC 达到 94.59\%，使用源侧阈值的 BER 为 38.05\%，离线使用目标标签选定阈值时 BER 为 5.00\%。
+
+\paragraph{不同视角的方向长度}
+在 99 对中段窗口访问上，每次访问仅有一条外层连接，且四个视角均有上行事件。上行均长的配对效应在代理前为 $+0.98$，在客户端外层接口为 $+0.96$。各视角均有下行事件时，下行均长的配对效应从代理前的 $+0.394$ 降至客户端外层接口的 $+0.091$。
+
+\paragraph{填充配置}
+在完整连接实验中，关闭 AnyTLS 填充后，以低于上行平均长度的上行事件占比判定胜负，ToP 配对胜率从 97.22\% 降至 24.44\%。对 Hysteria~2，Salamander 引起的基于长度的 BER 增幅大于同时改变 Brutal 与带宽的配置。每项比较的两种设置使用相同的匹配区组。表~\ref{tab:c1-timed} 使用 W4m 的两秒判决规则，表~\ref{tab:c1-full} 的阈值基于各承载的默认设置拟合。
+
+\par\medskip\noindent
+\begin{minipage}{\columnwidth}
+\centering
+\captionof{table}{AnyTLS 改变填充前后在 2~s 的 BER（\%）。两种设置使用相同的 W4m 判决规则。}
+\label{tab:c1-timed}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+& \multicolumn{2}{c@{}}{默认设置至修改后设置} \\
+\cmidrule(l){2-3}
+方法 & 关闭填充（355） & 改变填充大小（353） \\
+\midrule
+TorClue-Global & $13.94\to3.94$ & $14.02\to21.67$ \\
+ECHO & $15.35\to9.30$ & $15.72\to26.35$ \\
+NestTor & $28.03\to26.06$ & $28.19\to29.18$ \\
+长度统计 & $31.83\to43.94$ & $31.44\to50.28$ \\
+\bottomrule
+\end{tabular}
+\end{minipage}\par\medskip
+
+\par\medskip\noindent
+\begin{minipage}{\columnwidth}
+\centering
+\captionof{table}{不同代理设置下基于完整连接的 BER（\%）。阈值在相应默认设置下拟合。}
+\label{tab:c1-full}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+配置变更 & 区组数 & 长度统计 & 整体档位 \\
+\midrule
+关闭 AnyTLS 填充 & 360 & $0.69\to7.22$ & $9.86\to5.56$ \\
+调整 AnyTLS 填充大小 & 359 & $0.70\to8.50$ & $9.89\to16.85$ \\
+Hysteria~2 Salamander & 359 & $13.79\to19.08$ & $22.70\to22.14$ \\
+Hysteria~2 Brutal 与带宽 & 359 & $13.79\to14.07$ & $22.70\to22.14$ \\
+\bottomrule
+\end{tabular}
+\end{minipage}\par\medskip
+
+\section{计算开销测量细节}
+\label{app:efficiency}
+
+表~\ref{tab:efficiency} 区分从解码载荷事件起算与从端点归属已确定的 TCP 帧起算的处理耗时。ECHO 与 TorClue 在同一访问上的耗时比值中位数，从事件起算时为 9.04，计入 TCP 回放时为 3.02（后者的 95\% CI 为 2.62--3.20）。ECHO 的直方图分箱搜索每个源侧折进行 200 次试验，共 1,000 次，总工作进程用时为 1,482.33~s。推理计时开始时，搜索得到的分箱边界与分类器均已加载。两秒时，置信度级联每折序列化产物的大小中位数为 420,411~B。ET-BERT 的编码器张量占用 504~MiB，其处理耗时主要用于计算嵌入。
+
+\par\medskip\noindent
+\begin{minipage}{\columnwidth}
+\centering
+\captionof{table}{100 个 W4m 的两秒前缀处理耗时（ms，P50/P95）。吞吐率计入 TCP 回放。}
+\label{tab:efficiency}
+\footnotesize
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+方法 & 事件输入 & 含 TCP 回放 & 访问数/s \\
+\midrule
+TorClue & 0.032/0.050 & 0.156/0.296 & 5,752 \\
+TorClue-Global & 0.023/0.047 & 0.144/0.295 & 6,095 \\
+TorClue-Local & 0.023/0.036 & 0.147/0.279 & 6,087 \\
+置信度级联 & 0.306/0.449 & 0.459/0.568 & 2,235 \\
+ECHO & 0.287/0.567 & 0.477/0.741 & 2,013 \\
+NestTor & 6.991/11.342 & 7.155/11.552 & 135 \\
+ET-BERT & 346.105/645.512 & 346.255/645.765 & 2.8 \\
+\bottomrule
+\end{tabular}
+\end{minipage}\par\medskip
+
+\section{ET-BERT 汇总表示的判决}
+\label{app:etbert}
+
+在两秒时，汇总表示的逻辑回归得分在源侧校准集与目标留出集上的 AUROC 分别为 0.499 和 0.506。源侧误报率上限为 1\% 时，阈值对应两类高度重叠得分的上尾。默认阈值在目标侧的召回率为 90.95\%，误报率为 79.68\%。采用严格上限校准后，在同一批访问上的召回率为 0.20\%，误报率为 1.41\%。315 次拟合中有 6 次达到 1,000 次迭代，源负载均为 W1。按测试折编号，分别是第 2 折的 3 和 4~s，第 3 折的 1.5、2 和 3~s，以及第 4 折的 3~s。W4m 站点留出的全部拟合均在达到迭代上限前结束。
+
+
+\section{固定 10~s 窗口比较}
+\label{app:fixed-windows}
+
+表~\ref{tab:window-baselines} 给出整体比较。各方法的窗口数、窗口标识和站点折一致，且均对每个窗口作出判决。图~\ref{fig:late-carrier-ber} 展示后段错误随承载的变化。
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{../figures-drawing/torclue-window-comparison.pdf}
+\caption{表~\ref{tab:window-baselines} 所比较的后段 10~s 窗口中，各承载的 BER。图中标注了每种承载的最低 BER。VMess 和 VLESS 指使用 TLS 的变体，REALITY 表示 VLESS+REALITY。}
+\label{fig:late-carrier-ber}
+\end{figure}
+
+\paragraph{ECHO 的原有判决计划}
+ECHO 在每个位置使用相同的 994 个窗口，字节数、事件数和连接数均一致。其直方图在各窗口起点重置时间，保留源侧五秒分箱边界及从 SYN 起始数据上训练的分类头。置信度阈值为 0.95、终端阈值约为 0.5 时，早段至后段的 BER 依次为 0.80\%、49.90\% 和 50.00\%。仅使用终端得分时，BER 依次为 0.00\%、49.90\% 和 50.00\%，AUROC 依次为 1.000、0.920 和 0.920。
+
+\paragraph{YaTC 与 NetMamba 的包数分布对照}
+早段的全部 ToP 流均向编码器提供五个包。比较不同位置时，982 次访问的连接数不变，402 次访问的各流可见包数在排序后也保持一致，后一个子集含 4 次 ToP 访问。在后段位置，53.1\% 的 ToP 流和 3.2\% 的纯代理流提供的报文少于五个。
+
+\paragraph{其他观察窗口}
+在图~\ref{fig:alignment} 对应的起点比较中，对齐到应用开始时刻后，ECHO 在两秒时的终端 AUROC 从 0.9995 降至 0.7557。在五秒时，196 次误判的 ToP 访问可通过原终端阈值。在单独的 627 次访问队列中，ECHO 对后段的所有判决均为纯代理，终端 AUROC 则由 0.843 升至 0.918。NestTor 对后段窗口的排序接近随机水平。
+
+\section{局部排序与证据组成}
+\label{app:local-order}
+
+在 497 对 W4m 访问中，有 237 对访问在所有视角下、从两个起点开始的五秒内均可确认两个单元。外层配对效应由 $-0.907$（95\% CI $[-0.972,-0.827]$）变为 $+0.996$（95\% CI $[0.986,1.000]$）。联合分布见图~\ref{fig:joint-local-states}，各承载结果见表~\ref{tab:local-carriers}。
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{../figures-drawing/torclue-joint-local-states.pdf}
+\caption{图~\ref{fig:states} 的 237 对 W4m 匹配访问在客户端外层接口上的局部最小档位与最大档位联合分布。各类别与起点组合使用相同色标。边框标记最小档位为零的格子，灰格表示最小档位大于最大档位的组合。}
+\label{fig:joint-local-states}
+\end{figure*}
+
+\par\medskip\noindent
+\begin{minipage}{\columnwidth}
+\centering
+\captionof{table}{客户端外层接口按承载划分的配对效应，95\% 区间由按站点重采样获得。配对一列给出可用访问对数 / 全部访问对数。}
+\label{tab:local-carriers}
+\footnotesize
+\setlength{\tabcolsep}{2.4pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+承载 & 配对 & SYN & 应用开始 \\
+\midrule
+SS & 56/100 & $-0.946\,[-1.000, -0.875]$ & $+1.000\,[+1.000, +1.000]$ \\
+Trojan & 46/100 & $-0.848\,[-0.935, -0.739]$ & $+1.000\,[+1.000, +1.000]$ \\
+VMess & 44/99 & $-0.955\,[-1.000, -0.886]$ & $+0.977\,[+0.932, +1.000]$ \\
+VLESS & 54/98 & $-0.907\,[-0.981, -0.833]$ & $+1.000\,[+1.000, +1.000]$ \\
+REALITY & 37/100 & $-0.865\,[-0.973, -0.757]$ & $+1.000\,[+1.000, +1.000]$ \\
+\bottomrule
+\end{tabular}
+\end{minipage}\par\medskip
+
+\paragraph{起点与事件组成}
+在代理前，TorClue-Global 从 SYN 和应用开始时刻观察的 BER 分别为 14.14\% 和 4.24\%。在外层 SYN 窗口上，汇总单元的 ToP 对数优势中位数为 $-1.07$，所选连接剩余事件为 $+0.06$，其他连接事件与完整前缀均为 $-0.13$（图~\ref{fig:local-composition}(c)）。这些 SYN 窗口中，所选的外层 ToP 最小档位单元均在日志记录的引导完成时刻之前确认。部分单元的时段与日志中的电路活动重叠。时间信息将事件定位在启动阶段，可见粒度为交换单元，尚不能分辨单条 Tor 消息。
+
+\paragraph{局部档位保留的其他信息}
+对五秒内可获得两个单元的 W4m 访问，使用不区分单元顺序的档位在留出折上预测，上下行绝对均长对数的 $R^2$ 分别为 0.658 和 0.540，单元内事件数对数的 $R^2$ 为 0.474，确认时可见连接数对数的 $R^2$ 为 0.734。
+
+\section{W1 记录终点}
+\label{app:w1-termination}
+
+在五秒时仍未决的 718 次访问中，714 次纯代理访问的记录提前结束。另有 1 次纯代理和 3 次 ToP 访问达到定时截止点时缺少一个方向的载荷。1,029 次访问在五秒之前存在一个时刻，截至该时刻所有可见连接均已双向关闭，这些访问全部属于纯代理。其中 610 次通过了离线自然结束核验。在这一时刻读取整体判决，可判定固定定时器留下的 448 次未决访问（表~\ref{tab:w1-endpoint}）。
+
+对短记录使用终点回退时，较长记录仍沿用定时判决，错误数未增加。在使用每条记录实际终点的离线比较中，所有访问均得到判定，纠正原有的 10 次误判，正确判定 ToP 的时间中位数为 10.04~s。表~\ref{tab:w1-endpoint} 给出的比例包含由此新增的 ToP 判错。
+
+\par\medskip\noindent
+\begin{minipage}{\columnwidth}
+\centering
+\captionof{table}{在同一批 2,521 次 W1 访问上的固定定时和离线终点判决。数值均为百分数。BER 在已决访问上计算，未决率按类别取平均。}
+\label{tab:w1-endpoint}
+\footnotesize
+\setlength{\tabcolsep}{2.6pt}
+\begin{tabular}{@{}l S[table-format=2.2] S[table-format=1.2] S[table-format=2.2]
+                    S[table-format=2.2] S[table-format=1.2]@{}}
+\toprule
+判决时刻 & {召回率} & {FPR} & {正确覆盖率} & {未决率} & {BER}\\
+\midrule
+五秒截止 & 98.97 & 0.16 & 70.97 & 28.56 & 0.58 \\
+核实关闭的子集 & 98.97 & 0.16 & 88.79 & 10.74 & 0.50 \\
+短记录终点回退 & 98.97 & 0.16 & 99.37 & 0.16 & 0.48 \\
+实际记录终点 & 92.25 & 0.00 & 96.12 & 0.00 & 3.88 \\
+\bottomrule
+\end{tabular}
+\end{minipage}\par\medskip

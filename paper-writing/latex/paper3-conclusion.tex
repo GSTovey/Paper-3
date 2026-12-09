@@ -1,5 +1,5 @@
-\Needspace{12\baselineskip}
+\Needspace{9\baselineskip}
 \section{Conclusion}
 \label{sec:conclusion}
 
-TorClue uses the same bidirectional mean-length statistic to represent a visit prefix and individual exchanges. The same-event comparisons show what pooling can obscure. On the outer path, a local statistic can still separate ToP from Pure Proxy when moving the observation origin reverses their order. From the outer SYN, the two granularities supply evidence at different times. Acting on the first pair of confirmed exchanges can recover and advance ToP decisions, with additional false positives under the joint rule. Incremental statistics and fixed readouts tie those decisions to the part of the traffic the observer has seen.
+TorClue represents the visit prefix and local exchanges with a common relation between directional mean lengths. Comparing the same events shows what pooling can obscure. In the matched visits, class separation survives offline alignment to application start while the local ordering reverses on the outer path. From the SYN, confirmed exchanges add or advance ToP decisions at the cost of additional false positives.

@@ -1,6 +1,7 @@
 """Draw the TorClue framework and plot two archived W4m visit prefixes."""
 
 import argparse
+from itertools import groupby
 import json
 from pathlib import Path
 import sys
@@ -16,7 +17,7 @@ PLOTS = HERE.parent / "figures-drawing"
 sys.path.insert(0, str(PLOTS))
 
 from torclue_plot_style import (
-    COLUMN, TEXT, CLASS_COLORS, GRID, INK, METHODS, MUTED, OTHER_CONNECTION,
+    COLUMN, TEXT, CLASS_COLORS, INK, METHODS, MUTED, OTHER_CONNECTION,
     configure, panel_tag, save,
 )
 
@@ -91,69 +92,75 @@ def pipeline():
     return figure
 
 
-def payload_stems(axis, visit):
-    color = CLASS_COLORS[visit["label"]]
-    for selected, tint in ((False, OTHER_CONNECTION), (True, color)):
-        events = [(time / 1_000_000_000, length) for time, length, locked in visit["events"]
-                  if bool(locked) == selected]
-        if events:
-            times, lengths = zip(*events)
-            axis.vlines(times, 0, lengths, color=tint, lw=.94 if selected else 1.02,
-                        zorder=3 if selected else 2)
-            if not selected:
-                axis.plot(times, lengths, marker="o", ms=2.35, mfc="white", mec=tint,
-                          ls="none", mew=.7, zorder=4)
-    axis.axhline(0, color=GRID, lw=.72, zorder=0)
-    axis.set(ylim=(-1525, 1525), yticks=(-1000, 0, 1000))
-
-
 def construction():
     example = json.loads((PLOTS / "torclue-matched-example.json").read_text(encoding="utf-8"))
     time_scale = 1_000_000_000
     assert example["budget_ns"] == 2 * time_scale
     assert [visit["label"] for visit in example["visits"]] == ["top", "pure"]
-    figure = plt.figure(figsize=(COLUMN, 3.77))
-    upper = figure.add_axes((.178, .646, .797, .199))
-    lower = figure.add_axes((.178, .353, .797, .196), sharey=upper, sharex=upper)
-    detail = figure.add_axes((.178, .106, .797, .128), sharey=upper)
-    zoom_bounds = (.521, .541)
-    upper.axvspan(*zoom_bounds, color="#c9d4df", alpha=.6, zorder=.3)
-    for axis, tag, title, visit in zip(
-        (upper, lower), "ab", ("ToP", "Pure Proxy"), example["visits"],
-    ):
+    figure = plt.figure(figsize=(COLUMN, 3.32))
+    axes = [figure.add_axes((.173, bottom, .798, .174)) for bottom in (.62, .218)]
+
+    for axis, tag, name, visit in zip(axes, "ab", ("ToP", "Pure Proxy"), example["visits"]):
+        events = [(i, time, length, bool(selected))
+                  for i, (time, length, selected) in enumerate(visit["events"], 1)]
+        times = [time for _, time, _, _ in events]
+        assert times == sorted(times) and all(0 <= time < example["budget_ns"] for time in times)
+        selected = [(i, time, length) for i, time, length, on_connection in events if on_connection]
+        runs = [list(run) for _, run in groupby(selected, key=lambda event: event[2] > 0)]
+        assert len(runs) >= 6
+        start_times = [runs[i][0][1] for i in (1, 3)]
+        confirm_times = [runs[i][0][1] for i in (3, 5)]
+        assert start_times == visit["unit_start_ns"] and confirm_times == visit["confirmed_ns"]
+
         color = CLASS_COLORS[visit["label"]]
-        for j, (start, end) in enumerate(zip(visit["unit_start_ns"], visit["confirmed_ns"]), 1):
-            left, right = start / time_scale, end / time_scale
-            axis.axvspan(left, right, color=color, alpha=.08, zorder=0)
-            axis.axvline(right, color=color, lw=.66, ls="--", zorder=1)
-            axis.text((left + right) / 2, 1.05, rf"$U_{j}$", ha="center", va="bottom",
-                      transform=axis.get_xaxis_transform(), fontsize=8.2, color=color)
-            axis.plot(right, 1.096, transform=axis.get_xaxis_transform(), marker="D",
-                      color=color, ms=2.85, clip_on=False, ls="none")
-        axis.axvline(2, color=MUTED, lw=.62, ls=":", zorder=1)
-        payload_stems(axis, visit)
-        axis.set(xlim=(-.015, 2.04), xticks=(0, .5, 1, 1.5, 2))
-        panel_tag(axis, tag, title, y=1.24)
+        axis.axvspan(runs[0][0][0] - .5, runs[0][-1][0] + .5,
+                     facecolor="#ecebef", edgecolor="#b1aeb7", hatch="///", lw=.5, zorder=.2)
+        for unit, (first, last), tint in zip(("1", "2"), ((1, 2), (3, 4)), ("#f0eaf6", "#e4daed")):
+            left, right = runs[first][0][0] - .5, runs[last][-1][0] + .5
+            axis.axvspan(left, right, facecolor=tint, edgecolor="#b4a0c8", lw=.63, zorder=.2)
+            axis.text((left + right) / 2, 1.23, f"$U_{unit}$", transform=axis.get_xaxis_transform(),
+                      ha="center", va="bottom", fontsize=8.5, color=INK)
+        for run_index, run in enumerate(runs[:6], 1):
+            first, last = run[0][0], run[-1][0]
+            if 1 < run_index < 6:
+                axis.axvline(first - .5, color="#bdb6c5", lw=.55, zorder=.4)
+            axis.text((first + last) / 2, 1.01, f"$b_{run_index}$", transform=axis.get_xaxis_transform(),
+                      ha="center", va="bottom", fontsize=8)
+        for run in (runs[3], runs[5]):
+            event_index = run[0][0]
+            axis.axvline(event_index, color=INK, lw=.64, ls=":", zorder=.8)
+            axis.plot(event_index, 1.269, marker="D", ms=2.8, color=INK, ls="none",
+                      transform=axis.get_xaxis_transform(), clip_on=False)
+        for on_connection, tint in ((True, color), (False, OTHER_CONNECTION)):
+            points = [(i, length) for i, _, length, selected_flag in events if selected_flag == on_connection]
+            if points:
+                indices, lengths = zip(*points)
+                axis.bar(indices, lengths, width=.68, color=tint,
+                         ec="#665e70" if on_connection else "#625f69", lw=.42,
+                         hatch="" if on_connection else "//", zorder=2.4)
+        axis.axhline(0, color=MUTED, lw=.68, zorder=2.7)
+        n = len(events)
+        axis.set(xlim=(.47, n + .53), xticks=(1, *range(5, n, 5), n),
+                 ylim=(-1525, 1525), yticks=(-1000, 0, 1000))
+        axis.tick_params(axis="x", pad=1.9)
+        panel_tag(axis, tag, name, y=1.455)
         u1, u2 = visit["unit_bins"]
-        axis.text(.997, 1.24, rf"$z_G={visit['global_bin']}$, $z(U_1),z(U_2)=({u1},{u2})$",
-                  transform=axis.transAxes, ha="right", va="bottom", fontsize=8.1)
-    upper.tick_params(labelbottom=False)
-    visit = example["visits"][0]
-    detail.axvspan(visit["unit_start_ns"][0] / time_scale, zoom_bounds[1],
-                   color=CLASS_COLORS["top"], alpha=.08, zorder=0)
-    payload_stems(detail, visit)
-    detail.set(xlim=zoom_bounds, xticks=(.522, .528, .534, .540))
-    detail.set_xticklabels(("0.522", "0.528", "0.534", "0.540"))
-    panel_tag(detail, "c", "ToP detail", y=1.075)
-    figure.supylabel("New payload (B)", x=.013, y=.534, fontsize=9)
-    figure.supxlabel("Time from SYN (s)", x=.585, y=.021, fontsize=9)
+        caption = rf"$z_G={visit['global_bin']}$, $(z(U_1),z(U_2))=({u1},{u2})$"
+        axis.text(1, 1.455, caption, transform=axis.transAxes, ha="right", va="bottom", fontsize=8.1)
+        first, second = [time / time_scale for time in confirm_times]
+        axis.text(.5, -.37, f"Confirmations (s)   {first:.6f}, {second:.6f}",
+                  transform=axis.transAxes, ha="center", va="top", fontsize=8)
+
+    figure.supylabel("New payload (B)", x=.013, y=.547, fontsize=9)
+    figure.supxlabel("Event index", x=.573, y=.049, fontsize=9)
     handles = [
-        Line2D([], [], color=INK, lw=1.05, label="Selected connection"),
-        Line2D([], [], color=OTHER_CONNECTION, marker="o", mfc="white", ms=3, lw=1,
-               label="Other connection"),
+        Rectangle((0, 0), 1, 1, fc=CLASS_COLORS["top"], ec="#665e70", lw=.55, label="Selected"),
+        Rectangle((0, 0), 1, 1, fc=OTHER_CONNECTION, ec="#625f69", lw=.55,
+                  hatch="//", label="Other connections"),
+        Line2D([], [], color=INK, marker="D", ms=3.05, ls="none", label="Confirmation"),
     ]
-    figure.legend(handles=handles, loc="upper center", bbox_to_anchor=(.56, .995),
-                  ncol=2, handlelength=1.25, columnspacing=.75)
+    figure.legend(handles=handles, loc="upper center", bbox_to_anchor=(.555, .996),
+                  ncol=3, handlelength=.9, columnspacing=.62, handletextpad=.39)
     return figure
 
 

@@ -12,7 +12,7 @@ The observer sees the client-to-proxy path and is given the proxy endpoint, carr
 \label{fig:pipeline}
 \end{figure*}
 
-A payload event $e_i=(t_i,d_i,\ell_i)$ records the capture time, direction $d_i\in\{\uparrow,\downarrow\}$, and number $\ell_i>0$ of newly seen TCP sequence bytes on its connection and direction. Frames that add no payload bytes produce no event. Events are ordered by capture time, then by frame order for ties. The timed prefix covers $[0,T)$. A local confirmation at time $T$ is eligible for early exit, and a readout at a confirmation frame includes that frame and any earlier frames at the same timestamp.
+Let $r\in\{u,d\}$ denote direction, with $u$ for uplink and $d$ for downlink. A payload event $e_i=(t_i,r_i,\ell_i)$ records capture time, direction, and the number $\ell_i>0$ of newly seen TCP sequence bytes on its connection and in its direction. Frames that add no payload bytes produce no event. Events are ordered by capture time, then by frame order for ties. The timed prefix covers $[0,T)$. A local confirmation at time $T$ is eligible for early exit, and a readout at a confirmation frame includes that frame and any earlier frames at the same timestamp.
 
 \subsection{Framework Overview}
 \label{sec:overview}
@@ -20,53 +20,52 @@ TorClue forms two summaries from the same representation (Fig.~\ref{fig:pipeline
 
 \subsection{Bidirectional Behavioral Representation}
 \label{sec:representation}
-Let $S$ be the events in a prefix or an exchange. Write $B_d(S)$ for the new payload bytes in direction $d$, $N_d(S)$ for its event count, and $\bar\ell_d=B_d/N_d$ for its mean payload length. The mean normalizes each byte total by the number of events in that direction. When both directions are present, we quantize the uplink share of the sum of the means into eight equal-width bins.
+Let $S$ be the events in a prefix or an exchange. Write $B_r(S)$ for the new payload bytes in direction $r$, $N_r(S)$ for the corresponding event count, and $\bar\ell_r=B_r/N_r$ for the mean payload length. When both directions are present, $p(S)$ is the uplink share of the sum of the directional means. We quantize it into eight bins of equal width.
 \begin{equation}
 \begin{aligned}
- p(S)&=\frac{\bar\ell_\uparrow}{\bar\ell_\uparrow+\bar\ell_\downarrow}
- =\frac{B_\uparrow N_\downarrow}
- {B_\uparrow N_\downarrow+B_\downarrow N_\uparrow},\\
+ p(S)&=\frac{\bar\ell_u}{\bar\ell_u+\bar\ell_d}
+ =\frac{B_uN_d}{B_uN_d+B_dN_u},\\
  z(S)&=Q(p(S)),\quad Q(p)=\min\{7,\lfloor 8p\rfloor\}.
 \end{aligned}
 \label{eq:bin}
 \end{equation}
 Only the quantized relations enter the class readouts. Connection membership, event order, and timestamps determine the events used in each bin.
 
-On a fixed event set, multiplying all lengths by a common positive factor preserves $p$ and $z$. Repeating every event within one direction the same number of times also preserves its mean because $B_d$ and $N_d$ scale together. If uplink and downlink lengths scale by $a$ and $b$ respectively, the share becomes $ap/(ap+b(1-p))$ and the code stays the same within its original bin. Segmentation can change the event count at the same byte total. When the window or event order changes, different events can enter the prefix or form completed exchanges. Class separation depends on those observed event sets.
+On a fixed event set, multiplying all lengths by a common positive factor preserves $p$ and $z$. Repeating every event within a direction the same number of times also preserves its mean because $B_r$ and $N_r$ scale together. If uplink and downlink lengths scale by $a$ and $b$ respectively, the share becomes $ap/(ap+b(1-p))$ and the code stays the same within its original bin. Segmentation can change the event count at the same byte total. When the window or event order changes, different events can enter the prefix or form completed exchanges. Class separation depends on those observed event sets.
 
-Adding a second relative statistic can recover information about traffic scale. Let $p_B=B_\uparrow/(B_\uparrow+B_\downarrow)$ be the uplink byte share. Together the exact shares determine the ratio of event counts.
+Adding a second relative statistic can recover information about traffic scale. Let $p_B=B_u/(B_u+B_d)$ be the uplink byte share. Together the exact shares determine the ratio of event counts.
 \begin{equation}
  \operatorname{logit}(p_B)-\operatorname{logit}(p(S))
- =\log\frac{N_\uparrow}{N_\downarrow}.
+ =\log\frac{N_u}{N_d}.
 \label{eq:recovery}
 \end{equation}
-Quantizing both shares still constrains the count ratio (Appendix~\ref{app:notation}). TorClue uses the mean-length share on each support. Section~\ref{sec:rq2} examines what the two local codes jointly retain about carrier and traffic scale.
+Quantizing both shares still constrains the count ratio (Appendix~\ref{app:notation}). TorClue uses $p$ for each event set. Section~\ref{sec:rq2} examines what the two local codes jointly retain about carrier and traffic scale.
 
-\subsection{Multi-Granularity Behavioral Evidence}
+\subsection{Behavioral Evidence at Two Granularities}
 \label{sec:evidence}
 \subsubsection{Global Behavior}
 Let $S_G(T)=\{e_i:0\le t_i<T\}$ include payload events from all outer connections in the visit. With both directions present and observation through $T$, $z_G(T)=z(S_G(T))$ and the default TorClue-Global decision is
 \begin{equation}
  G_T=\mathbf{1}[z_G(T)\ge3]
-     =\mathbf{1}\!\left[\frac{\bar\ell_\uparrow}{\bar\ell_\downarrow}\ge0.6\right].
+     =\mathbf{1}\!\left[\frac{\bar\ell_u}{\bar\ell_d}\ge0.6\right].
 \label{eq:global}
 \end{equation}
 The ratio cut follows from $p\ge3/8$. A recording that ends before $T$, or a prefix with payload in only one direction or neither, leaves the timed result unresolved. The recorded endpoint and logged application times provide separate clocks for offline comparisons.
 
 \subsubsection{Local Exchanges}
-Within a connection, consecutive payload events in the same direction form a run. The next opposite-direction event closes it. We skip the first run, whose start has no preceding reversal in the observed payload sequence. A local unit consists of two adjacent closed runs. The first payload event after those runs confirms the unit and starts the next run.
+Within a connection, consecutive payload events in the same direction form a run. The next event in the opposite direction closes it. We skip the first run, whose start has no preceding reversal in the observed payload sequence. A local unit consists of two adjacent closed runs. The first payload event after those runs confirms the unit and starts the next run.
 
 The first unit confirmed anywhere in the visit selects the connection and leading direction. The rule looks for the next nonoverlapping unit on that connection. For runs $b_1,b_2,\ldots$ there, $U_1=(b_2,b_3)$ and $U_2=(b_4,b_5)$. The first frames of $b_4$ and $b_6$ confirm the respective units. The first confirmation thus contributes to $U_2$, and the second lies outside both units (Fig.~\ref{fig:units}). Let $\tau_L$ denote that second confirmation time. The local rule uses the smaller of the two bins.
 \begin{equation}
  z_L=\min\{z(U_1),z(U_2)\},\qquad L=\mathbf{1}[z_L=0].
 \label{eq:local}
 \end{equation}
-At least one unit must have $p(U_j)<1/8$ for a positive outcome, equivalently $\bar\ell_{j,\uparrow}/\bar\ell_{j,\downarrow}<1/7$. The minimum preserves a low bin that a mean weighted by each unit's event counts can hide. For example, with equal per-direction counts across units, mean pairs $(1,8),(7,8)$ and $(4,8),(4,8)$ yield the same pooled share of $1/3$. The minimum bins are 0 and 2, respectively.
+At least one unit must have $p(U_j)<1/8$ for a positive outcome, equivalently $\bar\ell_{j,u}/\bar\ell_{j,d}<1/7$. The minimum preserves a low bin that a mean weighted by each unit's event counts can hide. For example, with equal event counts in each direction across units, mean pairs $(1,8),(7,8)$ and $(4,8),(4,8)$ yield the same pooled share of $1/3$. The minimum bins are 0 and 2, respectively.
 
 \begin{figure}[t]
 \centering
 \includegraphics[width=\columnwidth]{../hand-drawn/torclue-evidence-construction.pdf}
-\caption{(a)--(b) Two-second prefixes of a matched W4m pair over VLESS+REALITY. Stems above and below zero show new uplink and downlink payload bytes. Color marks the selected connection and shading shows its units. A diamond marks each confirmation. (c) Close-up of the ToP events near the first unit boundary, including gray stems from other connections.}
+\caption{Events in capture order within 2~s for a matched W4m pair over VLESS+REALITY. Bars above and below zero show new payload bytes in directions $u$ and $d$. The striped background marks the skipped run $b_1$. Diamonds mark the first events of $b_4$ and $b_6$, which confirm $U_1$ and $U_2$, respectively. The first diamond falls in $U_2$, and the second lies outside both units. The global bin uses the full prefix, including events from other connections.}
 \label{fig:units}
 \end{figure}
 
@@ -101,19 +100,18 @@ TorClue-Confirm screens out a local exit if the full prefix through the confirmi
 \end{algorithmic}
 \end{algorithm}
 
-Holding the terminal rule fixed, the change in positive decisions is confined to $A_T\cap\{G_T\ne1\}$. On the full class denominators, recall and false-positive rate change by
-\begin{align}
- \Delta\mathrm{TPR}(T)&=P(A_T,G_T\ne1\mid Y=1),\label{eq:recall-gain}\\
- \Delta\mathrm{FPR}(T)&=P(A_T,G_T\ne1\mid Y=0).\label{eq:fpr-gain}
-\end{align}
-The increase in mean correct coverage is half the new ToP recall minus half the share of Pure visits in $A_T$ that the timer would have decided correctly:
+With the same rule at the deadline, new positive decisions are confined to $A_T\cap\{G_T\ne1\}$. On the full class denominators, the changes in recall, false positive rate, and mean correct coverage are
 \begin{equation}
- \Delta C(T)=\frac{\Delta\mathrm{TPR}(T)-P(A_T,G_T=0\mid Y=0)}{2}.
-\label{eq:coverage-gain}
+\begin{aligned}
+\Delta\mathrm{TPR}(T)&=P(A_T,G_T\ne1\mid Y=1),\\
+\Delta\mathrm{FPR}(T)&=P(A_T,G_T\ne1\mid Y=0),\\
+\Delta C(T)&=\frac{\Delta\mathrm{TPR}(T)-P(A_T,G_T=0\mid Y=0)}{2}.
+\end{aligned}
+\label{eq:decision-gains}
 \end{equation}
-A Pure Proxy visit moved from $\bot$ to ToP adds a false positive while leaving correct coverage unchanged. On ToP visits that both rules classify correctly, the early decision saves $T-\tau_L$. Equations~\eqref{eq:recall-gain}--\eqref{eq:coverage-gain} thus separate gains in time from changes in which visits receive correct labels. They also apply to the smaller TorClue-Confirm early set.
+A Pure Proxy visit moved from $\bot$ to ToP adds a false positive while leaving correct coverage unchanged. On ToP visits that both rules classify correctly, the early decision saves $T-\tau_L$. Equation~\eqref{eq:decision-gains} also applies with the early set of TorClue-Confirm.
 
 \subsubsection{Computation and state}
-Extracting TCP events requires tracking connection generations and the union of seen sequence intervals. With $r$ disjoint intervals in one direction, locating a payload interval in the replay's sorted list takes $O(\log(r+1))$ time. Merging overlaps and updating the list can take $O(r)$ more, giving $O(P^2)$ worst-case time for $P$ payload frames. Tracking $C$ connections with $R$ retained intervals takes $O(C+R)$ state separately from the behavioral counters.
+Extracting TCP events requires tracking connection generations and the union of seen sequence intervals. With $m$ disjoint intervals in one direction, locating a payload interval in the replay's sorted list takes $O(\log(m+1))$ time. Merging overlaps and updating the list can take $O(m)$ more, giving $O(P^2)$ time in the worst case for $P$ payload frames. Tracking $C$ connections with $R$ retained intervals takes $O(C+R)$ state separately from the behavioral counters.
 
-For each payload event, the global branch updates four counters $(B_\uparrow,B_\downarrow,N_\uparrow,N_\downarrow)$ in constant time and space. The local branch keeps a run and candidate unit on each seen connection until the first confirmation, using $O(C)$ behavioral state and constant expected update time with connection lookup. After selection, the local branch keeps a single connection's exchange state. Quantizing a support, taking the minimum bin, and applying the fixed rules each take constant time. TorClue-Confirm adds one global readout from the existing counters when a positive local indication occurs. The three-bit codes are the readout inputs. Streaming computation still uses the counters, per-connection candidates before selection, and TCP tracking.
+For each payload event, the global branch updates four counters $(B_u,B_d,N_u,N_d)$ in constant time and space. The local branch keeps a run and candidate unit on each connection seen until the first confirmation, using $O(C)$ behavioral state and constant expected update time with connection lookup. After selection, the local branch keeps a single connection's exchange state. Quantizing a set of events, taking the minimum bin, and applying the fixed rules each take constant time. TorClue-Confirm applies the global rule to the existing counters when the two confirmed units yield a positive local indication. The rules use three-bit codes, and streaming computation uses the counters, candidates before connection selection, and TCP tracking.

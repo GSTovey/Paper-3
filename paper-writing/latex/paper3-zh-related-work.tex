@@ -1,0 +1,15 @@
+\section{背景与相关工作}
+\label{sec:background}
+
+\subsection{代理承载的 Tor 通信}
+Tor 通过电路将客户端与目的地隔开~\cite{dingledine2004tor}。在 ToP 中，加密代理将客户端的 Tor 连接转发至入口中继。在纯代理通信中，代理将应用的连接转发至相应目的地。观察者位于客户端到代理的共同路径上，可见流量受到封装、缓冲和分段的影响。对于逐连接转发的代理，Ma 等利用外层流之间的时空关系开展网站指纹识别~\cite{ma2024website}。
+
+针对 Shadowsocks 及其他全加密代理的测量记录了对外层代理承载的被动检测~\cite{report2020how,wu2023how}。被封装的 TLS 握手会在包长、时间和方向上留下可观察的模式。代理也可能造成可测量的传输层与应用层往返时延差异~\cite{xue2024fingerprinting,xue2025discriminative}。这些线索用于判断流量是否经过代理。围绕 Tor 审查规避的研究也在其他层次上开展分类，例如聚合流级预测以进行主机级检测，以及先筛选少量匿名流再进行细粒度分类~\cite{wails2024precisely,xie2025high}。与本文最接近的设定是 NestTor，它针对单条外层 TCP 流组合代理门控和以代理存在为条件的 Tor 分类器~\cite{zhou2026nesttor}。TorClue 从已知代理出发，判断已归组访问的观测前缀是否承载 Tor。
+
+\subsection{早期流量识别}
+早期流分类器利用前几个载荷包的大小和方向，也可以用相互重叠的局部输入适应可见报文的变化~\cite{bernaille2006early,bernaille2007encrypted,li2026few}。另一些方法研究做出判决的时机。Holmes 比较 Tor 页面加载未完成与已完成时的流量，支持早期网站识别~\cite{deng2024robust}。ECHO 使用紧凑的方向直方图，在截止时刻前按计划检查置信度~\cite{daum2025non}。TorClue 在观察到完成的交换后考虑提前判决，并以时间上限约束事件数量不同的访问。
+
+\subsection{变化条件下的行为表示}
+加密流量表示对流内和跨流时间结构的保留程度各不相同。FlowPic 和 FlowLens 汇总包长或时间分布，分别服务于分类和紧凑的流监测~\cite{shapira2019flowpic,barradas2021flowlens}。突发边界可用于计算局部统计量和开展字节序列预训练~\cite{choi2025burst,lin2022bert,zhou2025trafficformer}。YaTC 编码流内的多个层次，NetMamba 使用单向序列模型，FlowETC 结合方向、大小和流复用统计~\cite{zhao2023yet,wang2024netmamba,huang2026flowetc}。在更粗的粒度上，Tracegram 建模轨迹中各条流的时间关系，Odysseus 从邻近流中学习，以支持分布变化下的分类~\cite{qu2026tracegram,dong2026odysseus}。
+
+表示保留的字段和报文会影响泛化。特征遮蔽、基准控制和针对字节级捷径的检验表明，分类性能可能依赖可用的输入~\cite{wickramasinghe2025sok,zhao2025sweet,wang2026bias}。Swallow 利用带标签的目标轨迹适配网站指纹，Proteus 使用无标签目标流量适应漂移~\cite{shen2025swallow,deng2026enhancing}。配对观察隧道封装前后的流量，可以揭示哪些应用指纹得以保留~\cite{gu2025decett,razooqi2026matched}。本文沿代理路径对照同一统计量。固定判决规则后，可区分类别排序的改变与判决阈值有效性的改变。

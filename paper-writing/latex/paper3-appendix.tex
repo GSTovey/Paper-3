@@ -7,22 +7,23 @@
 Symbol & Meaning \\
 \midrule
 $X,Y,T$ & Visit, class label, and observation budget \\
-$B_d,N_d$ & New payload bytes and event count for $d$ \\
-$p,z$ & Directional mean-length share and its quantized bin \\
-$S_G(T),G_T$ & Timed event support and global readout \\
+$r\in\{u,d\}$ & Direction, with $u$ for uplink and $d$ for downlink \\
+$B_r,N_r$ & New payload bytes and number of events in $r$ \\
+$p,z$ & Uplink share of the sum of the directional means, and its bin \\
+$S_G(T),G_T$ & Events in the timed prefix and global decision \\
 $U_1,U_2,\tau_L$ & Two complete units and second confirmation time \\
 $z_L,L$ & Minimum local bin and positive indication \\
-$G^*,A_T$ & Same-frame global readout and early positive set \\
+$G^*,A_T$ & Global decision at confirmation and early positive set \\
 $D_T,\bot$ & Joint decision and unresolved outcome \\
 \bottomrule
 \end{tabularx}
 \par\medskip
-Let $o(p)=p/(1-p)$. The identities $o(p_B)=B_\uparrow/B_\downarrow$ and $o(p)= (B_\uparrow/N_\uparrow)/(B_\downarrow/N_\downarrow)$ imply $o(p_B)/o(p)=N_\uparrow/N_\downarrow$. If the two observed bins bound $p_B$ within $[l_B,u_B]$ and $p$ within $[l_p,u_p]$, monotonicity bounds the ratio between $o(l_B)/o(u_p)$ and $o(u_B)/o(l_p)$, with the corresponding one-sided limits at zero or one. Thus even a coarse pair of relative bins can constrain directional counts.
+Let $o(p)=p/(1-p)$. The identities $o(p_B)=B_u/B_d$ and $o(p)=(B_u/N_u)/(B_d/N_d)$ imply $o(p_B)/o(p)=N_u/N_d$. If the two observed bins bound $p_B$ within $[l_B,u_B]$ and $p$ within $[l_p,u_p]$, monotonicity bounds the ratio between $o(l_B)/o(u_p)$ and $o(u_B)/o(l_p)$, with the corresponding one-sided limits at zero or one. Thus even a coarse pair of relative bins can constrain directional counts.
 
 \section{Complete Budget and Transfer Summaries}
 \label{app:transfer}
 
-Tables~\ref{tab:all-workloads} and~\ref{tab:source-transfers} report fixed-rule and source-calibrated workload results at two seconds. Table~\ref{tab:all-budgets} gives the unresolved rates, and Fig.~\ref{fig:cumulative} follows correct ToP decisions within one replay. Table~\ref{tab:all-carriers} reports the carrier holdouts at the 5\% source cap.
+Tables~\ref{tab:all-workloads} and~\ref{tab:source-transfers} report workload results at two seconds for rules with fixed thresholds and rules calibrated on source data. Table~\ref{tab:all-budgets} gives the unresolved rates, and Fig.~\ref{fig:cumulative} follows correct ToP decisions within one replay. Table~\ref{tab:all-carriers} reports carrier holdouts with an FPR limit of 5\% on the source data.
 
 \par\medskip\noindent
 \begin{minipage}{\columnwidth}
@@ -44,7 +45,7 @@ W4m & 794 & 78.59 / 3.27 & 94.21 / 5.79 \\
 \par\medskip\noindent
 \begin{minipage}{\columnwidth}
 \centering
-\captionof{table}{Two-second workload transfers under a 5\% source FPR cap. Entries are target recall / FPR (\%) on the visits in Table~\ref{tab:all-workloads}.}
+\captionof{table}{Workload transfers at 2~s with an FPR limit of 5\% on the source data. Entries are target recall / FPR (\%) on the visits in Table~\ref{tab:all-workloads}.}
 \label{tab:source-transfers}
 \footnotesize
 \begin{tabular}{@{}lrr@{}}
@@ -86,7 +87,7 @@ Budget (s) & TorClue-Global & TorClue-Local & TorClue & TorClue-Confirm \\
 \par\medskip\noindent
 \begin{minipage}{\columnwidth}
 \centering
-\captionof{table}{Carrier holdouts at 2~s under a 5\% source FPR cap. Entries are target recall / FPR (\%).}
+\captionof{table}{Carrier holdouts at 2~s with an FPR limit of 5\% on the source data. Entries are target recall / FPR (\%).}
 \label{tab:all-carriers}
 \footnotesize
 \begin{tabular}{@{}lrrr@{}}
@@ -102,13 +103,13 @@ VLESS+REALITY & 200 & 62.00 / 3.00 & 62.00 / 3.00 \\
 \end{tabular}
 \end{minipage}\par\medskip
 
-On held-out Shadowsocks at the 1\% source cap, TorClue-Confirm and NestTor give 79\% and 82\% recall, respectively, with zero false positives among 100 Pure Proxy visits. TorClue-Confirm advances all 73 shared correct ToP decisions by a median of 0.424~s. ECHO gives 95\% recall and a one-second median with one false positive.
+On held-out Shadowsocks, with an FPR limit of 1\% on the source data, TorClue-Confirm and NestTor give 79\% and 82\% recall, respectively, with zero false positives among 100 Pure Proxy visits. TorClue-Confirm advances all 73 shared correct ToP decisions by a median of 0.424~s. ECHO gives 95\% recall and a one-second median with one false positive.
 
 \par\medskip\noindent
 \begin{minipage}{\columnwidth}
 \centering
 \includegraphics[width=\columnwidth]{../figures-drawing/torclue-cumulative-decisions.pdf}
-\captionof{figure}{Cumulative correct ToP decisions within a single 2~s W4m replay, out of 497 ToP visits. The dashed vertical line marks decisions made at the timer deadline. The inset separates the two close endpoints for TorClue-Global and TorClue-Confirm.}
+\captionof{figure}{Cumulative correct ToP decisions within a single 2~s W4m replay, out of 497 ToP visits. The dashed vertical line marks the timer deadline. The inset separates the two close endpoints for TorClue-Global and TorClue-Confirm.}
 \label{fig:cumulative}
 \end{minipage}\par\medskip
 
@@ -167,7 +168,7 @@ Hysteria~2 Brutal + bandwidth & 359 & $13.79\to14.07$ & $22.70\to22.14$ \\
 \section{Detailed Computation Measurements}
 \label{app:efficiency}
 
-Table~\ref{tab:efficiency} distinguishes processing from decoded payload events and from endpoint-resolved TCP frames. The median paired ECHO-to-TorClue processing-time ratio is 9.04 from events and 3.02 with TCP replay (95\% CI 2.62--3.20 for the latter). The ECHO histogram search used 200 trials per source fold, for 1,000 trials and 1,482.33 cumulative worker-seconds. The measured inference starts with the resulting boundaries and classifiers loaded. The Confidence Cascade's median serialized two-second fold artifact is 420,411~B. The ET-BERT encoder tensors occupy 504~MiB, and computing the embeddings dominates that method's processing time.
+Table~\ref{tab:efficiency} distinguishes processing from decoded payload events and from TCP frames with resolved endpoints. The median of the paired ratios of ECHO processing time to TorClue processing time is 9.04 from events and 3.02 with TCP replay (95\% CI 2.62--3.20 for the latter). The ECHO histogram search used 200 trials per source fold, for 1,000 trials and a total of 1,482.33 worker seconds. The measured inference starts with the resulting boundaries and classifiers loaded. The Confidence Cascade's median serialized artifact per fold at two seconds is 420,411~B. The ET-BERT encoder tensors occupy 504~MiB, and computing the embeddings dominates that method's processing time.
 
 \par\medskip\noindent
 \begin{minipage}{\columnwidth}
@@ -191,48 +192,23 @@ ET-BERT & 346.105/645.512 & 346.255/645.765 & 2.8 \\
 \end{tabular}
 \end{minipage}\par\medskip
 
-% Place the wide table near the opening of Appendix F.
-\begin{table*}[!t]
-\caption{W4m fixed-window metrics (\%) on 497 held-out pairs per position, with ten seconds of observation per window.}
-\label{tab:window-baselines}
-\centering
-\footnotesize
-\setlength{\tabcolsep}{2.4pt}
-\begin{tabular}{@{}l*{3}{S[table-format=3.2] S[table-format=2.2] S[table-format=3.2]
-                       S[table-format=2.2] S[table-format=3.2]}@{}}
-\toprule
-& \multicolumn{5}{c}{Early [0, 10) s}
-& \multicolumn{5}{c}{Middle [30, 40) s}
-& \multicolumn{5}{c}{Late [50, 60) s} \\
-\cmidrule(lr){2-6}\cmidrule(lr){7-11}\cmidrule(l){12-16}
-Method & {Rec.} & {FPR} & {F1} & {BER} & {AUROC}
-       & {Rec.} & {FPR} & {F1} & {BER} & {AUROC}
-       & {Rec.} & {FPR} & {F1} & {BER} & {AUROC} \\
-\midrule
-TorClue-Global & 100.00 & 6.44 & 96.78 & 3.22 & 96.89 & 77.06 & 32.60 & 72.17 & 27.77 & 72.79 & 77.46 & 22.33 & 77.57 & 22.43 & 81.00 \\
-NestTor~\cite{zhou2026nesttor} & 100.00 & 0.00 & 100.00 & 0.00 & 100.00 & 1.01 & 0.60 & 34.30 & 49.80 & 50.20 & 0.40 & 0.80 & 33.60 & 50.20 & 49.80 \\
-ET-BERT~\cite{lin2022bert} & 82.49 & 75.45 & 49.26 & 46.48 & 50.22 & 87.32 & 78.87 & 48.59 & 45.77 & 48.86 & 81.49 & 81.69 & 44.35 & 50.10 & 44.65 \\
-YaTC~\cite{zhao2023yet} & 77.87 & 43.66 & 66.72 & 32.90 & 76.10 & 92.96 & 26.76 & 82.93 & 16.90 & 91.16 & 93.56 & 24.35 & 84.48 & 15.39 & 90.81 \\
-TrafficFormer~\cite{zhou2025trafficformer} & 73.24 & 67.00 & 51.14 & 46.88 & 51.65 & 55.94 & 69.82 & 42.10 & 56.94 & 33.28 & 54.12 & 73.64 & 39.07 & 59.76 & 31.15 \\
-NetMamba~\cite{wang2024netmamba} & 78.27 & 43.26 & 67.12 & 32.49 & 75.69 & 95.37 & 32.19 & 81.23 & 18.41 & 81.01 & 97.59 & 28.77 & 84.13 & 15.59 & 83.73 \\
-TFE-GNN~\cite{zhang2023tfegnn} & 98.59 & 0.60 & 98.99 & 1.01 & 99.83 & 14.49 & 1.81 & 47.07 & 43.66 & 90.51 & 14.08 & 2.01 & 46.65 & 43.96 & 87.25 \\
-LightGBM~\cite{ke2017lightgbm} & 100.00 & 0.00 & 100.00 & 0.00 & 100.00 & 0.20 & 0.00 & 33.56 & 49.90 & 50.10 & 0.00 & 0.00 & 33.33 & 50.00 & 50.00 \\
-\bottomrule
-\end{tabular}
-\par\smallskip
-\footnotesize Rec.\ is ToP recall. F1 is macro-averaged across both classes.
-\end{table*}
-
 \section{ET-BERT Pooled Readout}
 \label{app:etbert}
 
-At two seconds, the pooled logistic regression scores yield AUROC 0.499 on source calibration sets and 0.506 on target holdouts. The 1\% source FPR cap selects the upper tail of closely overlapping scores. At the default threshold, target recall is 90.95\% with 79.68\% FPR. Calibration at the strict cap yields 0.20\% recall and 1.41\% FPR on the same visits. Six of 315 fits reach 1,000 iterations, all with W1 as source. These are test-indexed source folds 2 at 3 and 4~s, 3 at 1.5, 2, and 3~s, and 4 at 3~s. The W4m site-holdout fits all stop below the iteration limit.
+At two seconds, the pooled logistic regression scores yield AUROC 0.499 on source calibration sets and 0.506 on target holdouts. An FPR limit of 1\% on the source data selects the upper tail of closely overlapping scores. At the default threshold, target recall is 90.95\% with 79.68\% FPR. Calibration at the strict limit yields 0.20\% recall and 1.41\% FPR on the same visits. Six of 315 fits reach 1,000 iterations, all with W1 as source. By test fold index, these are fold 2 at 3 and 4~s, fold 3 at 1.5, 2, and 3~s, and fold 4 at 3~s. The fits for the W4m site holdout all stop below the iteration limit.
 
 
-\section{Fixed Ten-Second Window Comparison}
+\section{Comparison over Fixed Windows of 10~s}
 \label{app:fixed-windows}
 
-Table~\ref{tab:window-baselines} gives the rates for Fig.~\ref{fig:window-baselines}. Window identities and folds match across methods. TorClue-Global uses $z_G\ge3$ at all three positions, and the external thresholds are those selected on the early source folds. Every method decides on every window.
+Table~\ref{tab:window-baselines} gives the overall comparison. The number of windows, window identities, and site folds match across methods, and all methods decide on every window. Figure~\ref{fig:late-carrier-ber} shows how late errors vary by carrier.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{../figures-drawing/torclue-window-comparison.pdf}
+\caption{BER by carrier in the late 10~s windows of the comparison in Table~\ref{tab:window-baselines}. The lowest BER for each carrier is labeled. VMess and VLESS refer to the TLS variants, and REALITY denotes VLESS+REALITY.}
+\label{fig:late-carrier-ber}
+\end{figure}
 
 \paragraph{ECHO with its original decision schedule}
 ECHO uses the same 994 windows per position and matching byte, event, and connection counts. Its histograms reset time at each window origin and retain the five-second source bin boundaries and SYN-trained heads. With confidence cut 0.95 and terminal cut near 0.5, BER is 0.80\%, 49.90\%, and 50.00\% from early to late. Using the terminal score alone gives 0.00\%, 49.90\%, and 50.00\% BER and AUROC of 1.000, 0.920, and 0.920.
@@ -246,12 +222,19 @@ In the origin comparison underlying Fig.~\ref{fig:alignment}, application alignm
 \section{Local Ordering and the Composition of Evidence}
 \label{app:local-order}
 
-Of 497 W4m pairs, 237 confirm two units within five seconds at both origins in every view. The outer paired effect moves from $-0.907$ (95\% CI $[-0.972,-0.827]$) to $+0.996$ (95\% CI $[0.986,1.000]$). Table~\ref{tab:local-carriers} reports each carrier.
+Of 497 W4m pairs, 237 confirm two units within five seconds at both origins in every view. The outer paired effect moves from $-0.907$ (95\% CI $[-0.972,-0.827]$) to $+0.996$ (95\% CI $[0.986,1.000]$). Figure~\ref{fig:joint-local-states} shows the joint distributions, and Table~\ref{tab:local-carriers} reports each carrier.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{../figures-drawing/torclue-joint-local-states.pdf}
+\caption{Joint frequencies of the minimum and maximum local bins at the outer interface of the client on the 237 matched W4m pairs in Fig.~\ref{fig:states}. All class and origin combinations use the same scale. Outlines mark a zero minimum. Gray cells mark combinations in which the minimum would exceed the maximum.}
+\label{fig:joint-local-states}
+\end{figure*}
 
 \par\medskip\noindent
 \begin{minipage}{\columnwidth}
 \centering
-\captionof{table}{Client-outer paired effects and site-clustered 95\% intervals by carrier. Counts give supported pairs over all pairs.}
+\captionof{table}{Paired effects at the outer interface of the client by carrier, with 95\% intervals from resampling sites. Counts give supported pairs over all pairs.}
 \label{tab:local-carriers}
 \footnotesize
 \setlength{\tabcolsep}{2.4pt}
@@ -272,7 +255,7 @@ REALITY & 37/100 & $-0.865\,[-0.973, -0.757]$ & $+1.000\,[+1.000, +1.000]$ \\
 Before the proxy, TorClue-Global gives 14.14\% and 4.24\% BER at the SYN and application origins. In the outer SYN windows, the median ToP log odds are $-1.07$ for the pooled units, $+0.06$ for the remaining events on the selected connection, and $-0.13$ for events on other connections and for the full prefix (Fig.~\ref{fig:local-composition}(c)). Every selected outer ToP minimum in these SYN windows confirms before logged bootstrap completion. Some of these unit intervals overlap logged circuit activity. The timing places the events in the startup period, with individual Tor messages unresolved.
 
 \paragraph{Residual information in local bins}
-On the five-second W4m support, the unordered bins give out-of-fold $R^2$ of 0.658 and 0.540 for log absolute mean uplink and downlink length, 0.474 for the log event count in the units, and 0.734 for the log number of connections visible at confirmation.
+On the W4m visits with two units available within five seconds, predictions from the unordered bins on held-out folds give $R^2$ of 0.658 and 0.540 for log absolute mean uplink and downlink length, 0.474 for the log event count in the units, and 0.734 for the log number of connections visible at confirmation.
 
 \section{W1 Recording Endpoints}
 \label{app:w1-termination}
