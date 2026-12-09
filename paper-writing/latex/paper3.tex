@@ -30,7 +30,7 @@
 \maketitle
 
 \begin{abstract}
-An encrypted proxy can carry ordinary web requests and connections to Tor over the same client-facing path. Identifying Tor-over-Proxy (ToP) from a short observation depends on how traffic events are organized and when they are observed. We propose TorClue, a multi-granularity behavioral modeling framework for Tor-over-Proxy identification. TorClue applies the same quantized directional mean-length relation to a visit prefix and to two confirmed local exchanges. Local evidence can trigger an early ToP decision, and the global branch evaluates the prefix at a deadline. We evaluate TorClue on 3,987 visits across three workloads. In the repeated-request workload, the five-second global branch retains less than 2\% balanced error after alignment to application start. Among 237 pairs observed at both origins, the local minimum reverses its class ordering, with AUROC changing from 0.046 to 0.998 when higher bins always favor ToP. At two seconds, the joint rule adds 15.69 percentage points of recall over the global rule and 3.02 points of false positives. It advances shared correct ToP decisions by a median 0.64~s. ECHO and NestTor achieve higher recall than the confirmation variant at a strict source operating point. The joint rule uses 872~B of median behavioral state and takes 0.156~ms median processing time from endpoint-resolved frames. The results connect the stability of a representation, the direction of its class evidence, and the cost of acting on it.
+An encrypted proxy can relay ordinary web requests or carry connections to Tor. An observer of the outer traffic must infer what the proxy carries from the behavior visible so far. Pooling payload events can hide the directional asymmetry of a single exchange, and moving the observation start can reverse which class exhibits that asymmetry. We introduce TorClue, which quantizes the uplink share of the two directional mean lengths across a visit prefix and within two confirmed exchanges. The local rule can identify Tor-over-Proxy (ToP) before the global deadline. We evaluate TorClue on 3,987 visits across three workloads. In repeated-request visits, the five-second global readout has below 2\% balanced error from either the outer SYN or the logged application start. On 237 pairs with two exchanges confirmed at both origins, local class ordering reverses after offline alignment to application start. At two seconds from the SYN, joint decisions raise recall by 15.69 percentage points and the false-positive rate by 3.02 points over the global rule. ECHO and NestTor achieve higher recall than TorClue-Confirm at the 1\% source false-positive cap. TorClue's fixed rules use a median of 872~B of behavioral state and let us quantify when acting on a completed exchange helps and what errors it introduces.
 \end{abstract}
 
 \begin{IEEEkeywords}
@@ -48,7 +48,8 @@ Tor-over-Proxy, encrypted traffic classification, early identification, behavior
 \input{paper3-conclusion}
 \input{paper3-appendix}
 
-\IEEEtriggeratref{25}
+% Balance the two reference columns on the last page.
+\IEEEtriggeratref{20}
 \bibliographystyle{IEEEtran}
 \bibliography{reference}
 \end{document}

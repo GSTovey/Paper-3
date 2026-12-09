@@ -122,7 +122,7 @@ def changes():
     figure.subplots_adjust(left=.082, right=.985, bottom=.215, top=.74, wspace=.35)
     for cohort, marker, line, label in (
         ("late-all", "o", "-", "All late visits"),
-        ("late-constant-connections", "D", "--", "Fixed count"),
+        ("late-constant-connections", "D", "--", "Fixed identities"),
     ):
         measurements = []
         for budget in (5000, 10000):
@@ -213,8 +213,8 @@ def binned_states():
     bins = np.arange(8)
     valid = np.tri(8, dtype=bool)
     norm = Normalize(vmin=0, vmax=100)
-    panels = (("E", "top", "ToP · SYN"), ("E", "pure", "Pure · SYN"),
-              ("AP0", "top", "ToP · App. start"), ("AP0", "pure", "Pure · App. start"))
+    panels = (("E", "top", "ToP · SYN"), ("E", "pure", "Pure Proxy · SYN"),
+              ("AP0", "top", "ToP · App. start"), ("AP0", "pure", "Pure Proxy · App. start"))
     for axis, tag, (anchor, label, title) in zip(axes, "abcd", panels):
         group = [row for row in data if row["scope"] == "same_true_pairs_both_origins"
                  and row["view"] == "client_outer" and row["alignment"] == anchor
@@ -264,9 +264,10 @@ def binned_states():
         axis.errorbar(locations + offset, center, (center - low, high - center),
                       fmt=marker, color=color, ms=3.6, lw=.9, capsize=1.8, label=label)
     axis.axhline(0, color=MUTED, lw=.55, linestyle=":")
-    axis.set(xlim=(-.4, 3.4), ylim=(-1.16, 1.16), yticks=(-1, 0, 1), ylabel=r"Paired $\delta$",
+    axis.set(xlim=(-.4, 3.4), ylim=(-1.16, 1.16), yticks=(-1, 0, 1),
+             yticklabels=("−1", "0", "+1"), ylabel=r"Paired $\delta$",
              xticks=locations, xticklabels=("Before proxy", "Client outer", "Proxy ingress", "Proxy egress"))
-    panel_tag(axis, "e", "Paired ordering by observation point", y=1.14)
+    panel_tag(axis, "e", "Positive effect means a higher ToP minimum", y=1.14)
     axis.legend(loc="upper right", bbox_to_anchor=(1, 1.44), ncol=2, handlelength=1.4)
     return figure
 
@@ -343,7 +344,7 @@ def decision_budgets():
         else:
             finite_percent_axes(axis, 105, (0, 25, 50, 75, 100), label)
         panel_tag(axis, tag, y=1.048)
-    figure.supxlabel("Observation time (s)", x=.53, y=.04, fontsize=8.5)
+    figure.supxlabel("Observation budget (s)", x=.53, y=.04, fontsize=8.5)
     method_legend(figure, methods, top=.993)
     return figure
 

@@ -50,17 +50,26 @@ def pipeline():
     for x, displacement in ((.30, .08), (.46, -.12), (.64, .12), (.83, -.07),
                             (1.02, -.08), (1.19, .15), (1.35, -.10)):
         axis.plot((x, x), (.98, .98 + displacement), color=MUTED, lw=1.35)
-    label(axis, .17, .66, "Quantized directional relation")
+    label(axis, .17, .66, "Shared directional statistic")
     label(axis, .17, .42, r"$z(S)=Q(p(S))$", size=10.4)
 
     box(axis, (1.98, .96, 2.25, .65), "#eef5f4", global_color)
     box(axis, (1.98, .16, 2.25, .65), "#f9f2e9", local_color)
     label(axis, 2.10, 1.47, "TorClue-Global", size=10, color=global_color, bold=True)
-    label(axis, 2.10, 1.27, r"All outer events in $[0,T)$")
-    label(axis, 2.10, 1.08, r"At $T$, read $G_T$ from $z_G(T)$")
+    label(axis, 2.10, 1.28, r"Entire visit prefix $[0,T)$")
+    axis.add_patch(Rectangle((2.10, 1.04), 1.70, .08, fc=global_color, ec="none", alpha=.24))
+    axis.vlines((2.10, 3.80), 1.015, 1.145, color=global_color, lw=.7)
+    label(axis, 3.90, 1.08, r"$T$", color=global_color)
     label(axis, 2.10, .67, "TorClue-Local", size=10, color=local_color, bold=True)
-    label(axis, 2.10, .47, r"Confirmed exchanges $U_1,U_2$")
-    label(axis, 2.10, .28, r"At $\tau_L$, read $z_L=\min\{z(U_1),z(U_2)\}$")
+    label(axis, 2.10, .48, "Minimum bin on one connection")
+    axis.hlines(.28, 2.10, 2.35, color=local_color, lw=.65)
+    for start, end, unit in ((2.35, 2.90, r"$U_1$"), (2.90, 3.45, r"$U_2$")):
+        axis.add_patch(Rectangle((start, .21), end - start, .14,
+                                 fc="#f0e0cc", ec=local_color, lw=.55))
+        axis.text((start + end) / 2, .28, unit, ha="center", va="center",
+                  color=local_color, fontsize=8)
+        axis.plot(end, .28, marker="D", ms=2.8, color=local_color, zorder=4)
+    label(axis, 3.53, .28, r"$\tau_L$", size=8, color=local_color)
 
     axis.plot((1.675, 1.81, 1.81), (.88, .88, 1.27), color=MUTED, lw=.85)
     axis.plot((1.81, 1.81), (.88, .48), color=MUTED, lw=.85)
@@ -71,10 +80,10 @@ def pipeline():
 
     box(axis, (4.55, .16, 2.55, 1.45), "#f5f7f9", joint_color)
     label(axis, 4.68, 1.47, "TorClue", size=10, color=joint_color, bold=True)
-    label(axis, 4.68, 1.24, r"Timed decision: $G_T$ or unresolved")
+    label(axis, 4.68, 1.24, r"At $T$, return $G_T$ or stay unresolved")
     arrow(axis, (4.72, .80), (4.72, 1.10))
     label(axis, 4.83, .96, "No early exit", size=8, color=MUTED)
-    label(axis, 4.68, .67, r"Early ToP at $\tau_L$ if $z_L=0$")
+    label(axis, 4.68, .67, r"Early ToP at $\tau_L$ if $z_L=0$ by $T$")
     label(axis, 4.68, .39, r"TorClue-Confirm also requires $G^*(\tau_L)=1$",
           color=confirmation, size=8.2)
     return figure
@@ -101,8 +110,12 @@ def construction():
         axis.axhline(0, color=GRID, lw=.8, zorder=0)
         axis.axvline(2, color=MUTED, lw=.72, ls=":", zorder=1)
         for t, signed_payload, selected in visit["events"]:
-            axis.vlines(t / time_scale, 0, signed_payload, color=color if selected else "#6f7880",
-                        lw=.94 if selected else .79, zorder=3 if selected else 2)
+            if selected:
+                axis.vlines(t / time_scale, 0, signed_payload, color=color, lw=.94, zorder=3)
+            else:
+                axis.vlines(t / time_scale, 0, signed_payload, color=MUTED, lw=1.22, zorder=2)
+                axis.plot(t / time_scale, signed_payload, marker="o", ms=2.25, mfc="white",
+                          mec=MUTED, mew=.68, ls="none", zorder=4)
         axis.set(xlim=(0, 2.015), ylim=(-1530, 1540), yticks=(-1000, 0, 1000))
         panel_tag(axis, tag, title, y=1.045)
         u1, u2 = visit["unit_bins"]

@@ -1,32 +1,32 @@
 \section{Introduction}
 \label{sec:introduction}
 
-An encrypted proxy can forward a browser's web requests or carry its connections to Tor over the same client-facing path (Fig.~\ref{fig:motivation}a). To identify Tor-over-Proxy (ToP) during a visit, an observer must infer what the proxy carries from the encrypted traffic seen so far, which can span several outer connections.
+An encrypted proxy can relay a browser's web requests or carry its connections to Tor over the same client-facing path (Fig.~\ref{fig:motivation}(a)). The outer ciphertext hides the inner protocol. Given the proxy endpoint and the connections assigned to a visit, an observer can measure their behavior as traffic arrives. Which observations distinguish a visit carrying Tor (Tor-over-Proxy, or ToP) from a Pure Proxy visit, and how soon can they support a decision?
 
-NestTor detects ToP from patterns in complete outer TCP flows and reports lower performance on fixed-packet prefixes~\cite{zhou2026nesttor}. Holmes shows that short Tor traces can support early website identification~\cite{deng2024robust}. The utility of a traffic feature also depends on the conditions in which it is measured. Changes in browser and proxy software can shift website fingerprints, and dynamic network conditions can alter the features a classifier learns~\cite{li2026learning,qing2025training}.
+NestTor learns stage and burst patterns on complete outer TCP flows and reports lower performance with fixed-packet prefixes~\cite{zhou2026nesttor}. Holmes identifies websites from early Tor page loads~\cite{deng2024robust}. Proxy configuration and other network conditions can also change the patterns a classifier learns, motivating training across settings~\cite{li2026learning,qing2025training}. For ToP, the part of the visit that a short trace captures determines which cues are visible.
 
-Even a simple traffic cue can change direction across workloads. ToP rarely opens more payload-bearing connections than Pure Proxy when matched visits retrieve a page and its resources. With repeated requests to a single target, the ordering reverses (Fig.~\ref{fig:motivation}b). More observation can also weaken a cue. Extending the window on the same late visits from five to ten seconds sharply raises the error of a classifier based on absolute payload lengths.
+When matched visits load a page and its resources, ToP usually uses fewer payload-bearing connections than Pure Proxy. For repeated requests to one target, the ordering reverses (Fig.~\ref{fig:motivation}(b)). Even on the same visits, extending a late window from five to ten seconds raises the error of a classifier based on absolute payload lengths. In the former case the workload changes how connections are used. In the latter, newly observed events change the lengths seen on connections already visible.
 
 \begin{figure}[t]
 \centering
 \includegraphics[width=\columnwidth]{../figures-drawing/torclue-motivation.pdf}
-\caption{(a) Outer observation path for Pure Proxy and Tor-over-Proxy. (b) ToP connection-count win rates over 42 equally weighted region--carrier--domain blocks. Ties count as half. Whiskers show 95\% intervals.}
+\caption{(a) Pure Proxy and ToP share the client-to-proxy observation path. (b) Paired ToP connection-count win rates over 42 equally weighted region--carrier--domain blocks. Ties count as half. Whiskers show 95\% intervals.}
 \label{fig:motivation}
 \end{figure}
 
-The discriminative value of encrypted traffic depends on how behavioral information is organized and when it is observed. Pooling the same events or keeping their exchanges separate can produce very different classification errors. This suggests that evidence can be strong at one granularity and weak at another. Its direction can also change with the observation origin. The local minimum is typically lower for ToP near startup and higher at application start, while the global relationship remains informative at both origins.
+Grouping payload events by exchange can preserve a directional asymmetry that pooling the same events obscures. In matched repeated-request visits, a low local uplink-to-downlink mean-length ratio favors ToP near the outer SYN. Offline alignment to logged application start keeps the classes separated and reverses their order at the client outer interface. Before the proxy, the local ordering keeps its direction. At both early origins, the outer whole-prefix statistic remains informative. These different responses motivate keeping both granularities.
 
-We propose TorClue, a multi-granularity framework for identifying ToP. It encodes the relative mean payload lengths in the two directions over the observed prefix and within two confirmed exchanges on one outer connection. The global branch evaluates the prefix at the deadline, and the local branch can issue an early ToP decision when the exchanges are confirmed. The decision rules use the quantized directional relationships.
+We propose TorClue, which represents the visit prefix and two confirmed exchanges on one outer connection with the same relative mean-length statistic. Starting from the outer TCP SYN, it accumulates evidence across connections and tracks the stronger local imbalance. The local rule can trigger a ToP decision at the second confirmation. The remaining visits use the global readout at a fixed deadline.
 
 We make three contributions.
 
 \begin{itemize}
-  \item \textbf{Conditional Discriminative Behavior.}\\
-  We show that workload and observation origin can reverse the class ordering of connection and exchange statistics. Paired controls trace when these relationships persist across observation points.
-  \item \textbf{Multi-Granularity Behavioral Modeling.}\\
-  We use one directional statistic to represent a visit prefix and its first two confirmed local exchanges. Same-event controls explain how pooling dilutes local asymmetry.
-  \item \textbf{Evidence-Aware Identification.}\\
-  We combine local decisions with a global deadline and quantify their gains in recall and decision time, the false-positive cost, and the state required by fixed-rule inference.
+  \item \textbf{Condition-dependent traffic evidence.}
+  We show how workload and window placement change the discriminative value of connection counts and payload lengths. Matched measurements along the proxy path locate where moving the observation origin reverses the class ordering of local exchanges.
+  \item \textbf{Multi-granularity behavioral representation.}
+  We represent the visit prefix and confirmed exchanges with the same bidirectional mean-length statistic. Holding the events fixed isolates the effect of grouping, and decomposing the full prefix shows how other events can mask a marked local imbalance.
+  \item \textbf{Timed identification using confirmed exchanges.}
+  We combine an exchange-triggered early decision with a fixed deadline. We quantify which decisions this rule adds or advances, the resulting false positives, and the cost of maintaining the two summaries.
 \end{itemize}
 
-The rest of the paper presents the background in Section~\ref{sec:background}, TorClue in Section~\ref{sec:method}, and the evaluation protocol and results in Sections~\ref{sec:setup} and~\ref{sec:evaluation}. Sections~\ref{sec:discussion} and~\ref{sec:conclusion} discuss the findings and conclude.
+Section~\ref{sec:background} situates the task, Section~\ref{sec:method} develops TorClue, and Sections~\ref{sec:setup} and~\ref{sec:evaluation} present the evaluation. Sections~\ref{sec:discussion} and~\ref{sec:conclusion} discuss the implications.
