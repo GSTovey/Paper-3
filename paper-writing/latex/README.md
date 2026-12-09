@@ -18,7 +18,7 @@ python3 ../figures-drawing/paper3_plot_manuscript_evidence.py
 python3 ../hand-drawn/torclue_evidence_figures.py
 ```
 
-The shared [plot style](../figures-drawing/torclue_plot_style.py) defines the final-size canvases, Times-compatible typography, class and method colors, markers, and embedded PDF fonts. The [analysis figures](../figures-drawing/) and [method figures](../hand-drawn/) are kept with their renderers.
+The shared [plot style](../figures-drawing/torclue_plot_style.py) defines the final-size canvases, Times-compatible typography, class and method colors, markers, and embedded PDF fonts. Both renderers accept `--check-layout` to check text overlaps and canvas bounds. The [analysis figures](../figures-drawing/) and [method figures](../hand-drawn/) are kept with their renderers. The [figure redesign record](../../docs/summaries/2026-12-09-torclue-figure-redesign.md) maps each redesigned figure to the original paper figures inspected for it.
 
 ## Data behind the figures
 

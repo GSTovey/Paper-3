@@ -1,5 +1,7 @@
 """Final-size IEEEtran styles for TorClue manuscript figures."""
 
+from collections import defaultdict
+
 import matplotlib as mpl
 from matplotlib.colors import LinearSegmentedColormap
 from matplotlib.lines import Line2D
@@ -12,7 +14,7 @@ GRID = "#dce0e2"
 TOP = "#356795"
 PURE = "#ac6736"
 
-# Display names, color, line style, and marker. The data files retain their run IDs.
+# The motivation and framework figures use their original palette.
 METHODS = {
     "TorClue-basic": ("TorClue", "#2b5d88", "-", "o"),
     "R1b-frozen": ("TorClue-Global", "#397a7d", (0, (5, 2)), "^"),
@@ -30,6 +32,24 @@ METHODS = {
     "F3": ("Length Statistics", "#6c7075", ":", "D"),
 }
 
+RESULT_COLORS = {
+    "TorClue-basic": "#245b91",
+    "R1b-frozen": "#157d76",
+    "two-units-minimum": "#9d6415",
+    "TorClue-confirmed": "#754b90",
+    "ECHO-dist-LR": "#b64e3e",
+    "NestTor-PAST-HGB": "#517238",
+    "F3": "#636a72",
+}
+RESULT_METHODS = {
+    method: (name, RESULT_COLORS.get(method, color), line, marker)
+    for method, (name, color, line, marker) in METHODS.items()
+}
+CLASS_COLORS = {"top": "#3e71a4", "pure": "#a94f64"}
+ORIGIN_COLORS = {"E": "#416b8d", "AP0": "#965a32"}
+OTHER_CONNECTION = "#616b75"
+OPEN_METHODS = {"R1b-frozen", "ECHO-dist-LR"}
+
 FREQUENCY = LinearSegmentedColormap.from_list(
     "frequency", ["#fbfdfd", "#91b6c8", "#22496d"], N=256,
 )
@@ -41,7 +61,7 @@ ERROR = LinearSegmentedColormap.from_list(
 )
 
 
-def configure():
+def configure(*, results=False):
     mpl.rcParams.update({
         "font.family": "serif",
         "font.serif": ["Times New Roman", "Times", "STIXGeneral"],
@@ -71,6 +91,13 @@ def configure():
         "savefig.dpi": 300,
         "savefig.pad_inches": 0.02,
     })
+    if results:
+        mpl.rcParams.update({
+            "axes.linewidth": .68,
+            "axes.labelsize": 9,
+            "legend.fontsize": 8.2,
+            "lines.linewidth": 1.25,
+        })
 
 
 def panel_tag(axis, letter, context="", *, y=1.028):
@@ -84,18 +111,19 @@ def grid(axis, direction="y"):
 
 
 def method_marks(method):
-    _, color, line, marker = METHODS[method]
+    _, color, line, marker = RESULT_METHODS[method]
     return {
         "color": color, "linestyle": line, "marker": marker,
-        "linewidth": 1.55 if method == "TorClue-basic" else 1.1,
-        "markersize": 3.8, "markerfacecolor": color,
-        "markeredgewidth": 0.65,
+        "linewidth": 1.68 if method == "TorClue-basic" else 1.22,
+        "markersize": 4, "markerfacecolor": "none" if method in OPEN_METHODS else color,
+        "markeredgewidth": .83,
     }
 
 
-def method_legend(figure, methods, *, top=1, columns=None, center=0.53):
+def method_legend(figure, methods, *, top=1, columns=None, center=0.53, lines=True):
     handles = [
-        Line2D([], [], label=METHODS[method][0], **method_marks(method))
+        Line2D([], [], label=RESULT_METHODS[method][0],
+               **(method_marks(method) if lines else method_marks(method) | {"linestyle": "none"}))
         for method in methods
     ]
     figure.legend(handles=handles, ncol=columns or len(handles), loc="upper center",
@@ -103,6 +131,64 @@ def method_legend(figure, methods, *, top=1, columns=None, center=0.53):
                   columnspacing=1.05, borderaxespad=0.16)
 
 
-def save(figure, path):
+def draw_exact_markers(axis, points):
+    """Draw every symbol at its measured coordinates, nesting marks at ties."""
+    by_position = defaultdict(list)
+    for method, series in points.items():
+        for x, y in series:
+            by_position[x, y].append(method)
+    for (x, y), methods in by_position.items():
+        for index, method in enumerate(methods):
+            style = method_marks(method) | {"linestyle": "none"}
+            if len(methods) > 1:
+                style.update(markersize=3.5 + 2.2 * (len(methods) - index - 1),
+                             markerfacecolor="none")
+            axis.plot(x, y, zorder=4 + index, **style)
+
+
+def layout_issues(figure):
+    """Check visible text and legends at the final figure size."""
+    figure.canvas.draw()
+    renderer = figure.canvas.get_renderer()
+    texts = list(figure.texts)
+    legends = list(figure.legends)
+    for axis in figure.axes:
+        if not axis.get_visible():
+            continue
+        texts.extend(axis.texts + [axis.title, axis._left_title, axis._right_title])
+        if axis.axison:
+            for dimension in (axis.xaxis, axis.yaxis):
+                if dimension.get_visible():
+                    texts.extend(dimension.get_ticklabels())
+                    texts.extend((dimension.label, dimension.get_offset_text()))
+        if axis.get_legend():
+            legends.append(axis.get_legend())
+    for legend in legends:
+        texts.extend(legend.get_texts())
+
+    bounds = figure.bbox
+    tolerance = figure.dpi / 72
+    items = [
+        (artist.get_text(), artist.get_window_extent(renderer))
+        for artist in dict.fromkeys(texts) if artist.get_visible() and artist.get_text().strip()
+    ]
+    issues = []
+    for label, box in items + [("legend", legend.get_window_extent(renderer)) for legend in legends]:
+        if (box.x0 < bounds.x0 - tolerance or box.x1 > bounds.x1 + tolerance
+                or box.y0 < bounds.y0 - tolerance or box.y1 > bounds.y1 + tolerance):
+            issues.append(f"outside canvas: {label}")
+    for index, (label, box) in enumerate(items):
+        for other, neighbor in items[index + 1:]:
+            width = min(box.x1, neighbor.x1) - max(box.x0, neighbor.x0)
+            height = min(box.y1, neighbor.y1) - max(box.y0, neighbor.y0)
+            if width > tolerance and height > tolerance:
+                issues.append(f"overlap: {label} / {other}")
+    return issues
+
+
+def save(figure, path, *, check_layout=False):
     # Geometry is laid out at the inclusion size. Keep the canvas width fixed.
+    if check_layout:
+        for issue in layout_issues(figure):
+            print(f"{path.name}: {issue}")
     figure.savefig(path, bbox_inches=None, metadata={"Creator": "TorClue figure scripts"})

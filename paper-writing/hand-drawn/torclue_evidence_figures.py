@@ -8,6 +8,7 @@ import sys
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from matplotlib.lines import Line2D
 from matplotlib.patches import FancyArrowPatch, Rectangle
 
 HERE = Path(__file__).resolve().parent
@@ -15,7 +16,8 @@ PLOTS = HERE.parent / "figures-drawing"
 sys.path.insert(0, str(PLOTS))
 
 from torclue_plot_style import (
-    COLUMN, TEXT, GRID, INK, METHODS, MUTED, PURE, TOP, configure, panel_tag, save,
+    COLUMN, TEXT, CLASS_COLORS, GRID, INK, METHODS, MUTED, OTHER_CONNECTION,
+    configure, panel_tag, save,
 )
 
 
@@ -89,53 +91,83 @@ def pipeline():
     return figure
 
 
+def payload_stems(axis, visit):
+    color = CLASS_COLORS[visit["label"]]
+    for selected, tint in ((False, OTHER_CONNECTION), (True, color)):
+        events = [(time / 1_000_000_000, length) for time, length, locked in visit["events"]
+                  if bool(locked) == selected]
+        if events:
+            times, lengths = zip(*events)
+            axis.vlines(times, 0, lengths, color=tint, lw=.94 if selected else 1.02,
+                        zorder=3 if selected else 2)
+            if not selected:
+                axis.plot(times, lengths, marker="o", ms=2.35, mfc="white", mec=tint,
+                          ls="none", mew=.7, zorder=4)
+    axis.axhline(0, color=GRID, lw=.72, zorder=0)
+    axis.set(ylim=(-1525, 1525), yticks=(-1000, 0, 1000))
+
+
 def construction():
     example = json.loads((PLOTS / "torclue-matched-example.json").read_text(encoding="utf-8"))
-    figure, axes = plt.subplots(2, 1, figsize=(COLUMN, 2.77), sharex=True, sharey=True)
-    figure.subplots_adjust(left=.21, right=.961, top=.89, bottom=.19, hspace=.38)
     time_scale = 1_000_000_000
     assert example["budget_ns"] == 2 * time_scale
     assert [visit["label"] for visit in example["visits"]] == ["top", "pure"]
-    for axis, tag, color, title, visit in zip(
-        axes, "ab", (TOP, PURE), ("ToP", "Pure Proxy"), example["visits"],
+    figure = plt.figure(figsize=(COLUMN, 3.77))
+    upper = figure.add_axes((.178, .646, .797, .199))
+    lower = figure.add_axes((.178, .353, .797, .196), sharey=upper, sharex=upper)
+    detail = figure.add_axes((.178, .106, .797, .128), sharey=upper)
+    zoom_bounds = (.521, .541)
+    upper.axvspan(*zoom_bounds, color="#c9d4df", alpha=.6, zorder=.3)
+    for axis, tag, title, visit in zip(
+        (upper, lower), "ab", ("ToP", "Pure Proxy"), example["visits"],
     ):
-        units = zip(visit["unit_start_ns"], visit["confirmed_ns"])
-        for j, (start, end) in enumerate(units, 1):
+        color = CLASS_COLORS[visit["label"]]
+        for j, (start, end) in enumerate(zip(visit["unit_start_ns"], visit["confirmed_ns"]), 1):
             left, right = start / time_scale, end / time_scale
-            axis.axvspan(left, right, color=color, alpha=.10, zorder=0)
-            axis.axvline(right, color=color, lw=.65, ls="--", zorder=1)
-            axis.text((left + right) / 2, 1350, rf"$U_{j}$", ha="center", va="center",
-                      fontsize=8.3, color=color)
-            axis.plot(right, -1450, marker="D", color=color, ms=2.7, clip_on=True)
-        axis.axhline(0, color=GRID, lw=.8, zorder=0)
-        axis.axvline(2, color=MUTED, lw=.72, ls=":", zorder=1)
-        for t, signed_payload, selected in visit["events"]:
-            if selected:
-                axis.vlines(t / time_scale, 0, signed_payload, color=color, lw=.94, zorder=3)
-            else:
-                axis.vlines(t / time_scale, 0, signed_payload, color=MUTED, lw=1.22, zorder=2)
-                axis.plot(t / time_scale, signed_payload, marker="o", ms=2.25, mfc="white",
-                          mec=MUTED, mew=.68, ls="none", zorder=4)
-        axis.set(xlim=(0, 2.015), ylim=(-1530, 1540), yticks=(-1000, 0, 1000))
-        panel_tag(axis, tag, title, y=1.045)
+            axis.axvspan(left, right, color=color, alpha=.08, zorder=0)
+            axis.axvline(right, color=color, lw=.66, ls="--", zorder=1)
+            axis.text((left + right) / 2, 1.05, rf"$U_{j}$", ha="center", va="bottom",
+                      transform=axis.get_xaxis_transform(), fontsize=8.2, color=color)
+            axis.plot(right, 1.096, transform=axis.get_xaxis_transform(), marker="D",
+                      color=color, ms=2.85, clip_on=False, ls="none")
+        axis.axvline(2, color=MUTED, lw=.62, ls=":", zorder=1)
+        payload_stems(axis, visit)
+        axis.set(xlim=(-.015, 2.04), xticks=(0, .5, 1, 1.5, 2))
+        panel_tag(axis, tag, title, y=1.24)
         u1, u2 = visit["unit_bins"]
-        axis.text(.998, 1.045, rf"$z_G={visit['global_bin']}$, $z(U_1),z(U_2)=({u1},{u2})$",
-                  transform=axis.transAxes, ha="right", va="bottom", fontsize=8)
-    axes[1].set(xticks=(0, .5, 1, 1.5, 2), xlabel="Time from SYN (s)")
-    figure.supylabel("New payload (B)", x=.023, y=.54, fontsize=8.5)
+        axis.text(.997, 1.24, rf"$z_G={visit['global_bin']}$, $z(U_1),z(U_2)=({u1},{u2})$",
+                  transform=axis.transAxes, ha="right", va="bottom", fontsize=8.1)
+    upper.tick_params(labelbottom=False)
+    visit = example["visits"][0]
+    detail.axvspan(visit["unit_start_ns"][0] / time_scale, zoom_bounds[1],
+                   color=CLASS_COLORS["top"], alpha=.08, zorder=0)
+    payload_stems(detail, visit)
+    detail.set(xlim=zoom_bounds, xticks=(.522, .528, .534, .540))
+    detail.set_xticklabels(("0.522", "0.528", "0.534", "0.540"))
+    panel_tag(detail, "c", "ToP detail", y=1.075)
+    figure.supylabel("New payload (B)", x=.013, y=.534, fontsize=9)
+    figure.supxlabel("Time from SYN (s)", x=.585, y=.021, fontsize=9)
+    handles = [
+        Line2D([], [], color=INK, lw=1.05, label="Selected connection"),
+        Line2D([], [], color=OTHER_CONNECTION, marker="o", mfc="white", ms=3, lw=1,
+               label="Other connection"),
+    ]
+    figure.legend(handles=handles, loc="upper center", bbox_to_anchor=(.56, .995),
+                  ncol=2, handlelength=1.25, columnspacing=.75)
     return figure
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output-dir", type=Path, default=HERE)
+    parser.add_argument("--check-layout", action="store_true")
     args = parser.parse_args()
     args.output_dir.mkdir(parents=True, exist_ok=True)
-    configure()
     for make, filename in ((pipeline, "torclue-pipeline.pdf"),
                            (construction, "torclue-evidence-construction.pdf")):
+        configure(results=make is construction)
         figure = make()
-        save(figure, args.output_dir / filename)
+        save(figure, args.output_dir / filename, check_layout=args.check_layout and make is construction)
         plt.close(figure)
 
 

@@ -108,7 +108,7 @@ On held-out Shadowsocks at the 1\% source cap, TorClue-Confirm and NestTor give 
 \begin{minipage}{\columnwidth}
 \centering
 \includegraphics[width=\columnwidth]{../figures-drawing/torclue-cumulative-decisions.pdf}
-\captionof{figure}{Cumulative correct ToP decisions within a single 2~s W4m replay, out of 497 ToP visits. Decisions made by the timer count at the deadline.}
+\captionof{figure}{Cumulative correct ToP decisions within a single 2~s W4m replay, out of 497 ToP visits. The dashed vertical line marks decisions made at the timer deadline. The inset separates the two close endpoints for TorClue-Global and TorClue-Confirm.}
 \label{fig:cumulative}
 \end{minipage}\par\medskip
 
@@ -198,15 +198,16 @@ ET-BERT & 346.105/645.512 & 346.255/645.765 & 2.8 \\
 \centering
 \footnotesize
 \setlength{\tabcolsep}{2.4pt}
-\begin{tabular}{@{}l*{3}{rrrrr}@{}}
+\begin{tabular}{@{}l*{3}{S[table-format=3.2] S[table-format=2.2] S[table-format=3.2]
+                       S[table-format=2.2] S[table-format=3.2]}@{}}
 \toprule
 & \multicolumn{5}{c}{Early [0, 10) s}
 & \multicolumn{5}{c}{Middle [30, 40) s}
 & \multicolumn{5}{c}{Late [50, 60) s} \\
 \cmidrule(lr){2-6}\cmidrule(lr){7-11}\cmidrule(l){12-16}
-Method & Rec. & FPR & F1 & BER & AUROC
-       & Rec. & FPR & F1 & BER & AUROC
-       & Rec. & FPR & F1 & BER & AUROC \\
+Method & {Rec.} & {FPR} & {F1} & {BER} & {AUROC}
+       & {Rec.} & {FPR} & {F1} & {BER} & {AUROC}
+       & {Rec.} & {FPR} & {F1} & {BER} & {AUROC} \\
 \midrule
 TorClue-Global & 100.00 & 6.44 & 96.78 & 3.22 & 96.89 & 77.06 & 32.60 & 72.17 & 27.77 & 72.79 & 77.46 & 22.33 & 77.57 & 22.43 & 81.00 \\
 NestTor~\cite{zhou2026nesttor} & 100.00 & 0.00 & 100.00 & 0.00 & 100.00 & 1.01 & 0.60 & 34.30 & 49.80 & 50.20 & 0.40 & 0.80 & 33.60 & 50.20 & 49.80 \\
@@ -287,9 +288,10 @@ The short-record fallback retains the timer decision for longer recordings and i
 \label{tab:w1-endpoint}
 \footnotesize
 \setlength{\tabcolsep}{2.6pt}
-\begin{tabular}{@{}lrrrrr@{}}
+\begin{tabular}{@{}l S[table-format=2.2] S[table-format=1.2] S[table-format=2.2]
+                    S[table-format=2.2] S[table-format=1.2]@{}}
 \toprule
-Readout clock & Rec. & FPR & Coverage & Pending & BER\\
+Readout clock & {Rec.} & {FPR} & {Coverage} & {Pending} & {BER}\\
 \midrule
 Five-second deadline & 98.97 & 0.16 & 70.97 & 28.56 & 0.58 \\
 Verified-close subset & 98.97 & 0.16 & 88.79 & 10.74 & 0.50 \\
