@@ -1,0 +1,11 @@
+carrier,condition,registered,common
+ss,pure,100,56
+ss,top,100,56
+trojan,pure,100,46
+trojan,top,100,46
+vless,pure,98,54
+vless,top,98,54
+vless-reality,pure,100,37
+vless-reality,top,100,37
+vmess,pure,99,44
+vmess,top,99,44

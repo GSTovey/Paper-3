@@ -1,0 +1,3 @@
+label,record_end_s,last_payload_s,last_frame_s,request_end_s,connections,both_fin,without_two_fins
+pure,4.038226864,1.995461,2.193714,2.038095024,2.0,2.0,0.0
+top,23.178723864,22.475927,22.518887,21.1747062,2.0,0.0,2.0

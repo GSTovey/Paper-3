@@ -101,8 +101,8 @@ def construction():
         axis.axhline(0, color=GRID, lw=.8, zorder=0)
         axis.axvline(2, color=MUTED, lw=.72, ls=":", zorder=1)
         for t, signed_payload, selected in visit["events"]:
-            axis.vlines(t / time_scale, 0, signed_payload, color=color if selected else "#9da5ab",
-                        lw=.87 if selected else .65, zorder=3 if selected else 2)
+            axis.vlines(t / time_scale, 0, signed_payload, color=color if selected else "#6f7880",
+                        lw=.94 if selected else .79, zorder=3 if selected else 2)
         axis.set(xlim=(0, 2.015), ylim=(-1530, 1540), yticks=(-1000, 0, 1000))
         panel_tag(axis, tag, title, y=1.045)
         u1, u2 = visit["unit_bins"]

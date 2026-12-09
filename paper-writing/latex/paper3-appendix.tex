@@ -186,3 +186,103 @@ ET-BERT & 346.105/645.512 & 346.255/645.765 & 2.8 \\
 \label{app:etbert}
 
 At two seconds, the pooled LR scores yield AUROC 0.499 for the source calibration sets and 0.506 for the target holdouts. The 1\% source FPR cap selects the upper tail of closely overlapping score distributions. The default thresholds give 90.95\% target recall at 79.68\% FPR, whereas the strict thresholds give 0.20\% recall at 1.41\% FPR on the same full denominators. Six of 315 archived LR fits reach 1,000 iterations, all with W1 as source. Those are test-indexed source folds 2 at 3 and 4~s, 3 at 1.5, 2, and 3~s, and 4 at 3~s. Every W4m site-holdout fit stays below the iteration limit.
+
+
+\section{Fixed Ten-Second Window Comparison}
+\label{app:fixed-windows}
+
+Table~\ref{tab:window-baselines} gives the complete metrics for the W4m comparison in Fig.~\ref{fig:window-baselines}. The window IDs and site folds match across methods. The external classifiers fit their window heads and select their threshold on early windows. TorClue-Global uses its fixed bin threshold, $z_G\ge3$, at all three positions. All methods have 100\% decision coverage in this comparison.
+
+\begin{table*}[!t]
+\caption{W4m fixed-window results (\%) on 497 held-out pairs per position. Each window spans ten seconds.}
+\label{tab:window-baselines}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2.4pt}
+\begin{tabular}{@{}l*{3}{rrrrr}@{}}
+\toprule
+& \multicolumn{5}{c}{Early [0, 10) s}
+& \multicolumn{5}{c}{Middle [30, 40) s}
+& \multicolumn{5}{c}{Late [50, 60) s} \\
+\cmidrule(lr){2-6}\cmidrule(lr){7-11}\cmidrule(l){12-16}
+Method & Rec. & FPR & F1 & BER & AUROC
+       & Rec. & FPR & F1 & BER & AUROC
+       & Rec. & FPR & F1 & BER & AUROC \\
+\midrule
+TorClue-Global & 100.00 & 6.44 & 96.78 & 3.22 & 96.89 & 77.06 & 32.60 & 72.17 & 27.77 & 72.79 & 77.46 & 22.33 & 77.57 & 22.43 & 81.00 \\
+NestTor~\cite{zhou2026nesttor} & 100.00 & 0.00 & 100.00 & 0.00 & 100.00 & 1.01 & 0.60 & 34.30 & 49.80 & 50.20 & 0.40 & 0.80 & 33.60 & 50.20 & 49.80 \\
+ET-BERT~\cite{lin2022bert} & 82.49 & 75.45 & 49.26 & 46.48 & 50.22 & 87.32 & 78.87 & 48.59 & 45.77 & 48.86 & 81.49 & 81.69 & 44.35 & 50.10 & 44.65 \\
+YaTC~\cite{zhao2023yet} & 77.87 & 43.66 & 66.72 & 32.90 & 76.10 & 92.96 & 26.76 & 82.93 & 16.90 & 91.16 & 93.56 & 24.35 & 84.48 & 15.39 & 90.81 \\
+TrafficFormer~\cite{zhou2025trafficformer} & 73.24 & 67.00 & 51.14 & 46.88 & 51.65 & 55.94 & 69.82 & 42.10 & 56.94 & 33.28 & 54.12 & 73.64 & 39.07 & 59.76 & 31.15 \\
+NetMamba~\cite{wang2024netmamba} & 78.27 & 43.26 & 67.12 & 32.49 & 75.69 & 95.37 & 32.19 & 81.23 & 18.41 & 81.01 & 97.59 & 28.77 & 84.13 & 15.59 & 83.73 \\
+TFE-GNN~\cite{zhang2023tfegnn} & 98.59 & 0.60 & 98.99 & 1.01 & 99.83 & 14.49 & 1.81 & 47.07 & 43.66 & 90.51 & 14.08 & 2.01 & 46.65 & 43.96 & 87.25 \\
+LightGBM~\cite{ke2017lightgbm} & 100.00 & 0.00 & 100.00 & 0.00 & 100.00 & 0.20 & 0.00 & 33.56 & 49.90 & 50.10 & 0.00 & 0.00 & 33.33 & 50.00 & 50.00 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\footnotesize Rec.\ is ToP recall. F1 is macro-averaged across both classes.
+\end{table*}
+
+\paragraph{ECHO with its original decision schedule}
+The archived ECHO replay uses the same 994 window identities and matches the directional byte and event counts and the connection counts at all three positions. Histograms use time relative to each window origin. The edges come from five-second early source prefixes and the learned heads use the original SYN-anchored source folds. The confidence cut is 0.95 and the terminal cut is approximately 0.5. With exits enabled, BER is 0.80\%, 49.90\%, and 50.00\%. Reading only the ten-second terminal score at the original cut gives 0.00\%, 49.90\%, and 50.00\% BER. Terminal AUROC is 1.000, 0.920, and 0.920. This comparison retains ECHO's time-specific policies and calibration.
+
+\paragraph{Packet-profile control for YaTC and NetMamba}
+Across all three positions, 982 visits keep their connection count and 402 keep the sorted number of visible packets contributing to the five-packet inputs of each flow. The latter subset contains only four ToP visits. Its scores characterize a narrow part of the cohort, so the main comparison uses the full windows and presents the packet-profile shift alongside the observed performance.
+
+\section{Local Ordering by Carrier}
+\label{app:local-order}
+
+The support includes pairs that yield two units at both origins in each of the four views. Table~\ref{tab:local-carriers} gives the client-outer paired ordering effects and site-clustered intervals. Figure~\ref{fig:local-composition} compares the directional mean lengths of the minimum units and the effect of adding the remaining prefix events.
+
+\par\medskip\noindent
+\begin{minipage}{\columnwidth}
+\centering
+\captionof{table}{Local ordering effects $\delta$ and 95\% site-cluster intervals by carrier. The Pairs column gives common support over the registered pairs.}
+\label{tab:local-carriers}
+\footnotesize
+\setlength{\tabcolsep}{2.4pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Carrier & Pairs & SYN & Application \\
+\midrule
+SS & 56/100 & $-0.946 [-1.000, -0.875]$ & $+1.000 [+1.000, +1.000]$ \\
+Trojan & 46/100 & $-0.848 [-0.935, -0.739]$ & $+1.000 [+1.000, +1.000]$ \\
+VMess & 44/99 & $-0.955 [-1.000, -0.886]$ & $+0.977 [+0.932, +1.000]$ \\
+VLESS & 54/98 & $-0.907 [-0.981, -0.833]$ & $+1.000 [+1.000, +1.000]$ \\
+REALITY & 37/100 & $-0.865 [-0.973, -0.757]$ & $+1.000 [+1.000, +1.000]$ \\
+\bottomrule
+\end{tabular}
+\end{minipage}\par\medskip
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{../figures-drawing/torclue-local-composition.pdf}
+\caption{Directional length and composition on the same 237 matched pairs. (a)--(b) Median uplink and downlink mean lengths for the minimum unit, with interquartile ranges. (c) Median logit after pooling the two units and over the complete SYN prefix. The dotted line marks the global cut.}
+\label{fig:local-composition}
+\end{figure*}
+
+\section{W1 Recording Endpoints}
+\label{app:w1-termination}
+
+Of the 718 unresolved visits at five seconds, 714 Pure Proxy recordings end earlier. The remaining one Pure Proxy and three ToP visits reach the deadline with a missing direction. Across all 2,521 visits, the first visible two-sided drain occurs before five seconds in 1,029 cases, all Pure Proxy. It agrees with the frozen natural-ending record in 610 of those cases. Of the agreements, 448 recover a visit otherwise left unresolved. Table~\ref{tab:w1-endpoint} reports the result when the early decision is substituted only on that verified subset.
+
+The record-end fallback scores short recordings at their recorded ending and otherwise keeps the original five-second decision. It recovers 714 correct Pure Proxy decisions and adds zero errors. Scoring all visits at the literal end uses more than five seconds when available. It resolves all 718 visits and corrects ten of the twelve existing errors, while 96 previously correct ToP visits become false negatives. The median correct ToP decision then occurs at 10.04~s. These are offline endpoint comparisons.
+
+\par\medskip\noindent
+\begin{minipage}{\columnwidth}
+\centering
+\captionof{table}{W1 endpoint diagnostics. Rates are percentages. BER is conditional on a decision, and Pending is averaged across classes.}
+\label{tab:w1-endpoint}
+\footnotesize
+\setlength{\tabcolsep}{2.6pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Readout clock & Rec. & FPR & Coverage & Pending & BER\\
+\midrule
+Five-second deadline & 98.97 & 0.16 & 70.97 & 28.56 & 0.58 \\
+Verified-close subset & 98.97 & 0.16 & 88.79 & 10.74 & 0.50 \\
+Record-end fallback & 98.97 & 0.16 & 99.37 & 0.16 & 0.48 \\
+Literal record end & 92.25 & 0.00 & 96.12 & 0.00 & 3.88 \\
+\bottomrule
+\end{tabular}
+\end{minipage}\par\medskip

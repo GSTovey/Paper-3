@@ -1,0 +1,9 @@
+label,prior_decision,prediction,n
+0,correct,correct,540
+0,error,correct,2
+0,unresolved,correct,715
+1,correct,correct,1155
+1,correct,error,96
+1,error,correct,8
+1,error,error,2
+1,unresolved,correct,3

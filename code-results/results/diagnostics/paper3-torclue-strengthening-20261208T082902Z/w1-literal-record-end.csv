@@ -1,0 +1,2 @@
+n,top,pure,tp,fp,fn,tn,pending_top,pending_pure,recall,fpr,correct_coverage,decided_coverage,balanced_pending,ber,ber_lower,ber_upper,macro_f1,auroc,correct_time_p50_0,correct_time_p50_1,replayed_beyond_cached
+2521,1264,1257,1166,0,98,1257,0,0,0.9224683544303798,0.0,0.9612341772151899,1.0,0.0,0.038765822784810125,0.038765822784810125,0.038765822784810125,0.9610758197367011,0.9644681600428876,4.739468464,10.039893916,695

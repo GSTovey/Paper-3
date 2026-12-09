@@ -32,7 +32,7 @@ Let $S$ be a selected set of observed events. Write $B_d(S)$ for its total new p
 \end{equation}
 A code is available once both directions have contributed payload. The classifiers receive only the quantized relationships. Endpoint and connection information associates events with the visit, and capture order, direction, and timestamps determine which events form each prefix or unit.
 
-For a fixed support $S$, multiplying all event lengths by a common positive factor leaves $p$ and $z$ unchanged. Replicating all events within a direction by the same multiplicity also leaves its mean unchanged because $B_d$ and $N_d$ scale together. If uplink and downlink lengths scale by $a$ and $b$ respectively, the share becomes $ap/(ap+b(1-p))$. The code is retained when this value stays in its original bin. Segmentation can increase $N_d$ at fixed $B_d$ and change the code. Changes to event order or deduplication can also change the selected support. These invariances concern transformations of the supplied events. In observed traffic, carrier and scale can remain statistically associated with the normalized and quantized relation.
+For a fixed support $S$, multiplying all event lengths by a common positive factor leaves $p$ and $z$ unchanged. Replicating all events within a direction by the same multiplicity also leaves its mean unchanged because $B_d$ and $N_d$ scale together. If uplink and downlink lengths scale by $a$ and $b$ respectively, the share becomes $ap/(ap+b(1-p))$. The code is retained when this value stays in its original bin. Segmentation can increase $N_d$ at fixed $B_d$ and change the code. Changes to event order or deduplication can also change the selected support. These invariances describe the statistic on an event set. When a condition changes which events reach the prefix or form a complete exchange, the class ordering must be established on that observation.
 
 The information in a tuple depends on its coordinates jointly. Let $p_B=B_\uparrow/(B_\uparrow+B_\downarrow)$ be the directional byte share. The two exact proportions satisfy
 \begin{equation}
@@ -51,7 +51,7 @@ Let $S_G(T)=\{e_i:0\le t_i<T\}$ include payload events from all outer connection
      =\mathbf{1}\!\left[\frac{\bar\ell_\uparrow}{\bar\ell_\downarrow}\ge0.6\right].
 \label{eq:global}
 \end{equation}
-The second expression follows from $p\ge 3/8$. The result is $\bot$ if the prefix is truncated before $T$ or has no code.
+The second expression follows from $p\ge 3/8$. The result is $\bot$ if the prefix is truncated before $T$ or has no code. The deadline defines when the observer can read the full prefix in the timed protocol. A recorded capture ending or a logged request ending supplies timing information for offline comparisons.
 
 \subsubsection{Local Exchanges}
 Within each connection, a direction run is a maximal sequence of consecutive payload events with the same direction. A run closes when the connection's next opposite-direction payload is observed. We skip the initially observed run because its starting boundary is unverified in the payload sequence. Two adjacent closed runs form a bidirectional unit. Its confirmation frame is the first event in the run following the second closed run. That frame lies outside the unit being confirmed.
@@ -74,7 +74,7 @@ A positive indication requires $p(U_j)<1/8$ in at least one unit, equivalently $
 \label{sec:decision}
 Let $A_T=\{X:\tau_L(X)\le T,\,L(X)=1\}$, the visits with a positive local indication by the deadline. The TorClue joint rule outputs ToP at $\tau_L$ for visits in $A_T$. All other visits receive the timed decision $G_T$, including $\bot$ if the global evidence is unavailable. When evaluated by itself, TorClue-Local predicts Pure if it confirms two units with $L=0$. A joint decision, once issued, is final.
 
-TorClue-Confirm also requires $G^*(\tau_L)=1$, where $G^*$ applies the global threshold to the outer events through the confirming frame. The early set is $A_T\cap\{G^*(\tau_L)=1\}$. The confirmation check runs once. Visits still awaiting a label proceed to the timer (Algorithm~\ref{alg:torclue}). Section~\ref{sec:protocol} describes the variants that calibrate a terminal threshold on source data.
+TorClue-Confirm also requires $G^*(\tau_L)=1$, where $G^*$ applies the global threshold to the outer events through the confirming frame. The early set is $A_T\cap\{G^*(\tau_L)=1\}$. The confirmation check runs once. Visits still awaiting a label proceed to the timer (Algorithm~\ref{alg:torclue}). The default readouts use fixed bins and thresholds. Section~\ref{sec:protocol} defines the variants with thresholds selected on source visits.
 
 \begin{algorithm}[t]
 \caption{TorClue joint decision}

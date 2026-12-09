@@ -1,0 +1,114 @@
+{
+  "status": "complete",
+  "run_id": "paper3-torclue-strengthening-20261208T082902Z",
+  "finished_utc": "2026-12-08T08:47:44.638451+00:00",
+  "manuscript_parent": "77b09972effdc67b8bb6b182d1954e189db97aae",
+  "wiki_revision": "bb5b959fbe774d293315e1c39aef476b6eecf449",
+  "code_sha256": {
+    "paper3_torclue_strengthening.py": "544ebebfcb766664dac67d78f7af65035629f3b67512fa48c52b9ebfa131072b",
+    "paper3_torclue_strengthening_replay.py": "183144a7de609fd2b7f31e2869a32f7fb2bcd5b33cdb4cad1ede1d0836353167"
+  },
+  "site_bootstrap_seed": 13,
+  "site_bootstrap_replicates": 2000,
+  "archived_inputs": {
+    "local_views": {
+      "path": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/replay-W4m/views.jsonl.gz",
+      "sha256": "e11eed31bb4abfe6e3ddc6ec891b6be2656ad5a5bbb64ebb935955ef300c1bbf"
+    },
+    "local_frequency_reference": {
+      "path": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/early-states/view-state-distribution.csv",
+      "sha256": "8799065eea83ada7e71ebed67b2edb2a10e22168a66e8b02dd6a5fd0653b146a"
+    },
+    "w1_timing_replay": {
+      "path": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/replay-W1/early.jsonl.gz",
+      "sha256": "ed91e1834545be5be74d31620b9470eef916cdf16fb6f5a5552868e59b716417"
+    },
+    "w1_timing_receipt": {
+      "path": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/replay-W1/receipt.json",
+      "sha256": "f835bc92400f13fae8ae6d0c4d0490ecd73b2e305beee44a08791191467790e0"
+    },
+    "horizontal_window_ledger": {
+      "path": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-w4m-horizontal-comparison-20261202T021206Z/input/windows.jsonl.gz",
+      "sha256": "385aae8ab6f5cdab2778e537ac686fd567917de353b4976b96b26c6d8a44eb45"
+    },
+    "horizontal_models_predictions": {
+      "path": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-w4m-horizontal-comparison-20261202T021206Z/results-final/predictions.csv.gz",
+      "sha256": "86b920b4ecf86c16914d0ef05f12c8aaae50bc6d7745667cc98ef8ed1557f142"
+    },
+    "horizontal_mfr_inputs": {
+      "path": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-w4m-horizontal-comparison-20261202T021206Z/input/outer_views.npz",
+      "sha256": "d03943f332ca84e8b3259942cad952d5e184502927e8a6ef37feea753a8fd90f"
+    },
+    "horizontal_operating_points": {
+      "path": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-w4m-horizontal-comparison-20261202T021206Z/results-final/workpoints.csv",
+      "sha256": "42e55d9e0f847a0a0b9d1e7bb365a148b051e52330b74fb3c22cc83f8f19e029"
+    },
+    "w4m_event_cache": {
+      "path": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-refinement-20261207T030304Z/w4m.pkl",
+      "sha256": "6ba2a9832f243f0a7e02f93e5c354d727f7c41ce37e2e2c91d4297fa1f50417a"
+    },
+    "length_legacy_scores": {
+      "path": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavioral-evidence-20261203T053437Z/stability/predictions.csv.gz",
+      "sha256": "fe17e56bf1f8be9d6255974f96215896b1ef7e65a5fefb040d02d38537048d77"
+    },
+    "length_frozen_models": {
+      "path": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-behavioral-evidence-20261203T053437Z/minimal/models.jsonl.gz",
+      "sha256": "9499cc6e4a1ef87f796e5b8621e70c9ef0e818b0ba1975153e0d9201017895e7"
+    },
+    "echo_frozen_points": {
+      "path": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-refinement-20261207T030304Z/frozen-models/echo-workpoints.csv",
+      "sha256": "6d42abe106b1f00bdccfc83fbecf9922f425457ee1db221e953d7324c6341f19"
+    },
+    "echo_position_scores": {
+      "path": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-refinement-20261207T030304Z/mechanism/w4m-decisions.csv.gz",
+      "sha256": "91bf38e7b4b9cf3719809238b918ab4676c6ae607385480ab70b1761a7f135b7"
+    }
+  },
+  "conditions": {
+    "local": "same W4m pairs with two units at both origins in all four views",
+    "positions": "same site-held-out 10 s windows, z_G >= 3, E at 0 s / M at 30 s / L at 50 s, all 994 scored at each position",
+    "length": "409 unchanged connection identities; archived W4m LightGBM length classifier and its per-fold threshold; population standard deviation of log1p(length)",
+    "ending": "2521 W1 verified starts, fixed z_G >= 3, time measured from original SYN",
+    "full_record_ends_replayed": 695
+  },
+  "files_sha256": {
+    "echo-window-parity.csv": "bf54956c35fbcd5fc3bb978c959aaf794a7eb1da78559f1d5b13bffa6ad96c3a",
+    "echo-window-policies.csv": "9bd7d2ab826595bd7c7efded18cb7a589b7aedb8ed3daa191a312ff428ea7e48",
+    "global-mixture-changes.csv": "392a934354eb7896f9ba6ee6a3c774e86b9ec66c7f1821ed6a1c0bf0e1d7c81a",
+    "global-mixture-summary.csv": "ba96b16f824b2e76f732b04c472359471998f048b2f55d98710383cc38dc5e1b",
+    "global-support-components.csv.gz": "d027f6d44f998f511f8e089865bdd07f38b899fe19cb5ce6f86884a0b2b5fe4a",
+    "length-feature-shifts.csv": "9cff45f118cbb1dd30ba9e0b44a2a35071b4b7fa0d3a9852fec2d7b28e7da384",
+    "length-feature-summary.csv": "f06b1b957fbab76ad86023a9310d0fb92c75d9b616b87354de4252817b950c34",
+    "length-frozen-sensitivity.csv": "dd4390f7cb43a5c9234ab85028a5ff89d66816efb4a5d2e8597aebba8ad96c63",
+    "length-score-transitions.csv": "b3b915a1a62bb7df049ef5d7680d24aad32f3e00f466bfcde0f5f0c8c20af2b1",
+    "length-transition-counts.csv": "674ca51d765a61932fae2dea1a31e6246e23231eb57608030dd5fc6da409c37b",
+    "length-visit-components.csv.gz": "fbe9ca5ae57846b951d96f4660709c8cefc157936117612225cf1df13345b5ce",
+    "local-carrier-states.csv": "151bc816899341dfc5554bf26d1e02b784df334e67ba238ae6a0510a820c4495",
+    "local-clock-associations.csv": "da0400f626d1970678d988cdbb229a71230175ebf8f34f8d6c02046badb8558e",
+    "local-direction-rules.csv": "a7991a6c478117d173eaa5717d9ade60d6198aedbfd35a231a3c578494c4c3ce",
+    "local-logit-decomposition.csv": "1999898ee0ac3e8a7df577088eb5382dbd657fa3c29cdec296d9988e6623b7a0",
+    "local-minimum-components.csv": "1b49e6eb068d8f3fcfd5c071b0ac7d7068924665542823aa7f4f97c2d0fcf91b",
+    "local-minimum-unit.csv": "229c3123ce17cfc92a7d144c3469fb80fa890ca582f5fd9cf39f84572e9e24da",
+    "local-paired-order.csv": "ab9d6043fb263b1835d6f733a2096a4ffec37c274b1cda9e4651b7fa7788bb1f",
+    "local-states.csv": "d21c70469c5ed9bc617ef871cee7295b490a6a6b8ceed604774adaf10ec1c991",
+    "local-support-composition.csv": "8a56a79ae3a7ee1cd238becd92e45f0d7b8fc157c99d17a7c9c9520b1b0ff254",
+    "local-unit-components.csv.gz": "187f23a508d3910e9f86636caf2e1cd98de9413da20590002e282a06cec68dab",
+    "local-within-visit-changes.csv": "e3672565629927f1abf87f20a31be8c7be8a382bd08251cb4b7ad028e3d76bd4",
+    "mfr-input-by-carrier.csv": "162e0a0c3bebf882d096cfb2443f5222d6c2b1d23b8a37971d9ba750b39ac55d",
+    "mfr-input-by-class.csv": "5f931f51ae22fb8835a6160bbf0c69dd828edc6d22751ea7e7afffd2a327255d",
+    "mfr-score-controls.csv": "098236cb1823435e2522114cfcb215946d81b77525f886755b53dc88014be39d",
+    "ten-second-global.csv": "99170679a505bf8176bbae1add7380958e04e614f16c68e5895427f84db3ed13",
+    "ten-second-spans.csv": "ed035f2c874afabbe25b01d8ce10dc38243277d9d6389444f143a1bda6296928",
+    "w1-ending-support.csv": "9299dd0562883dfef5ae89819aed9f56dd465a34e9fa0379f522f962fdb54e2f",
+    "w1-ending-transitions.csv": "ec1a8081bb64a0382b384a1f20c3a710617aa917786a6826ff057a21264eee9a",
+    "w1-endpoint-policies.csv": "73451efc7f54ac176a633aad5bf0b94d237cd3fbd3add16b2d7696b1195aa136",
+    "w1-literal-record-end.csv": "efa4c9aab9656ab38c76e802bd3b6b1d749b2ea15e2f71876024252abae7aadb",
+    "w1-literal-record-transitions.csv": "7e8cbda9796519c0d3963ba444c0ecd6eb21a2d3bcd800ff7bfabbdc26e258db",
+    "w1-pending-clock-medians.csv": "95e47b6085c600ff7850595dbc610a531b4a1cde66e94d41943eb74f07e8665c",
+    "w1-pending-close-summary.csv": "028f75a9ad993033127d8fc679fe0fb2431eec4578b9762a44bd5a062ff1fd06",
+    "w1-pending-packet-boundaries.csv.gz": "51003d9add2f50995233d3d614ce0c4708763da6aae8362e683a613ed9152fbc",
+    "length-variance-components.csv": "e497f2d3edf9db09e39670f5ccd6b61a1e1e6e5abdd9995a6c6fae6a3ef3f538"
+  },
+  "verification_utc": "2026-12-08T09:27:54.563247+00:00",
+  "verification": "The M1/M2 and W1 cached summaries match the independent rerun. The final replay source reproduced the length sensitivity, transition metrics, variance decomposition, and ECHO window scores to 1e-12."
+}

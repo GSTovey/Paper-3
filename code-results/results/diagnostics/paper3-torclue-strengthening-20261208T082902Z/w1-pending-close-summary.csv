@@ -1,0 +1,8 @@
+label,all_two_fins,some_reset,verified_natural,has_both_directions,n
+pure,False,True,False,True,11
+pure,True,False,False,True,1
+pure,True,False,True,True,494
+pure,True,True,False,True,38
+pure,True,True,True,True,171
+top,False,False,False,True,2
+top,False,True,False,True,1

@@ -30,7 +30,7 @@
 \maketitle
 
 \begin{abstract}
-An encrypted proxy can carry ordinary web traffic and connections to Tor over the same client-facing path. Identifying Tor-over-Proxy (ToP) from a short observation is difficult because changes in workload and observation time can alter the signals on which classifiers rely. We find that the discriminative value of encrypted traffic depends on how behavioral information is organized and when it is observed. We propose TorClue, a multi-granularity framework that encodes the relationship between uplink and downlink payload lengths over the visit prefix and within individual exchanges. The global branch provides a decision at a fixed deadline, and the local branch can identify ToP as soon as two exchanges are confirmed. We evaluate TorClue on 3,987 visits across three workloads. In the repeated-request workload, the five-second global branch maintains less than 2\% balanced error when observation moves from connection start to application start, while the local cue is concentrated at startup. With a two-second budget, the joint rule raises ToP recall by 15.69 percentage points over the global rule and increases the false-positive rate by 3.02 points. Its median paired processing time is about one-third of ECHO's on a single CPU thread. These results connect the timing of behavioral evidence to the accuracy and cost of early identification.
+An encrypted proxy can carry ordinary web requests and connections to Tor over the same client-facing path. Identifying Tor-over-Proxy (ToP) from a short observation depends on how traffic events are organized and when they are observed. We propose TorClue, a multi-granularity behavioral modeling framework for Tor-over-Proxy identification. TorClue applies the same quantized directional mean-length relation to a visit prefix and to two confirmed local exchanges. Local evidence can trigger an early ToP decision, and the global branch evaluates the prefix at a deadline. We evaluate TorClue on 3,987 visits across three workloads. In the repeated-request workload, the five-second global branch retains less than 2\% balanced error after alignment to application start. Among 237 pairs observed at both origins, the local minimum reverses its class ordering, with AUROC changing from 0.046 to 0.998 when higher bins always favor ToP. At two seconds, the joint rule adds 15.69 percentage points of recall over the global rule and 3.02 points of false positives. It advances shared correct ToP decisions by a median 0.64~s. ECHO and NestTor achieve higher recall than the confirmation variant at a strict source operating point. The joint rule uses 872~B of median behavioral state and takes 0.156~ms median processing time from endpoint-resolved frames. The results connect the stability of a representation, the direction of its class evidence, and the cost of acting on it.
 \end{abstract}
 
 \begin{IEEEkeywords}
@@ -48,7 +48,7 @@ Tor-over-Proxy, encrypted traffic classification, early identification, behavior
 \input{paper3-conclusion}
 \input{paper3-appendix}
 
-\IEEEtriggeratref{19}
+\IEEEtriggeratref{25}
 \bibliographystyle{IEEEtran}
 \bibliography{reference}
 \end{document}

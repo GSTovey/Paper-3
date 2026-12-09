@@ -14,19 +14,19 @@ Even a simple traffic cue can change direction across workloads. ToP rarely open
 \label{fig:motivation}
 \end{figure}
 
-The discriminative value of encrypted traffic depends on how behavioral information is organized and when it is observed. Grouping and pooling the same payload events can produce very different classification errors. An exchange with a small uplink share distinguishes many ToP visits near startup, while the relationship across the prefix remains informative after alignment to application start. We hypothesize that modeling both granularities can make better use of the evidence available within a short observation.
+The discriminative value of encrypted traffic depends on how behavioral information is organized and when it is observed. Pooling the same events or keeping their exchanges separate can produce very different classification errors. This suggests that evidence can be strong at one granularity and weak at another. Its direction can also change with the observation origin. The local minimum is typically lower for ToP near startup and higher at application start, while the global relationship remains informative at both origins.
 
 We propose TorClue, a multi-granularity framework for identifying ToP. It encodes the relative mean payload lengths in the two directions over the observed prefix and within two confirmed exchanges on one outer connection. The global branch evaluates the prefix at the deadline, and the local branch can issue an early ToP decision when the exchanges are confirmed. The decision rules use the quantized directional relationships.
 
 We make three contributions.
 
 \begin{itemize}
-  \item \textbf{Behavioral Evidence Characterization.}\\
-  We use matched visits and interventions to show how the value of outer traffic cues changes with workload, observation, and proxy settings. We also show how relative statistics jointly reveal event scale.
+  \item \textbf{Conditional Discriminative Behavior.}\\
+  We show that workload and observation origin can reverse the class ordering of connection and exchange statistics. Paired controls trace when these relationships persist across observation points.
   \item \textbf{Multi-Granularity Behavioral Modeling.}\\
-  We develop a representation and decision rule using visible events at visit and exchange granularities. Using the same events or matching visits across observation origins isolates the global and local signals.
-  \item \textbf{Performance and Efficiency Evaluation.}\\
-  We compare eight external baselines across timed replay and fixed windows, and measure decision timing, errors, and resource costs.
+  We use one directional statistic to represent a visit prefix and its first two confirmed local exchanges. Same-event controls explain how pooling dilutes local asymmetry.
+  \item \textbf{Evidence-Aware Identification.}\\
+  We combine local decisions with a global deadline and quantify their gains in recall and decision time, the false-positive cost, and the state required by fixed-rule inference.
 \end{itemize}
 
 The rest of the paper presents the background in Section~\ref{sec:background}, TorClue in Section~\ref{sec:method}, and the evaluation protocol and results in Sections~\ref{sec:setup} and~\ref{sec:evaluation}. Sections~\ref{sec:discussion} and~\ref{sec:conclusion} discuss the findings and conclude.

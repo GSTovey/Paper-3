@@ -8,7 +8,9 @@
 
 ## 当前阶段 · Scientific Content Frozen
 
-TorClue 是复杂加密代理承载下的多粒度受限行为证据建模框架。从可验证的客户端外层 TCP SYN 开始，在已知代理承载上区分 ToP 与同承载 Pure 访问。实验、模型、数据划分和方法流程已冻结。英文七章稿集中呈现应用对齐后的整体证据、启动敏感的局部证据、联合决定的误报代价和实测处理开销。
+TorClue 是复杂加密代理承载下的多粒度受限行为证据建模框架。从可验证的客户端外层 TCP SYN 开始，在已知代理承载上区分 ToP 与同承载 Pure Proxy 访问。英文七章稿报告四视角的局部判别方向、十秒同窗对比、后段长度退化的组成、W1 定时未决和联合决定的资源代价。
+
+- [投稿前科学补强报告](./docs/summaries/2026-12-08-torclue-scientific-strengthening-report.md) · [分析结果与回执](./code-results/results/diagnostics/paper3-torclue-strengthening-20261208T082902Z/)
 
 - [论文重构蓝图](./docs/ideas/torclue-manuscript-reconstruction-blueprint.md) · [七章提纲](./docs/ideas/torclue-final-paper-outline.md) · [研究索引](./docs/history/README.md#当前研究入口) · [方案归档](./docs/history/README.md#方案归档)
 - [投稿前验证计划](./docs/ideas/2026-12-07-torclue-manuscript-refinement-plan.md) · [综合研究报告](./docs/summaries/2026-12-07-torclue-manuscript-refinement-report.md) · [补强前英文稿快照](./paper-writing/latex/history/2026-12-07-torclue-reconstruction-manuscript/README.md)

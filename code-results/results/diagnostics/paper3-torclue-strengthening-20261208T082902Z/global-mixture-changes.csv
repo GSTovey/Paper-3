@@ -1,0 +1,9 @@
+view,alignment,condition,count,median_logit_move,opposite
+client_outer,AP0,pure,237,0.2967288073282224,13
+client_outer,AP0,top,237,-0.08928389928124016,3
+client_outer,E,pure,237,0.29830734853374485,13
+client_outer,E,top,237,0.9653403096729398,182
+pre,AP0,pure,237,-5.8370177393895215,0
+pre,AP0,top,237,-0.1544234603619419,16
+pre,E,pure,237,0.0818903026541884,17
+pre,E,top,237,0.43185702994108344,51

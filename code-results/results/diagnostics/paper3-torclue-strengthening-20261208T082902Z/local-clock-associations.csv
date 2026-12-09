@@ -1,0 +1,9 @@
+view,alignment,condition,control_STREAM,control_CIRC,control_ORCONN,control_logged,confirmation_before_bootstrap,confirmation_before_request
+client_outer,AP0,pure,0.0,0.0,0.0,0,0,0
+client_outer,AP0,top,179.0,924.0,3.0,237,0,0
+client_outer,E,pure,0.0,0.0,0.0,0,0,0
+client_outer,E,top,0.0,165.0,8.0,237,237,237
+pre,AP0,pure,0.0,0.0,0.0,0,0,0
+pre,AP0,top,168.0,958.0,3.0,237,0,0
+pre,E,pure,0.0,0.0,0.0,0,0,0
+pre,E,top,1.0,186.0,9.0,237,237,237
