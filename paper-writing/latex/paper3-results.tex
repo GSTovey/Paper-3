@@ -34,7 +34,7 @@ The prefix representation separates the classes at both early starts. On 495 mat
 
 \begin{figure*}[t]
 \centering
-\includegraphics[width=\textwidth]{../figures-drawing/torclue-alignment.pdf}
+\includegraphics[width=6.4in]{../figures-drawing/torclue-alignment.pdf}
 \caption{BER by observation start and position in RR. Panels (a) and (b) compare the SYN and logged application starts on 489 pairs at 2~s and 495 pairs at 5~s. Panels (c) and (d) compare early, middle, and late windows at 5 and 10~s on the same 627 visits.}
 \label{fig:alignment}
 \end{figure*}
@@ -110,7 +110,7 @@ Keeping higher codes as the direction that favors ToP, pooled AUROC at the clien
 \begin{figure}[t]
 \centering
 \includegraphics[width=\columnwidth]{../figures-drawing/torclue-two-unit-states.pdf}
-\caption{Exchange ordering on 237 RR pairs with two exchanges confirmed within 5~s at both starts in every view. (a)--(b) Minimum DLC at the client's outer interface. (c) Paired effects with 95\% intervals from resampling sites. Positive values indicate larger ToP minima. Pre, Client, Ingress, and Egress denote the four views. Figure~\ref{fig:joint-local-states} shows the joint distributions.}
+\caption{Exchange ordering on 237 RR pairs with two exchanges confirmed within 5~s at both starts in every view. Minimum DLC at the client's outer interface from (a) the SYN and (b) application start. (c) Paired effects across four views with 95\% intervals from site resampling. Positive effects indicate larger ToP minima. See Fig.~\ref{fig:joint-local-states} for joint distributions.}
 \label{fig:states}
 \end{figure}
 
@@ -150,7 +150,7 @@ The shared code is invariant to common length scaling on fixed events, while sel
 
 \begin{figure*}[!t]
 \centering
-\includegraphics[width=\textwidth]{../figures-drawing/torclue-decision-performance.pdf}
+\includegraphics[width=6.4in]{../figures-drawing/torclue-decision-performance.pdf}
 \caption{RR site holdout with default thresholds and 497 visits per class. Each budget uses its own replay and includes earlier decisions within that replay. The lower row enlarges the outlined ranges for 3--10~s. Nested markers indicate equal values. Observation budgets use a logarithmic scale.}
 \label{fig:performance}
 \end{figure*}
@@ -211,7 +211,7 @@ In the five-second PL-to-RR transfer, prefix modeling gives 97.98\% mean correct
 
 \begin{figure*}[!t]
 \centering
-\includegraphics[width=\textwidth]{../figures-drawing/torclue-transfer.pdf}
+\includegraphics[width=6.4in]{../figures-drawing/torclue-transfer.pdf}
 \caption{(a) Mean correct coverage at 5~s across six transfers on four common carriers. The target sets contain 2,521 SR, 472 PL, and 794 RR visits. The two TorClue-Global bars for a given target repeat the result of the fixed prefix rule. (b) Recall at 2~s on held-out RR carriers with a source FPR limit of 5\%. Both policies attain the same target FPR within each carrier (Table~\ref{tab:all-carriers}).}
 \label{fig:transfer}
 \end{figure*}

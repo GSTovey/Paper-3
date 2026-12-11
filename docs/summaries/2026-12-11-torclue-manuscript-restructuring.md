@@ -18,7 +18,7 @@ NestTor 在混合流量的单条外层 TCP 流上分别判断代理和 Tor，其
 
 - Fig. 5 保留四面板。(a)–(b) 的 978 和 990 次访问上，已有同协议结果覆盖 TorClue-Global、ECHO 和 NestTor。(c)–(d) 的同一批 627 次访问另含 Length Statistics。其他已归档横评基线使用各位置 994 个固定十秒窗口，访问支持、窗口和源侧工作点与 Fig. 5 不同。本文沿用已有的同协议方法。 [起点与位置结果](../../code-results/results/diagnostics/paper3-torclue-refinement-20261207T030304Z/mechanism/mechanism-metrics.csv) · [固定窗口横评协议](../../code-results/results/main-experiments/paper3-w4m-horizontal-comparison-20261202T021206Z/protocol.json)
 - Table II 仍为通栏，保留三个位置、八种方法、五项指标，统一指标表头和小数点对齐，逐列标记最优及并列值。120 个单元格与冻结结果一致。 [前缀结果](../../code-results/results/diagnostics/paper3-torclue-strengthening-20261208T082902Z/ten-second-global.csv) · [外部基线结果](../../code-results/results/main-experiments/paper3-w4m-horizontal-comparison-20261202T021206Z/metrics.csv)
-- Fig. 4 和 Fig. 6 使用单栏左右布局，分别保留特征代入与配置干预、编码分布与四视角配对效应。Fig. 7 以单栏两排呈现方向均长的中位数和四分位间距，以及汇总交换与完整前缀的对比。Fig. 10 以单栏上下两面板分别显示单线程耗时和状态。四图在英文 PDF 中按约 3.5 英寸栏宽验收，轴标签、图例及区间可辨。Fig. 3 补充 DLC 标记，Fig. 9 使用 SR、PL、RR，附录热图明确区分零频数和无效格。 [绘图代码与图源](../../paper-writing/latex/README.md#data-behind-the-figures)
+- Fig. 4 用单栏左右两图展示特征代入与配置干预。Fig. 6 在单栏内分为两排，上排并列展示两个起点的编码分布，下排以横轴列出四视角，用竖柱展示配对效应。Fig. 7 以单栏两排呈现方向均长和前缀组成，Fig. 10 分两排呈现单线程耗时与状态。Fig. 5、8、9 在两份 LaTeX 中均以 6.4 英寸宽度居中，图高也相应缩短。Fig. 3 补充 DLC 标记，Fig. 9 使用 SR、PL、RR，附录热图区分零频数和无效格。 [绘图代码与图源](../../paper-writing/latex/README.md#data-behind-the-figures)
 
 ## 构建与作者图稿
 

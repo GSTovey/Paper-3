@@ -34,7 +34,7 @@
 
 \begin{figure*}[t]
 \centering
-\includegraphics[width=\textwidth]{../figures-drawing/torclue-alignment.pdf}
+\includegraphics[width=6.4in]{../figures-drawing/torclue-alignment.pdf}
 \caption{RR 在不同观察起点与位置下的 BER。(a) 与 (b) 分别在 489 对和 495 对访问上比较 2~s 和 5~s 的 SYN 起点与日志应用起点。(c) 与 (d) 在相同的 627 次访问上比较 5~s 和 10~s 窗口的早、中、晚三个位置。}
 \label{fig:alignment}
 \end{figure*}
@@ -110,7 +110,7 @@ LightGBM~\cite{ke2017lightgbm} & \bfseries 100.00 & \bfseries 0.00 & \bfseries 1
 \begin{figure}[t]
 \centering
 \includegraphics[width=\columnwidth]{../figures-drawing/torclue-two-unit-states.pdf}
-\caption{RR 中 237 对匹配访问的交换排序。每对访问在两种起点及四个视角下均在 5~s 内确认两个交换单元。(a)--(b) 客户端外层的最小 DLC。(c) 配对效应及按站点重采样得到的 95\% 区间。正值表示 ToP 最小编码较大。Pre、Client、Ingress 和 Egress 分别代表代理前、客户端外层、代理入口和代理出口。图~\ref{fig:joint-local-states} 给出联合分布。}
+\caption{RR 中 237 对匹配访问的交换排序。每对访问在两种起点及四个视角下均在 5~s 内确认两个交换单元。(a) 和 (b) 分别展示从 SYN 及应用开始观察时客户端外层的最小 DLC。(c) 比较四个视角的配对效应，并标出按站点重采样所得的 95\% 置信区间。正值表示 ToP 最小编码较大。图~\ref{fig:joint-local-states} 给出联合分布。}
 \label{fig:states}
 \end{figure}
 
@@ -150,7 +150,7 @@ LightGBM~\cite{ke2017lightgbm} & \bfseries 100.00 & \bfseries 0.00 & \bfseries 1
 
 \begin{figure*}[!t]
 \centering
-\includegraphics[width=\textwidth]{../figures-drawing/torclue-decision-performance.pdf}
+\includegraphics[width=6.4in]{../figures-drawing/torclue-decision-performance.pdf}
 \caption{RR 使用默认阈值的站点留出结果，每类 497 次访问。各预算独立回放，并统计该回放中更早作出的判决。下排放大上排框出的 3--10~s 区间。相同值采用嵌套标记，观察预算采用对数尺度。}
 \label{fig:performance}
 \end{figure*}
@@ -211,7 +211,7 @@ ET-BERT~\cite{lin2022bert} & 0.20 & 1.41 & 48.99 & 2.000 \\
 
 \begin{figure*}[!t]
 \centering
-\includegraphics[width=\textwidth]{../figures-drawing/torclue-transfer.pdf}
+\includegraphics[width=6.4in]{../figures-drawing/torclue-transfer.pdf}
 \caption{(a) 四种共有承载上的六向跨负载比较，报告五秒平均正确覆盖率。目标集分别包含 2,521 次 SR、472 次 PL 和 794 次 RR 访问。同一目标的两根 TorClue-Global 柱均使用同一个固定前缀规则。(b) 源侧 FPR 上限为 5\% 时，在各留出 RR 承载上的两秒召回率。对每个承载，两种策略达到同样的目标侧 FPR（表~\ref{tab:all-carriers}）。}
 \label{fig:transfer}
 \end{figure*}

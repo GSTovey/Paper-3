@@ -33,6 +33,7 @@ JOINT = DIAGNOSTICS / "paper3-torclue-complementary-evidence-20261204T072942Z"
 REFINEMENT = DIAGNOSTICS / "paper3-torclue-refinement-20261207T030304Z"
 HORIZONTAL = MAIN / "paper3-w4m-horizontal-comparison-20261202T021206Z"
 STRENGTHENING = DIAGNOSTICS / "paper3-torclue-strengthening-20261208T082902Z"
+COMPACT_FIGURE_WIDTH = 6.4
 
 GLOBAL = "R1b-frozen"
 LOCAL = "two-units-minimum"
@@ -145,8 +146,8 @@ def changes():
 
 def observation_conditions():
     data = rows(REFINEMENT / "mechanism/mechanism-metrics.csv")
-    figure, axes = plt.subplots(1, 4, figsize=(TEXT, 2.10), sharey=True)
-    figure.subplots_adjust(left=.079, right=.985, bottom=.184, top=.76, wspace=.24)
+    figure, axes = plt.subplots(1, 4, figsize=(COMPACT_FIGURE_WIDTH, 1.86), sharey=True)
+    figure.subplots_adjust(left=.085, right=.985, bottom=.181, top=.755, wspace=.25)
     conditions = (
         ("alignment", "global", ("E", "AP"), 2000, 978, "2 s", ("SYN", "App. start")),
         ("alignment", "global", ("E", "AP"), 5000, 990, "5 s", ("SYN", "App. start")),
@@ -212,48 +213,47 @@ def local_state_matrices():
 
 def binned_states():
     matrices = local_state_matrices()
-    figure = plt.figure(figsize=(COLUMN, 2.78))
+    figure = plt.figure(figsize=(COLUMN, 2.72))
     bins = np.arange(8)
-    syn = figure.add_axes((.164, .537, .32, .277))
-    app = figure.add_axes((.164, .171, .32, .277), sharex=syn, sharey=syn)
-    for index, (axis, (origin, title)) in enumerate(zip((syn, app), LOCAL_ORIGINS)):
+    syn = figure.add_axes((.153, .62, .381, .217))
+    app = figure.add_axes((.597, .62, .381, .217), sharex=syn, sharey=syn)
+    for axis, (origin, title), letter in zip((syn, app), LOCAL_ORIGINS, "ab"):
         for offset, (category, name) in zip((-.19, .19), LOCAL_CLASSES):
             color = CLASS_COLORS[category]
             axis.bar(bins + offset, matrices[origin, category].sum(axis=0), width=.33,
                      facecolor=color if category == "top" else "white",
                      edgecolor=color if category == "top" else "#77737f", lw=.75, label=name)
         axis.set(xlim=(-.55, 7.53), ylim=(0, 107), xticks=bins, yticks=(0, 50, 100))
-        axis.tick_params(labelbottom=bool(index))
         grid(axis)
-        panel_tag(axis, "ab"[index], title if index == 0 else "App. start", y=1.055)
-    app.set_xlabel("Minimum DLC")
-    figure.supylabel("Class share (%)", x=.012, y=.501, fontsize=8.5)
+        panel_tag(axis, letter, title if origin == "E" else "App. start", y=1.045)
+    syn.set_ylabel("Class share (%)")
+    app.tick_params(labelleft=False)
+    figure.supxlabel("Minimum DLC", x=.566, y=.505, fontsize=9)
     handles, labels = syn.get_legend_handles_labels()
-    figure.legend(handles, labels, loc="upper center", bbox_to_anchor=(.298, .982),
+    figure.legend(handles, labels, loc="upper center", bbox_to_anchor=(.566, .982),
                   ncol=2, handlelength=.88, handletextpad=.35, columnspacing=.57)
 
-    axis = figure.add_axes((.646, .174, .325, .64))
+    axis = figure.add_axes((.153, .134, .825, .261))
     effect = rows(STRENGTHENING / "local-paired-order.csv")
     views = ("pre", "client_outer", "vps_ingress", "vps_egress")
-    y = np.arange(len(views))
+    x = np.arange(len(views))
     for offset, ((origin, title), hatch) in zip((-.17, .17), zip(LOCAL_ORIGINS, ("///", ""))):
         entries = [record(effect, view=view, origin=origin, carrier="all") for view in views]
         assert all(int(row["pairs"]) == 237 for row in entries)
         point, low, high = [np.array([float(row[key]) for row in entries])
                             for key in ("effect", "effect_low", "effect_high")]
-        axis.barh(y + offset, point, height=.28, color=ORIGIN_COLORS[origin], ec=INK,
-                  hatch=hatch, lw=.56, label=title if origin == "E" else "App. start",
-                  xerr=np.array([point - low, high - point]),
-                  error_kw={"capsize": 1.3, "elinewidth": .8, "ecolor": INK})
-    axis.axvline(0, color=MUTED, lw=.75)
-    axis.set(ylim=(3.57, -.57), xlim=(-1.13, 1.13), xticks=(-1, 0, 1),
-             xlabel=r"Paired effect $\delta$", yticks=y,
-             yticklabels=("Pre", "Client", "Ingress", "Egress"))
-    axis.tick_params(axis="y", length=0)
-    grid(axis, "x")
-    panel_tag(axis, "c", y=1.022)
+        axis.bar(x + offset, point, width=.28, color=ORIGIN_COLORS[origin], ec=INK,
+                 hatch=hatch, lw=.56, label=title if origin == "E" else "App. start",
+                 yerr=np.array([point - low, high - point]),
+                 error_kw={"capsize": 1.5, "elinewidth": .8, "ecolor": INK})
+    axis.axhline(0, color=MUTED, lw=.75)
+    axis.set(xlim=(-.54, 3.54), ylim=(-1.14, 1.14), yticks=(-1, 0, 1),
+             ylabel=r"Paired effect $\delta$", xticks=x,
+             xticklabels=("Before\nproxy", "Client\nouter", "Proxy\ningress", "Proxy\negress"))
+    grid(axis)
+    panel_tag(axis, "c", y=1.044)
     handles, labels = axis.get_legend_handles_labels()
-    figure.legend(handles, labels, loc="upper center", bbox_to_anchor=(.786, .982),
+    figure.legend(handles, labels, loc="upper center", bbox_to_anchor=(.71, .469),
                   ncol=2, handlelength=.9, handletextpad=.36, columnspacing=.65)
     return figure
 
@@ -371,9 +371,9 @@ def decision_budgets():
         ]
         assert all((int(row["n_pure"]), int(row["n_top"])) == (497, 497) for row in data[method])
 
-    figure, axes = plt.subplots(2, 3, figsize=(TEXT, 3.48),
+    figure, axes = plt.subplots(2, 3, figsize=(COMPACT_FIGURE_WIDTH, 3.10),
                                 gridspec_kw={"height_ratios": (1.28, 1)})
-    figure.subplots_adjust(left=.089, right=.981, bottom=.136, top=.807, hspace=.67, wspace=.32)
+    figure.subplots_adjust(left=.091, right=.981, bottom=.142, top=.799, hspace=.72, wspace=.34)
     metrics = (
         ("tpr_full", "Recall (%)", (0, 105), (0, 25, 50, 75, 100), (96, 100.4), (96, 98, 100)),
         ("fpr_full", "FPR (%)", (-.45, 12.2), (0, 3, 6, 9, 12), (-.14, 2.55), (0, 1, 2)),
@@ -446,9 +446,10 @@ def correct_decision_time():
 
 def transfer():
     figure, (workloads, carriers) = plt.subplots(
-        1, 2, figsize=(TEXT, 2.46), gridspec_kw={"width_ratios": (1.46, 1)}, sharey=True,
+        1, 2, figsize=(COMPACT_FIGURE_WIDTH, 2.20),
+        gridspec_kw={"width_ratios": (1.36, 1)}, sharey=True,
     )
-    figure.subplots_adjust(left=.089, right=.983, bottom=.231, top=.728, wspace=.21)
+    figure.subplots_adjust(left=.089, right=.983, bottom=.24, top=.716, wspace=.23)
     fold_rows = {ECHO: rows(JOINT / "echo-workloads/metrics.csv"), NESTTOR: timed_records(NESTTOR)}
     global_rows = timed_records(GLOBAL)
     sample_counts = {"W1": 2521, "W2": 472, "W4m": 794}
