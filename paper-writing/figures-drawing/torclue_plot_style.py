@@ -35,7 +35,7 @@ METHODS = {
 RESULT_COLORS = {
     "TorClue-basic": "#63448c",
     "R1b-frozen": "#8e73b3",
-    "two-units-minimum": "#b48b45",
+    "two-units-minimum": "#a26791",
     "TorClue-confirmed": "#432e65",
     "ECHO-dist-LR": "#4e7d9a",
     "NestTor-PAST-HGB": "#607c73",
@@ -55,8 +55,8 @@ PURPLE_SCALE = LinearSegmentedColormap.from_list(
     "torclue-purple", ["#f8f6fb", "#c3aedb", "#7956a4", "#432e65"], N=256,
 )
 STRUCTURALLY_EMPTY = "#e4e4e8"
-BAR_HATCHES = {"ECHO-dist-LR": "///", "NestTor-PAST-HGB": "..", "F3": "xx",
-               "TorClue-confirmed": "///"}
+BAR_HATCHES = {"ECHO-dist-LR": "//", "NestTor-PAST-HGB": "..", "F3": "xx",
+               "TorClue-confirmed": "//"}
 
 
 def configure(*, results=False):
@@ -70,6 +70,8 @@ def configure(*, results=False):
         "axes.spines.top": False,
         "axes.spines.right": False,
         "axes.labelpad": 3,
+        "axes.facecolor": "white",
+        "figure.facecolor": "white",
         "font.size": 8,
         "axes.labelsize": 8.5,
         "xtick.labelsize": 8,

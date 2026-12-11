@@ -1,3 +1,4 @@
+\Needspace{7\baselineskip}
 \section{背景}
 \label{sec:background}
 
@@ -5,14 +6,14 @@
 
 代理检测要判断外层连接是否承载加密隧道。Shadowsocks 与其他全加密代理的测量表明，承载协议会在网络流量中留下可见行为~\cite{report2020how,wu2023how}。部分代理封装的 TLS 握手会反映在包长、时序及方向上，传输层与应用层往返时延的偏差也可用于识别代理~\cite{xue2024fingerprinting,xue2025discriminative}。另一些工作关注 Tor 等规避审查的通信，通过聚合流级判决在主机层面识别，或先筛出少量匿名流再做细分类~\cite{wails2024precisely,xie2025high}。
 
-NestTor 面向混合流量中的这两个问题~\cite{zhou2026nesttor}。它首先识别经过代理的流，再用单独的分类器判断代理是否承载 Tor。其主要评价采用完整的双向外层 TCP 流，也测量了固定包数前缀下的性能。本文以承载已知的一次应用访问为判别对象。一次访问可以包含多条外层 TCP 连接，因此我们研究这些连接的行为能在给定观察时间内支持怎样的判决。
+NestTor 在混合流量中先识别经过代理的流，再在这些流中识别 Tor~\cite{zhou2026nesttor}。其主要评价采用完整的双向外层 TCP 流，也测量了固定包数前缀下的性能。本文研究承载已知的一次应用访问，在相同观察预算内跟踪归属于本次访问的连接行为。
 
 \subsection{加密流量的早期分类}
 
-早期流分类可利用最初若干个载荷包的长度和方向~\cite{bernaille2006early,bernaille2007encrypted}，也可用相互重叠的局部输入适应可见报文的变化~\cite{li2026few}。如何利用不完整流量还涉及何时作出判决。ECHO 学习紧凑的分方向直方图，并在预设时刻检查置信度~\cite{daum2025non}。Holmes 研究未完成的 Tor 页面加载流量与完整记录之间的关系，使网站识别可以在加载结束前进行~\cite{deng2024robust}。TorClue 在观测到完整交换后获得提前判决的机会。统一的时间预算为流量到达速度不同的访问设定同一截止时间。
+早期流分类可利用最初若干个载荷包的长度和方向~\cite{bernaille2006early,bernaille2007encrypted}，也可用相互重叠的局部输入适应可见报文的变化~\cite{li2026few}。ECHO 采用分方向直方图，并在预设时刻检查置信度~\cite{daum2025non}。Holmes 联系未完成的 Tor 页面加载流量与完整记录，以便在加载结束前识别网站~\cite{deng2024robust}。TorClue 在第二个交换单元确认时获得提前判决的机会，时间预算为所有访问设定统一截止时刻。
 
 \subsection{流量行为表示}
 
 流量分类可在不同尺度组织观测。FlowPic 与 FlowLens 分别将包长或时序分布用于分类与紧凑的流监测~\cite{shapira2019flowpic,barradas2021flowlens}。突发边界可以组织局部统计，也可组织预训练所用的字节序列~\cite{choi2025burst,lin2022bert,zhou2025trafficformer}。YaTC 编码流内的多个层次，NetMamba 对字节序列建模，FlowETC 则表示方向、长度和流复用特征~\cite{zhao2023yet,wang2024netmamba,huang2026flowetc}。应用可开启多条连接，流间关系因此也有价值。Ma 等利用代理流的时空关系识别网站，Tracegram 和 Odysseus 则建模流量记录中或上下文中的流间关系~\cite{ma2024website,qu2026tracegram,dong2026odysseus}。
 
-表示的泛化能力取决于条件变化后哪些特征仍可利用。特征遮蔽和基准输入控制表明，模型性能会受到所保留字段和报文的影响~\cite{wickramasinghe2025sok,zhao2025sweet,wang2026bias}。Swallow 用带标签的目标流量调整网站指纹，Proteus 用无标签的目标流量适应漂移~\cite{shen2025swallow,deng2026enhancing}。隧道前后的配对测量有助于判断封装后仍保留哪些指纹~\cite{gu2025decett,razooqi2026matched}。本文跟踪同一方向关系在代理路径及不同观察起点上的表现，再固定事件集合比较其组织方式，由此区分事件组织与可见事件变化各自的影响。
+条件变化后，用于分类的字段和报文可能随之改变~\cite{wickramasinghe2025sok,zhao2025sweet,wang2026bias}。Swallow 和 Proteus 分别用带标签与无标签的目标流量调整网站指纹~\cite{shen2025swallow,deng2026enhancing}。隧道前后的配对测量有助于判断封装后仍保留哪些指纹~\cite{gu2025decett,razooqi2026matched}。本文沿代理路径跟踪同一方向长度关系在不同观察起点的表现，再用完全相同的事件比较不同的组织方式。

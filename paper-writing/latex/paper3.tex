@@ -31,7 +31,7 @@
 \maketitle
 
 \begin{abstract}
-Tor provides anonymous communication through relays. Encrypted proxies forward connections and can also carry traffic to the Tor network. The resulting layers of encryption hide the inner protocol. Waiting for the full traffic trace delays identification. We study how to represent and use traffic behavior to identify Tor within a limited observation period. TorClue encodes the relationship between mean uplink and downlink payload lengths in the same way for a traffic prefix and for short bidirectional exchanges. It can identify Tor as soon as the exchanges provide sufficient evidence. Visits still awaiting a decision use the prefix at a fixed deadline. We evaluate TorClue on 3,987 visits across three application workloads. In repeated-request visits, grouping the same events by exchange preserves differences that pooling can hide. In matched visits with confirmed exchanges, shifting the observation from the outer TCP start to the logged application start offline reverses which class tends to have a lower exchange code. At two seconds from the TCP start on 497 repeated-request pairs, TorClue achieves 94.37\% recall and a 6.24\% false positive rate. Among Tor visits correctly identified by TorClue and by its prefix-only rule, the median paired saving is 0.639~s. These findings connect early identification under layered encryption to how traffic behavior is grouped and when it becomes observable.
+Tor provides anonymous communication through a relay network that clients can reach via an encrypted proxy. The same proxy can forward ordinary application connections, and its encryption conceals the carried protocol. As waiting for complete traffic delays identification, an early decision depends on the behavior visible within the time available. We propose TorClue to identify Tor in proxy traffic within a fixed observation budget. Its directional length code represents the relation between mean payload lengths in the two directions. TorClue applies the code to the visit prefix and to short bidirectional exchanges, allowing a decision at exchange confirmation or at the prefix deadline. We evaluate 3,987 visits across three workloads. For repeated requests, keeping the same events grouped by exchange preserves class differences that pooling can hide. On matched visits with confirmed exchanges, offline alignment to application start reverses the ordering of exchange codes at the client's outer interface. With two seconds from TCP start on 497 repeated-request pairs, TorClue achieves 94.37\% recall and a 6.24\% false positive rate. For correct Tor decisions advanced relative to the prefix alone, the paired median saving is 0.639~s. The results show how the scale and timing of traffic behavior govern its use for early identification under layered encryption.
 \end{abstract}
 
 \begin{IEEEkeywords}
@@ -43,13 +43,10 @@ Tor-over-Proxy, encrypted traffic classification, early identification, behavior
 \input{paper3-methodology}
 \input{paper3-experiments}
 \input{paper3-results}
-% Keep section spacing natural when an appendix table moves to the next column.
-\raggedbottom
 \input{paper3-conclusion}
-\input{paper3-appendix}
 
-% Balance the references on the final page.
-\IEEEtriggeratref{24}
 \bibliographystyle{IEEEtran}
 \bibliography{reference}
+
+\input{paper3-appendix}
 \end{document}

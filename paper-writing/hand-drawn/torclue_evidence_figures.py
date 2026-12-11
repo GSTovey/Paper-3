@@ -1,4 +1,4 @@
-"""Draw the TorClue framework and plot two archived W4m visit prefixes."""
+"""Draw the TorClue framework and explain exchange construction."""
 
 import argparse
 from itertools import groupby
@@ -9,7 +9,6 @@ import sys
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-from matplotlib.lines import Line2D
 from matplotlib.patches import FancyArrowPatch, Rectangle
 
 HERE = Path(__file__).resolve().parent
@@ -17,8 +16,8 @@ PLOTS = HERE.parent / "figures-drawing"
 sys.path.insert(0, str(PLOTS))
 
 from torclue_plot_style import (
-    COLUMN, TEXT, CLASS_COLORS, INK, METHODS, MUTED, OTHER_CONNECTION,
-    configure, panel_tag, save,
+    COLUMN, TEXT, CLASS_COLORS, GRID, INK, METHODS, MUTED,
+    configure, save,
 )
 
 
@@ -92,75 +91,97 @@ def pipeline():
     return figure
 
 
+def directional_length_code(events):
+    """Evaluate the DLC with integer arithmetic on signed payload lengths."""
+    uplink = [length for _, length, _ in events if length > 0]
+    downlink = [-length for _, length, _ in events if length < 0]
+    assert uplink and downlink
+    weighted_up = sum(uplink) * len(downlink)
+    weighted_down = sum(downlink) * len(uplink)
+    return min(7, (8 * weighted_up) // (weighted_up + weighted_down))
+
+
+def verify_visit(visit, budget_ns):
+    events = visit["events"]
+    times = [time for time, _, _ in events]
+    assert times == sorted(times) and all(0 <= time < budget_ns for time in times)
+    assert all(length and selected in (0, 1) for _, length, selected in events)
+    chosen = [event for event in events if event[2]]
+    runs = [list(run) for _, run in groupby(chosen, key=lambda event: event[1] > 0)]
+    assert len(runs) >= 6
+    assert [runs[i][0][0] for i in (1, 3)] == visit["unit_start_ns"]
+    assert [runs[i][0][0] for i in (3, 5)] == visit["confirmed_ns"]
+    exchanges = (runs[1] + runs[2], runs[3] + runs[4])
+    prefix_code = directional_length_code(events)
+    exchange_codes = [directional_length_code(exchange) for exchange in exchanges]
+    assert prefix_code == visit["global_bin"] and exchange_codes == visit["unit_bins"]
+    return runs, prefix_code, exchange_codes
+
+
 def construction():
     example = json.loads((PLOTS / "torclue-matched-example.json").read_text(encoding="utf-8"))
-    time_scale = 1_000_000_000
-    assert example["budget_ns"] == 2 * time_scale
+    assert example["budget_ns"] == 2_000_000_000
     assert [visit["label"] for visit in example["visits"]] == ["top", "pure"]
-    figure = plt.figure(figsize=(COLUMN, 3.32))
-    axes = [figure.add_axes((.173, bottom, .798, .174)) for bottom in (.62, .218)]
+    top, pure = [verify_visit(visit, example["budget_ns"]) for visit in example["visits"]]
+    figure = plt.figure(figsize=(COLUMN, 2.36))
+    axis = figure.add_axes((.034, .045, .932, .92), xlim=(0, 1), ylim=(0, 1))
+    axis.set_axis_off()
+    tint = CLASS_COLORS["top"]
 
-    for axis, tag, name, visit in zip(axes, "ab", ("ToP", "Pure Proxy"), example["visits"]):
-        events = [(i, time, length, bool(selected))
-                  for i, (time, length, selected) in enumerate(visit["events"], 1)]
-        times = [time for _, time, _, _ in events]
-        assert times == sorted(times) and all(0 <= time < example["budget_ns"] for time in times)
-        selected = [(i, time, length) for i, time, length, on_connection in events if on_connection]
-        runs = [list(run) for _, run in groupby(selected, key=lambda event: event[2] > 0)]
-        assert len(runs) >= 6
-        start_times = [runs[i][0][1] for i in (1, 3)]
-        confirm_times = [runs[i][0][1] for i in (3, 5)]
-        assert start_times == visit["unit_start_ns"] and confirm_times == visit["confirmed_ns"]
+    # Equal markers show the direction and order of the selected events.
+    displayed_runs = top[0][:6]
+    spacing = .5
+    distance = (sum(map(len, displayed_runs)) - 1) + spacing * (len(displayed_runs) - 1)
+    step = .738 / distance
+    run_start = .233
+    run_bounds = []
+    for name, y in (("Uplink", .725), ("Downlink", .583)):
+        label(axis, 0, y, name, size=8.2)
+        axis.hlines(y, .183, .986, color=GRID, lw=.55)
+    label(axis, 0, .971, "ToP schematic", size=8.2, bold=True)
 
-        color = CLASS_COLORS[visit["label"]]
-        axis.axvspan(runs[0][0][0] - .5, runs[0][-1][0] + .5,
-                     facecolor="#ecebef", edgecolor="#b1aeb7", hatch="///", lw=.5, zorder=.2)
-        for unit, (first, last), tint in zip(("1", "2"), ((1, 2), (3, 4)), ("#f0eaf6", "#e4daed")):
-            left, right = runs[first][0][0] - .5, runs[last][-1][0] + .5
-            axis.axvspan(left, right, facecolor=tint, edgecolor="#b4a0c8", lw=.63, zorder=.2)
-            axis.text((left + right) / 2, 1.23, f"$U_{unit}$", transform=axis.get_xaxis_transform(),
-                      ha="center", va="bottom", fontsize=8.5, color=INK)
-        for run_index, run in enumerate(runs[:6], 1):
-            first, last = run[0][0], run[-1][0]
-            if 1 < run_index < 6:
-                axis.axvline(first - .5, color="#bdb6c5", lw=.55, zorder=.4)
-            axis.text((first + last) / 2, 1.01, f"$b_{run_index}$", transform=axis.get_xaxis_transform(),
-                      ha="center", va="bottom", fontsize=8)
-        for run in (runs[3], runs[5]):
-            event_index = run[0][0]
-            axis.axvline(event_index, color=INK, lw=.64, ls=":", zorder=.8)
-            axis.plot(event_index, 1.269, marker="D", ms=2.8, color=INK, ls="none",
-                      transform=axis.get_xaxis_transform(), clip_on=False)
-        for on_connection, tint in ((True, color), (False, OTHER_CONNECTION)):
-            points = [(i, length) for i, _, length, selected_flag in events if selected_flag == on_connection]
-            if points:
-                indices, lengths = zip(*points)
-                axis.bar(indices, lengths, width=.68, color=tint,
-                         ec="#665e70" if on_connection else "#625f69", lw=.42,
-                         hatch="" if on_connection else "//", zorder=2.4)
-        axis.axhline(0, color=MUTED, lw=.68, zorder=2.7)
-        n = len(events)
-        axis.set(xlim=(.47, n + .53), xticks=(1, *range(5, n, 5), n),
-                 ylim=(-1525, 1525), yticks=(-1000, 0, 1000))
-        axis.tick_params(axis="x", pad=1.9)
-        panel_tag(axis, tag, name, y=1.455)
-        u1, u2 = visit["unit_bins"]
-        caption = rf"DLCs  $z_G={visit['global_bin']}$, $(z(U_1),z(U_2))=({u1},{u2})$"
-        axis.text(1, 1.455, caption, transform=axis.transAxes, ha="right", va="bottom", fontsize=8.1)
-        first, second = [time / time_scale for time in confirm_times]
-        axis.text(.5, -.37, f"Confirmations (s)   {first:.6f}, {second:.6f}",
-                  transform=axis.transAxes, ha="center", va="top", fontsize=8)
+    for index, run in enumerate(displayed_runs):
+        positions = [run_start + j * step for j in range(len(run))]
+        run_bounds.append((positions[0], positions[-1]))
+        color = "#a29eab" if index == 0 else tint
+        y = .725 if run[0][1] > 0 else .583
+        axis.text((positions[0] + positions[-1]) / 2, .817, rf"$b_{index + 1}$",
+                  ha="center", va="center", fontsize=8.3, color=INK)
+        for event_index, x in enumerate(positions):
+            confirmation = index in (3, 5) and event_index == 0
+            axis.plot(x, y, marker="D" if confirmation else "s", ms=4.2,
+                      mew=.75, mec=color, mfc="white" if confirmation else color, ls="none")
+        run_start = positions[-1] + (1 + spacing) * step
 
-    figure.supylabel("New payload (B)", x=.013, y=.547, fontsize=9)
-    figure.supxlabel("Event index", x=.573, y=.049, fontsize=9)
-    handles = [
-        Rectangle((0, 0), 1, 1, fc=CLASS_COLORS["top"], ec="#665e70", lw=.55, label="Selected"),
-        Rectangle((0, 0), 1, 1, fc=OTHER_CONNECTION, ec="#625f69", lw=.55,
-                  hatch="//", label="Other connections"),
-        Line2D([], [], color=INK, marker="D", ms=3.05, ls="none", label="Confirmation"),
-    ]
-    figure.legend(handles=handles, loc="upper center", bbox_to_anchor=(.555, .996),
-                  ncol=3, handlelength=.9, columnspacing=.62, handletextpad=.39)
+    axis.text(run_bounds[0][0] - .02, .902, "Skipped", ha="center", va="center",
+              fontsize=8, color=MUTED)
+    for left_run, right_run, name in ((1, 2, r"$U_1$"), (3, 4, r"$U_2$")):
+        left = run_bounds[left_run][0] - .016
+        right = run_bounds[right_run][-1] + .016
+        axis.plot((left, left, right, right), (.863, .895, .895, .863),
+                  color=tint, lw=.82)
+        axis.text((left + right) / 2, .951, name, ha="center", va="center",
+                  fontsize=9, color=tint)
+
+    arrow(axis, (.033, .463), (.138, .463))
+    label(axis, .161, .463, "Event order", size=8.2)
+    axis.plot(.579, .463, marker="D", ms=4.2, mew=.75, mec=tint, mfc="white", ls="none")
+    label(axis, .613, .463, "Confirmation", size=8.2)
+
+    columns = (.319, .591, .883)
+    axis.hlines((.365, .208), 0, 1, color=GRID, lw=.75)
+    for x, title, scope in zip(columns,
+                               ("Prefix DLC", "Exchange DLCs", "Minimum DLC"),
+                               ("All connections", r"$U_1$ and $U_2$", r"$\min$ of the two")):
+        axis.text(x, .314, title, ha="center", va="center", fontsize=8.4, weight="bold")
+        axis.text(x, .25, scope, ha="center", va="center", fontsize=7.8, color=MUTED)
+    for y, name, (_, prefix, exchanges), color in zip(
+        (.136, .049), ("ToP", "Pure Proxy"), (top, pure), (tint, INK),
+    ):
+        label(axis, .008, y, name, size=8.4, color=color, bold=True)
+        values = (str(prefix), f"({exchanges[0]}, {exchanges[1]})", str(min(exchanges)))
+        for x, value in zip(columns, values):
+            axis.text(x, y, value, ha="center", va="center", fontsize=8.6, color=color)
     return figure
 
 

@@ -152,7 +152,7 @@ Disabling AnyTLS padding changes the ToP win rate for the share of uplink events
 \par\medskip\noindent
 \begin{minipage}{\columnwidth}
 \centering
-\captionof{table}{AnyTLS BER (\%) at 2~s before and after each padding change, with identical RR readouts in both arms.}
+\captionof{table}{AnyTLS BER (\%) at 2~s before and after each padding change. Both settings use the same classifiers and thresholds from RR.}
 \label{tab:c1-timed}
 \footnotesize
 \setlength{\tabcolsep}{4pt}
@@ -189,6 +189,20 @@ Hysteria~2 Brutal + bandwidth & 359 & $13.79\to14.07$ & $22.70\to22.14$ \\
 \end{tabular}
 \end{minipage}\par\medskip
 
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{../figures-drawing/torclue-window-comparison.pdf}
+\caption{BER by carrier in the late 10~s windows of the comparison in Table~\ref{tab:window-baselines}. The lowest BER for each carrier is labeled. VMess and VLESS refer to the TLS variants, and REALITY denotes VLESS+REALITY.}
+\label{fig:late-carrier-ber}
+\end{figure}
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{../figures-drawing/torclue-joint-local-states.pdf}
+\caption{Minimum and maximum exchange DLCs at the client outer interface for the 237 RR pairs in Fig.~\ref{fig:states}. The common scale shows the percentage within each class and start. White cells have zero frequency, outlines mark a zero minimum, and gray cells indicate impossible combinations.}
+\label{fig:joint-local-states}
+\end{figure*}
+
 \section{Detailed Computation Measurements}
 \label{app:efficiency}
 
@@ -216,7 +230,7 @@ ET-BERT & 346.105/645.512 & 346.255/645.765 & 2.8 \\
 \end{tabular}
 \end{minipage}\par\medskip
 
-\section{ET-BERT Pooled Readout}
+\section{ET-BERT Under a Strict False Positive Limit}
 \label{app:etbert}
 
 At two seconds, the pooled logistic regression scores yield AUROC 0.499 on source calibration sets and 0.506 on target holdouts. An FPR limit of 1\% on the source data selects the upper tail of closely overlapping scores. At the default threshold, target recall is 90.95\% with 79.68\% FPR. Calibration at the strict limit yields 0.20\% recall and 1.41\% FPR on the same visits. Six of 315 fits reach 1,000 iterations, all with SR as source. By test fold index, these are fold 2 at 3 and 4~s, fold 3 at 1.5, 2, and 3~s, and fold 4 at 3~s. The fits for the RR site holdout all stop below the iteration limit.
@@ -225,14 +239,7 @@ At two seconds, the pooled logistic regression scores yield AUROC 0.499 on sourc
 \section{Comparison over Fixed Windows of 10~s}
 \label{app:fixed-windows}
 
-Table~\ref{tab:window-baselines} gives the overall comparison. The number of windows, window identities, and site folds match across methods, and all methods decide on every window. Figure~\ref{fig:late-carrier-ber} shows how late errors vary by carrier.
-
-\begin{figure}[!t]
-\centering
-\includegraphics[width=\columnwidth]{../figures-drawing/torclue-window-comparison.pdf}
-\caption{BER by carrier in the late 10~s windows of the comparison in Table~\ref{tab:window-baselines}. The lowest BER for each carrier is labeled. VMess and VLESS refer to the TLS variants, and REALITY denotes VLESS+REALITY.}
-\label{fig:late-carrier-ber}
-\end{figure}
+In Table~\ref{tab:window-baselines}, all methods decide on the same windows with the same site folds. Figure~\ref{fig:late-carrier-ber} shows how late errors vary by carrier.
 
 \paragraph{ECHO with its original decision schedule}
 ECHO uses the same 994 windows per position and matching byte, event, and connection counts. Its histograms reset time at each window origin and retain the five-second source bin boundaries and SYN-trained heads. With confidence cut 0.95 and terminal cut near 0.5, BER is 0.80\%, 49.90\%, and 50.00\% from early to late. Using the terminal score alone gives 0.00\%, 49.90\%, and 50.00\% BER and AUROC of 1.000, 0.920, and 0.920.
@@ -247,13 +254,6 @@ In the origin comparison underlying Fig.~\ref{fig:alignment}, application alignm
 \label{app:local-order}
 
 Of 497 RR pairs, 237 confirm two exchanges within five seconds at both origins in every view. The outer paired effect moves from $-0.907$ (95\% CI $[-0.972,-0.827]$) to $+0.996$ (95\% CI $[0.986,1.000]$). Figure~\ref{fig:joint-local-states} shows the joint distributions, and Table~\ref{tab:local-carriers} reports each carrier.
-
-\begin{figure*}[!t]
-\centering
-\includegraphics[width=\textwidth]{../figures-drawing/torclue-joint-local-states.pdf}
-\caption{Joint frequencies of the minimum and maximum exchange DLCs at the outer interface of the client on the 237 matched RR pairs in Fig.~\ref{fig:states}. All class and origin combinations use the same scale. The lightest cells have zero frequency. Outlines mark a zero minimum, and gray cells mark combinations where the minimum would exceed the maximum.}
-\label{fig:joint-local-states}
-\end{figure*}
 
 \par\medskip\noindent
 \begin{minipage}{\columnwidth}

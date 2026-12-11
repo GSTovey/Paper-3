@@ -2,11 +2,11 @@
 
 The [English LaTeX manuscript](paper3.tex) is the source for the current [English PDF](paper3.pdf) and the aligned [Chinese LaTeX edition](paper3-zh.tex). Both editions share the vector artwork and [bibliography](reference.bib). The [Chinese PDF](paper3-zh.pdf) is the archived build from commit [704ae3c](https://github.com/GSTovey/Paper-3/tree/704ae3c6e58719f0405a302cd6c015ae818967d9/paper-writing/latex). The current Chinese text is in the LaTeX sources.
 
-The [December 11 revision summary](../../docs/summaries/2026-12-11-torclue-manuscript-restructuring.md) records the six-section structure, terminology, figure changes, and validation. The [manuscript blueprint](../../docs/ideas/torclue-manuscript-reconstruction-blueprint.md) records the scientific design and evidence.
+The [P0–P2 refinement summary](../../docs/summaries/2026-12-11-torclue-final-p0-p1-p2.md) describes the current figures and manuscript checks. The [restructuring summary](../../docs/summaries/2026-12-11-torclue-manuscript-restructuring.md) records the six-section structure and terminology. The [manuscript blueprint](../../docs/ideas/torclue-manuscript-reconstruction-blueprint.md) records the scientific design and evidence.
 
 ## Build
 
-From this directory, build the English manuscript with XeLaTeX and keep its intermediate files in a separate build directory. The December 11 revision updates the Chinese LaTeX sources and uses static checks for that edition.
+From this directory, build the English manuscript with XeLaTeX and keep its intermediate files in a separate build directory. The current Chinese edition is delivered as LaTeX and has been checked statically.
 
 ```sh
 torclue_build_dir="$(mktemp -d)"
@@ -28,7 +28,7 @@ The shared [plot style](../figures-drawing/torclue_plot_style.py) defines the fi
 | Paper figures | Evidence |
 | --- | --- |
 | [Observation path](../figures-drawing/torclue-motivation.pdf) and connection counts reported in RQ1 | [Matched workload comparisons](../../code-results/results/main-experiments/paper3-unified-framework-20261201T113020Z/evidence-comparisons.csv) |
-| [Framework](../hand-drawn/torclue-pipeline.pdf) and [event order in the matched example](../hand-drawn/torclue-evidence-construction.pdf) | [Behavior-unit definition](../../code-results/code/data-processing/paper3_torclue_behavior_units.py) and [the archived two-second event extract](../figures-drawing/torclue-matched-example.json) |
+| [Framework](../hand-drawn/torclue-pipeline.pdf) and [exchange construction and paired DLCs](../hand-drawn/torclue-evidence-construction.pdf) | [Behavior-unit definition](../../code-results/code/data-processing/paper3_torclue_behavior_units.py) and [the archived two-second event extract](../figures-drawing/torclue-matched-example.json) |
 | [Condition changes](../figures-drawing/torclue-condition-dependence.pdf) and [observation alignment and position](../figures-drawing/torclue-alignment.pdf) | [Mechanism metrics](../../code-results/results/diagnostics/paper3-torclue-refinement-20261207T030304Z/mechanism/mechanism-metrics.csv), [paired contrasts](../../code-results/results/diagnostics/paper3-torclue-refinement-20261207T030304Z/mechanism/mechanism-contrasts.csv), and [length feature substitutions](../../code-results/results/diagnostics/paper3-torclue-strengthening-20261208T082902Z/length-frozen-sensitivity.csv) |
 | [Exchange ordering](../figures-drawing/torclue-two-unit-states.pdf), [joint exchange codes](../figures-drawing/torclue-joint-local-states.pdf), and [directional composition](../figures-drawing/torclue-local-composition.pdf) | [Joint code frequencies](../../code-results/results/diagnostics/paper3-torclue-early-identification-20261204T032358Z/early-states/view-state-distribution.csv), [paired ordering](../../code-results/results/diagnostics/paper3-torclue-strengthening-20261208T082902Z/local-paired-order.csv), and [directional composition](../../code-results/results/diagnostics/paper3-torclue-strengthening-20261208T082902Z/local-minimum-components.csv) |
 | [Observation budgets](../figures-drawing/torclue-decision-performance.pdf), [transfers](../figures-drawing/torclue-transfer.pdf), and [cumulative decisions](../figures-drawing/torclue-cumulative-decisions.pdf) | [Timed replay and calibrated comparison results](../../code-results/results/diagnostics/paper3-torclue-complementary-evidence-20261204T072942Z/) |

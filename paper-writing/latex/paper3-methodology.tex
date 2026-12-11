@@ -1,17 +1,18 @@
+\Needspace{7\baselineskip}
 \section{Methodology}
 \label{sec:method}
 
 \subsection{Framework Overview}
 \label{sec:overview}
 
-TorClue processes encrypted TCP traffic between a client and a known proxy without decrypting the payload. An application visit consists of the outer connections assigned to one application task, such as loading a page and its resources. The proxy endpoint, carrier, and connection assignment are inputs. In our experiments the collection setup runs one identified task per visit and records its connections (Section~\ref{sec:datasets}). The first verified client SYN without ACK at the proxy endpoint sets time zero. By deadline $T$, TorClue outputs a label and its decision time, or $\bot$ for an unresolved visit. We use $Y=1$ for ToP and $Y=0$ for Pure Proxy.
+TorClue processes encrypted TCP traffic between a client and a known proxy without decrypting the payload. It takes the proxy endpoint, carrier, and connection assignments as inputs. The outer connections assigned to one application task, such as loading a page and its resources, form a visit. Our collection records provide these assignments (Section~\ref{sec:datasets}). The first verified client SYN without ACK at the proxy endpoint sets time zero. By deadline $T$, TorClue returns a label and its decision time, or $\bot$ for an unresolved visit. We use $Y=1$ for ToP and $Y=0$ for Pure Proxy.
 
-Figure~\ref{fig:pipeline} shows how the two modeling modules use the same directional encoding. Prefix modeling collects events across the visit's assigned connections. Exchange modeling groups events into two bidirectional exchanges on a selected connection. Each module applies the encoding to its own event sets. Early identification uses the exchange representation when both exchanges are confirmed and the prefix representation at the deadline.
+The directional length code (DLC) describes the relation between uplink and downlink mean payload lengths in a bidirectional event set. Figure~\ref{fig:pipeline} shows the two ways TorClue forms such sets. Prefix modeling pools events across the visit's assigned connections. Exchange modeling keeps events within each of two bidirectional exchanges on a selected connection. TorClue can use the exchange codes once both exchanges are confirmed. Visits still awaiting a decision use the prefix at the deadline.
 
 \begin{figure*}[!t]
 \centering
 \includegraphics[width=\textwidth]{../hand-drawn/torclue-pipeline.pdf}
-\caption{TorClue uses the same directional length code for the visit prefix (TorClue-Global) and for two exchanges on a selected connection (TorClue-Local). Confirmed exchange evidence can support a ToP decision before the prefix deadline. TorClue-Confirm also checks the prefix through the second confirmation frame.}
+\caption{TorClue applies the same directional length code to the visit prefix and to each of two exchanges on a selected connection. The second confirmation makes the exchange codes available for early identification. TorClue-Confirm also checks the prefix through that frame.}
 \label{fig:pipeline}
 \end{figure*}
 
@@ -20,7 +21,7 @@ Figure~\ref{fig:pipeline} shows how the two modeling modules use the same direct
 
 A new payload event is $e_i=(t_i,r_i,\ell_i)$, where $t_i$ is the capture time relative to the first SYN, $r_i\in\{u,d\}$ is the uplink or downlink direction, and $\ell_i>0$ counts the TCP sequence bytes first observed on that connection in that direction. Frames with no new payload bytes, including retransmissions that add no bytes, produce no event. We order events by capture time and break ties by frame order.
 
-For an event set $S$ with both directions present, let $B_r(S)$ be the new payload bytes in direction $r$, $N_r(S)$ the corresponding event count, and $\bar\ell_r=B_r/N_r$ the mean event length. We define the \emph{Directional Length Code} (DLC) by quantizing the share of the uplink mean in the sum of the two directional means.
+For an event set $S$ with both directions present, let $B_r(S)$ be the new payload bytes in direction $r$, $N_r(S)$ the corresponding event count, and $\bar\ell_r=B_r/N_r$ the mean event length. The \emph{Directional Length Code} quantizes the share of the uplink mean in the sum of the two directional means.
 \begin{equation}
 \begin{aligned}
  p(S)&=\frac{\bar\ell_u}{\bar\ell_u+\bar\ell_d}
@@ -29,48 +30,52 @@ For an event set $S$ with both directions present, let $B_r(S)$ be the new paylo
 \end{aligned}
 \label{eq:bin}
 \end{equation}
-Using the means gives each direction its own normalization by event count. Each bidirectional set yields one three-bit code, regardless of how many events it contains. A set missing either direction has no DLC. Computing the code uses the byte and event counters, and selection of the sets also uses connection membership, order, and time.
+Dividing by the event count in each direction makes $p$ a relation between mean lengths. Each bidirectional set yields one three-bit code from 0 to 7. The DLC is undefined for a set missing either direction. Computing it uses byte and event counters, and choosing its event set uses connection membership, order, and time.
 
 On a fixed event set, scaling every length by a common positive factor preserves $p$ and $z$. Repeating every event in a direction the same number of times also preserves that direction's mean. If uplink and downlink lengths scale by $a$ and $b$, respectively, the share becomes $ap/(ap+b(1-p))$. The code stays fixed if the share remains in the same bin. These properties permit comparison across observation ranges using the same encoding. Segmentation can change the counts at the same byte total, and moving the window can change the events and exchanges available for encoding.
 
 \subsection{Prefix Modeling}
 \label{sec:prefix}
 
-The timed prefix $S_G(T)=\{e_i:0\le t_i<T\}$ collects new payload events from all assigned outer connections. Four running totals give $z_G(T)=z(S_G(T))$ when observation reaches $T$ and the prefix contains both directions. TorClue-Global is the standalone prefix rule. Its default decision is
-\begin{equation}
- G_T=\mathbf{1}[z_G(T)\ge3]
-     =\mathbf{1}\!\left[\frac{\bar\ell_u}{\bar\ell_d}\ge0.6\right].
-\label{eq:global}
-\end{equation}
-The equivalent mean length ratio follows from $p\ge3/8$. If the recording ends before $T$ or the prefix lacks either direction, $G_T=\bot$. Logged application starts and recording endpoints supply additional clocks for the offline comparisons in Section~\ref{sec:evaluation}.
+The timed prefix $S_G(T)=\{e_i:0\le t_i<T\}$ collects new payload events from all assigned outer connections. As each event arrives, it updates the byte total and event count for its direction. When observation reaches $T$ and the prefix contains both directions, the four totals yield $z_G(T)=z(S_G(T))$. Logged application starts and recording endpoints supply additional clocks for the offline comparisons in Section~\ref{sec:evaluation}.
 
 \subsection{Exchange Modeling}
 \label{sec:exchange}
 
-On one connection, consecutive new payload events in the same direction form a run. An event in the opposite direction closes that run. We skip the first run because the observed sequence contains no preceding reversal to establish its start. An exchange consists of two adjacent closed runs and is confirmed by the first payload event of the next run. This is a unit defined by observable direction changes. Its boundaries are independent of protocol message parsing.
+On one connection, consecutive new payload events in the same direction form a run. An event in the opposite direction closes that run. We skip the first run because the observed sequence contains no preceding reversal to establish its start. Two adjacent closed runs form a bidirectional exchange, confirmed by the first payload event of the next run. These boundaries come from visible direction changes.
 
-The first confirmed exchange in the visit selects the connection and the leading direction. On that connection, the next nonoverlapping exchange completes the representation. For runs $b_1,b_2,\ldots$, the two exchanges are $U_1=(b_2,b_3)$ and $U_2=(b_4,b_5)$. The first events of $b_4$ and $b_6$ confirm $U_1$ and $U_2$, respectively. Figure~\ref{fig:units} shows why the first confirmation frame contributes to $U_2$ and the second lies outside both exchanges. We denote the second confirmation time by $\tau_L$.
+The first confirmed exchange in the visit selects the connection and the leading direction. The next nonoverlapping exchange on that connection completes the representation. For runs $b_1,b_2,\ldots$, these exchanges are $U_1=(b_2,b_3)$ and $U_2=(b_4,b_5)$. The first event of $b_4$ confirms $U_1$ and belongs to $U_2$. The first event of $b_6$ confirms $U_2$ at time $\tau_L$ and lies outside both exchanges. Figure~\ref{fig:units} shows the boundaries on one selected connection.
 
-TorClue-Local is the standalone exchange rule. It computes the DLC separately for each confirmed exchange and reads their minimum.
-\begin{equation}
- z_L=\min\{z(U_1),z(U_2)\},\qquad L=\mathbf{1}[z_L=0].
-\label{eq:local}
-\end{equation}
-A positive indication requires $p(U_j)<1/8$ in at least one exchange, or equivalently $\bar\ell_{j,u}/\bar\ell_{j,d}<1/7$. The minimum preserves the more pronounced directional relationship of the two exchanges. For example, when all four directional event counts are equal, mean pairs $(1,8),(7,8)$ and $(4,8),(4,8)$ both give a pooled share of $1/3$. Their minimum codes are 0 and 2, respectively.
+Each confirmed exchange receives its own DLC. Once both are available, the minimum retains the code for the smaller ratio of mean uplink to downlink lengths. If each direction in each exchange has the same event count, the mean pairs $(1,8),(7,8)$ and $(4,8),(4,8)$ both give a pooled share of $1/3$. Their minimum codes are 0 and 2, respectively.
 
 \begin{figure}[t]
 \centering
 \includegraphics[width=\columnwidth]{../hand-drawn/torclue-evidence-construction.pdf}
-\caption{New payload events in capture order within 2~s for a matched Repeated Requests pair over VLESS+REALITY. Bars above and below zero are new bytes in directions $u$ and $d$. The striped background marks skipped run $b_1$. Diamonds mark the events of $b_4$ and $b_6$ that confirm $U_1$ and $U_2$. The first diamond belongs to $U_2$ and the second falls outside both exchanges. The prefix DLC also includes events from other assigned connections.}
+\caption{Exchange construction and DLCs for a matched RR pair over VLESS+REALITY with a 2~s budget. The schematic shows the first six runs on the selected ToP connection in event order. Diamonds mark the two confirmations. The prefix DLC uses all assigned connections in $[0,T)$, including events omitted from the schematic. The exchange DLCs use $U_1$ and $U_2$ separately.}
 \label{fig:units}
 \end{figure}
 
 \subsection{Early Identification}
 \label{sec:decision}
 
-TorClue can act once the second exchange confirms. Let $A_T=\{X:\tau_L(X)\le T,\,L(X)=1\}$ be the visits with a positive exchange indication by $T$, including a confirmation at $T$. The method issues a final ToP decision at $\tau_L$ for those visits. The other visits receive the prefix decision $G_T$ at the deadline, including $\bot$ if the timed prefix is unavailable. Used on its own, TorClue-Local returns Pure Proxy when both exchanges confirm and $L=0$. It remains unresolved if the exchanges do not confirm by $T$.
+At the deadline, the prefix code gives the default decision, called TorClue-Global when used alone.
+\begin{equation}
+ G_T=\mathbf{1}[z_G(T)\ge3]
+     =\mathbf{1}\!\left[\frac{\bar\ell_u}{\bar\ell_d}\ge0.6\right].
+\label{eq:global}
+\end{equation}
+The equivalent mean length ratio follows from $p\ge3/8$. If the recording ends before $T$ or the prefix lacks either direction, $G_T=\bot$.
 
-For TorClue-Confirm, the prefix check uses events through the second confirmation frame, including earlier frames at the same timestamp. Let $G^*(\tau_L)$ denote this readout. The visits in $A_T\cap\{G^*(\tau_L)=1\}$ receive an early ToP decision. The other visits proceed to the timer (Algorithm~\ref{alg:torclue}). The default policies use the fixed thresholds in Eqs.~\eqref{eq:global} and~\eqref{eq:local}. Section~\ref{sec:protocol} describes comparisons with calibration on source data.
+At the second confirmation, the two exchange codes give
+\begin{equation}
+ z_L=\min\{z(U_1),z(U_2)\},\qquad L=\mathbf{1}[z_L=0].
+\label{eq:local}
+\end{equation}
+A positive indication requires $p(U_j)<1/8$ in at least one exchange, or equivalently $\bar\ell_{j,u}/\bar\ell_{j,d}<1/7$. Used on its own, TorClue-Local returns ToP for \mbox{$L=1$} and Pure Proxy for \mbox{$L=0$}. It remains unresolved if the exchanges do not confirm by $T$.
+
+Let $A_T=\{X:\tau_L(X)\le T,\,L(X)=1\}$ be the visits with a positive exchange indication by $T$, including a confirmation at $T$. TorClue issues a final ToP decision at $\tau_L$ for those visits and uses $G_T$ at the deadline for the remaining visits.
+
+TorClue-Confirm also tests the prefix through the second confirmation frame, including that frame and earlier frames at the same timestamp. Denote the result by $G^*(\tau_L)$. It decides ToP early on $A_T\cap\{G^*(\tau_L)=1\}$ and otherwise waits for the deadline (Algorithm~\ref{alg:torclue}). The default policies use the thresholds in Eqs.~\eqref{eq:global} and~\eqref{eq:local}. Section~\ref{sec:protocol} describes source calibration.
 
 \begin{algorithm}[t]
 \caption{TorClue early identification}
@@ -111,6 +116,6 @@ A Pure Proxy visit moved from $\bot$ to ToP adds a false positive while leaving 
 \subsection{Computational Complexity}
 \label{sec:complexity}
 
-Updating the four prefix counters $(B_u,B_d,N_u,N_d)$ takes constant time and space per event. Before the first confirmation, exchange modeling tracks a run and a candidate exchange on each of the $C$ observed connections. This uses $O(C)$ behavioral state with constant expected update time given connection lookup. After selection, it maintains exchange state for one connection. Quantization, taking the minimum code, and applying the fixed readouts each take constant time. TorClue-Confirm uses the prefix counters already maintained at confirmation. The default readouts require no fitted weights.
+Updating the four prefix counters $(B_u,B_d,N_u,N_d)$ takes constant time and space per event. Before the first confirmation, exchange modeling tracks a run and a candidate exchange on each of the $C$ observed connections. This uses $O(C)$ behavioral state with constant expected update time given connection lookup. Once selected, only one connection needs exchange state. Quantization, taking the minimum code, and comparing codes with the thresholds take constant time. TorClue-Confirm uses the existing prefix counters at confirmation. The default policy uses fixed thresholds.
 
 TCP event extraction also tracks connection generations and the union of seen sequence intervals. With $m$ disjoint intervals in one direction, locating a payload interval in the sorted list used for replay takes $O(\log(m+1))$ time. Merging overlaps and updating the list can take $O(m)$ more, giving a worst case of $O(P^2)$ for $P$ payload frames. The $O(C+R)$ state for $C$ connections and $R$ retained intervals is additional to the behavioral state.

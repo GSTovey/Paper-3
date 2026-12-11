@@ -153,7 +153,7 @@ VLESS+REALITY & 200 & 62.00 / 3.00 & 62.00 / 3.00 \\
 \par\medskip\noindent
 \begin{minipage}{\columnwidth}
 \centering
-\captionof{table}{AnyTLS 改变填充前后在 2~s 的 BER（\%）。两种设置使用相同的 RR 判决规则。}
+\captionof{table}{AnyTLS 改变填充前后在 2~s 的 BER（\%）。两种设置共用 RR 的分类器和阈值。}
 \label{tab:c1-timed}
 \footnotesize
 \setlength{\tabcolsep}{4pt}
@@ -190,6 +190,20 @@ Hysteria~2 Brutal 与带宽 & 359 & $13.79\to14.07$ & $22.70\to22.14$ \\
 \end{tabular}
 \end{minipage}\par\medskip
 
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{../figures-drawing/torclue-window-comparison.pdf}
+\caption{表~\ref{tab:window-baselines} 所比较的后段 10~s 窗口中，各承载的 BER。图中标注了每种承载的最低 BER。VMess 和 VLESS 指使用 TLS 的变体，REALITY 表示 VLESS+REALITY。}
+\label{fig:late-carrier-ber}
+\end{figure}
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{../figures-drawing/torclue-joint-local-states.pdf}
+\caption{图~\ref{fig:states} 中 237 对 RR 访问在客户端外层的最小与最大交换 DLC。色标表示每个类别与起点组合内的百分比。白格频数为零，边框标记最小 DLC 为零的列，灰格表示无效组合。}
+\label{fig:joint-local-states}
+\end{figure*}
+
 \section{计算开销测量细节}
 \label{app:efficiency}
 
@@ -217,7 +231,7 @@ ET-BERT & 346.105/645.512 & 346.255/645.765 & 2.8 \\
 \end{tabular}
 \end{minipage}\par\medskip
 
-\section{ET-BERT 汇总表示的判决}
+\section{严格误报约束下的 ET-BERT}
 \label{app:etbert}
 
 在两秒时，汇总表示的逻辑回归得分在源侧校准集与目标留出集上的 AUROC 分别为 0.499 和 0.506。源侧误报率上限为 1\% 时，阈值对应两类高度重叠得分的上尾。默认阈值在目标侧的召回率为 90.95\%，误报率为 79.68\%。采用严格上限校准后，在同一批访问上的召回率为 0.20\%，误报率为 1.41\%。315 次拟合中有 6 次达到 1,000 次迭代，源负载均为 SR。按测试折编号，分别是第 2 折的 3 和 4~s，第 3 折的 1.5、2 和 3~s，以及第 4 折的 3~s。RR 站点留出的全部拟合均在达到迭代上限前结束。
@@ -226,14 +240,7 @@ ET-BERT & 346.105/645.512 & 346.255/645.765 & 2.8 \\
 \section{固定 10~s 窗口比较}
 \label{app:fixed-windows}
 
-表~\ref{tab:window-baselines} 给出整体比较。各方法的窗口数、窗口标识和站点折一致，且均对每个窗口作出判决。图~\ref{fig:late-carrier-ber} 展示后段错误随承载的变化。
-
-\begin{figure}[!t]
-\centering
-\includegraphics[width=\columnwidth]{../figures-drawing/torclue-window-comparison.pdf}
-\caption{表~\ref{tab:window-baselines} 所比较的后段 10~s 窗口中，各承载的 BER。图中标注了每种承载的最低 BER。VMess 和 VLESS 指使用 TLS 的变体，REALITY 表示 VLESS+REALITY。}
-\label{fig:late-carrier-ber}
-\end{figure}
+表~\ref{tab:window-baselines} 中，各方法沿用同一站点划分，并在完全相同的窗口上给出判决。图~\ref{fig:late-carrier-ber} 展示后段错误随承载的变化。
 
 \paragraph{ECHO 的原有判决计划}
 ECHO 在每个位置使用相同的 994 个窗口，字节数、事件数和连接数均一致。其直方图在各窗口起点重置时间，保留源侧五秒分箱边界及从 SYN 起始数据上训练的分类头。置信度阈值为 0.95、终端阈值约为 0.5 时，早段至后段的 BER 依次为 0.80\%、49.90\% 和 50.00\%。仅使用终端得分时，BER 依次为 0.00\%、49.90\% 和 50.00\%，AUROC 依次为 1.000、0.920 和 0.920。
@@ -248,13 +255,6 @@ ECHO 在每个位置使用相同的 994 个窗口，字节数、事件数和连�
 \label{app:local-order}
 
 在 497 对 RR 访问中，有 237 对访问在所有视角下、从两个起点开始的五秒内均可确认两个交换单元。外层配对效应由 $-0.907$（95\% CI $[-0.972,-0.827]$）变为 $+0.996$（95\% CI $[0.986,1.000]$）。联合分布见图~\ref{fig:joint-local-states}，各承载结果见表~\ref{tab:local-carriers}。
-
-\begin{figure*}[!t]
-\centering
-\includegraphics[width=\textwidth]{../figures-drawing/torclue-joint-local-states.pdf}
-\caption{图~\ref{fig:states} 的 237 对 RR 匹配访问在客户端外层接口上的交换最小 DLC 与最大 DLC 的联合分布。各类别与起点组合使用相同色标。最浅的方格频数为零，边框标记最小 DLC 为零的格子，灰格表示最小 DLC 大于最大 DLC 的无效组合。}
-\label{fig:joint-local-states}
-\end{figure*}
 
 \par\medskip\noindent
 \begin{minipage}{\columnwidth}

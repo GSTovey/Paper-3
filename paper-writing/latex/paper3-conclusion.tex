@@ -1,7 +1,7 @@
-\Needspace{7\baselineskip}
+\Needspace{14\baselineskip}
 \section{Conclusion}
 \label{sec:conclusion}
 
-Identifying Tor inside encrypted proxy traffic within a time budget depends on which part of the communication is visible and how its events are organized. TorClue uses a shared directional length code to represent an application's traffic prefix and its short bidirectional exchanges. On the same events, keeping exchanges separate preserves differences that pooling can hide. In the matched repeated-request visits, moving the observation start reverses the class ordering at the outer interface while the exchange codes still separate the classes.
+In the proxy traffic we studied, whether a short observation reveals Tor depends on the phase of the visit and how its events are grouped. TorClue uses one directional length code for the visit prefix and for short bidirectional exchanges. Keeping exchanges separate preserves class differences that can disappear when the same events are pooled. For matched visits with repeated requests, shifting the start offline preserves class separation at the client outer interface while reversing the class ordering.
 
-When the required exchanges confirm from the outer SYN, TorClue can identify Tor before the prefix deadline. This advances some correct decisions and recovers others, at the cost of extra false positives. The code is inexpensive to update, while time to a decision still depends on the arrival of traffic. In the proxy setting we studied, a representation for early identification should retain behavior at the scale where it is expressed and account for when it becomes observable.
+From the outer SYN, exchange confirmation can advance correct Tor decisions and recover visits the deadline prefix misses, with additional false positives. Visits still awaiting a decision use the prefix at the deadline. In the proxy setting we studied, the timescale of a behavior governs both whether a representation retains it and when that representation can support identification.
