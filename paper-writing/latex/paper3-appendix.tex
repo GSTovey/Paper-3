@@ -6,19 +6,43 @@
 \toprule
 Symbol & Meaning \\
 \midrule
-$X,Y,T$ & Visit, class label, and observation budget \\
+$X,Y,T$ & Application visit, class label, and observation budget \\
 $r\in\{u,d\}$ & Direction, with $u$ for uplink and $d$ for downlink \\
 $B_r,N_r$ & New payload bytes and number of events in $r$ \\
-$p,z$ & Uplink share of the sum of the directional means, and its bin \\
-$S_G(T),G_T$ & Events in the timed prefix and global decision \\
-$U_1,U_2,\tau_L$ & Two complete units and second confirmation time \\
-$z_L,L$ & Minimum local bin and positive indication \\
-$G^*,A_T$ & Global decision at confirmation and early positive set \\
-$D_T,\bot$ & Joint decision and unresolved outcome \\
+$p,z$ & Uplink share of the sum of the directional means, and its DLC \\
+$S_G(T),G_T$ & Events in the timed prefix and prefix decision \\
+$U_1,U_2,\tau_L$ & Two confirmed exchanges and second confirmation time \\
+$z_L,L$ & Minimum exchange DLC and positive indication \\
+$G^*,A_T$ & Prefix decision at confirmation and early positive set \\
+$D_T,\bot$ & Identification decision and unresolved outcome \\
 \bottomrule
 \end{tabularx}
 \par\medskip
 Let $o(p)=p/(1-p)$. The identities $o(p_B)=B_u/B_d$ and $o(p)=(B_u/N_u)/(B_d/N_d)$ imply $o(p_B)/o(p)=N_u/N_d$. If the two observed bins bound $p_B$ within $[l_B,u_B]$ and $p$ within $[l_p,u_p]$, monotonicity bounds the ratio between $o(l_B)/o(u_p)$ and $o(u_B)/o(l_p)$, with the corresponding one-sided limits at zero or one. Thus even a coarse pair of relative bins can constrain directional counts.
+
+\section{Experimental Protocol Details}
+\label{app:protocol}
+
+\paragraph{Observation and matching}
+Collection task identifiers link the records of each application visit. The registered proxy endpoint and connection records establish its outer connections. The client views share a clock. We match traffic by path at the proxy and bound the clock offset. The separate configuration study matches visits by region, site, and round with a ToP and a Pure Proxy visit per setting. AnyTLS timed replay starts at the first target SYN with budgets of 1, 2, and 5~s and stops at teardown or capture stop, whichever occurs first. Each fold and budget uses the same RR source readout for both arms. The separate position and span study starts windows at 0, 30, or 50~s with durations of 5 and 10~s. Its late span comparison includes 646 visits, 409 of which have the same connection identities in both windows.
+
+\paragraph{Visit and window readouts}
+ECHO uses ten length and ten relative-time bins per direction and fits logistic regression at scheduled exit times. A tree-structured Parzen estimator selects length boundaries on five-second source prefixes. All exits share the boundaries. NestTor averages 99-dimensional stage and burst (PAST) vectors from visible flows and applies its histogram gradient boosting configuration at the deadline. In timed replay ET-BERT uses up to five payload packets and 128 tokens per flow. It averages the frozen encoder's CLS embeddings and scores the visit with logistic regression at the deadline.
+
+In the fixed-window benchmark, ET-BERT and TrafficFormer use up to 128 and 320 tokens per flow, respectively. YaTC and NetMamba use the five-packet flow representation. We keep all four pretrained encoders frozen, average their flow embeddings, and fit an $L_2$-regularized logistic regression head using window labels. TFE-GNN uses at most 50 packet positions per flow and is trained from random initialization using mean-pooled flow logits and window labels. We select among up to 20 epochs by source validation AUROC, breaking ties by validation loss. NestTor reuses the PAST pooling and classifier configuration. LightGBM uses 13 time, length, and connection statistics, and statistical methods use all eligible events in the window.
+
+\paragraph{Controls and calibration}
+Connection Count uses the number of payload-carrying outer connections. Length Statistics uses the directional means and standard deviations of $\log(1+\ell_i)$. The relative control uses both shares in Eq.~\eqref{eq:recovery}. Exchange ablations pool the two exchanges or use their ordered codes, sorted codes, minimum, or maximum. Fitted trees use the same source LightGBM configuration. Confidence Cascade scores the prefix code at scheduled times and adds the exchange codes when available. Its head is fitted on source visits and can exit with ToP at sufficient confidence, including at confirmation. It uses the shared prefix rule at the deadline.
+
+A source FPR limit $\alpha$ allows $\lfloor\alpha N_{0,\mathrm{src}}\rfloor$ false positives over the full Pure Proxy source calibration set. The allowance is reduced by the number of early false positives. If they exceed the allowance, the policy is infeasible in that fold. Otherwise the prefix threshold uses the remaining budget on visits that do not exit early. Confidence Cascade uses half the allowance to select its early confidence threshold, and ECHO calibrates its own exit path on source visits.
+
+\paragraph{Processing benchmark}
+We draw two matched RR pairs from each carrier and site-fold stratum, for 50 pairs with an event before one second and recording through five seconds. Seven paths run their default readouts at 1, 2, and 5~s on one pinned Intel Xeon Gold 6330 thread with preloaded models. We time feature construction and scoring from decoded events and add the separately timed TCP replay for processing from decoded TCP frames with resolved endpoints. We measure model preload, fitted artifacts, behavioral state, and native input buffers separately.
+
+\section{Uncertainty in Paired Comparisons}
+\label{app:pair-intervals}
+
+The paired connection-count win rates are 3.57\% (95\% CI 0.00--9.72) in PL and 96.43\% (88.74--100.00) in RR. At two seconds on RR, default TorClue increases recall by 15.69 points (12.68--18.88) and FPR by 3.02 points (0.80--6.22) relative to the prefix rule. At five seconds its loss in mean correct coverage is 2.01 points (0.40--4.02). With source FPR limited to 5\% at two seconds, the confirmation variant increases recall over the calibrated prefix decision by 5.03 points (3.22--7.20) at the same target FPR. At five seconds the fixed prefix rule leads NestTor in mean correct coverage by 28.97 points (26.45--31.52) on the PL-to-RR transfer.
 
 \section{Complete Budget and Transfer Summaries}
 \label{app:transfer}
@@ -35,9 +59,9 @@ Tables~\ref{tab:all-workloads} and~\ref{tab:source-transfers} report workload re
 \toprule
 Target & Visits & TorClue-Global & TorClue \\
 \midrule
-W1 & 2,521 & 90.74 / 4.77 & 97.47 / 10.42 \\
-W2 & 472 & 79.24 / 2.54 & 93.22 / 8.90 \\
-W4m & 794 & 78.59 / 3.27 & 94.21 / 5.79 \\
+SR & 2,521 & 90.74 / 4.77 & 97.47 / 10.42 \\
+PL & 472 & 79.24 / 2.54 & 93.22 / 8.90 \\
+RR & 794 & 78.59 / 3.27 & 94.21 / 5.79 \\
 \bottomrule
 \end{tabular}
 \end{minipage}\par\medskip
@@ -52,12 +76,12 @@ W4m & 794 & 78.59 / 3.27 & 94.21 / 5.79 \\
 \toprule
 Direction & TorClue-Global (cal.) & TorClue-Confirm \\
 \midrule
-W1$\to$W2 & 50.42 / 1.27 & 58.90 / 1.69 \\
-W1$\to$W4m & 48.61 / 1.26 & 58.44 / 1.26 \\
-W2$\to$W1 & 69.62 / 4.46 & 62.26 / 3.26 \\
-W2$\to$W4m & 62.47 / 3.02 & 56.42 / 2.52 \\
-W4m$\to$W1 & 75.00 / 4.14 & 80.14 / 4.14 \\
-W4m$\to$W2 & 62.71 / 2.54 & 68.22 / 2.97 \\
+SR$\to$PL & 50.42 / 1.27 & 58.90 / 1.69 \\
+SR$\to$RR & 48.61 / 1.26 & 58.44 / 1.26 \\
+PL$\to$SR & 69.62 / 4.46 & 62.26 / 3.26 \\
+PL$\to$RR & 62.47 / 3.02 & 56.42 / 2.52 \\
+RR$\to$SR & 75.00 / 4.14 & 80.14 / 4.14 \\
+RR$\to$PL & 62.71 / 2.54 & 68.22 / 2.97 \\
 \bottomrule
 \end{tabular}
 \end{minipage}\par\medskip
@@ -65,7 +89,7 @@ W4m$\to$W2 & 62.71 / 2.54 & 68.22 / 2.97 \\
 \par\medskip\noindent
 \begin{minipage}{\columnwidth}
 \centering
-\captionof{table}{Unresolved rate (\%) averaged over classes in W4m, using all 994 visits.}
+\captionof{table}{Unresolved rate (\%) averaged over classes in RR, using all 994 visits.}
 \label{tab:all-budgets}
 \footnotesize
 \setlength{\tabcolsep}{2.8pt}
@@ -109,7 +133,7 @@ On held-out Shadowsocks, with an FPR limit of 1\% on the source data, TorClue-Co
 \begin{minipage}{\columnwidth}
 \centering
 \includegraphics[width=\columnwidth]{../figures-drawing/torclue-cumulative-decisions.pdf}
-\captionof{figure}{Cumulative correct ToP decisions within a single 2~s W4m replay, out of 497 ToP visits. The dashed vertical line marks the timer deadline. The inset separates the two close endpoints for TorClue-Global and TorClue-Confirm.}
+\captionof{figure}{Cumulative correct ToP decisions within a single 2~s RR replay, out of 497 ToP visits. The dashed vertical line marks the timer deadline. The inset separates the two close endpoints for TorClue-Global and TorClue-Confirm.}
 \label{fig:cumulative}
 \end{minipage}\par\medskip
 
@@ -117,18 +141,18 @@ On held-out Shadowsocks, with an FPR limit of 1\% on the source data, TorClue-Co
 \label{app:mechanism}
 
 \paragraph{Length statistics on unchanged connections}
-In W4m visits with one outer connection, Length Statistics gives 1.47\% and 2.63\% BER in five-second middle and late windows. In the late span control with unchanged connection identities, the median Pure Proxy uplink log-length standard deviation rises by 1.21 and the mean falls by 0.70. On the 278 Pure Proxy visits with uplink events in both slices, the median variance components for the change in within-slice spread and the difference in slice means are 0.98 and 0.26, respectively. In the five-second W4m$\to$W1 transfer, the length scores reach 94.59\% AUROC and the source cut gives 38.05\% BER. Choosing the cut on target labels offline gives 5.00\% BER.
+In RR visits with one outer connection, Length Statistics gives 1.47\% and 2.63\% BER in five-second middle and late windows. In the late span control with unchanged connection identities, the median Pure Proxy uplink log-length standard deviation rises by 1.21 and the mean falls by 0.70. On the 278 Pure Proxy visits with uplink events in both slices, the median variance components for the change in within-slice spread and the difference in slice means are 0.98 and 0.26, respectively. In the five-second RR$\to$SR transfer, the length scores reach 94.59\% AUROC and the source cut gives 38.05\% BER. Choosing the cut on target labels offline gives 5.00\% BER.
 
 \paragraph{Directional length across views}
 For 99 middle-window pairs with one outer connection per visit and uplink events in all four views, the paired effect on uplink mean length is $+0.98$ before the proxy and $+0.96$ at the client outer interface. With downlink events in all views, the paired effect falls from $+0.394$ to $+0.091$ across those views.
 
 \paragraph{Padding settings}
-Disabling AnyTLS padding changes the ToP win rate for the share of uplink events below the uplink mean from 97.22\% to 24.44\% in the full-connection study. Hysteria~2 gives a larger length-based BER increase with Salamander than with the joint Brutal and bandwidth change. Each comparison uses the same matched blocks across arms. Table~\ref{tab:c1-timed} uses the W4m readouts at two seconds, and Table~\ref{tab:c1-full} fits thresholds to the default configuration of each carrier.
+Disabling AnyTLS padding changes the ToP win rate for the share of uplink events below the uplink mean from 97.22\% to 24.44\% in the full-connection study. Hysteria~2 gives a larger length-based BER increase with Salamander than with the joint Brutal and bandwidth change. Each comparison uses the same matched blocks across arms. Table~\ref{tab:c1-timed} uses the RR readouts at two seconds, and Table~\ref{tab:c1-full} fits thresholds to the default configuration of each carrier.
 
 \par\medskip\noindent
 \begin{minipage}{\columnwidth}
 \centering
-\captionof{table}{AnyTLS BER (\%) at 2~s before and after each padding change, with identical W4m readouts in both arms.}
+\captionof{table}{AnyTLS BER (\%) at 2~s before and after each padding change, with identical RR readouts in both arms.}
 \label{tab:c1-timed}
 \footnotesize
 \setlength{\tabcolsep}{4pt}
@@ -155,7 +179,7 @@ Length Statistics & $31.83\to43.94$ & $31.44\to50.28$ \\
 \setlength{\tabcolsep}{3pt}
 \begin{tabular}{@{}lrrr@{}}
 \toprule
-Intervention & Blocks & Length Statistics & Global bin \\
+Intervention & Blocks & Length Statistics & Prefix DLC \\
 \midrule
 AnyTLS padding off & 360 & $0.69\to7.22$ & $9.86\to5.56$ \\
 AnyTLS size changed & 359 & $0.70\to8.50$ & $9.89\to16.85$ \\
@@ -168,12 +192,12 @@ Hysteria~2 Brutal + bandwidth & 359 & $13.79\to14.07$ & $22.70\to22.14$ \\
 \section{Detailed Computation Measurements}
 \label{app:efficiency}
 
-Table~\ref{tab:efficiency} distinguishes processing from decoded payload events and from TCP frames with resolved endpoints. The median of the paired ratios of ECHO processing time to TorClue processing time is 9.04 from events and 3.02 with TCP replay (95\% CI 2.62--3.20 for the latter). The ECHO histogram search used 200 trials per source fold, for 1,000 trials and a total of 1,482.33 worker seconds. The measured inference starts with the resulting boundaries and classifiers loaded. The Confidence Cascade's median serialized artifact per fold at two seconds is 420,411~B. The ET-BERT encoder tensors occupy 504~MiB, and computing the embeddings dominates that method's processing time.
+Table~\ref{tab:efficiency} distinguishes processing from decoded payload events and from TCP frames with resolved endpoints. The median paired ratio of ECHO to TorClue processing time is 9.04 from events and 3.02 with TCP replay (95\% CI 2.62--3.20 for the latter). The ECHO histogram search used 200 trials per source fold, for 1,000 trials and a total of 1,482.33 worker seconds. The measured inference starts with the resulting boundaries and classifiers loaded. The Confidence Cascade's median serialized artifact per fold at two seconds is 420,411~B. The ET-BERT encoder tensors occupy 504~MiB, and computing the embeddings dominates that method's processing time.
 
 \par\medskip\noindent
 \begin{minipage}{\columnwidth}
 \centering
-\captionof{table}{Processing time in ms (P50/P95) for 100 two-second W4m prefixes. Throughput includes TCP replay.}
+\captionof{table}{Processing time in ms (P50/P95) for 100 two-second RR prefixes. Throughput includes TCP replay.}
 \label{tab:efficiency}
 \footnotesize
 \setlength{\tabcolsep}{3.2pt}
@@ -195,7 +219,7 @@ ET-BERT & 346.105/645.512 & 346.255/645.765 & 2.8 \\
 \section{ET-BERT Pooled Readout}
 \label{app:etbert}
 
-At two seconds, the pooled logistic regression scores yield AUROC 0.499 on source calibration sets and 0.506 on target holdouts. An FPR limit of 1\% on the source data selects the upper tail of closely overlapping scores. At the default threshold, target recall is 90.95\% with 79.68\% FPR. Calibration at the strict limit yields 0.20\% recall and 1.41\% FPR on the same visits. Six of 315 fits reach 1,000 iterations, all with W1 as source. By test fold index, these are fold 2 at 3 and 4~s, fold 3 at 1.5, 2, and 3~s, and fold 4 at 3~s. The fits for the W4m site holdout all stop below the iteration limit.
+At two seconds, the pooled logistic regression scores yield AUROC 0.499 on source calibration sets and 0.506 on target holdouts. An FPR limit of 1\% on the source data selects the upper tail of closely overlapping scores. At the default threshold, target recall is 90.95\% with 79.68\% FPR. Calibration at the strict limit yields 0.20\% recall and 1.41\% FPR on the same visits. Six of 315 fits reach 1,000 iterations, all with SR as source. By test fold index, these are fold 2 at 3 and 4~s, fold 3 at 1.5, 2, and 3~s, and fold 4 at 3~s. The fits for the RR site holdout all stop below the iteration limit.
 
 
 \section{Comparison over Fixed Windows of 10~s}
@@ -219,15 +243,15 @@ All early ToP flows supply five packets to the encoder. Across positions, 982 vi
 \paragraph{Other observation windows}
 In the origin comparison underlying Fig.~\ref{fig:alignment}, application alignment lowers ECHO's terminal AUROC from 0.9995 to 0.7557 at two seconds. At five seconds, 196 misclassified ToP visits pass the original terminal threshold. On the separate 627-visit cohort, all late ECHO decisions are Pure Proxy as terminal AUROC rises from 0.843 to 0.918. NestTor ranks the late windows near chance.
 
-\section{Local Ordering and the Composition of Evidence}
+\section{Exchange Ordering and Prefix Composition}
 \label{app:local-order}
 
-Of 497 W4m pairs, 237 confirm two units within five seconds at both origins in every view. The outer paired effect moves from $-0.907$ (95\% CI $[-0.972,-0.827]$) to $+0.996$ (95\% CI $[0.986,1.000]$). Figure~\ref{fig:joint-local-states} shows the joint distributions, and Table~\ref{tab:local-carriers} reports each carrier.
+Of 497 RR pairs, 237 confirm two exchanges within five seconds at both origins in every view. The outer paired effect moves from $-0.907$ (95\% CI $[-0.972,-0.827]$) to $+0.996$ (95\% CI $[0.986,1.000]$). Figure~\ref{fig:joint-local-states} shows the joint distributions, and Table~\ref{tab:local-carriers} reports each carrier.
 
 \begin{figure*}[!t]
 \centering
 \includegraphics[width=\textwidth]{../figures-drawing/torclue-joint-local-states.pdf}
-\caption{Joint frequencies of the minimum and maximum local bins at the outer interface of the client on the 237 matched W4m pairs in Fig.~\ref{fig:states}. All class and origin combinations use the same scale. Outlines mark a zero minimum. Gray cells mark combinations in which the minimum would exceed the maximum.}
+\caption{Joint frequencies of the minimum and maximum exchange DLCs at the outer interface of the client on the 237 matched RR pairs in Fig.~\ref{fig:states}. All class and origin combinations use the same scale. The lightest cells have zero frequency. Outlines mark a zero minimum, and gray cells mark combinations where the minimum would exceed the maximum.}
 \label{fig:joint-local-states}
 \end{figure*}
 
@@ -252,12 +276,12 @@ REALITY & 37/100 & $-0.865\,[-0.973, -0.757]$ & $+1.000\,[+1.000, +1.000]$ \\
 \end{minipage}\par\medskip
 
 \paragraph{Origin and event composition}
-Before the proxy, TorClue-Global gives 14.14\% and 4.24\% BER at the SYN and application origins. In the outer SYN windows, the median ToP log odds are $-1.07$ for the pooled units, $+0.06$ for the remaining events on the selected connection, and $-0.13$ for events on other connections and for the full prefix (Fig.~\ref{fig:local-composition}(c)). Every selected outer ToP minimum in these SYN windows confirms before logged bootstrap completion. Some of these unit intervals overlap logged circuit activity. The timing places the events in the startup period, with individual Tor messages unresolved.
+Before the proxy, TorClue-Global gives 14.14\% and 4.24\% BER at the SYN and application origins. In the outer SYN windows, the median ToP log odds are $-1.07$ for the pooled exchanges, $+0.06$ for the remaining events on the selected connection, and $-0.13$ for events on other connections and for the full prefix (Fig.~\ref{fig:local-composition}(c)). Every outer ToP exchange with the minimum code in these SYN windows confirms before logged bootstrap completion. Some of these exchange intervals overlap logged circuit activity. The timing places the events in the startup period, with individual Tor messages unresolved.
 
-\paragraph{Residual information in local bins}
-On the W4m visits with two units available within five seconds, predictions from the unordered bins on held-out folds give $R^2$ of 0.658 and 0.540 for log absolute mean uplink and downlink length, 0.474 for the log event count in the units, and 0.734 for the log number of connections visible at confirmation.
+\paragraph{Residual information in exchange codes}
+On the RR visits with two confirmed exchanges within five seconds, predictions from the unordered codes on held-out folds give $R^2$ of 0.658 and 0.540 for log absolute mean uplink and downlink length, 0.474 for the log event count in the exchanges, and 0.734 for the log number of connections visible at confirmation.
 
-\section{W1 Recording Endpoints}
+\section{SR Recording Endpoints}
 \label{app:w1-termination}
 
 Among the 718 unresolved visits at five seconds, 714 Pure Proxy recordings end early. One Pure Proxy and three ToP visits reach the timer with a missing direction. In 1,029 visits, all Pure Proxy, there is a point before five seconds when all connections seen so far have closed in both directions. The offline natural-ending check agrees in 610 cases. Reading at that point resolves 448 visits that the timer leaves unresolved (Table~\ref{tab:w1-endpoint}).
@@ -267,7 +291,7 @@ The short-record fallback retains the timer decision for longer recordings and i
 \par\medskip\noindent
 \begin{minipage}{\columnwidth}
 \centering
-\captionof{table}{Fixed-timer and offline endpoint readouts on the same 2,521 W1 visits. Rates are percentages. BER is conditional on a decision, and the unresolved rate is averaged over classes.}
+\captionof{table}{Fixed-timer and offline endpoint readouts on the same 2,521 SR visits. Rates are percentages. BER is conditional on a decision, and the unresolved rate is averaged over classes.}
 \label{tab:w1-endpoint}
 \footnotesize
 \setlength{\tabcolsep}{2.6pt}

@@ -12,7 +12,7 @@ from pathlib import Path
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-from matplotlib.colors import Normalize
+from matplotlib.colors import ListedColormap, Normalize
 from matplotlib.lines import Line2D
 from matplotlib.patches import FancyArrowPatch, Rectangle
 from matplotlib.ticker import FixedLocator, FuncFormatter, NullLocator
@@ -43,7 +43,7 @@ ECHO = "ECHO-dist-LR"
 NESTTOR = "NestTor-PAST-HGB"
 ETBERT = "ET-BERT-pooled"
 LENGTH = "F3"
-WORKLOADS = ("W1", "W2", "W4m")
+WORKLOAD_LABELS = {"W1": "SR", "W2": "PL", "W4m": "RR"}
 CARRIERS = ("ss", "trojan", "vmess", "vless", "vless-reality")
 CARRIER_LABELS = ("SS", "Trojan", "VMess", "VLESS", "REALITY")
 BUDGETS = (1000, 1500, 2000, 3000, 4000, 5000, 10000)
@@ -92,36 +92,35 @@ def motivation():
     return figure
 
 
+
 def changes():
     results = rows(STRENGTHENING / "length-frozen-sensitivity.csv")
     contrasts = rows(REFINEMENT / "mechanism/mechanism-contrasts.csv")
-    figure, (substitution, padding) = plt.subplots(
-        1, 2, figsize=(TEXT, 2.20), gridspec_kw={"width_ratios": (1, 1.57)},
-    )
-    figure.subplots_adjust(left=.086, right=.978, bottom=.231, top=.764, wspace=.29)
+    figure = plt.figure(figsize=(COLUMN, 2.10))
+    substitution = figure.add_axes((.152, .203, .286, .568))
+    padding = figure.add_axes((.611, .203, .370, .568))
+
     variants = ("original5", "mean-change", "spread-change", "complete10")
     samples = [record(results, change=key) for key in variants]
     assert all(int(row["n"]) == 409 for row in samples)
     rates = [percent(row, "ber") for row in samples]
     accent = METHODS[TORCLUE][1]
     substitution.bar(
-        range(4), rates, width=.62, color=("#c9c7cf", "#c9c7cf", accent, "white"),
+        range(4), rates, width=.55, color=("#c9c7cf", "#c9c7cf", accent, "white"),
         edgecolor=(MUTED, MUTED, accent, accent), lw=.8,
     )
-    for i, rate in enumerate(rates):
-        substitution.text(i, rate + .9, f"{rate:.2f}", ha="center", va="bottom", fontsize=8)
-    substitution.set(xticks=range(4), xticklabels=("5 s", "Mean", "Std. dev.", "10 s"),
-                     xlim=(-.58, 3.58))
-    finite_percent_axes(substitution, 44, (0, 20, 40), "BER (%)")
-    panel_tag(substitution, "a", "Length Statistics", y=1.05)
+    substitution.set(xticks=range(4), xticklabels=("5 s", "Mean", "SD", "10 s"),
+                     ylim=(0, 44), yticks=(0, 20, 40), ylabel="BER (%)", xlim=(-.6, 3.6))
+    grid(substitution)
+    panel_tag(substitution, "a", y=1.045)
 
     methods = (GLOBAL, ECHO, NESTTOR, LENGTH)
     settings = (
         ("anytls-pad-off", 710, "Padding off", "#c4b6d4", "///"),
-        ("anytls-pad-shift", 706, "Padding size change", "#8164a0", ""),
+        ("anytls-pad-shift", 706, "Size changed", "#8164a0", ""),
     )
-    centers = np.arange(len(methods))
-    for offset, (cohort, n, label, color, hatch) in zip((-.18, .18), settings):
+    centers = np.array((0, .87, 2.13, 3))
+    for offset, (cohort, n, label, color, hatch) in zip((-.16, .16), settings):
         entries = [
             record(contrasts, study="configuration", support="common", profile="as-frozen",
                    budget_ms=2000, cohort=cohort, method=key)
@@ -130,17 +129,17 @@ def changes():
         assert all(int(row["n"]) == n for row in entries)
         point, low, high = [np.array([percent(row, field) for row in entries])
                             for field in ("delta_ber", "delta_ber_lo", "delta_ber_hi")]
-        padding.bar(centers + offset, point, width=.32, color=color, hatch=hatch,
+        padding.bar(centers + offset, point, width=.27, color=color, hatch=hatch,
                     edgecolor=INK, lw=.58, yerr=np.array([point - low, high - point]),
-                    error_kw={"elinewidth": .83, "capsize": 1.9, "ecolor": INK}, label=label)
+                    error_kw={"elinewidth": .76, "capsize": 1.5, "ecolor": INK}, label=label)
     padding.axhline(0, color=MUTED, lw=.72, zorder=2)
-    padding.set(xticks=centers, xticklabels=("TorClue-Global", "ECHO", "NestTor", "Length Statistics"),
-                ylim=(-17, 29), yticks=(-10, 0, 10, 20), ylabel="BER change (pp)", xlim=(-.52, 3.52))
+    padding.set(xticks=centers, xticklabels=("G", "ECHO", "NestTor", "LS"),
+                ylim=(-17, 29), yticks=(-10, 0, 10, 20), ylabel="BER change (pp)", xlim=(-.53, 3.53))
     grid(padding)
-    panel_tag(padding, "b", "AnyTLS at 2 s", y=1.05)
+    panel_tag(padding, "b", y=1.045)
     handles, labels = padding.get_legend_handles_labels()
-    figure.legend(handles, labels, loc="upper center", bbox_to_anchor=(.716, .992),
-                  ncol=2, handlelength=1.25, columnspacing=1)
+    figure.legend(handles, labels, loc="upper center", bbox_to_anchor=(.65, .978),
+                  ncol=2, handlelength=1.12, columnspacing=.8)
     return figure
 
 
@@ -210,50 +209,52 @@ def local_state_matrices():
     return matrices
 
 
+
 def binned_states():
     matrices = local_state_matrices()
-    figure = plt.figure(figsize=(TEXT, 2.22))
+    figure = plt.figure(figsize=(COLUMN, 2.78))
     bins = np.arange(8)
-    margins = [figure.add_axes((left, .246, .211, .53)) for left in (.087, .331)]
-    for index, (axis, (origin, title)) in enumerate(zip(margins, LOCAL_ORIGINS)):
+    syn = figure.add_axes((.164, .537, .32, .277))
+    app = figure.add_axes((.164, .171, .32, .277), sharex=syn, sharey=syn)
+    for index, (axis, (origin, title)) in enumerate(zip((syn, app), LOCAL_ORIGINS)):
         for offset, (category, name) in zip((-.19, .19), LOCAL_CLASSES):
             color = CLASS_COLORS[category]
             axis.bar(bins + offset, matrices[origin, category].sum(axis=0), width=.33,
                      facecolor=color if category == "top" else "white",
-                     edgecolor=color if category == "top" else "#77737f", lw=.82, label=name)
+                     edgecolor=color if category == "top" else "#77737f", lw=.75, label=name)
         axis.set(xlim=(-.55, 7.53), ylim=(0, 107), xticks=bins, yticks=(0, 50, 100))
-        if index == 0:
-            axis.set_ylabel("Class share (%)")
-        else:
-            axis.tick_params(labelleft=False)
+        axis.tick_params(labelbottom=bool(index))
         grid(axis)
-        panel_tag(axis, "ab"[index], title, y=1.053)
-    figure.text(.31, .061, "Minimum unit bin", ha="center", fontsize=9)
-    handles, labels = margins[0].get_legend_handles_labels()
-    figure.legend(handles, labels, loc="upper center", bbox_to_anchor=(.317, .994),
-                  ncol=2, handlelength=1.23)
+        panel_tag(axis, "ab"[index], title if index == 0 else "App. start", y=1.055)
+    app.set_xlabel("Minimum DLC")
+    figure.supylabel("Class share (%)", x=.012, y=.501, fontsize=8.5)
+    handles, labels = syn.get_legend_handles_labels()
+    figure.legend(handles, labels, loc="upper center", bbox_to_anchor=(.298, .982),
+                  ncol=2, handlelength=.88, handletextpad=.35, columnspacing=.57)
 
-    axis = figure.add_axes((.632, .246, .348, .53))
+    axis = figure.add_axes((.646, .174, .325, .64))
     effect = rows(STRENGTHENING / "local-paired-order.csv")
     views = ("pre", "client_outer", "vps_ingress", "vps_egress")
-    x = np.arange(len(views))
-    for offset, ((origin, title), hatch) in zip((-.18, .18), zip(LOCAL_ORIGINS, ("///", ""))):
+    y = np.arange(len(views))
+    for offset, ((origin, title), hatch) in zip((-.17, .17), zip(LOCAL_ORIGINS, ("///", ""))):
         entries = [record(effect, view=view, origin=origin, carrier="all") for view in views]
         assert all(int(row["pairs"]) == 237 for row in entries)
         point, low, high = [np.array([float(row[key]) for row in entries])
                             for key in ("effect", "effect_low", "effect_high")]
-        axis.bar(x + offset, point, width=.32, color=ORIGIN_COLORS[origin], ec=INK,
-                 hatch=hatch, lw=.56, label=title, yerr=np.array([point - low, high - point]),
-                 error_kw={"capsize": 1.75, "elinewidth": .86, "ecolor": INK})
-    axis.axhline(0, color=MUTED, lw=.75)
-    axis.set(xlim=(-.54, 3.54), ylim=(-1.14, 1.14), yticks=(-1, -.5, 0, .5, 1),
-             ylabel=r"Paired effect $\delta$", xticks=x,
-             xticklabels=("Before\nproxy", "Client\nouter", "Proxy\ningress", "Proxy\negress"))
-    grid(axis)
-    panel_tag(axis, "c", y=1.053)
+        axis.barh(y + offset, point, height=.28, color=ORIGIN_COLORS[origin], ec=INK,
+                  hatch=hatch, lw=.56, label=title if origin == "E" else "App. start",
+                  xerr=np.array([point - low, high - point]),
+                  error_kw={"capsize": 1.3, "elinewidth": .8, "ecolor": INK})
+    axis.axvline(0, color=MUTED, lw=.75)
+    axis.set(ylim=(3.57, -.57), xlim=(-1.13, 1.13), xticks=(-1, 0, 1),
+             xlabel=r"Paired effect $\delta$", yticks=y,
+             yticklabels=("Pre", "Client", "Ingress", "Egress"))
+    axis.tick_params(axis="y", length=0)
+    grid(axis, "x")
+    panel_tag(axis, "c", y=1.022)
     handles, labels = axis.get_legend_handles_labels()
-    figure.legend(handles, labels, loc="upper center", bbox_to_anchor=(.801, .994),
-                  ncol=2, handlelength=1.23, columnspacing=.8)
+    figure.legend(handles, labels, loc="upper center", bbox_to_anchor=(.786, .982),
+                  ncol=2, handlelength=.9, handletextpad=.36, columnspacing=.65)
     return figure
 
 
@@ -262,22 +263,25 @@ def joint_local_states():
     figure, axes = plt.subplots(1, 4, figsize=(TEXT, 2.01), sharex=True, sharey=True)
     figure.subplots_adjust(left=.08, right=.882, bottom=.246, top=.819, wspace=.29)
     valid = np.tri(8, dtype=bool)
-    cmap = PURPLE_SCALE.with_extremes(bad=STRUCTURALLY_EMPTY)
+    # On 237 pairs, the smallest positive percentage maps beyond color entry zero.
+    cmap = ListedColormap(["white", *PURPLE_SCALE(np.linspace(.15, 1, 255))]).with_extremes(
+        bad=STRUCTURALLY_EMPTY,
+    )
     panels = [(origin, title if origin == "E" else "App.", category, label)
               for origin, title in LOCAL_ORIGINS for category, label in LOCAL_CLASSES]
     for i, (axis, (origin, title, category, name)) in enumerate(zip(axes, panels)):
         plotted = axis.pcolormesh(
             np.arange(9) - .5, np.arange(9) - .5,
             np.ma.masked_where(~valid, matrices[origin, category]), cmap=cmap,
-            norm=Normalize(0, 100), edgecolors="white", linewidth=.31,
+            norm=Normalize(0, 100), edgecolors="#eeeaf2", linewidth=.31,
         )
         axis.add_patch(Rectangle((-.5, -.5), 1, 8, fill=False, ec=INK, lw=.66))
         axis.set(xticks=(0, 2, 4, 7), yticks=(0, 2, 4, 7), aspect="equal",
                  xlim=(-.5, 7.5), ylim=(-.5, 7.5))
         axis.tick_params(length=2, pad=1.7)
         panel_tag(axis, "abcd"[i], f"{title} · {name}", y=1.055)
-    axes[0].set_ylabel("Maximum unit bin")
-    figure.text(.481, .049, "Minimum unit bin", ha="center", fontsize=9)
+    axes[0].set_ylabel("Maximum DLC")
+    figure.text(.481, .049, "Minimum DLC", ha="center", fontsize=9)
     scale_axis = figure.add_axes((.911, .253, .015, .559))
     scale = figure.colorbar(plotted, cax=scale_axis, ticks=(0, 50, 100))
     scale.set_label("Class share (%)", size=8.5)
@@ -285,13 +289,14 @@ def joint_local_states():
     return figure
 
 
+
 def local_composition():
     distribution = rows(STRENGTHENING / "local-minimum-components.csv")
     mixtures = rows(STRENGTHENING / "global-mixture-summary.csv")
-    figure = plt.figure(figsize=(TEXT, 2.52))
-    before = figure.add_axes((.138, .261, .235, .494))
-    outer = figure.add_axes((.417, .261, .235, .494))
-    mixture = figure.add_axes((.769, .261, .205, .494))
+    figure = plt.figure(figsize=(COLUMN, 3.24))
+    before = figure.add_axes((.207, .588, .320, .255))
+    outer = figure.add_axes((.623, .588, .332, .255), sharey=before)
+    mixture = figure.add_axes((.207, .145, .748, .212))
     conditions = (("top", "E"), ("top", "AP0"), ("pure", "E"), ("pure", "AP0"))
     rows_at = np.arange(len(conditions))
     for axis, letter, view, title in (
@@ -314,10 +319,10 @@ def local_composition():
         axis.xaxis.set_minor_locator(NullLocator())
         axis.tick_params(axis="y", length=0)
         grid(axis, "x")
-        panel_tag(axis, letter, title, y=1.08)
+        panel_tag(axis, letter, title, y=1.061)
     before.set_yticklabels(("ToP / SYN", "ToP / app.", "Pure / SYN", "Pure / app."))
     outer.tick_params(labelleft=False)
-    figure.text(.397, .084, "Median directional mean length (B)", ha="center", fontsize=9)
+    figure.text(.573, .494, "Mean event length (B)", ha="center", fontsize=8.5)
 
     for y, category in enumerate(("top", "pure")):
         entries = [
@@ -330,25 +335,22 @@ def local_composition():
         mixture.hlines(y, pooled, full, color=tint, lw=1.17)
         mixture.plot(pooled, y, marker="o", ms=4.3, color=tint, mfc="white", ls="none")
         mixture.plot(full, y, marker="s", ms=4.2, color=tint, ls="none")
-    boundary = float(np.log(.6))
-    mixture.axvline(boundary, linestyle=":", lw=.82, color=MUTED)
-    mixture.text(boundary, 1.045, "Global cut", transform=mixture.get_xaxis_transform(),
-                 fontsize=7.9, ha="center", va="bottom", color=MUTED)
+    mixture.axvline(float(np.log(.6)), linestyle=":", lw=.82, color=MUTED)
     mixture.set(xlim=(-1.28, .12), xticks=(-1, -.5, 0), ylim=(1.44, -.42),
                 yticks=(0, 1), yticklabels=("ToP", "Pure"),
-                xlabel=r"Median logit of $p$")
+                xlabel=r"Median log odds of $p$")
     mixture.tick_params(axis="y", length=0)
     grid(mixture, "x")
-    panel_tag(mixture, "c", "Outer SYN window", y=1.20)
-    for center, entries in (
-        (.395, (("^", "Uplink"), ("v", "Downlink"))),
-        (.868, (("o", "Two units"), ("s", "Whole prefix"))),
+    panel_tag(mixture, "c", "Outer SYN", y=1.09)
+    for center, top, entries in (
+        (.565, .98, (("^", "Uplink"), ("v", "Downlink"))),
+        (.734, .444, (("o", "Pooled exchanges"), ("s", "Full prefix"))),
     ):
         handles = [Line2D([], [], ls="none", color=INK, marker=mark, ms=4.5,
                           mfc=("white" if mark in ("v", "o") else INK), label=label)
                    for mark, label in entries]
         figure.legend(handles=handles, loc="upper center", ncol=2,
-                      bbox_to_anchor=(center, .991), handlelength=.9, columnspacing=.67)
+                      bbox_to_anchor=(center, top), handlelength=.9, columnspacing=.63)
     return figure
 
 
@@ -450,7 +452,8 @@ def transfer():
     fold_rows = {ECHO: rows(JOINT / "echo-workloads/metrics.csv"), NESTTOR: timed_records(NESTTOR)}
     global_rows = timed_records(GLOBAL)
     sample_counts = {"W1": 2521, "W2": 472, "W4m": 794}
-    directions = [(source, target) for target in WORKLOADS for source in WORKLOADS if source != target]
+    directions = [(source, target) for target in WORKLOAD_LABELS for source in WORKLOAD_LABELS
+                  if source != target]
     heights = {}
     for method, result in ((ECHO, fold_rows[ECHO]), (NESTTOR, fold_rows[NESTTOR]), (GLOBAL, global_rows)):
         estimates = []
@@ -466,7 +469,8 @@ def transfer():
     for offset, key in zip((-.26, 0, .26), (ECHO, NESTTOR, GLOBAL)):
         workloads.bar(x + offset, heights[key], width=.244, label=METHODS[key][0], **method_bar_style(key))
     workloads.set(xlim=(-.56, len(directions) - .44), xticks=x,
-                  xticklabels=[f"{source}→{target}" for source, target in directions],
+                  xticklabels=[f"{WORKLOAD_LABELS[source]}→{WORKLOAD_LABELS[target]}"
+                               for source, target in directions],
                   ylabel="Mean correct coverage (%)")
     workloads.tick_params(axis="x", labelsize=8, pad=2)
     panel_tag(workloads, "a", "Across workloads", y=1.065)
@@ -542,16 +546,19 @@ def historical_carrier_ber():
     return figure
 
 
+
 def computational_cost():
     data = rows(REFINEMENT / "efficiency/metrics.csv")
     methods = (TORCLUE, GLOBAL, LOCAL, CASCADE, ECHO, NESTTOR, ETBERT)
     series = [record(data, method=method, budget_ms=2000) for method in methods]
     assert all(int(row["visits"]) == 100 for row in series)
-    figure, (speed, memory) = plt.subplots(1, 2, figsize=(TEXT, 2.44), sharey=True)
-    figure.subplots_adjust(left=.183, right=.981, top=.739, bottom=.213, wspace=.22)
+    figure = plt.figure(figsize=(COLUMN, 3.76))
+    speed = figure.add_axes((.318, .616, .648, .263))
+    memory = figure.add_axes((.318, .145, .648, .273), sharey=speed)
     positions = np.arange(len(methods))[::-1]
     for axis, tag in ((speed, "a"), (memory, "b")):
-        axis.set(xscale="log", ylim=(-.54, len(methods) - .46), yticks=positions)
+        axis.set(xscale="log", ylim=(-.54, len(methods) - .46), yticks=positions,
+                 yticklabels=[METHODS[method][0] for method in methods])
         axis.spines["left"].set_visible(False)
         axis.tick_params(axis="y", length=0)
         axis.xaxis.set_minor_locator(NullLocator())
@@ -559,19 +566,18 @@ def computational_cost():
         grid(axis, "x")
         for position in positions:
             axis.axhline(position, lw=.42, color=GRID, zorder=0)
-        panel_tag(axis, tag, y=1.06)
-    speed.set(yticklabels=[METHODS[method][0] for method in methods],
-              xlim=(.017, 1100), xticks=(.02, .1, 1, 10, 100, 1000), xlabel="Processing time (ms)")
+        panel_tag(axis, tag, y=1.051)
+    speed.set(xlim=(.017, 1100), xticks=(.02, .1, 1, 10, 100, 1000),
+              xlabel="Processing time (ms)")
     memory.set(xlim=(180, 9250), xticks=(200, 500, 1000, 2000, 5000),
                xlabel="State or input buffer (B)")
-    memory.tick_params(labelleft=False)
-    for y, method, row in zip(positions, methods, series):
-        tint = METHODS[method][1]
+    tint = METHODS[TORCLUE][1]
+    for y, row in zip(positions, series):
         median = float(row["with_shared_tcp_replay_ms_p50"])
         p95 = float(row["with_shared_tcp_replay_ms_p95"])
         decoded = float(row["process_ms_p50"])
         speed.plot((decoded, median), (y, y), color=tint, lw=.9, linestyle=":", zorder=2)
-        speed.plot(decoded, y, marker="o", mec=tint, mfc="white", ms=5.25, ls="none", zorder=3)
+        speed.plot(decoded, y, marker="o", mec=tint, mfc="white", ms=5, ls="none", zorder=3)
         speed.plot((median, p95), (y, y), color=tint, linewidth=1.2, zorder=2)
         speed.plot(median, y, marker="o", color=tint, ms=3.45, ls="none", zorder=4)
         speed.plot(p95, y, marker="|", color=tint, ms=6.6, mew=1.02, ls="none", zorder=4)
@@ -580,14 +586,14 @@ def computational_cost():
         assert (state > 0) != (buffer > 0)
         memory.plot(state or buffer, y, marker="o" if state else "s", ms=4.8,
                     mec=tint, mfc=tint if state else "white", mew=.9, ls="none")
-    for center, entries in (
-        (.358, (("o", "white", "Events P50"), ("o", INK, "Replay P50"), ("|", INK, "Replay P95"))),
-        (.807, (("o", INK, "Behavioral state"), ("s", "white", "Native buffer"))),
+    for top, entries in (
+        (.995, (("o", "white", "Events P50"), ("o", tint, "Replay P50"), ("|", tint, "Replay P95"))),
+        (.508, (("o", tint, "Behavioral state"), ("s", "white", "Native buffer"))),
     ):
-        handles = [Line2D([], [], ls="none", color=INK, marker=marker, mfc=fill,
+        handles = [Line2D([], [], ls="none", color=tint, marker=marker, mfc=fill,
                           ms=4.65, label=label) for marker, fill, label in entries]
-        figure.legend(handles=handles, loc="upper center", bbox_to_anchor=(center, .978),
-                      ncol=len(entries), handlelength=.9, columnspacing=.7)
+        figure.legend(handles=handles, loc="upper center", bbox_to_anchor=(.608, top),
+                      ncol=len(entries), handlelength=.89, columnspacing=.66, handletextpad=.42)
     return figure
 
 

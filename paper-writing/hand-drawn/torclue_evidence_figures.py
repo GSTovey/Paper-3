@@ -145,7 +145,7 @@ def construction():
         axis.tick_params(axis="x", pad=1.9)
         panel_tag(axis, tag, name, y=1.455)
         u1, u2 = visit["unit_bins"]
-        caption = rf"$z_G={visit['global_bin']}$, $(z(U_1),z(U_2))=({u1},{u2})$"
+        caption = rf"DLCs  $z_G={visit['global_bin']}$, $(z(U_1),z(U_2))=({u1},{u2})$"
         axis.text(1, 1.455, caption, transform=axis.transAxes, ha="right", va="bottom", fontsize=8.1)
         first, second = [time / time_scale for time in confirm_times]
         axis.text(.5, -.37, f"Confirmations (s)   {first:.6f}, {second:.6f}",

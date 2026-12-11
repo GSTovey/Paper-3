@@ -1,32 +1,30 @@
 \section{Introduction}
 \label{sec:introduction}
 
-An encrypted proxy can relay a browser's web requests or carry its connections to Tor over the same path from the client to the proxy (Fig.~\ref{fig:motivation}). The outer ciphertext hides the inner protocol. Given the proxy endpoint and the connections assigned to a visit, an observer can measure their behavior as traffic arrives. Which observations distinguish a visit carrying Tor (Tor-over-Proxy, or ToP) from a Pure Proxy visit, and how soon can they support a decision?
+Tor routes traffic through a circuit of relays to separate the client from its destination~\cite{dingledine2004tor}. An encrypted proxy forwards application connections over an encrypted link to a proxy server. Tor Browser can also use an upstream proxy on networks where clients already connect through one~\cite{torprojectproxy}. Figure~\ref{fig:motivation} shows the resulting Tor-over-Proxy (ToP) path alongside Pure Proxy, where the proxy forwards the application's connections directly. Both use the same kind of outer link, so encryption leaves the inner protocol to be inferred from the behavior of that link.
 
-NestTor learns stage and burst patterns on complete outer TCP flows and reports lower performance with fixed-packet prefixes~\cite{zhou2026nesttor}. Holmes identifies websites from early Tor page loads~\cite{deng2024robust}. Proxy configuration and other network conditions can also change the patterns a classifier learns, motivating training across settings~\cite{li2026learning,qing2025training}. For ToP, the part of the visit that a short trace captures determines which cues are visible.
-
-Across 42 common blocks defined by region, carrier, and domain, the paired ToP win rate based on the number of connections carrying payload rises from 3.57\% for page loads to 96.43\% for repeated requests to one target. Even on the same visits, extending a late window from five to ten seconds raises the error of a classifier based on absolute payload lengths. The workload is associated with how the visits use connections, and the wider window changes the lengths seen on connections already visible.
-
-\begin{figure}[t]
+\begin{figure}[!b]
 \centering
 \includegraphics[width=\columnwidth]{../figures-drawing/torclue-motivation.pdf}
-\caption{Pure Proxy and Tor-over-Proxy share the observation path between the client and the encrypted proxy.}
+\caption{An encrypted proxy forwards application connections directly in Pure Proxy and relays connections to Tor in Tor-over-Proxy (ToP). Both are measured on the client-to-proxy link.}
 \label{fig:motivation}
 \end{figure}
 
-Grouping payload events by exchange can preserve a directional asymmetry that pooling the same events obscures. For matched visits with repeated requests, a low ratio of mean uplink to mean downlink payload length within a confirmed exchange favors ToP near the outer SYN. Offline alignment to the logged application start keeps the classes separated and reverses their order at the outer interface of the client. Before the proxy, the local ordering keeps its direction. The statistic over the entire outer prefix remains informative at both early origins. These different responses motivate keeping both granularities.
+Packet direction, length, and timing remain visible and can support identification as traffic arrives. Waiting for complete connections delays a label, particularly when an application sends successive requests over an open connection. With many concurrent connections, the time and state needed to process arriving traffic also determine what can be monitored. The time needed for traffic to reveal its behavior and the computation needed to measure that behavior are separate costs.
 
-We propose TorClue, which uses the same relation between directional mean lengths to represent the visit prefix and two confirmed exchanges on one outer connection. Starting from the outer TCP SYN, it accumulates evidence across connections and tracks the stronger local imbalance. The local rule can return ToP at the second confirmation. The remaining visits use the global rule at a fixed deadline.
+NestTor learns stage and burst features on outer TCP flows and uses distinct decisions for proxy detection and Tor detection~\cite{zhou2026nesttor}. ECHO uses confidence checks to classify encrypted flows early, and Holmes identifies websites from partial Tor page loads~\cite{daum2025non,deng2024robust}. Work on generalization shows that proxy configurations and network conditions can change traffic fingerprints~\cite{li2026learning,qing2025training}. For an application task whose connections use a known proxy, these studies motivate a more specific question. How can traffic behavior be represented and used to identify Tor within a limited observation period, when the observed part of the communication affects which behavior separates the classes?
 
-We make three contributions.
+Connection count illustrates this dependence. ToP tends to use fewer payload-carrying connections than Pure Proxy during page loads and more during repeated requests. Even with the same connections, extending a late window from five to ten seconds can make classification by absolute payload length less accurate. The way events are grouped matters as well. A short bidirectional exchange can exhibit a pronounced difference between uplink and downlink lengths that is obscured when its events are pooled. In the repeated-request study, this local relationship favors opposite classes when the window moves from the outer TCP start to the logged application start, even though the two classes remain well separated.
+
+We develop TorClue around a directional length code shared by two ways of organizing events. Prefix modeling accumulates the traffic from the application's assigned connections and captures the directional length relationship over the observation to date. Exchange modeling retains the relationship within short bidirectional exchanges on one connection. TorClue can act when the required exchanges confirm and the code indicates ToP. It uses the prefix at the deadline for visits still awaiting a decision.
 
 \begin{itemize}
-  \item \textbf{Effects of communication conditions on traffic evidence.}
-  We show how workload and window placement change the discriminative value of connection counts and payload lengths. Matched measurements along the proxy path locate where moving the observation origin reverses the class ordering of local exchanges.
-  \item \textbf{Behavioral representation at multiple granularities.}
-  We represent the visit prefix and confirmed exchanges with the same statistic based on directional mean lengths. Holding the events fixed isolates the effect of grouping, and decomposing the full prefix shows how other events can mask a marked local imbalance.
-  \item \textbf{Timed identification using confirmed exchanges.}
-  We combine early decisions based on confirmed exchanges with a fixed deadline. We quantify which decisions this rule adds or advances, the resulting false positives, and the cost of maintaining the two summaries.
+  \item \textbf{Traffic behavior under changing communication conditions.}
+  We characterize how workload, window placement, and proxy settings affect connection and length cues. Matched measurements at four points along the proxy path establish where the discriminative ordering of exchanges changes with the start of observation.
+  \item \textbf{Behavioral encoding and modeling.}
+  We define a shared code for directional mean lengths and apply it to prefixes and exchanges. Comparisons on identical events show which information each grouping retains, and prefix composition explains how additional events can mask a strong exchange-level difference.
+  \item \textbf{Early identification using behavioral evidence.}
+  We use the time at which exchange evidence becomes available and a fixed prefix deadline to identify Tor. We measure the decisions this advances or adds, the resulting false positives, and the computational cost of maintaining the representations.
 \end{itemize}
 
-Section~\ref{sec:background} situates the task, Section~\ref{sec:method} develops TorClue, and Sections~\ref{sec:setup} and~\ref{sec:evaluation} present the evaluation. Sections~\ref{sec:discussion} and~\ref{sec:conclusion} discuss the implications.
+Section~\ref{sec:background} describes related work and Section~\ref{sec:method} develops TorClue. Sections~\ref{sec:setup}--\ref{sec:evaluation} present the experiments, with conclusions in Section~\ref{sec:conclusion}.

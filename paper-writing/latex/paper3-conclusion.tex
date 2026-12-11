@@ -1,5 +1,7 @@
-\Needspace{9\baselineskip}
+\Needspace{7\baselineskip}
 \section{Conclusion}
 \label{sec:conclusion}
 
-TorClue represents the visit prefix and local exchanges with a common relation between directional mean lengths. Comparing the same events shows what pooling can obscure. In the matched visits, class separation survives offline alignment to application start while the local ordering reverses on the outer path. From the SYN, confirmed exchanges add or advance ToP decisions at the cost of additional false positives.
+Identifying Tor inside encrypted proxy traffic within a time budget depends on which part of the communication is visible and how its events are organized. TorClue uses a shared directional length code to represent an application's traffic prefix and its short bidirectional exchanges. On the same events, keeping exchanges separate preserves differences that pooling can hide. In the matched repeated-request visits, moving the observation start reverses the class ordering at the outer interface while the exchange codes still separate the classes.
+
+When the required exchanges confirm from the outer SYN, TorClue can identify Tor before the prefix deadline. This advances some correct decisions and recovers others, at the cost of extra false positives. The code is inexpensive to update, while time to a decision still depends on the arrival of traffic. In the proxy setting we studied, a representation for early identification should retain behavior at the scale where it is expressed and account for when it becomes observable.
