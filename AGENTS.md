@@ -8,7 +8,12 @@
 
 ## 当前研究任务
 
-当前处于 **Scientific Content Frozen**。实验、模型、数据划分和方法流程已冻结，以[定稿 PDF](./paper-writing/latex/paper3.pdf)、[论文重构蓝图](./docs/ideas/torclue-manuscript-reconstruction-blueprint.md)、[七章提纲](./docs/ideas/torclue-final-paper-outline.md)和[投稿前综合报告](./docs/summaries/2026-12-07-torclue-manuscript-refinement-report.md)为入口。方向段和单元只用观察范围内的可见事件确认。真实阶段、应用时钟、离线状态、绝对长度和规模等强标识仅用于证据核查，推理遵循既有受限输入规则。[方案归档](./docs/history/README.md#方案归档)
+2026-12-15 定向为 **跨承载行为一致性与 Tor 存在性识别**。继续研究先看[当前研究方案](./docs/ideas/2026-12-15-torclue-cross-carrier-framework.md)与[方法登记](./docs/ideas/torclue-method-registry.json)。TorClue 在博士论文中衔接 NestTor 的复合目标识别和 TorVerse 的开放世界告警，研究哪些行为能够跨路径支持同一个判别依据。
+
+- 当前研究标识为 `torclue_cross_carrier_20261215`，方向已确定，框架待验证。正式名称沿用 TorClue。早期识别、等待策略和严格时间预算退出主线。不得用可见 SYN 筛样本、定位观察起点或形成模型特征，也不能假定首载荷就是通信开始。
+- 代理状态未知。直连 Tor 和 ToP 为正，普通直连和纯代理为负。主观察单位为给定的受控采集。路径、站点、真实阶段、应用时钟、端点与协议身份只作离线核查、分组或训练对照，推理不接收这些信息。绝对长度、连接数、总规模和采集身份等强标识保持诊断用途。事件只从可见范围确认。
+- 现有数据按研究问题选择。先核实同条件配对、分组独立性、阶段和采集偏差，再确定各数据用途。仅当目标、单位、观察方式、划分与样本一致时复用比较分数。只复现本地知识库已有原文的方法。技能以当前实际安装内容为准。
+- [原阶段归档](./history/README.md)完整保留旧稿、脚本、开发报告与结果。旧标识、数值和图表不能归给新框架。新实验单独登记来源、输入范围与运行标识。原稿保留在归档中，新稿英文与中文 LaTeX 同步，仅编译英文。
 
 ## 1. 根目录规则
 

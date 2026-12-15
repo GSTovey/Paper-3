@@ -1,0 +1,158 @@
+{
+  "registered": "2026-12-15",
+  "display_name": "TorClue",
+  "thesis_order_proposed": [
+    "NestTor",
+    "TorClue",
+    "TorVerse"
+  ],
+  "active_design": {
+    "method_id": "torclue_wait_20261215",
+    "status": "complete_development",
+    "spec": "docs/ideas/2026-12-15-torclue-waiting-value.md",
+    "observation_unit": "bounded_capture",
+    "mechanism": "disjoint_same_connection_context_and_value_of_waiting",
+    "result_runs": [
+      {
+        "run_id": "paper3-torclue-wait-20261215T065111Z",
+        "method_id": "torclue_wait_20261215",
+        "status": "complete_development",
+        "spec_sha256": "6a603a2d2752525a2a855bb49213905a4ee5b9841225db4534a2a77778442096",
+        "receipt": "code-results/results/main-experiments/paper3-torclue-wait-20261215T065111Z/receipt.json",
+        "receipt_sha256": "74c6c2f7d433f1c9b26d03b4c83c7186c6ad0f41c29e6ffea19d160ec940abe7",
+        "summary": "docs/summaries/2026-12-15-torclue-wait-tuning.md",
+        "data_manifest_sha256": {
+          "W4m": "354ea4a4bae89aff6cc0d5150304286369d91acaac1b3757417f7a4304b0ef28",
+          "W2": "2f0b23330c6005bc8ca13acae4db20670947703a74ae6e2165d400c1e0ef01c0"
+        },
+        "split_sha256_source": "code-results/results/main-experiments/paper3-torclue-wait-20261215T065111Z/workpoints.csv",
+        "code_revision": {
+          "torclue_wait_observations.py": "66d3ac740293c84ec7c34a711ee347452ed5da579d913a52c5c02d82d690f4ba",
+          "torclue_wait_fit.py": "5951212d304913e3dd8694cf7d38035b32d9785ce1518dec9cfbb608e73c2f9c",
+          "torclue_wait_report.py": "cea98947860a03a6f7315e079170b0f9e9f1db0677b13db1047764d2cd01d9ac",
+          "torclue_wait_primary.py": "f3df6851e4ad199177d222224ed2c482db589f64ce225dc34d32f1a0cc7802f5"
+        },
+        "config_sha256": "6c3b96e432bd6c3829cdde3d49f8736a699937a9e6891e13dc680d3dbc3c4334",
+        "supplementary_grid_sha256": "f3df6851e4ad199177d222224ed2c482db589f64ce225dc34d32f1a0cc7802f5",
+        "local_sha256": {
+          "code-results/code/data-processing/torclue_wait_observations.py": "66d3ac740293c84ec7c34a711ee347452ed5da579d913a52c5c02d82d690f4ba",
+          "code-results/code/main-model/torclue_wait_fit.py": "5951212d304913e3dd8694cf7d38035b32d9785ce1518dec9cfbb608e73c2f9c",
+          "code-results/code/evaluation/torclue_wait_report.py": "cea98947860a03a6f7315e079170b0f9e9f1db0677b13db1047764d2cd01d9ac",
+          "code-results/code/main-model/torclue_wait_primary.py": "f3df6851e4ad199177d222224ed2c482db589f64ce225dc34d32f1a0cc7802f5",
+          "code-results/results/main-experiments/paper3-torclue-wait-20261215T065111Z/comparison.csv": "5de66f1781866e5d73e230952efb4e8604583996802d60a0bcf3c4b40645f2d7",
+          "code-results/results/main-experiments/paper3-torclue-wait-20261215T065111Z/metrics.csv": "a014943570351f16b85bd22ca2073aaf9047d2e3500e89b21a92943ad459b06f",
+          "code-results/results/main-experiments/paper3-torclue-wait-20261215T065111Z/paired.csv": "bf2a8bb666037622c7ac418173b2744a129082dade18376d8eee3ab7ca71c0a7",
+          "code-results/results/main-experiments/paper3-torclue-wait-20261215T065111Z/workpoints.csv": "2e25039fccfebd1ca28c2e98420339ed2ff29e1095014ef5372758a401f09482",
+          "code-results/results/main-experiments/paper3-torclue-wait-20261215T065111Z/config.json": "6c3b96e432bd6c3829cdde3d49f8736a699937a9e6891e13dc680d3dbc3c4334"
+        },
+        "protocol": "proxy_conditioned_visit",
+        "role": "historical_only"
+      },
+      {
+        "method_id": "torclue_wait_20261215",
+        "protocol": "torclue_presence_blind_capture",
+        "run_id": "paper3-torclue-presence-20261215T080744Z",
+        "status": "development_capture_only",
+        "role": "current_development",
+        "receipt": "code-results/results/main-experiments/paper3-torclue-presence-20261215T080744Z/receipt.json",
+        "receipt_sha256": "307fb7b7e04fe5b0e441478991c5619f62603fc1667f48e32478550d79174759",
+        "summary": "docs/summaries/2026-12-15-torclue-unknown-proxy.md",
+        "data_manifest_sha256": "778d29a0e58a2643af68470b350ab78b61546fa53a9a131baec72679bfd3e7fc",
+        "split_sha256": "c7f044dd1a3450c508a931ae1b6896179c0de2d800be672741f3896ed70d6c79",
+        "config_sha256": "5b81866b6a5bffe73bbffc045560cfc21d73b202abddf57ad27f40f68c857ddd",
+        "code_revision": {
+          "source/torclue_presence_fit.py": "d56ebcc9a508985a0d34f67b9c5b99ddcb84f8ab85fc7ed89b761c48e845c003",
+          "source/torclue_presence_roster.py": "4f9eef971658519b9150a61c9dea9a022ebb0268d4ce84b52730e253163010b9",
+          "source/torclue_presence_payload.py": "43c0dd185886d4603a204ff4f1cd4f3043cdff085774f20826393ad2977509f4",
+          "source/torclue_presence_observations.py": "8b830986b6156d623654f02cd61e5791ccb7afe5257ea223295ce067c871d7b0"
+        },
+        "local_sha256": {
+          "code-results/code/main-model/torclue_presence_fit.py": "d56ebcc9a508985a0d34f67b9c5b99ddcb84f8ab85fc7ed89b761c48e845c003",
+          "code-results/code/data-processing/torclue_presence_observations.py": "8b830986b6156d623654f02cd61e5791ccb7afe5257ea223295ce067c871d7b0",
+          "code-results/code/data-processing/torclue_presence_roster.py": "4f9eef971658519b9150a61c9dea9a022ebb0268d4ce84b52730e253163010b9",
+          "code-results/code/data-processing/torclue_presence_payload.py": "43c0dd185886d4603a204ff4f1cd4f3043cdff085774f20826393ad2977509f4",
+          "code-results/code/evaluation/torclue_presence_check.py": "b50fe06ba61099957ef7956f443841ea9b4ec39badad7f76959c55ab58b04a5e",
+          "code-results/results/main-experiments/paper3-torclue-presence-20261215T080744Z/groups.csv": "e4b700cbe9959502eea4bbbf67e0d3a84ea328cc07118f45877a2d79f8162fdd",
+          "code-results/results/main-experiments/paper3-torclue-presence-20261215T080744Z/summary.csv": "14e229ad12b39fd0e26201a88990f034d415334c4c05f2335041ce52be91a070",
+          "code-results/results/main-experiments/paper3-torclue-presence-20261215T080744Z/config.csv": "5b81866b6a5bffe73bbffc045560cfc21d73b202abddf57ad27f40f68c857ddd",
+          "code-results/results/main-experiments/paper3-torclue-presence-20261215T080744Z/contrasts.csv": "a4f2a39ca55549150e09d54e28246135fe5c7ad1d065808a23d35384804f5682",
+          "code-results/results/main-experiments/paper3-torclue-presence-20261215T080744Z/verification.json": "b80497402c3b8c031837e6ee864819c0b591bf5e1ee5379e69285b0573467886"
+        }
+      }
+    ],
+    "manuscript": null,
+    "active_protocol": "torclue_presence_blind_capture",
+    "protocol_summary": "docs/summaries/2026-12-15-torclue-unknown-proxy.md",
+    "positive": [
+      "Direct Tor",
+      "ToP"
+    ],
+    "negative": [
+      "Ordinary",
+      "Pure Proxy"
+    ],
+    "known_proxy": false,
+    "anchor": "first visible TCP payload; direction relative to each connection first payload"
+  },
+  "frozen_reference": {
+    "method_id": "torclue_or_20261215",
+    "status": "frozen_reference",
+    "manuscript": "paper-writing/latex/paper3.pdf",
+    "sources": [
+      "paper-writing/latex/paper3.tex",
+      "paper-writing/latex/paper3-zh.tex"
+    ],
+    "mechanism": "irreversible_exchange_positive_else_prefix",
+    "archived_default": "TorClue-basic",
+    "profile": "as-frozen",
+    "joint_decisions": "code-results/results/diagnostics/paper3-torclue-complementary-evidence-20261204T072942Z/internal/joint-decisions.csv.gz",
+    "controls": {
+      "TorClue-confirmed": "prefix_check",
+      "confidence-cascade": "confidence_cascade",
+      "R1b-frozen": "prefix_only",
+      "two-units-minimum": "exchanges_only"
+    }
+  },
+  "result_identity": [
+    "method_id",
+    "spec_sha256",
+    "run_id",
+    "code_revision",
+    "data_manifest_sha256",
+    "split_sha256",
+    "config_sha256",
+    "status"
+  ],
+  "sha256": {
+    "docs/ideas/2026-12-15-torclue-waiting-value.md": "72918f56abe91f33ff0a0dc4d8fa077b1b03b5667229dee38a5679a125e194b7",
+    "paper-writing/latex/paper3.pdf": "c21e426b0f9f783e00e9afb839c4e05ff80047c385270468100f6e4b6b8216e8",
+    "code-results/results/diagnostics/paper3-torclue-complementary-evidence-20261204T072942Z/internal/joint-decisions.csv.gz": "298b80e09d01fb1839c11110d916ada74af03cd4f2ec5ba9fbd3f2f02d7a4cb2",
+    "code-results/results/diagnostics/paper3-torclue-complementary-evidence-20261204T072942Z/internal/metrics.csv": "8ea49bf0c995a369000b4ea29878d19ce1dace9d9d3cc37e6f638db6e9fa0e39",
+    "code-results/results/diagnostics/paper3-torclue-complementary-evidence-20261204T072942Z/internal/source-workpoints.csv": "17379556b26d3d2699b6eea9d61b4ab3c32d07061e09c54c67240d29fe874a6b",
+    "code-results/code/evaluation/paper3_torclue_complementary.py": "2a92be3679b0036d0a523f8672e979c488ea1c9ecf37d4556a5f21f7afa5e120",
+    "paper-writing/latex/paper3.tex": "5effaf14665a04057491aee66be880b03a26bd0ba0c3d658dacbbc2ecdad75bc",
+    "paper-writing/latex/paper3-introduction.tex": "1ab1109f73e518cd1428e2b06c8b2a90beaebf25306aef647d764c423e712396",
+    "paper-writing/latex/paper3-related-work.tex": "953145f5e538ead9d0f07135eb30b2ce15188260ad00ef975de8c6af59eb4da7",
+    "paper-writing/latex/paper3-methodology.tex": "7700760ba5edc980502d7d67966956adcd2153fe4101c6c2eac4d0acbdefe6d3",
+    "paper-writing/latex/paper3-experiments.tex": "0e018796fb31aafec7d2f9952ba56bcda5ecc883a70dae3124b901793c6ccda1",
+    "paper-writing/latex/paper3-results.tex": "a4aa7206c2cbc715be73161576bc3b455eb8d0b5b5a05099755e870beec2a04f",
+    "paper-writing/latex/paper3-conclusion.tex": "a51c98112f13a8fdc37102dd4662b4812615358c64778703559434b954f1ddc9",
+    "paper-writing/latex/paper3-appendix.tex": "ccbc72557fbb5b5c88b25cd92ce3728b2904a530e045665c77066995edbe228f",
+    "paper-writing/latex/paper3-zh.tex": "ae9a47813619cd6801381f33d57ad02c7c6faa6cbbb41abf7e28ce1a38550c3e",
+    "paper-writing/latex/paper3-zh-introduction.tex": "0198dfc6acf4ab46178478b278b372871bba24601d1b9838aba366df8910d7fb",
+    "paper-writing/latex/paper3-zh-related-work.tex": "a59ef80c821a49478e7084a6ef0c58a85ab56d4d077dd13d6e884d65bd90b588",
+    "paper-writing/latex/paper3-zh-methodology.tex": "6c68158b0ced501eb5b528c75a82875c5112f9033455690f51e5af1a1f9807cb",
+    "paper-writing/latex/paper3-zh-experiments.tex": "739c2ba31dc13ffdf5b7dd367ee867d827c27272c10b5e93814c4c2c2a0321ea",
+    "paper-writing/latex/paper3-zh-results.tex": "9f4585d38963e9e1319d7ccfb2bb0b0ffb6897096bc9cc9bd2fda271193b6bd4",
+    "paper-writing/latex/paper3-zh-conclusion.tex": "96b2c765e2487d34e7e2ba4cbaef3e860930b70fbfab9fd083cd2706c7b58fd9",
+    "paper-writing/latex/paper3-zh-appendix.tex": "d997346f2f99bbc72772b5faaa9cf2b72eb6fa2748ff19a08b36ed6cefd9d538"
+  },
+  "preparation_only": [
+    {
+      "run_id": "paper3-torclue-wait-bins-20261215T072917Z",
+      "protocol": "proxy_conditioned_visit",
+      "status": "stopped_after_feature_reconstruction",
+      "metrics": false
+    }
+  ]
+}

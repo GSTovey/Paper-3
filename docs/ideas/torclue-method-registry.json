@@ -1,0 +1,44 @@
+{
+  "registered": "2026-12-15",
+  "display_name": "TorClue",
+  "title": "TorClue: When Can Proxy Traffic Reveal the Presence of Tor?",
+  "thesis_order_proposed": [
+    "NestTor",
+    "TorClue",
+    "TorVerse"
+  ],
+  "active_design": {
+    "method_id": "torclue_cross_carrier_20261215",
+    "status": "direction_confirmed_framework_unvalidated",
+    "spec": "docs/ideas/2026-12-15-torclue-cross-carrier-framework.md",
+    "research_question": "跨承载行为一致性与 Tor 存在性识别",
+    "observation_unit": "one bounded capture, independent of proxy identity",
+    "positive": [
+      "Direct Tor",
+      "ToP"
+    ],
+    "negative": [
+      "Ordinary",
+      "Pure Proxy"
+    ],
+    "known_proxy": false,
+    "syn_required": false,
+    "syn_feature": false,
+    "early_decision_required": false,
+    "training_contrast": "matched four-cell within-path and crossed score margins",
+    "first_check": "common task and acquisition-stage support before modeling",
+    "result_runs": [],
+    "manuscript": null
+  },
+  "history": {
+    "index": "history/README.md",
+    "source_registry": "history/2026-12-15-torclue-early-identification/docs/ideas/torclue-method-registry.json",
+    "previous_methods": [
+      "torclue_or_20261215",
+      "torclue_wait_20261215"
+    ],
+    "inherited_metrics": [],
+    "usage": "Historical evidence only. No scores assigned to the new framework."
+  },
+  "operation_log": "docs/summaries/2026-12-15-torclue-archive-and-direction.md"
+}

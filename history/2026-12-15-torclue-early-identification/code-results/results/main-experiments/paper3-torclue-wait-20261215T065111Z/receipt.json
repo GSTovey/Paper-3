@@ -1,0 +1,50 @@
+{
+  "status": "complete_development",
+  "method_id": "torclue_wait_20261215",
+  "run_id": "paper3-torclue-wait-20261215T065111Z",
+  "root": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-wait-20261215T065111Z",
+  "finished_utc": "2026-12-15T07:08:11.246587+00:00",
+  "script_sha256": {
+    "torclue_wait_observations.py": "66d3ac740293c84ec7c34a711ee347452ed5da579d913a52c5c02d82d690f4ba",
+    "torclue_wait_fit.py": "5951212d304913e3dd8694cf7d38035b32d9785ce1518dec9cfbb608e73c2f9c",
+    "torclue_wait_report.py": "cea98947860a03a6f7315e079170b0f9e9f1db0677b13db1047764d2cd01d9ac",
+    "torclue_wait_primary.py": "f3df6851e4ad199177d222224ed2c482db589f64ce225dc34d32f1a0cc7802f5"
+  },
+  "files": {
+    "source/torclue_wait_fit.py": "5951212d304913e3dd8694cf7d38035b32d9785ce1518dec9cfbb608e73c2f9c",
+    "source/torclue_wait_observations.py": "66d3ac740293c84ec7c34a711ee347452ed5da579d913a52c5c02d82d690f4ba",
+    "source/torclue_wait_primary.py": "f3df6851e4ad199177d222224ed2c482db589f64ce225dc34d32f1a0cc7802f5",
+    "source/torclue_wait_report.py": "cea98947860a03a6f7315e079170b0f9e9f1db0677b13db1047764d2cd01d9ac",
+    "W4m.json": "b3669a6ea9c96760f03ced5004b66e18b6b79bec8867fc633534a1ed5e0c3177",
+    "W2.json": "803e01667fe664c03fb6e7ca8b628a1bb50ce8722b7f2d1f081eaa7d659779c1",
+    "fit/config.json": "6c3b96e432bd6c3829cdde3d49f8736a699937a9e6891e13dc680d3dbc3c4334",
+    "fit/search.csv.gz": "b147129aaa5e5c10b7659823e22745c9da9a48cc02f6d56dd97eff972045cfbd",
+    "fit/decisions.csv.gz": "e27b393414ab4658ee8ffe0f5222123031f1507a32613179acdd7238db91e71b",
+    "primary/decisions.csv.gz": "866b7eef9d2f84225af06a1ed3deace5f4d3e3314f276bd33a3d300e9bd91818",
+    "report/metrics.csv": "a014943570351f16b85bd22ca2073aaf9047d2e3500e89b21a92943ad459b06f",
+    "report/paired.csv": "bf2a8bb666037622c7ac418173b2744a129082dade18376d8eee3ab7ca71c0a7",
+    "report/workpoints.csv": "2e25039fccfebd1ca28c2e98420339ed2ff29e1095014ef5372758a401f09482"
+  },
+  "archived_reference_sha256": {
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-complementary-evidence-20261204T072942Z/internal/policy-decisions.csv.gz": "b1c3acf2e2c6efc8f29bbe531bf214b2c742b00bf47e6e53b39c59798969b74d",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-complementary-evidence-20261204T072942Z/internal/metrics.csv": "8ea49bf0c995a369000b4ea29878d19ce1dace9d9d3cc37e6f638db6e9fa0e39",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-complementary-evidence-20261204T072942Z/external/decisions.csv.gz": "b614332b80d9fe67b8873b99263097a97033255c0f44163448a4418eacb22fe9",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-complementary-evidence-20261204T072942Z/external/metrics.csv": "2df96ee346528d156d6c06f264759fe83843e140570b4cfd821bde27d0220efd",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-complementary-evidence-20261204T072942Z/echo/decisions.csv.gz": "24631acb59fe8f13c4d8f6bc14ec2a6937fcef09bce3cbbc777f3efc973b3e27",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-complementary-evidence-20261204T072942Z/echo/metrics.csv": "4e399bebb2cfe8e2b193739b34a8738c02f4f0107ac963c6f764288472838f3a",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-complementary-evidence-20261204T072942Z/echo-workloads-processes/decisions.csv.gz": "8bb4d59068058d269ce48eed1b9b596150013c83479c0ccddc84f79557e54f15",
+    "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-complementary-evidence-20261204T072942Z/echo-workloads-processes/metrics.csv": "8ce467f98cd8616f81d271415f5764cf84c6002bc9fce8d3da5449aee9d2ed5c"
+  },
+  "seed": 13,
+  "bootstrap_sites": 2000,
+  "python": "3.11.15 | packaged by conda-forge | (main, Jun 11 2026, 03:34:02) [GCC 14.3.0]",
+  "numpy": "2.4.4",
+  "pandas": "3.0.5",
+  "matched_archived_groups": 296,
+  "audit": "visit/fold/site/pair/carrier/label and aggregate rates",
+  "early_source_sha256": {
+    "W4m": "354ea4a4bae89aff6cc0d5150304286369d91acaac1b3757417f7a4304b0ef28",
+    "W2": "2f0b23330c6005bc8ca13acae4db20670947703a74ae6e2165d400c1e0ef01c0"
+  },
+  "models_checked": 180
+}

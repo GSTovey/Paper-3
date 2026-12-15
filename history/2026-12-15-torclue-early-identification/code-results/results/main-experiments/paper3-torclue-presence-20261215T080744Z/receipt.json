@@ -1,0 +1,34 @@
+{
+  "run_id": "paper3-torclue-presence-20261215T080744Z",
+  "status": "development_capture_only",
+  "method_id": "torclue_wait_20261215",
+  "protocol": "torclue_presence_blind_capture",
+  "root": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-presence-20261215T080744Z",
+  "completed": "2026-12-15T08:27:55.084813+00:00",
+  "inputs": {
+    "source_capture_inventory.csv": "0969e17277accf36e0665923d3dc91308d12399c1ee7918280e2149bff3e50b6",
+    "dataset_inventory.csv": "f563de4b5d49c8ba9ed48a2f6570d700f47d5d65b8a18772fe8ebb532b6b15f5"
+  },
+  "files": {
+    "roster.json": "778d29a0e58a2643af68470b350ab78b61546fa53a9a131baec72679bfd3e7fc",
+    "observations.json": "5fdc16c859d04b0e87d94517843981667473c1fdebc51ec92b7d676d0d324e6a",
+    "payload.json": "c7f044dd1a3450c508a931ae1b6896179c0de2d800be672741f3896ed70d6c79",
+    "source/torclue_presence_fit.py": "d56ebcc9a508985a0d34f67b9c5b99ddcb84f8ab85fc7ed89b761c48e845c003",
+    "source/torclue_presence_roster.py": "4f9eef971658519b9150a61c9dea9a022ebb0268d4ce84b52730e253163010b9",
+    "source/torclue_presence_payload.py": "43c0dd185886d4603a204ff4f1cd4f3043cdff085774f20826393ad2977509f4",
+    "source/torclue_presence_observations.py": "8b830986b6156d623654f02cd61e5791ccb7afe5257ea223295ce067c871d7b0",
+    "results/summary.csv": "14e229ad12b39fd0e26201a88990f034d415334c4c05f2335041ce52be91a070",
+    "results/contrasts.csv": "a4f2a39ca55549150e09d54e28246135fe5c7ad1d065808a23d35384804f5682",
+    "results/config.csv": "5b81866b6a5bffe73bbffc045560cfc21d73b202abddf57ad27f40f68c857ddd",
+    "results/groups.csv": "e4b700cbe9959502eea4bbbf67e0d3a84ea328cc07118f45877a2d79f8162fdd"
+  },
+  "classifier": "/mnt/data/zcx/paper3/data/results/main-experiments/paper3-torclue-wait-20261215T065111Z/source/torclue_wait_fit.py",
+  "classifier_sha256": "5951212d304913e3dd8694cf7d38035b32d9785ce1518dec9cfbb608e73c2f9c",
+  "domains": 475,
+  "observations": 5756,
+  "seed": 13,
+  "numpy": "2.4.4",
+  "sklearn": "1.9.0",
+  "bootstrap": 2000,
+  "models": 100
+}

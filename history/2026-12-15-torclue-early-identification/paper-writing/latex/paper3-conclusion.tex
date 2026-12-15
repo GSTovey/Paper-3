@@ -1,0 +1,8 @@
+\Needspace{10\baselineskip}
+\section{Conclusion}
+\label{sec:conclusion}
+
+A short exchange can distinguish Tor from ordinary proxy traffic at two different points in a visit and favor opposite classes at those points. In our repeated-request measurements, moving from the outer SYN to application start reversed the ordering of exchange codes, while the five-second prefix remained discriminative. Preserving the smaller of two exchange codes captured a difference that pooling the same events often erased.
+
+\Needspace{3\baselineskip}
+TorClue can act during Tor startup by updating counters as payload arrives. On the measured two-second prefixes, one CPU thread processed 5,752 visits per second with a median peak behavioral state of 872~B per visit. The practical value of deciding early depends on the time available. At two seconds the exchanges recovered 78 Tor visits that the prefix missed. At four seconds the prefix caught up on all 78, but the 15 extra false positives persisted.

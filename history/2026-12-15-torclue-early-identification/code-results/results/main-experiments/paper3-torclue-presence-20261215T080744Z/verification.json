@@ -1,0 +1,52 @@
+{
+  "sample": 112,
+  "disagreements": 0,
+  "parser": "tshark TCP payload in both directions on at least one five-tuple",
+  "seed": 13,
+  "counts": [
+    {
+      "label": "Direct Tor",
+      "scapy": false,
+      "tshark": false,
+      "n": 16
+    },
+    {
+      "label": "Direct Tor",
+      "scapy": true,
+      "tshark": true,
+      "n": 16
+    },
+    {
+      "label": "Ordinary",
+      "scapy": true,
+      "tshark": true,
+      "n": 16
+    },
+    {
+      "label": "Pure Proxy",
+      "scapy": false,
+      "tshark": false,
+      "n": 16
+    },
+    {
+      "label": "Pure Proxy",
+      "scapy": true,
+      "tshark": true,
+      "n": 16
+    },
+    {
+      "label": "ToP",
+      "scapy": false,
+      "tshark": false,
+      "n": 16
+    },
+    {
+      "label": "ToP",
+      "scapy": true,
+      "tshark": true,
+      "n": 16
+    }
+  ],
+  "verified_metric_rows": 56,
+  "check_sha256": "b50fe06ba61099957ef7956f443841ea9b4ec39badad7f76959c55ab58b04a5e"
+}

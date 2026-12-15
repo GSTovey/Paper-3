@@ -1,0 +1,225 @@
+endpoint,method,ms,group,n,positive,negative,pending,syn,empty,span,both,exchange
+available,uniform,1000,Ordinary,1439,845,594,0,1439,0,1433,1439,192
+available,uniform,1000,Pure Proxy,1439,79,1159,201,1424,15,776,1238,872
+available,uniform,1000,Direct Tor,1439,341,10,1088,98,0,1437,351,8
+available,uniform,1000,ToP,1439,370,4,1065,101,0,1435,374,10
+available,uniform,1500,Ordinary,1439,339,1100,0,1439,0,1387,1439,776
+available,uniform,1500,Pure Proxy,1439,83,1181,175,1424,15,499,1264,954
+available,uniform,1500,Direct Tor,1439,390,28,1021,98,0,1436,418,39
+available,uniform,1500,ToP,1439,450,14,975,101,0,1433,464,52
+available,uniform,2000,Ordinary,1439,141,1298,0,1439,0,1105,1439,1004
+available,uniform,2000,Pure Proxy,1439,66,1201,172,1424,15,396,1267,974
+available,uniform,2000,Direct Tor,1439,452,28,959,98,0,1429,480,108
+available,uniform,2000,ToP,1439,532,16,891,101,0,1428,548,142
+available,uniform,3000,Ordinary,1439,93,1346,0,1439,0,554,1439,1072
+available,uniform,3000,Pure Proxy,1439,49,1220,170,1424,15,297,1269,988
+available,uniform,3000,Direct Tor,1439,607,42,790,98,0,1394,649,190
+available,uniform,3000,ToP,1439,719,24,696,101,0,1371,743,248
+available,uniform,4000,Ordinary,1439,91,1348,0,1439,0,375,1439,1084
+available,uniform,4000,Pure Proxy,1439,50,1221,168,1424,15,271,1271,991
+available,uniform,4000,Direct Tor,1439,823,59,557,98,0,1346,882,305
+available,uniform,4000,ToP,1439,962,27,450,101,0,1313,989,388
+available,uniform,5000,Ordinary,1439,90,1349,0,1439,0,324,1439,1086
+available,uniform,5000,Pure Proxy,1439,47,1225,167,1424,15,242,1272,992
+available,uniform,5000,Direct Tor,1439,1064,74,301,98,0,1282,1138,488
+available,uniform,5000,ToP,1439,1244,28,167,101,0,1236,1272,602
+available,uniform,10000,Ordinary,1439,94,1345,0,1439,0,285,1439,1088
+available,uniform,10000,Pure Proxy,1439,43,1230,166,1424,15,199,1273,999
+available,uniform,10000,Direct Tor,1439,1315,72,52,98,0,547,1387,1052
+available,uniform,10000,ToP,1439,1376,15,48,101,0,468,1391,1060
+available,adaptive,1000,Ordinary,1439,65,1374,0,1439,0,1433,1439,192
+available,adaptive,1000,Pure Proxy,1439,51,1187,201,1424,15,776,1238,872
+available,adaptive,1000,Direct Tor,1439,344,7,1088,98,0,1437,351,8
+available,adaptive,1000,ToP,1439,372,2,1065,101,0,1435,374,10
+available,adaptive,1500,Ordinary,1439,41,1398,0,1439,0,1387,1439,776
+available,adaptive,1500,Pure Proxy,1439,50,1214,175,1424,15,499,1264,954
+available,adaptive,1500,Direct Tor,1439,407,11,1021,98,0,1436,418,39
+available,adaptive,1500,ToP,1439,462,2,975,101,0,1433,464,52
+available,adaptive,2000,Ordinary,1439,48,1391,0,1439,0,1105,1439,1004
+available,adaptive,2000,Pure Proxy,1439,50,1217,172,1424,15,396,1267,974
+available,adaptive,2000,Direct Tor,1439,471,9,959,98,0,1429,480,108
+available,adaptive,2000,ToP,1439,545,3,891,101,0,1428,548,142
+available,adaptive,3000,Ordinary,1439,62,1377,0,1439,0,554,1439,1072
+available,adaptive,3000,Pure Proxy,1439,43,1226,170,1424,15,297,1269,988
+available,adaptive,3000,Direct Tor,1439,632,17,790,98,0,1394,649,190
+available,adaptive,3000,ToP,1439,738,5,696,101,0,1371,743,248
+available,adaptive,4000,Ordinary,1439,68,1371,0,1439,0,375,1439,1084
+available,adaptive,4000,Pure Proxy,1439,43,1228,168,1424,15,271,1271,991
+available,adaptive,4000,Direct Tor,1439,860,22,557,98,0,1346,882,305
+available,adaptive,4000,ToP,1439,986,3,450,101,0,1313,989,388
+available,adaptive,5000,Ordinary,1439,67,1372,0,1439,0,324,1439,1086
+available,adaptive,5000,Pure Proxy,1439,43,1229,167,1424,15,242,1272,992
+available,adaptive,5000,Direct Tor,1439,1110,28,301,98,0,1282,1138,488
+available,adaptive,5000,ToP,1439,1268,4,167,101,0,1236,1272,602
+available,adaptive,10000,Ordinary,1439,72,1367,0,1439,0,285,1439,1088
+available,adaptive,10000,Pure Proxy,1439,41,1232,166,1424,15,199,1273,999
+available,adaptive,10000,Direct Tor,1439,1374,13,52,98,0,547,1387,1052
+available,adaptive,10000,ToP,1439,1387,4,48,101,0,468,1391,1060
+available,calibrated,1000,Ordinary,1439,23,1416,0,1439,0,1433,1439,192
+available,calibrated,1000,Pure Proxy,1439,27,1211,201,1424,15,776,1238,872
+available,calibrated,1000,Direct Tor,1439,337,14,1088,98,0,1437,351,8
+available,calibrated,1000,ToP,1439,366,8,1065,101,0,1435,374,10
+available,calibrated,1500,Ordinary,1439,16,1423,0,1439,0,1387,1439,776
+available,calibrated,1500,Pure Proxy,1439,26,1238,175,1424,15,499,1264,954
+available,calibrated,1500,Direct Tor,1439,401,17,1021,98,0,1436,418,39
+available,calibrated,1500,ToP,1439,460,4,975,101,0,1433,464,52
+available,calibrated,2000,Ordinary,1439,15,1424,0,1439,0,1105,1439,1004
+available,calibrated,2000,Pure Proxy,1439,24,1243,172,1424,15,396,1267,974
+available,calibrated,2000,Direct Tor,1439,464,16,959,98,0,1429,480,108
+available,calibrated,2000,ToP,1439,544,4,891,101,0,1428,548,142
+available,calibrated,3000,Ordinary,1439,20,1419,0,1439,0,554,1439,1072
+available,calibrated,3000,Pure Proxy,1439,19,1250,170,1424,15,297,1269,988
+available,calibrated,3000,Direct Tor,1439,617,32,790,98,0,1394,649,190
+available,calibrated,3000,ToP,1439,735,8,696,101,0,1371,743,248
+available,calibrated,4000,Ordinary,1439,21,1418,0,1439,0,375,1439,1084
+available,calibrated,4000,Pure Proxy,1439,19,1252,168,1424,15,271,1271,991
+available,calibrated,4000,Direct Tor,1439,842,40,557,98,0,1346,882,305
+available,calibrated,4000,ToP,1439,980,9,450,101,0,1313,989,388
+available,calibrated,5000,Ordinary,1439,20,1419,0,1439,0,324,1439,1086
+available,calibrated,5000,Pure Proxy,1439,21,1251,167,1424,15,242,1272,992
+available,calibrated,5000,Direct Tor,1439,1085,53,301,98,0,1282,1138,488
+available,calibrated,5000,ToP,1439,1260,12,167,101,0,1236,1272,602
+available,calibrated,10000,Ordinary,1439,21,1418,0,1439,0,285,1439,1088
+available,calibrated,10000,Pure Proxy,1439,16,1257,166,1424,15,199,1273,999
+available,calibrated,10000,Direct Tor,1439,1358,29,52,98,0,547,1387,1052
+available,calibrated,10000,ToP,1439,1382,9,48,101,0,468,1391,1060
+available,per_budget,1000,Ordinary,1439,15,1424,0,1439,0,1433,1439,192
+available,per_budget,1000,Pure Proxy,1439,15,1223,201,1424,15,776,1238,872
+available,per_budget,1000,Direct Tor,1439,328,23,1088,98,0,1437,351,8
+available,per_budget,1000,ToP,1439,355,19,1065,101,0,1435,374,10
+available,per_budget,1500,Ordinary,1439,7,1432,0,1439,0,1387,1439,776
+available,per_budget,1500,Pure Proxy,1439,22,1242,175,1424,15,499,1264,954
+available,per_budget,1500,Direct Tor,1439,399,19,1021,98,0,1436,418,39
+available,per_budget,1500,ToP,1439,455,9,975,101,0,1433,464,52
+available,per_budget,2000,Ordinary,1439,2,1437,0,1439,0,1105,1439,1004
+available,per_budget,2000,Pure Proxy,1439,28,1239,172,1424,15,396,1267,974
+available,per_budget,2000,Direct Tor,1439,459,21,959,98,0,1429,480,108
+available,per_budget,2000,ToP,1439,540,8,891,101,0,1428,548,142
+available,per_budget,3000,Ordinary,1439,30,1409,0,1439,0,554,1439,1072
+available,per_budget,3000,Pure Proxy,1439,21,1248,170,1424,15,297,1269,988
+available,per_budget,3000,Direct Tor,1439,615,34,790,98,0,1394,649,190
+available,per_budget,3000,ToP,1439,732,11,696,101,0,1371,743,248
+available,per_budget,4000,Ordinary,1439,23,1416,0,1439,0,375,1439,1084
+available,per_budget,4000,Pure Proxy,1439,23,1248,168,1424,15,271,1271,991
+available,per_budget,4000,Direct Tor,1439,834,48,557,98,0,1346,882,305
+available,per_budget,4000,ToP,1439,974,15,450,101,0,1313,989,388
+available,per_budget,5000,Ordinary,1439,26,1413,0,1439,0,324,1439,1086
+available,per_budget,5000,Pure Proxy,1439,22,1250,167,1424,15,242,1272,992
+available,per_budget,5000,Direct Tor,1439,1082,56,301,98,0,1282,1138,488
+available,per_budget,5000,ToP,1439,1259,13,167,101,0,1236,1272,602
+available,per_budget,10000,Ordinary,1439,22,1417,0,1439,0,285,1439,1088
+available,per_budget,10000,Pure Proxy,1439,14,1259,166,1424,15,199,1273,999
+available,per_budget,10000,Direct Tor,1439,1358,29,52,98,0,547,1387,1052
+available,per_budget,10000,ToP,1439,1382,9,48,101,0,468,1391,1060
+span_required,uniform,1000,Ordinary,1439,79,1354,6,1439,0,1433,1439,192
+span_required,uniform,1000,Pure Proxy,1439,125,610,704,1424,15,776,1238,872
+span_required,uniform,1000,Direct Tor,1439,281,69,1089,98,0,1437,351,8
+span_required,uniform,1000,ToP,1439,333,41,1065,101,0,1435,374,10
+span_required,uniform,1500,Ordinary,1439,16,1371,52,1439,0,1387,1439,776
+span_required,uniform,1500,Pure Proxy,1439,139,388,912,1424,15,499,1264,954
+span_required,uniform,1500,Direct Tor,1439,323,94,1022,98,0,1436,418,39
+span_required,uniform,1500,ToP,1439,391,72,976,101,0,1433,464,52
+span_required,uniform,2000,Ordinary,1439,1,1104,334,1439,0,1105,1439,1004
+span_required,uniform,2000,Pure Proxy,1439,132,310,997,1424,15,396,1267,974
+span_required,uniform,2000,Direct Tor,1439,384,95,960,98,0,1429,480,108
+span_required,uniform,2000,ToP,1439,468,79,892,101,0,1428,548,142
+span_required,uniform,3000,Ordinary,1439,1,553,885,1439,0,554,1439,1072
+span_required,uniform,3000,Pure Proxy,1439,133,220,1086,1424,15,297,1269,988
+span_required,uniform,3000,Direct Tor,1439,542,102,795,98,0,1394,649,190
+span_required,uniform,3000,ToP,1439,649,88,702,101,0,1371,743,248
+span_required,uniform,4000,Ordinary,1439,2,373,1064,1439,0,375,1439,1084
+span_required,uniform,4000,Pure Proxy,1439,135,198,1106,1424,15,271,1271,991
+span_required,uniform,4000,Direct Tor,1439,756,114,569,98,0,1346,882,305
+span_required,uniform,4000,ToP,1439,885,90,464,101,0,1313,989,388
+span_required,uniform,5000,Ordinary,1439,0,324,1115,1439,0,324,1439,1086
+span_required,uniform,5000,Pure Proxy,1439,130,178,1131,1424,15,242,1272,992
+span_required,uniform,5000,Direct Tor,1439,985,123,331,98,0,1282,1138,488
+span_required,uniform,5000,ToP,1439,1155,87,197,101,0,1236,1272,602
+span_required,uniform,10000,Ordinary,1439,1,284,1154,1439,0,285,1439,1088
+span_required,uniform,10000,Pure Proxy,1439,130,140,1169,1424,15,199,1273,999
+span_required,uniform,10000,Direct Tor,1439,1189,75,175,98,0,547,1387,1052
+span_required,uniform,10000,ToP,1439,1203,56,180,101,0,468,1391,1060
+span_required,adaptive,1000,Ordinary,1439,76,1357,6,1439,0,1433,1439,192
+span_required,adaptive,1000,Pure Proxy,1439,38,645,756,1424,15,776,1238,872
+span_required,adaptive,1000,Direct Tor,1439,344,6,1089,98,0,1437,351,8
+span_required,adaptive,1000,ToP,1439,371,3,1065,101,0,1435,374,10
+span_required,adaptive,1500,Ordinary,1439,19,1368,52,1439,0,1387,1439,776
+span_required,adaptive,1500,Pure Proxy,1439,28,405,1006,1424,15,499,1264,954
+span_required,adaptive,1500,Direct Tor,1439,409,8,1022,98,0,1436,418,39
+span_required,adaptive,1500,ToP,1439,462,1,976,101,0,1433,464,52
+span_required,adaptive,2000,Ordinary,1439,4,1101,334,1439,0,1105,1439,1004
+span_required,adaptive,2000,Pure Proxy,1439,23,310,1106,1424,15,396,1267,974
+span_required,adaptive,2000,Direct Tor,1439,471,7,961,98,0,1429,480,108
+span_required,adaptive,2000,ToP,1439,545,2,892,101,0,1428,548,142
+span_required,adaptive,3000,Ordinary,1439,4,550,885,1439,0,554,1439,1072
+span_required,adaptive,3000,Pure Proxy,1439,16,222,1201,1424,15,297,1269,988
+span_required,adaptive,3000,Direct Tor,1439,631,12,796,98,0,1394,649,190
+span_required,adaptive,3000,ToP,1439,733,4,702,101,0,1371,743,248
+span_required,adaptive,4000,Ordinary,1439,5,370,1064,1439,0,375,1439,1084
+span_required,adaptive,4000,Pure Proxy,1439,15,200,1224,1424,15,271,1271,991
+span_required,adaptive,4000,Direct Tor,1439,852,15,572,98,0,1346,882,305
+span_required,adaptive,4000,ToP,1439,972,3,464,101,0,1313,989,388
+span_required,adaptive,5000,Ordinary,1439,3,321,1115,1439,0,324,1439,1086
+span_required,adaptive,5000,Pure Proxy,1439,14,174,1251,1424,15,242,1272,992
+span_required,adaptive,5000,Direct Tor,1439,1090,16,333,98,0,1282,1138,488
+span_required,adaptive,5000,ToP,1439,1239,3,197,101,0,1236,1272,602
+span_required,adaptive,10000,Ordinary,1439,3,282,1154,1439,0,285,1439,1088
+span_required,adaptive,10000,Pure Proxy,1439,9,137,1293,1424,15,199,1273,999
+span_required,adaptive,10000,Direct Tor,1439,1261,2,176,98,0,547,1387,1052
+span_required,adaptive,10000,ToP,1439,1262,2,175,101,0,468,1391,1060
+span_required,calibrated,1000,Ordinary,1439,57,1376,6,1439,0,1433,1439,192
+span_required,calibrated,1000,Pure Proxy,1439,26,657,756,1424,15,776,1238,872
+span_required,calibrated,1000,Direct Tor,1439,340,10,1089,98,0,1437,351,8
+span_required,calibrated,1000,ToP,1439,368,6,1065,101,0,1435,374,10
+span_required,calibrated,1500,Ordinary,1439,12,1375,52,1439,0,1387,1439,776
+span_required,calibrated,1500,Pure Proxy,1439,23,410,1006,1424,15,499,1264,954
+span_required,calibrated,1500,Direct Tor,1439,403,14,1022,98,0,1436,418,39
+span_required,calibrated,1500,ToP,1439,460,3,976,101,0,1433,464,52
+span_required,calibrated,2000,Ordinary,1439,4,1101,334,1439,0,1105,1439,1004
+span_required,calibrated,2000,Pure Proxy,1439,20,313,1106,1424,15,396,1267,974
+span_required,calibrated,2000,Direct Tor,1439,464,13,962,98,0,1429,480,108
+span_required,calibrated,2000,ToP,1439,543,4,892,101,0,1428,548,142
+span_required,calibrated,3000,Ordinary,1439,3,551,885,1439,0,554,1439,1072
+span_required,calibrated,3000,Pure Proxy,1439,15,223,1201,1424,15,297,1269,988
+span_required,calibrated,3000,Direct Tor,1439,618,24,797,98,0,1394,649,190
+span_required,calibrated,3000,ToP,1439,728,9,702,101,0,1371,743,248
+span_required,calibrated,4000,Ordinary,1439,3,372,1064,1439,0,375,1439,1084
+span_required,calibrated,4000,Pure Proxy,1439,13,202,1224,1424,15,271,1271,991
+span_required,calibrated,4000,Direct Tor,1439,838,29,572,98,0,1346,882,305
+span_required,calibrated,4000,ToP,1439,965,10,464,101,0,1313,989,388
+span_required,calibrated,5000,Ordinary,1439,3,321,1115,1439,0,324,1439,1086
+span_required,calibrated,5000,Pure Proxy,1439,13,175,1251,1424,15,242,1272,992
+span_required,calibrated,5000,Direct Tor,1439,1070,36,333,98,0,1282,1138,488
+span_required,calibrated,5000,ToP,1439,1236,6,197,101,0,1236,1272,602
+span_required,calibrated,10000,Ordinary,1439,3,282,1154,1439,0,285,1439,1088
+span_required,calibrated,10000,Pure Proxy,1439,6,140,1293,1424,15,199,1273,999
+span_required,calibrated,10000,Direct Tor,1439,1258,5,176,98,0,547,1387,1052
+span_required,calibrated,10000,ToP,1439,1259,5,175,101,0,468,1391,1060
+span_required,per_budget,1000,Ordinary,1439,13,1420,6,1439,0,1433,1439,192
+span_required,per_budget,1000,Pure Proxy,1439,12,669,758,1424,15,776,1238,872
+span_required,per_budget,1000,Direct Tor,1439,327,23,1089,98,0,1437,351,8
+span_required,per_budget,1000,ToP,1439,357,17,1065,101,0,1435,374,10
+span_required,per_budget,1500,Ordinary,1439,11,1376,52,1439,0,1387,1439,776
+span_required,per_budget,1500,Pure Proxy,1439,19,411,1009,1424,15,499,1264,954
+span_required,per_budget,1500,Direct Tor,1439,399,17,1023,98,0,1436,418,39
+span_required,per_budget,1500,ToP,1439,451,11,977,101,0,1433,464,52
+span_required,per_budget,2000,Ordinary,1439,1,1104,334,1439,0,1105,1439,1004
+span_required,per_budget,2000,Pure Proxy,1439,15,316,1108,1424,15,396,1267,974
+span_required,per_budget,2000,Direct Tor,1439,463,15,961,98,0,1429,480,108
+span_required,per_budget,2000,ToP,1439,542,5,892,101,0,1428,548,142
+span_required,per_budget,3000,Ordinary,1439,7,547,885,1439,0,554,1439,1072
+span_required,per_budget,3000,Pure Proxy,1439,14,223,1202,1424,15,297,1269,988
+span_required,per_budget,3000,Direct Tor,1439,626,15,798,98,0,1394,649,190
+span_required,per_budget,3000,ToP,1439,720,13,706,101,0,1371,743,248
+span_required,per_budget,4000,Ordinary,1439,7,368,1064,1439,0,375,1439,1084
+span_required,per_budget,4000,Pure Proxy,1439,24,192,1223,1424,15,271,1271,991
+span_required,per_budget,4000,Direct Tor,1439,853,12,574,98,0,1346,882,305
+span_required,per_budget,4000,ToP,1439,969,6,464,101,0,1313,989,388
+span_required,per_budget,5000,Ordinary,1439,5,319,1115,1439,0,324,1439,1086
+span_required,per_budget,5000,Pure Proxy,1439,17,171,1251,1424,15,242,1272,992
+span_required,per_budget,5000,Direct Tor,1439,1083,19,337,98,0,1282,1138,488
+span_required,per_budget,5000,ToP,1439,1238,4,197,101,0,1236,1272,602
+span_required,per_budget,10000,Ordinary,1439,7,278,1154,1439,0,285,1439,1088
+span_required,per_budget,10000,Pure Proxy,1439,10,137,1292,1424,15,199,1273,999
+span_required,per_budget,10000,Direct Tor,1439,1262,5,172,98,0,547,1387,1052
+span_required,per_budget,10000,ToP,1439,1263,2,174,101,0,468,1391,1060
