@@ -21,7 +21,7 @@
 \urlstyle{same}
 \hypersetup{
   pdftitle={TorClue: When Can Proxy Traffic Reveal the Presence of Tor?},
-  pdfsubject={Behavioral evidence at two granularities for Tor-over-Proxy identification},
+  pdfsubject={Identifying Tor-over-Proxy from visit prefixes and bidirectional exchanges},
   pdfdisplaydoctitle=true
 }
 
@@ -31,7 +31,7 @@
 \maketitle
 
 \begin{abstract}
-Tor provides anonymous communication through a relay network that clients can reach via an encrypted proxy. The same proxy can forward ordinary application connections, and its encryption conceals the carried protocol. As waiting for complete traffic delays identification, an early decision depends on the behavior visible within the time available. We propose TorClue to identify Tor in proxy traffic within a fixed observation budget. Its directional length code represents the relation between mean payload lengths in the two directions. TorClue applies the code to the visit prefix and to short bidirectional exchanges, allowing a decision at exchange confirmation or at the prefix deadline. We evaluate 3,987 visits across three workloads. For repeated requests, keeping the same events grouped by exchange preserves class differences that pooling can hide. On matched visits with confirmed exchanges, offline alignment to application start reverses the ordering of exchange codes at the client's outer interface. With two seconds from TCP start on 497 repeated-request pairs, TorClue achieves 94.37\% recall and a 6.24\% false positive rate. For correct Tor decisions advanced relative to the prefix alone, the paired median saving is 0.639~s. The results show how the scale and timing of traffic behavior govern its use for early identification under layered encryption.
+An encrypted proxy can carry ordinary application traffic or connections to Tor. A traffic pattern that distinguishes the two during connection setup can point to the opposite class when the application starts. We study 3,987 visits across three workloads with known proxy endpoints and connection assignments. We introduce TorClue, a lightweight method that compares mean uplink and downlink payload lengths in two short exchanges and across a visit prefix. It updates byte and event counters as traffic arrives and requires no retraining when the observation deadline changes. Among 237 matched pairs of repeated-request visits, the minimum exchange code was lower for Tor in 215 pairs from the first outer TCP SYN and higher in 236 pairs after offline alignment to application start. On 807 visits with two exchanges confirmed within two seconds, keeping the smaller code reduced balanced error from 32.44\% to 2.25\% compared with pooling the same events. Acting on exchanges recovered 78 Tor visits missed by the two-second prefix and added 15 false positives across 497 pairs. By four seconds the prefix alone identified all 78, while the early errors persisted. On 100 two-second prefixes, median peak behavioral state was 872~B per visit. Median single-thread processing time including TCP replay was 0.156~ms.
 \end{abstract}
 
 \begin{IEEEkeywords}

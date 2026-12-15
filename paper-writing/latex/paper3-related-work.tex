@@ -6,7 +6,7 @@
 
 Proxy detection asks whether the outer connection carries an encrypted tunnel. Measurements of Shadowsocks and other fully encrypted proxies show that carrier behavior can be visible on the network~\cite{report2020how,wu2023how}. For some proxies, encapsulated TLS handshakes leave patterns in packet sizes, timing, and directions, and discrepancies between transport- and application-layer round-trip times help identify the proxy~\cite{xue2024fingerprinting,xue2025discriminative}. A different line of work identifies Tor and other circumvention traffic by aggregating flow predictions at the host or by screening rare anonymous flows for finer classification~\cite{wails2024precisely,xie2025high}.
 
-NestTor addresses both questions in mixed traffic by identifying proxied flows and then identifying Tor within that class~\cite{zhou2026nesttor}. Its main evaluation uses complete bidirectional outer TCP flows and also measures performance with prefixes of fixed packet counts. In our setting, a known carrier carries the connections assigned to one application visit. Our experiments follow the behavior of those connections over a common time budget.
+NestTor first detects proxied flows and then identifies Tor among them~\cite{zhou2026nesttor}. It evaluates complete bidirectional outer TCP flows and prefixes of fixed packet counts. A time budget poses a different question. At a given instant, one connection may have completed several exchanges while another has only just opened. We follow these connections together from the first outer SYN of the visit.
 
 \subsection{Early Encrypted Traffic Classification}
 

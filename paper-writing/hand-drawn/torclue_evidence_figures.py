@@ -40,10 +40,9 @@ def pipeline():
     figure = plt.figure(figsize=(TEXT, height))
     axis = figure.add_axes((0, 0, 1, 1), xlim=(0, TEXT), ylim=(0, height))
     axis.set_axis_off()
-    global_color = METHODS["R1b-frozen"][1]
-    local_color = METHODS["two-units-minimum"][1]
+    prefix_color = METHODS["R1b-frozen"][1]
+    exchange_color = METHODS["two-units-minimum"][1]
     joint_color = METHODS["TorClue-basic"][1]
-    confirmation = METHODS["TorClue-confirmed"][1]
 
     box(axis, (.055, .16, 1.62, 1.45), "#f3f5f6")
     label(axis, .17, 1.45, "Outer payload events", size=10, bold=True)
@@ -52,42 +51,42 @@ def pipeline():
     for x, displacement in ((.30, .08), (.46, -.12), (.64, .12), (.83, -.07),
                             (1.02, -.08), (1.19, .15), (1.35, -.10)):
         axis.plot((x, x), (.98, .98 + displacement), color=MUTED, lw=1.35)
-    label(axis, .17, .66, "Shared directional statistic")
+    label(axis, .17, .66, "Directional Encoding")
     label(axis, .17, .42, r"$z(S)=Q(p(S))$", size=10.4)
 
-    box(axis, (1.98, .96, 2.25, .65), "#eef5f4", global_color)
-    box(axis, (1.98, .16, 2.25, .65), "#f9f2e9", local_color)
-    label(axis, 2.10, 1.47, "TorClue-Global", size=10, color=global_color, bold=True)
+    box(axis, (1.98, .96, 2.25, .65), "#eef5f4", prefix_color)
+    box(axis, (1.98, .16, 2.25, .65), "#f9f2e9", exchange_color)
+    label(axis, 2.10, 1.47, "Prefix Modeling", size=10, color=prefix_color, bold=True)
     label(axis, 2.10, 1.28, r"Entire visit prefix $[0,T)$")
-    axis.add_patch(Rectangle((2.10, 1.04), 1.70, .08, fc=global_color, ec="none", alpha=.24))
-    axis.vlines((2.10, 3.80), 1.015, 1.145, color=global_color, lw=.7)
-    label(axis, 3.90, 1.08, r"$T$", color=global_color)
-    label(axis, 2.10, .67, "TorClue-Local", size=10, color=local_color, bold=True)
-    label(axis, 2.10, .48, "Minimum bin on one connection")
-    axis.hlines(.28, 2.10, 2.35, color=local_color, lw=.65)
+    axis.add_patch(Rectangle((2.10, 1.04), 1.70, .08, fc=prefix_color, ec="none", alpha=.24))
+    axis.vlines((2.10, 3.80), 1.015, 1.145, color=prefix_color, lw=.7)
+    label(axis, 3.90, 1.08, r"$T$", color=prefix_color)
+    label(axis, 2.10, .67, "Exchange Modeling", size=10, color=exchange_color, bold=True)
+    label(axis, 2.10, .48, "Minimum DLC on one connection")
+    axis.hlines(.28, 2.10, 2.35, color=exchange_color, lw=.65)
     for start, end, unit in ((2.35, 2.90, r"$U_1$"), (2.90, 3.45, r"$U_2$")):
         axis.add_patch(Rectangle((start, .21), end - start, .14,
-                                 fc="#f0e0cc", ec=local_color, lw=.55))
+                                 fc="#f0e0cc", ec=exchange_color, lw=.55))
         axis.text((start + end) / 2, .28, unit, ha="center", va="center",
-                  color=local_color, fontsize=8)
-        axis.plot(end, .28, marker="D", ms=2.8, color=local_color, zorder=4)
-    label(axis, 3.53, .28, r"$\tau_L$", size=8, color=local_color)
+                  color=exchange_color, fontsize=8)
+        axis.plot(end, .28, marker="D", ms=2.8, color=exchange_color, zorder=4)
+    label(axis, 3.53, .28, r"$\tau_E$", size=8, color=exchange_color)
 
     axis.plot((1.675, 1.81, 1.81), (.88, .88, 1.27), color=MUTED, lw=.85)
     axis.plot((1.81, 1.81), (.88, .48), color=MUTED, lw=.85)
-    arrow(axis, (1.81, 1.27), (1.98, 1.27), global_color)
-    arrow(axis, (1.81, .48), (1.98, .48), local_color)
-    arrow(axis, (4.23, 1.27), (4.55, 1.27), global_color)
-    arrow(axis, (4.23, .48), (4.55, .48), local_color)
+    arrow(axis, (1.81, 1.27), (1.98, 1.27), prefix_color)
+    arrow(axis, (1.81, .48), (1.98, .48), exchange_color)
+    arrow(axis, (4.23, 1.27), (4.55, 1.27), prefix_color)
+    arrow(axis, (4.23, .48), (4.55, .48), exchange_color)
 
     box(axis, (4.55, .16, 2.55, 1.45), "#f5f7f9", joint_color)
-    label(axis, 4.68, 1.47, "TorClue", size=10, color=joint_color, bold=True)
-    label(axis, 4.68, 1.24, r"At $T$, return $G_T$ or stay unresolved")
+    label(axis, 4.68, 1.47, "Early Identification", size=10, color=joint_color, bold=True)
+    label(axis, 4.68, 1.24, r"At $T$, return the prefix decision $D_P$")
     arrow(axis, (4.72, .80), (4.72, 1.10))
-    label(axis, 4.83, .96, "No early exit", size=8, color=MUTED)
-    label(axis, 4.68, .67, r"Early ToP at $\tau_L$ if $z_L=0$ by $T$")
-    label(axis, 4.68, .39, r"TorClue-Confirm also requires $G^*(\tau_L)=1$",
-          color=confirmation, size=8.2)
+    label(axis, 4.83, .96, "Otherwise wait until $T$", size=8, color=MUTED)
+    label(axis, 4.68, .67, r"At $\tau_E\leq T$, identify ToP if $z_E=0$")
+    label(axis, 4.68, .39, r"$z_E=\min\{z(U_1),z(U_2)\}$",
+          color=exchange_color, size=8.5)
     return figure
 
 
@@ -195,7 +194,7 @@ def main():
                            (construction, "torclue-evidence-construction.pdf")):
         configure(results=make is construction)
         figure = make()
-        save(figure, args.output_dir / filename, check_layout=args.check_layout and make is construction)
+        save(figure, args.output_dir / filename, check_layout=args.check_layout)
         plt.close(figure)
 
 

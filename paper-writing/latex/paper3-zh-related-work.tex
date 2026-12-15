@@ -6,11 +6,11 @@
 
 代理检测要判断外层连接是否承载加密隧道。Shadowsocks 与其他全加密代理的测量表明，承载协议会在网络流量中留下可见行为~\cite{report2020how,wu2023how}。部分代理封装的 TLS 握手会反映在包长、时序及方向上，传输层与应用层往返时延的偏差也可用于识别代理~\cite{xue2024fingerprinting,xue2025discriminative}。另一些工作关注 Tor 等规避审查的通信，通过聚合流级判决在主机层面识别，或先筛出少量匿名流再做细分类~\cite{wails2024precisely,xie2025high}。
 
-NestTor 在混合流量中先识别经过代理的流，再在这些流中识别 Tor~\cite{zhou2026nesttor}。其主要评价采用完整的双向外层 TCP 流，也测量了固定包数前缀下的性能。本文研究承载已知的一次应用访问，在相同观察预算内跟踪归属于本次访问的连接行为。
+NestTor 先识别代理流，再从中识别 Tor~\cite{zhou2026nesttor}。它考察完整双向外层 TCP 流及固定包数的前缀。按时间限制观察会遇到另一个问题。同一时刻，一条连接可能已经完成多个交换，另一条连接才刚建立。我们从一次访问的首个外层 SYN 起共同跟踪这些连接。
 
 \subsection{加密流量的早期分类}
 
-早期流分类可利用最初若干个载荷包的长度和方向~\cite{bernaille2006early,bernaille2007encrypted}，也可用相互重叠的局部输入适应可见报文的变化~\cite{li2026few}。ECHO 采用分方向直方图，并在预设时刻检查置信度~\cite{daum2025non}。Holmes 联系未完成的 Tor 页面加载流量与完整记录，以便在加载结束前识别网站~\cite{deng2024robust}。TorClue 在第二个交换单元确认时获得提前判决的机会，时间预算为所有访问设定统一截止时刻。
+早期流分类可利用最初若干个载荷包的长度和方向~\cite{bernaille2006early,bernaille2007encrypted}，也可用相互重叠的局部输入适应可见报文的变化~\cite{li2026few}。ECHO 采用分方向直方图，并在预设时刻检查置信度~\cite{daum2025non}。Holmes 联系未完成的 Tor 页面加载流量与完整记录，以便在加载结束前识别网站~\cite{deng2024robust}。TorClue 在第二个交换确认时即可提前判决，其余访问等待截止时刻。
 
 \subsection{流量行为表示}
 

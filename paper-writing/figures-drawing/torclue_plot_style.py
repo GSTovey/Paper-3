@@ -17,9 +17,9 @@ PURE = "#ac6736"
 # The motivation and framework figures use their original palette.
 METHODS = {
     "TorClue-basic": ("TorClue", "#2b5d88", "-", "o"),
-    "R1b-frozen": ("TorClue-Global", "#397a7d", (0, (5, 2)), "^"),
-    "two-units-minimum": ("TorClue-Local", "#a96a35", ":", "v"),
-    "TorClue-confirmed": ("TorClue-Confirm", "#79648f", "-.", "D"),
+    "R1b-frozen": ("Prefix only", "#397a7d", (0, (5, 2)), "^"),
+    "two-units-minimum": ("Exchanges only", "#a96a35", ":", "v"),
+    "TorClue-confirmed": ("Prefix check", "#79648f", "-.", "D"),
     "confidence-cascade": ("Confidence Cascade", "#565b67", "--", "X"),
     "ECHO-dist-LR": ("ECHO", "#a34e45", "-.", "s"),
     "NestTor-PAST-HGB": ("NestTor", "#56764a", (0, (2.5, 2)), "P"),
@@ -38,8 +38,8 @@ RESULT_COLORS = {
     "two-units-minimum": "#a26791",
     "TorClue-confirmed": "#432e65",
     "ECHO-dist-LR": "#4e7d9a",
-    "NestTor-PAST-HGB": "#607c73",
-    "ET-BERT-pooled": "#6e7087",
+    "NestTor-PAST-HGB": "#268073",
+    "ET-BERT-pooled": "#b0743f",
     "F3": "#73737e",
 }
 RESULT_METHODS = {
@@ -56,7 +56,7 @@ PURPLE_SCALE = LinearSegmentedColormap.from_list(
 )
 STRUCTURALLY_EMPTY = "#e4e4e8"
 BAR_HATCHES = {"ECHO-dist-LR": "//", "NestTor-PAST-HGB": "..", "F3": "xx",
-               "TorClue-confirmed": "//"}
+               "TorClue-confirmed": "//", "confidence-cascade": "\\\\", "ET-BERT-pooled": "xx"}
 
 
 def configure(*, results=False):

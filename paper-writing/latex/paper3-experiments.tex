@@ -4,19 +4,19 @@
 \subsection{Research Questions}
 \label{sec:questions}
 
-\noindent\textbf{RQ1. How do communication conditions affect traffic discrimination?}
-We vary application workload, observation start and length, and proxy settings to test when connection and length cues still separate the classes.
+\noindent\textbf{RQ1. When does a traffic pattern change its meaning?}
+We shift the observation start on the same visits, then examine how workload, window length, and proxy settings affect discrimination.
 
-\noindent\textbf{RQ2. How does behavioral organization affect the representation of Tor traffic?}
-We compare groupings of identical events and follow the exchange and prefix codes across four observation points to explain what each representation retains.
+\noindent\textbf{RQ2. What does pooling hide?}
+We hold the events fixed to test exchange grouping and trace how the rest of a visit changes the prefix code.
 
-\noindent\textbf{RQ3. How effectively can TorClue identify Tor traffic from limited observations?}
-We measure identification, decision time, and processing cost over time budgets, using held-out sites, workloads, and proxy carriers.
+\noindent\textbf{RQ3. When is it worth deciding early?}
+We compare time saved, additional correct decisions, false positives, and processing cost as the deadline changes.
 
 \subsection{Experimental Environment and Datasets}
 \label{sec:datasets}
 
-We deployed proxy servers in Chicago, Tokyo, and Singapore and collected traffic under three application workloads. \emph{Single Request} (SR) retrieves one document. \emph{Page Load} (PL) loads a page and its same-origin resources. \emph{Repeated Requests} (RR) sends multiple requests to one target in a persistent HTTP session. A matched pair executes the same application task with and without Tor, sharing the registered domain, workload, region, and proxy carrier. Visit identities and connection assignments come from the collection records. RR covers 100 registered domains and five TCP carriers. Shadowsocks (SS), Trojan, VMess+TLS, and VLESS+TLS are common to all three workloads. RR also includes VLESS+REALITY with Vision disabled.
+We generated visits through proxy servers in Chicago, Tokyo, and Singapore. \emph{Single Request} (SR) retrieves one document. \emph{Page Load} (PL) also fetches up to ten resources with the same network location as the page, using up to four concurrent workers. \emph{Repeated Requests} (RR) reuses an HTTP session for requests to one target with randomized pauses of 2--5~s between requests. A pair runs the same application task with and without Tor, matching the registered domain, workload, region, and proxy carrier.
 
 \begin{table}[!b]
 \caption{Application visits with an outer TCP SYN for timed replay.}
@@ -37,36 +37,48 @@ Total & 1,990 & 1,997 & 3,987 \\
 \end{tabular}
 \end{table}
 
-Table~\ref{tab:cohorts} reports the 3,987 visits used for timed evaluation. Thirteen of the original 4,000 visits, all from SR, lacked the required outer SYN. Of the 497 RR pairs, 794 visits use the four shared carriers. We compare traffic before the proxy at the client, at the client's outer interface, and at the proxy ingress and egress to locate changes along the path. A separate configuration study compares matched SR tasks under different AnyTLS and Hysteria~2 settings. The full-connection study includes UDP-based Hysteria~2. Timed replay in the configuration study uses AnyTLS target connections.
+\paragraph{Two clocks for each visit}
+Each ToP task starts a Tor process and waits for bootstrap to complete before initiating the application request. In Pure Proxy the request initiates the connection to the proxy. We record both the first outer SYN and the start of the request procedure. All 497 RR Pure Proxy requests start at or before that SYN. All 497 ToP requests start later. The SYN supplies the clock for timed identification. We use the application clock offline to compare traffic at a common point in the task.
+
+\paragraph{Coverage and observation points}
+Table~\ref{tab:cohorts} includes the 3,987 visits with an outer SYN. Of the original 4,000 visits, 13 lacked this anchor, all in SR. RR covers 100 registered domains. Of the 994 RR visits, 794 use the four TCP carriers shared with SR and PL (Shadowsocks, Trojan, VMess+TLS, and VLESS+TLS). The other 200 use VLESS+REALITY with Vision disabled. We observe each path before the proxy client, at the client's outer interface, and at the proxy server's ingress and egress. A separate SR study varies AnyTLS and Hysteria~2 settings. It includes UDP-based Hysteria~2 in full-connection comparisons and uses AnyTLS for timed replay.
 
 \subsection{Baselines}
 \label{sec:comparators}
 
-The external methods cover several approaches to encrypted traffic identification. LightGBM~\cite{ke2017lightgbm} uses time, length, and connection statistics. ECHO~\cite{daum2025non} uses directional histograms and can decide at scheduled confidence checks. NestTor~\cite{zhou2026nesttor} represents stage and burst patterns and applies its proxy-conditioned classifier. ET-BERT~\cite{lin2022bert}, TrafficFormer~\cite{zhou2025trafficformer}, YaTC~\cite{zhao2023yet}, and NetMamba~\cite{wang2024netmamba} provide pretrained flow representations. TFE-GNN~\cite{zhang2023tfegnn} uses a graph over packet features within each flow.
+\paragraph{Fixed-window representations}
+We compare the prefix code with seven methods on fixed windows. ET-BERT~\cite{lin2022bert}, YaTC~\cite{zhao2023yet}, NetMamba~\cite{wang2024netmamba}, and TrafficFormer~\cite{zhou2025trafficformer} provide pretrained flow encoders. We freeze each encoder, average its flow embeddings, and fit a classifier on early source windows. TFE-GNN~\cite{zhang2023tfegnn} learns a graph representation from packet features. LightGBM~\cite{ke2017lightgbm} uses time, length, and connection statistics. NestTor~\cite{zhou2026nesttor} represents stages and bursts within a flow. Each method keeps its early classifier and threshold as the window moves.
 
-We adapt ECHO, NestTor, and ET-BERT to timed visits. Fixed-window comparisons include the pretrained models, TFE-GNN, NestTor, and LightGBM. Within a comparison the candidate outer events and site splits are shared. To score a visit or window, we pool flow features, embeddings, or logits as appropriate for each method. Byte and graph inputs mask identifying and volatile header fields. Model fitting and threshold selection use source data (Appendix~\ref{app:protocol}).
+\paragraph{Timed identification}
+We compare five methods over the same timed visits. TorClue uses the two thresholds in Section~\ref{sec:decision}. Confidence Cascade learns when to exit from the same directional codes. For each budget we refit NestTor's proxy-conditioned classifier on pooled flow features and a logistic classifier on frozen ET-BERT embeddings. Both decide at the deadline. ECHO~\cite{daum2025non} uses a classifier at each scheduled check and can exit early. All five methods share the site splits and draw their inputs from the same outer events (Appendix~\ref{app:protocol}).
 
-TorClue-Global, TorClue-Local, and TorClue-Confirm isolate the prefix, exchange, and confirmation policies. Confidence Cascade uses the same directional codes with fitted confidence checks. The behavioral controls test connection count, absolute lengths (Length Statistics), the two relative coordinates in Eq.~\eqref{eq:recovery}, and alternate groupings of the two exchanges. A fixed 16-event condition controls observation length.
+\paragraph{Ablations}
+Three ablations isolate the contributions of the two event sets and the early decision. \emph{Prefix only} waits until $T$ and returns $D_P$. \emph{Exchanges only} returns $D_E$ at $\tau_E$ and remains unresolved if the second exchange does not confirm by $T$. \emph{Prefix check} adds one requirement to TorClue's early decision. The prefix through the confirming frame must also indicate ToP. We denote this prefix decision by $D_P^*(\tau_E)$ and include earlier frames at the same timestamp. The early set becomes $A_T\cap\{D_P^*(\tau_E)=1\}$ in Eq.~\eqref{eq:decision-gains}. All remaining visits use the prefix at the deadline.
+
+\paragraph{Feature comparisons}
+We compare connection count, directional length statistics (Length Statistics), both shares in Eq.~\eqref{eq:recovery}, and alternative groupings of the two exchanges. A separate control uses the first 16 events on one connection.
 
 \subsection{Experimental Design}
 \label{sec:protocol}
 
-\paragraph{RQ1. Communication conditions}
-We compare connection counts across matched workload blocks and extend the same late windows to measure how added events affect length features. To study the start of observation, we replay 1, 2, and 5~s windows from the SYN and, offline, from the logged application request start. Both starts use the same classifiers, thresholds, and source folds. Up to 495 RR pairs enter the prefix comparison. For matched comparisons we use visits or blocks where all compared methods can decide in both conditions.
+\paragraph{RQ1. Observation start and communication conditions}
+We replay 1, 2, and 5~s from the SYN and from the logged request start with the same classifiers, thresholds, and source folds. At each start we construct exchanges anew from visible events. For the five-second comparison, 237 RR pairs have two confirmed exchanges at both starts in all four views. Prefix comparisons support up to 495 pairs. Each matched comparison uses visits or blocks that support every method in both conditions. We also compare connection counts across workload blocks and extend late windows to isolate the contribution of added events.
 
-The fixed-window benchmark uses 994 RR windows per position. Early, middle, and late windows are $[0,10)$, $[30,40)$, and $[50,60)$~s. In each fold, external methods fit on early windows from 60 sites and select the threshold that minimizes BER on early windows from 20 validation sites. They use that threshold at all three positions on the remaining 20 sites. The prefix code uses its default threshold. Comparisons of proxy configurations use the same source model and threshold in both matched settings. In the fixed-window workload comparison, a connection may end within the window if its end is verified.
+The fixed-window benchmark uses 994 RR windows per position. Early, middle, and late windows are $[0,10)$, $[30,40)$, and $[50,60)$~s. In each fold, we fit external methods on early windows from 60 sites and select the threshold that minimizes BER on early windows from 20 validation sites. We apply it at all three positions on the remaining 20 sites. The prefix code uses its default threshold. Comparisons of proxy configurations use the same source model and threshold in both matched settings. In the fixed-window workload comparison, a connection may end within the window if its end is verified.
 
-\paragraph{RQ2. Behavioral organization}
-We pool or separately encode the events of the same two confirmed exchanges to isolate the effect of grouping. Using the alignment protocol above, we compare the minimum exchange code along the proxy path on 237 RR pairs. All four views contain two confirmed exchanges within five seconds at both observation starts.
+\paragraph{RQ2. Event grouping}
+We encode the same two confirmed exchanges either jointly or separately. For the 237 pairs above we partition the full prefix into those exchanges, other events on their connection, and events on the remaining connections.
 
 \paragraph{RQ3. Identification under a time budget}
-We hold out RR sites by registered domain. For test fold $j$ of five, $(j+1)\bmod 5$ calibrates thresholds and the other three source folds fit learned parameters. Matched pairs and capture identities stay in the same fold. With the same site isolation, we hold out each RR carrier and test all six directed workload transfers on the four shared carriers. The timed budgets are 1, 1.5, 2, 3, 4, 5, and 10~s. An early decision remains valid if the recording ends before the timer. Otherwise the deadline decision requires observation through $T$.
+We hold out RR sites by registered domain. For test fold $j$ of five, $(j+1)\bmod 5$ calibrates thresholds and the other three source folds fit learned parameters. Both visits in a pair and all windows from a capture stay in the same fold. With the same site isolation, we hold out each RR carrier and test all six directed workload transfers on the four shared carriers. The timed budgets are 1, 1.5, 2, 3, 4, 5, and 10~s. If a recording ends before $T$, an earlier decision still counts. A visit without such a decision remains unresolved.
 
-We report the default policies and compare source calibration under FPR limits of 1\% and 5\%. An early positive decision on a Pure Proxy source visit consumes part of the allowance for that policy. Remaining allowance governs the prefix threshold. Test FPR is measured on the target. Processing measurements separate event construction and scoring time from waiting for traffic, as detailed in Appendix~\ref{app:protocol}.
+We developed the representation and default rules on this corpus. In the five-second workload study, all 15 source folds selected $z_P\ge3$. On RR, the fitted minimum-code classifier agreed with $z_E=0$ on all 807 visits with both exchanges confirmed by two seconds and all 950 by five seconds.
+
+We also calibrate the decision rules under source false positive rate (FPR) limits of 1\% and 5\%. An early positive decision on a Pure Proxy source visit consumes part of the allowance for that policy. We select the prefix threshold using the remaining allowance and measure the resulting FPR on the target. Processing measurements separate event construction and scoring time from waiting for traffic, as detailed in Appendix~\ref{app:protocol}.
 
 \subsection{Evaluation Metrics}
 \label{sec:metrics}
 
-For decision $D_T$ and true label $Y$, recall (TPR) is $P(D_T=1\mid Y=1)$, FPR is $P(D_T=1\mid Y=0)$, and Pure Proxy correct coverage is $P(D_T=0\mid Y=0)$. Each uses the full class denominator, including unresolved visits. Mean correct coverage averages recall and Pure Proxy correct coverage. We report the unresolved rate $P(D_T=\bot\mid Y=y)$ in each class or averaged over classes. For balanced error rate (BER), the lower bound averages the two class error proportions over their full denominators, and the upper bound counts unresolved outcomes as errors as well.
+For decision $D_T$ and true label $Y$, recall (TPR) is $P(D_T=1\mid Y=1)$, FPR is $P(D_T=1\mid Y=0)$, and Pure Proxy correct coverage is $P(D_T=0\mid Y=0)$. Each rate includes all visits of its class, including those left unresolved. Mean correct coverage averages recall and Pure Proxy correct coverage. We report the unresolved rate $P(D_T=\bot\mid Y=y)$ in each class or averaged over classes. For balanced error rate (BER), the lower bound averages the two class error proportions over their full denominators, and the upper bound counts unresolved outcomes as errors as well.
 
-Conditional BER averages the false positive and false negative rates among visits that receive a decision. Macro-F1 averages the two class F1 scores on that subset. In the mechanism experiments, AUROC is computed within each fold and weighted by the number of scored positive--negative pairs. ECHO's terminal score determines its ranking, and its early policy contributes to the decisions. We obtain comparative intervals from 2,000 paired bootstrap draws over sites. Paired observation time savings use visits correctly identified by both policies. We report P50 and P95 processing times across visits and throughput from total warm processing time. These measurements exclude packet arrival waits.
+Conditional BER averages the false positive and false negative rates among visits that receive a decision. Macro-F1 averages the two class F1 scores on that subset. When comparing observation starts for fitted classifiers, we compute AUROC within folds and weight it by the number of scored positive--negative pairs. For the exchange ordering comparison we pool the codes across visits. ECHO's terminal score determines its ranking, and its early policy contributes to the decisions. We obtain comparative intervals from 2,000 paired bootstrap draws over sites. Paired observation time savings use visits correctly identified by both policies. We report P50 and P95 processing times across visits and throughput from total warm processing time. These measurements exclude packet arrival waits.

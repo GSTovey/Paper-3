@@ -1,0 +1,510 @@
+{
+  "status": "post_hoc_diagnostic_no_training",
+  "created_utc": "2026-12-14T03:49:33.186096+00:00",
+  "hashes": {
+    "code/evaluation/comparative-baselines/nesttor/model_closed_PAST-Extended-HGB.json": "e33f1726e2f8c0d6d661b9b1365c5b0eb602fe6e8fd90920b9d5022f28bcb4c4",
+    "data/results/main-experiments/paper3-torclue-refinement-20261207T030304Z/frozen-models/nesttor.pkl": "e03a84d951682b097b57d40b83ef4236c3c52baf8edb2809033dc79a101f95ba",
+    "data/results/main-experiments/paper3-torclue-early-identification-20261204T032358Z/replay-W4m/early.jsonl.gz": "354ea4a4bae89aff6cc0d5150304286369d91acaac1b3757417f7a4304b0ef28",
+    "data/results/main-experiments/paper3-torclue-complementary-evidence-20261204T072942Z/external/decisions.csv.gz": "b614332b80d9fe67b8873b99263097a97033255c0f44163448a4418eacb22fe9",
+    "data/results/main-experiments/paper3-torclue-complementary-evidence-20261204T072942Z/external/source-workpoints.csv": "d4b9cdd2650a037a201e384cbc53d2851234d7fd971e6cd08ded3035d40a6262",
+    "data/results/main-experiments/paper3-torclue-complementary-evidence-20261204T072942Z/native-views/past.npy": "b5a4be55c587447013c438ac0ff74f3a0456c4a4cbf07802150550792e4e7512",
+    "data/results/main-experiments/paper3-torclue-complementary-evidence-20261204T072942Z/native-views/roster.csv": "f37159f0dc2cb7459e3203212a5e627fa583af9c1018b37e1bbc6c6f52955759"
+  },
+  "matched_source_and_calibration_splits": 35,
+  "estimator_random_state": 42,
+  "sklearn": "1.3.2",
+  "max_abs_score_deviation": 0,
+  "test_ms_then_source_ms": {
+    "1000": {
+      "1000": {
+        "tp": 480,
+        "fp": 3,
+        "tn": 444,
+        "unresolved": 60,
+        "recall": 0.96579476861167,
+        "fpr": 0.006036217303822937,
+        "coverage": 0.9295774647887324,
+        "fold_auc": 0.9998851736174904
+      }
+    },
+    "1500": {
+      "1500": {
+        "tp": 489,
+        "fp": 8,
+        "tn": 485,
+        "unresolved": 4,
+        "recall": 0.9839034205231388,
+        "fpr": 0.01609657947686117,
+        "coverage": 0.9798792756539235,
+        "fold_auc": 0.9984900732518517
+      }
+    },
+    "2000": {
+      "1000": {
+        "tp": 233,
+        "fp": 1,
+        "tn": 492,
+        "unresolved": 4,
+        "recall": 0.4688128772635815,
+        "fpr": 0.002012072434607646,
+        "coverage": 0.7293762575452716,
+        "fold_auc": 0.9887571670509498
+      },
+      "1500": {
+        "tp": 477,
+        "fp": 7,
+        "tn": 486,
+        "unresolved": 4,
+        "recall": 0.959758551307847,
+        "fpr": 0.014084507042253521,
+        "coverage": 0.9688128772635815,
+        "fold_auc": 0.9983676467587586
+      },
+      "2000": {
+        "tp": 488,
+        "fp": 10,
+        "tn": 483,
+        "unresolved": 4,
+        "recall": 0.9818913480885312,
+        "fpr": 0.02012072434607646,
+        "coverage": 0.9768611670020121,
+        "fold_auc": 0.9992858454569569
+      },
+      "3000": {
+        "tp": 473,
+        "fp": 8,
+        "tn": 485,
+        "unresolved": 4,
+        "recall": 0.9517102615694165,
+        "fpr": 0.01609657947686117,
+        "coverage": 0.9637826961770624,
+        "fold_auc": 0.9977351098777776
+      },
+      "4000": {
+        "tp": 364,
+        "fp": 4,
+        "tn": 489,
+        "unresolved": 4,
+        "recall": 0.7323943661971831,
+        "fpr": 0.008048289738430584,
+        "coverage": 0.858148893360161,
+        "fold_auc": 0.9931543185945438
+      },
+      "5000": {
+        "tp": 285,
+        "fp": 0,
+        "tn": 493,
+        "unresolved": 4,
+        "recall": 0.5734406438631791,
+        "fpr": 0,
+        "coverage": 0.7826961770623743,
+        "fold_auc": 0.8777163378155033
+      },
+      "10000": {
+        "tp": 13,
+        "fp": 0,
+        "tn": 493,
+        "unresolved": 4,
+        "recall": 0.026156941649899398,
+        "fpr": 0,
+        "coverage": 0.5090543259557344,
+        "fold_auc": 0.51310983696872
+      }
+    },
+    "3000": {
+      "3000": {
+        "tp": 495,
+        "fp": 2,
+        "tn": 494,
+        "unresolved": 1,
+        "recall": 0.9959758551307847,
+        "fpr": 0.004024144869215292,
+        "coverage": 0.9949698189134809,
+        "fold_auc": 0.999959436162661
+      }
+    },
+    "4000": {
+      "4000": {
+        "tp": 494,
+        "fp": 2,
+        "tn": 495,
+        "unresolved": 0,
+        "recall": 0.993963782696177,
+        "fpr": 0.004024144869215292,
+        "coverage": 0.9949698189134809,
+        "fold_auc": 0.9998785548021455
+      }
+    },
+    "5000": {
+      "5000": {
+        "tp": 496,
+        "fp": 0,
+        "tn": 497,
+        "unresolved": 0,
+        "recall": 0.9979879275653923,
+        "fpr": 0,
+        "coverage": 0.9989939637826962,
+        "fold_auc": 0.9989879566845461
+      }
+    },
+    "10000": {
+      "10000": {
+        "tp": 497,
+        "fp": 0,
+        "tn": 497,
+        "unresolved": 0,
+        "recall": 1,
+        "fpr": 0,
+        "coverage": 1,
+        "fold_auc": 1
+      }
+    }
+  },
+  "rr_2s_by_class": {
+    "0": {
+      "n": 493,
+      "one_connection": 493,
+      "multiconnection": 0,
+      "fractional_counts": 0,
+      "positive_predictions": 10,
+      "median_events": 16,
+      "median_duration_ms": 850.5910000000001
+    },
+    "1": {
+      "n": 497,
+      "one_connection": 8,
+      "multiconnection": 489,
+      "fractional_counts": 477,
+      "positive_predictions": 488,
+      "median_events": 38,
+      "median_duration_ms": 1668.3945
+    }
+  },
+  "rr_2s_marginal_auc": {
+    "conns": 0.9919517102615694,
+    "events": 0.9593912358532534,
+    "down_up_ratio": 0.9599687373735313,
+    "burst_bytes_max": 0.9577342350247529,
+    "duration_ms": 0.8929724390970569
+  },
+  "rr_2s_pair_count": 493,
+  "pair_accuracy": 0.9807302231237323,
+  "permutation_seed": 13,
+  "repetitions": 50,
+  "source_calibrated_2s": {
+    "1000": {
+      "tp": 467,
+      "fp": 29,
+      "tn": 464,
+      "unresolved": 4,
+      "recall": 0.9396378269617707,
+      "fpr": 0.05835010060362173,
+      "coverage": 0.9366197183098591,
+      "fold_auc": 0.9887571670509498
+    },
+    "1500": {
+      "tp": 487,
+      "fp": 13,
+      "tn": 480,
+      "unresolved": 4,
+      "recall": 0.9798792756539235,
+      "fpr": 0.026156941649899398,
+      "coverage": 0.9728370221327968,
+      "fold_auc": 0.9983676467587586
+    },
+    "2000": {
+      "tp": 488,
+      "fp": 10,
+      "tn": 483,
+      "unresolved": 4,
+      "recall": 0.9818913480885312,
+      "fpr": 0.02012072434607646,
+      "coverage": 0.9768611670020121,
+      "fold_auc": 0.9992858454569569
+    },
+    "3000": {
+      "tp": 489,
+      "fp": 16,
+      "tn": 477,
+      "unresolved": 4,
+      "recall": 0.9839034205231388,
+      "fpr": 0.03219315895372234,
+      "coverage": 0.971830985915493,
+      "fold_auc": 0.9977351098777776
+    },
+    "4000": {
+      "tp": 485,
+      "fp": 20,
+      "tn": 473,
+      "unresolved": 4,
+      "recall": 0.9758551307847082,
+      "fpr": 0.04024144869215292,
+      "coverage": 0.9637826961770624,
+      "fold_auc": 0.9931543185945438
+    },
+    "5000": {
+      "tp": 359,
+      "fp": 11,
+      "tn": 482,
+      "unresolved": 4,
+      "recall": 0.7223340040241448,
+      "fpr": 0.022132796780684104,
+      "coverage": 0.8460764587525151,
+      "fold_auc": 0.8777163378155033
+    },
+    "10000": {
+      "tp": 13,
+      "fp": 0,
+      "tn": 493,
+      "unresolved": 4,
+      "recall": 0.026156941649899398,
+      "fpr": 0,
+      "coverage": 0.5090543259557344,
+      "fold_auc": 0.51310983696872
+    }
+  },
+  "feature_groups": {
+    "counts": [
+      "packet_count",
+      "payload_packet_count",
+      "fwd_packet_count",
+      "bwd_packet_count",
+      "burst_count",
+      "early_packet_count",
+      "early_burst_count",
+      "middle_packet_count",
+      "middle_burst_count",
+      "late_packet_count",
+      "late_burst_count",
+      "delta_late_early_burst_count"
+    ],
+    "volume": [
+      "total_payload_bytes",
+      "fwd_payload_bytes",
+      "bwd_payload_bytes",
+      "payload_len_min",
+      "payload_len_max",
+      "payload_len_mean",
+      "payload_len_std",
+      "payload_len_q25",
+      "payload_len_q50",
+      "payload_len_q75",
+      "frame_len_min",
+      "frame_len_max",
+      "frame_len_mean",
+      "frame_len_std",
+      "frame_len_q25",
+      "frame_len_q50",
+      "frame_len_q75",
+      "burst_bytes_min",
+      "burst_bytes_max",
+      "burst_bytes_mean",
+      "burst_bytes_std",
+      "burst_bytes_q25",
+      "burst_bytes_q50",
+      "burst_bytes_q75",
+      "early_payload_bytes",
+      "early_payload_mean",
+      "early_payload_std",
+      "early_payload_q50",
+      "middle_payload_bytes",
+      "middle_payload_mean",
+      "middle_payload_std",
+      "middle_payload_q50",
+      "late_payload_bytes",
+      "late_payload_mean",
+      "late_payload_std",
+      "late_payload_q50",
+      "delta_late_early_payload_bytes",
+      "delta_late_early_payload_mean",
+      "delta_late_early_payload_std"
+    ],
+    "timing_rate": [
+      "duration_ms",
+      "flow_bytes_per_ms",
+      "flow_packets_per_ms",
+      "packet_iat_ms_min",
+      "packet_iat_ms_max",
+      "packet_iat_ms_mean",
+      "packet_iat_ms_std",
+      "packet_iat_ms_q25",
+      "packet_iat_ms_q50",
+      "packet_iat_ms_q75",
+      "data_iat_ms_min",
+      "data_iat_ms_max",
+      "data_iat_ms_mean",
+      "data_iat_ms_std",
+      "data_iat_ms_q25",
+      "data_iat_ms_q50",
+      "data_iat_ms_q75",
+      "burst_duration_ms_min",
+      "burst_duration_ms_max",
+      "burst_duration_ms_mean",
+      "burst_duration_ms_std",
+      "burst_duration_ms_q25",
+      "burst_duration_ms_q50",
+      "burst_duration_ms_q75",
+      "early_iat_mean_ms",
+      "early_iat_std_ms",
+      "middle_iat_mean_ms",
+      "middle_iat_std_ms",
+      "late_iat_mean_ms",
+      "late_iat_std_ms",
+      "delta_late_early_iat_mean_ms"
+    ],
+    "direction": [
+      "down_up_ratio",
+      "direction_switch_rate",
+      "early_fwd_ratio",
+      "early_switch_rate",
+      "middle_fwd_ratio",
+      "middle_switch_rate",
+      "late_fwd_ratio",
+      "late_switch_rate",
+      "delta_late_early_fwd_ratio",
+      "delta_late_early_switch_rate"
+    ],
+    "burst_size": [
+      "burst_packets_min",
+      "burst_packets_max",
+      "burst_packets_mean",
+      "burst_packets_std",
+      "burst_packets_q25",
+      "burst_packets_q50",
+      "burst_packets_q75"
+    ]
+  },
+  "volume_subgroups": {
+    "burst_bytes": [
+      "burst_bytes_min",
+      "burst_bytes_max",
+      "burst_bytes_mean",
+      "burst_bytes_std",
+      "burst_bytes_q25",
+      "burst_bytes_q50",
+      "burst_bytes_q75"
+    ],
+    "frame_lengths": [
+      "frame_len_min",
+      "frame_len_max",
+      "frame_len_mean",
+      "frame_len_std",
+      "frame_len_q25",
+      "frame_len_q50",
+      "frame_len_q75"
+    ],
+    "payload_volume": [
+      "total_payload_bytes",
+      "fwd_payload_bytes",
+      "bwd_payload_bytes",
+      "early_payload_bytes",
+      "middle_payload_bytes",
+      "late_payload_bytes",
+      "delta_late_early_payload_bytes"
+    ],
+    "payload_lengths": [
+      "payload_len_min",
+      "payload_len_max",
+      "payload_len_mean",
+      "payload_len_std",
+      "payload_len_q25",
+      "payload_len_q50",
+      "payload_len_q75",
+      "early_payload_mean",
+      "early_payload_std",
+      "early_payload_q50",
+      "middle_payload_mean",
+      "middle_payload_std",
+      "middle_payload_q50",
+      "late_payload_mean",
+      "late_payload_std",
+      "late_payload_q50",
+      "delta_late_early_payload_mean",
+      "delta_late_early_payload_std"
+    ]
+  },
+  "paired_permutation": {
+    "counts": {
+      "n_features": 12,
+      "mean_accuracy": 0.9773427991886409,
+      "sd": 0.0013698818665235882,
+      "mean_drop": 0.0033874239350913937
+    },
+    "volume": {
+      "n_features": 39,
+      "mean_accuracy": 0.584604462474645,
+      "sd": 0.01921213755957471,
+      "mean_drop": 0.3961257606490872
+    },
+    "timing_rate": {
+      "n_features": 31,
+      "mean_accuracy": 0.967971602434077,
+      "sd": 0.0028258861489406147,
+      "mean_drop": 0.012758620689655276
+    },
+    "direction": {
+      "n_features": 10,
+      "mean_accuracy": 0.9762677484787017,
+      "sd": 0.0014905617096043788,
+      "mean_drop": 0.0044624746450305786
+    },
+    "burst_size": {
+      "n_features": 7,
+      "mean_accuracy": 0.9777484787018254,
+      "sd": 0.0015502319516661801,
+      "mean_drop": 0.0029817444219069067
+    },
+    "burst_bytes": {
+      "n_features": 7,
+      "mean_accuracy": 0.8712778904665315,
+      "sd": 0.008841207722291218,
+      "mean_drop": 0.10945233265720078
+    },
+    "frame_lengths": {
+      "n_features": 7,
+      "mean_accuracy": 0.9807302231237321,
+      "sd": 1.1102230246251565e-16,
+      "mean_drop": 1.1102230246251565e-16
+    },
+    "payload_volume": {
+      "n_features": 7,
+      "mean_accuracy": 0.8859634888438133,
+      "sd": 0.008001662043611605,
+      "mean_drop": 0.094766734279919
+    },
+    "payload_lengths": {
+      "n_features": 18,
+      "mean_accuracy": 0.9721298174442191,
+      "sd": 0.0023675840099659107,
+      "mean_drop": 0.008600405679513146
+    }
+  },
+  "technique": "RR site holdout; 5 folds; same held-out visits; HGB models by training budget; original source BER thresholds or 2s source validation only",
+  "score_rows_verified": 6889,
+  "regions": {
+    "chicago": {
+      "n": 336,
+      "errors": 1,
+      "conn_auc": 0.9940476190476191,
+      "burst_bytes_max_auc": 0.95999858276644,
+      "down_up_ratio_auc": 0.9644805839002267
+    },
+    "singapore": {
+      "n": 327,
+      "errors": 4,
+      "conn_auc": 0.9939024390243902,
+      "burst_bytes_max_auc": 0.9619931168636842,
+      "down_up_ratio_auc": 0.9707840790064343
+    },
+    "tokyo": {
+      "n": 327,
+      "errors": 14,
+      "conn_auc": 0.9878787878787878,
+      "burst_bytes_max_auc": 0.9524130190796858,
+      "down_up_ratio_auc": 0.9494388327721661
+    }
+  },
+  "one_connection_pairs": 8,
+  "multiple_connection_fractional_count_coverage": 477,
+  "audit_script_sha256": "ed30fe8506d3786cc90beded6f07490783034c68558957fcfc4745a5dbda2ba4"
+}

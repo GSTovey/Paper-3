@@ -1,52 +1,43 @@
 \section{评价}
 \label{sec:evaluation}
 
-\subsection{RQ1 通信条件与流量判别}
+\subsection{RQ1 观察起点如何改变判别方向}
 \label{sec:rq1}
 
-\subsubsection{应用负载改变了连接数的类别排序}
-与纯代理相比，ToP 在页面加载时使用的载荷连接较少，在重复请求时则较多。在按地区、承载和域名划分的 42 个共同区组中，ToP 的配对胜率在 PL 中为 3.57\%，在 RR 中为 96.43\%。区组等权，平局计半。在 PL 中，纯代理可为并发的页面请求建立多条连接。在 RR 中，纯代理通常复用代理连接，路径记录则将 ToP 的额外连接关联到不同的 Tor 入口端点。连接数的判别价值随负载使用连接的方式而变。
-
-\subsubsection{延长观察改变了载荷长度的分布}
-增加观察流量可能削弱绝对长度的判别力。在同一批 646 次访问中，将后段窗口从五秒延长到十秒，长度统计的 BER 从 3.22\% 升至 34.43\%。在两窗连接相同的 409 次访问上，BER 从 3.37\% 升至 34.32\%，原本判对的 181 次纯代理访问变为误报。图~\ref{fig:conditions}(a) 中，仅用十秒窗的分方向标准差替换五秒窗对应特征，便可在同一分类器上复现大部分误差增量，BER 为 32.93\%。仅替换均值时为 5.02\%。附录~\ref{app:mechanism} 给出方向特征变化及单连接和跨视角对照。
-
-\begin{figure}[t]
+\begin{figure*}[!t]
 \centering
-\includegraphics[width=\columnwidth]{../figures-drawing/torclue-condition-dependence.pdf}
-\caption{(a) 两窗连接相同的 409 次访问上的长度统计 BER。中间两柱分别用十秒窗的分方向均值或标准差替换五秒窗中的对应量。(b) 两秒预算下相对 AnyTLS 默认填充设置的 BER 变化。关闭填充和改变填充大小分别在 355 和 353 个区组上计算配对 95\% 区间。G 与 LS 分别表示 TorClue-Global 和长度统计。}
-\label{fig:conditions}
-\end{figure}
+\includegraphics[width=\textwidth]{../figures-drawing/torclue-two-unit-states.pdf}
+\caption{改变起点使 237 对 RR 访问的交换排序发生反转。(a)--(b) 客户端外层五秒内的最小交换编码。(c) 配对效应与按站点重采样的 95\% 区间，正值表示 ToP 的最小编码更大。排序反转出现在客户端外层，并延续至代理服务器入口和出口。}
+\label{fig:states}
+\end{figure*}
 
-\subsubsection{填充设置影响长度线索的判别价值}
-关闭 AnyTLS 填充后，前缀规则与 ECHO 的两秒 BER 下降，长度统计的 BER 上升。改变填充大小则使三者的 BER 都升高（图~\ref{fig:conditions}(b)）。NestTor 在两种设置下的 AUROC 均高于 0.99，但在 RR 上拟合的阈值产生了较多误报。即使排序仍能区分类别，代理配置的变化也会影响原有阈值的适用性。附录~\ref{app:mechanism} 报告 AnyTLS 和 Hysteria~2 各设置下完整连接的方向特征与误差。
-
-\subsubsection{两个相对量可共同保留规模信息}
-在方向均长的占比 $p$ 之外，我们考察上行字节占比 $p_B=B_u/(B_u+B_d)$。两个精确占比共同决定方向事件数的比值。
-\begin{equation}
- \operatorname{logit}(p_B)-\operatorname{logit}(p(S))
- =\log\frac{N_u}{N_d}.
-\label{eq:recovery}
-\end{equation}
-两个占比都经过量化时，仍能约束该比值的范围（附录~\ref{app:notation}）。在跨负载的五秒起始窗中，用两个编码预测留出站点的对数事件数比，$R^2$ 为 0.858，仅用 $p$ 的编码为 0.467。联合预测对数总事件数的 $R^2$ 为 0.505。两个相对量分别以低精度量化后，组合中仍可保留相当一部分规模信息。
-
-\subsubsection{观察位置对排序和阈值判决的影响不同}
-前缀在两个早期起点都能区分类别。对 495 对 RR 访问，从外层 SYN 开始的 BER 为 1.82\%，从日志中的应用开始则为 1.72\%。图~\ref{fig:alignment}(b) 中，ECHO 和 NestTor 在 SYN 起点的 BER 更低，离线对齐到应用开始后则更高。ECHO 五秒终端分数仍能完全区分两类，但其 210 次 ToP 错判中有 209 次发生在提前退出时。只看终端分数无法看出起点变化如何影响实际判决。
-
-\begin{figure*}[t]
+\begin{figure*}[!t]
 \centering
 \includegraphics[width=6.4in]{../figures-drawing/torclue-alignment.pdf}
 \caption{RR 在不同观察起点与窗口位置下的 BER。(a) 与 (b) 分别在 489 对和 495 对访问上比较 2~s 和 5~s 下的 SYN 起点与离线对齐的日志应用起点。(c) 与 (d) 在相同的 627 次访问上比较 5~s 和 10~s 窗口的早、中、晚三个位置。}
 \label{fig:alignment}
 \end{figure*}
 
-在更靠后的通信阶段，前缀关系减弱。两个早期起点和两个后续窗口均可用的 447 对访问中，客户端外层中段和后段的 BER 分别为 29.19\% 和 28.30\%。另一个包含 627 次访问的比较呈现同样的位置效应。延长其中的后段窗口有利于前缀判决，却使长度统计的表现下降（图~\ref{fig:alignment}(c)--(d)）。
+\subsubsection{同一编码在不同起点指向相反的类别}
+我们将五秒窗口的起点从 SYN 移至每次访问各自的请求开始时刻。图~\ref{fig:states} 比较 237 对 RR 访问，这些访问在四个视角下从两个起点出发均能确认两个交换。在客户端外层，从 SYN 开始观察时，215 对访问中 ToP 的最小交换编码更低。从应用开始时刻观察时，236 对访问中 ToP 的最小编码更高。其余均为平局。全部 ToP 访问的最小编码都升高了，237 次纯代理访问的最小编码则各自保持不变。
 
-表~\ref{tab:window-baselines} 在每个位置相同的 994 个固定 10~s 窗口上比较各方法。TorClue 的前缀表示、NestTor 和 LightGBM 在后续窗口中的排序性能下降。NestTor 与 LightGBM 在早段没有分类错误，却几乎无法识别后段的 ToP。TFE-GNN 的后段 AUROC 仍为 87.25\%，沿用早段阈值时只识别出 14.08\% 的 ToP 访问。
+为定位排序反转出现的位置，我们计算配对效应 $\delta=2\theta-1$，其中 $\theta$ 是 ToP 最小编码较大的访问对占比，平局记半。流量进入代理客户端之前，两个起点下 ToP 的编码通常都更低。到客户端外层时，$\delta$ 从 $-0.907$ 变为 $+0.996$。代理服务器入口和出口也出现符号反转。五种承载在客户端外层均出现这一现象（附录~\ref{app:exchange-order}）。
 
-YaTC 和 NetMamba 在中段及后段的 AUROC 和 BER 均有改善，且两个位置的 BER 均低于前缀规则。在连接数不变的 982 次访问中仍可观察到该改善。许多后段 ToP 流给编码器提供的包数少于五个，三个位置的可见包数分布一致的 ToP 访问太少，无法单独估计补零的作用。附录~\ref{app:fixed-windows} 给出了按承载划分的后段结果及沿用 ECHO 原有定时规则的比较。
+仅用交换时，从 SYN 开始观察的 BER 为 4.64\%，对齐后升至 54.43\%，此时全部 ToP 的最小编码均达到第 2 档或更高。编码本身仍能区分两类。两个起点均以较高编码指向 ToP 时，合并 AUROC 分别为 0.046 和 0.998。在对齐后的访问上事后选用阈值 $z_E\ge2$，BER 为 0.63\%。这一阈值仅用于离线衡量仍然保留的判别能力。
+
+\subsubsection{两个时钟分别观察到什么}
+在从 SYN 开始的窗口中，237 次 ToP 访问在客户端外层取得最小编码的交换均在引导完成前得到确认。三个负载中，1,985 次 ToP 访问在五秒内确认了两个交换，其中 1,984 次在引导完成前已完成第二次确认。将起点移至请求开始时刻会排除这些启动交换，也可能改变最先确认交换的连接。时间戳能将该行为定位到启动期间，无法据此确定单条 Tor 消息。
+
+\subsubsection{切换起点后前缀仍可区分两类}
+在 495 对 RR 访问上，将起点从 SYN 移至应用发起请求的时刻，前缀规则的五秒 BER 从 1.82\% 变为 1.72\%，NestTor 从 0.10\% 变为 3.64\%，ECHO 从 0.81\% 变为 21.21\%（图~\ref{fig:alignment}(b)）。最后一组变化体现了过早判决的代价。虽然末端得分能完全分开两类，漏判的 210 次 ToP 访问中却有 209 次已提前退出。
+
+随着访问推进，前缀的判别能力逐渐减弱。在两个起点和两个后续位置均可观察的 447 对访问中，中段与后段五秒窗的 BER 分别为 29.19\% 和 28.30\%。另一组 627 次访问也呈现相同趋势（图~\ref{fig:alignment}(c)--(d)）。将后段窗口从五秒延长至十秒，前缀规则的表现改善，长度统计的 BER 却从 3.01\% 升至 34.77\%。
+
+\subsubsection{窗口位置改变了不同方法的相对表现}
+表~\ref{tab:window-baselines} 将窗口长度固定为 10~s，在同一批 994 次 RR 访问上比较早段、中段和后段的识别结果。NestTor 和 LightGBM 正确分类了所有早段窗口，但在后段窗口的 AUROC 分别降至 49.80\% 和 50.00\%。TFE-GNN 的后段 AUROC 仍为 87.25\%，沿用早段流量选出的阈值却只能识别出 14.08\% 的后段 ToP 访问。
 
 \begin{table*}[!t]
-\caption{重复请求负载的固定 10~s 窗口比较。每个位置含 497 对留出访问（994 个窗口）。外部基线的阈值由源侧早段窗口选出，TorClue-Global 在所有位置采用同一固定规则。指标为百分数，粗体表示同一位置的最优值，含并列。}
+\caption{固定窗口表示比较。每个位置使用相同的 497 对 RR 访问（994 次）。TorClue 在此仅用前缀。各分类器沿用早段窗口的阈值。指标均为百分数，粗体标出各列最优值，含并列。}
 \label{tab:window-baselines}
 \centering
 \footnotesize
@@ -63,7 +54,7 @@ YaTC 和 NetMamba 在中段及后段的 AUROC 和 BER 均有改善，且两个�
        & {召回率} & {FPR} & {\shortstack{Macro-\\F1}} & {BER} & {AUROC}
        & {召回率} & {FPR} & {\shortstack{Macro-\\F1}} & {BER} & {AUROC} \\
 \midrule
-TorClue-Global & \bfseries 100.00 & 6.44 & 96.78 & 3.22 & 96.89 & 77.06 & 32.60 & 72.17 & 27.77 & 72.79 & 77.46 & 22.33 & 77.57 & 22.43 & 81.00 \\
+仅用前缀 & \bfseries 100.00 & 6.44 & 96.78 & 3.22 & 96.89 & 77.06 & 32.60 & 72.17 & 27.77 & 72.79 & 77.46 & 22.33 & 77.57 & 22.43 & 81.00 \\
 NestTor~\cite{zhou2026nesttor} & \bfseries 100.00 & \bfseries 0.00 & \bfseries 100.00 & \bfseries 0.00 & \bfseries 100.00 & 1.01 & 0.60 & 34.30 & 49.80 & 50.20 & 0.40 & 0.80 & 33.60 & 50.20 & 49.80 \\
 ET-BERT~\cite{lin2022bert} & 82.49 & 75.45 & 49.26 & 46.48 & 50.22 & 87.32 & 78.87 & 48.59 & 45.77 & 48.86 & 81.49 & 81.69 & 44.35 & 50.10 & 44.65 \\
 YaTC~\cite{zhao2023yet} & 77.87 & 43.66 & 66.72 & 32.90 & 76.10 & 92.96 & 26.76 & \bfseries 82.93 & \bfseries 16.90 & \bfseries 91.16 & 93.56 & 24.35 & \bfseries 84.48 & \bfseries 15.39 & \bfseries 90.81 \\
@@ -75,17 +66,30 @@ LightGBM~\cite{ke2017lightgbm} & \bfseries 100.00 & \bfseries 0.00 & \bfseries 1
 \end{tabular}
 \end{table*}
 
-\paragraph{RQ1 回答}
-负载改变两类通信使用连接的方式，观察位置决定哪些长度进入表示。移动或延长窗口可能使一个线索失去排序能力。即使排序依旧有效，按较早阶段选定的阈值也可能失准。
+在早段窗口中，前缀规则的 BER 低于四种固定参数的预训练编码器。窗口后移后，方法间的排序发生变化。YaTC 和 NetMamba 的 BER 从早段的 32.90\% 和 32.49\% 分别降至后段的 15.39\% 和 15.59\%。同期，前缀规则的 BER 从 3.22\% 升至 22.43\%。可见，即使上下行均长关系的判别能力减弱，其他表示仍能从同一窗口获得有效信息。附录~\ref{app:fixed-windows} 进一步考察不同承载和可见包数下的表现。
 
-\subsection{RQ2 行为组织与 Tor 流量表示}
+\subsubsection{影响判别的其他因素}
+负载本身也能反转一项特征的判别方向。在按地区、承载和域名匹配的 42 个区组中，以含载荷连接数计算的 ToP 胜率从 PL 的 3.57\% 升至 RR 的 96.43\%。纯代理可并发建立连接获取页面资源，也可在重复请求时复用一条连接。ToP 还可能连接多个不同的 Tor 接入端点。
+
+即使连接身份保持不变，在 409 次 RR 访问上将后段窗口从五秒延长至十秒，长度统计的 BER 也从 3.37\% 升至 34.32\%。仅替换两个方向的标准差便可重现大部分增幅（图~\ref{fig:conditions}(a)）。AnyTLS 填充也会影响错误率，影响方向随分类器及填充方式而变（附录~\ref{app:mechanism}）。
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{../figures-drawing/torclue-condition-dependence.pdf}
+\caption{(a) 两窗连接相同的 409 次访问上的长度统计 BER。中间两柱分别用 10~s 窗的分方向均值或标准差替换 5~s 窗中的对应量。(b) 2~s 预算下相对 AnyTLS 默认填充设置的 BER 变化。关闭填充和改变填充大小分别在 355 和 353 个区组上计算配对 95\% 区间。LS 表示长度统计。}
+\label{fig:conditions}
+\end{figure}
+
+\subsection{RQ2 汇总事件会掩盖什么}
 \label{sec:rq2}
 
-\subsubsection{保留交换边界可保留判别信息}
-分开编码可保留汇总会掩盖的类别差异。表~\ref{tab:composition} 中各组使用完全相同的事件。对两秒内确认两个交换单元的 807 次 RR 访问，BER 从汇总时的 32.44\% 降至有序编码的 2.11\% 和仅保留最小编码的 2.25\%。同一批访问上的完整前缀 BER 为 9.96\%。五秒时，最小编码仍保留大部分判别能力。取最大编码则会丢掉这些窗内用于区分类别的较小方向比值。
+\subsubsection{用同一批事件得到一个编码}
+第~\ref{sec:exchange} 节的配对实例中，汇总使两次访问的编码失去了区别。为衡量这一现象对识别的影响，我们固定事件集合，比较汇总编码与最小编码。在两秒内确认两个交换的 807 次 RR 访问上，汇总后编码的 BER 为 32.44\%。分别编码再取较小值，BER 降至 2.25\%（表~\ref{tab:composition}），下降 30.18 个百分点（95\% 区间为 26.89--33.15）。两种表示均只使用一个三比特值，且在同一帧上可用。
+
+保留两个编码及其顺序时，BER 为 2.11\%，只留最大值时则升至 40.62\%。可见最小值保留了有序编码对的大部分判别信息。在这些访问上，完整前缀规则的 BER 为 9.96\%。附录~\ref{app:protocol} 进一步考察分类器和固定事件数的影响。
 
 \begin{table}[t]
-\caption{RR 中以不同方式组织同两个交换单元时的 BER（\%）。各预算下的所有表示使用相同访问。}
+\caption{在同一批交换事件上使用 LightGBM 的 BER（\%）。各行在同一预算下使用完全相同的已确认 RR 访问。}
 \label{tab:composition}
 \centering
 \small
@@ -104,20 +108,8 @@ LightGBM~\cite{ke2017lightgbm} & \bfseries 100.00 & \bfseries 0.00 & \bfseries 1
 \end{tabular}
 \end{table}
 
-\subsubsection{最小交换编码的类别排序随起点翻转}
-在客户端外层，改变起点会翻转产生较小交换编码的类别。在两种起点及四个视角均能在五秒内确认两个交换单元的 237 对 RR 访问中，从 SYN 开始有 215 对访问的 ToP 最小编码较低，从应用开始则有 236 对访问的 ToP 最小编码较高，其余均为平局。记配对效应为 $\delta=2\theta-1$，$\theta$ 为平局计半的 ToP 胜率。图~\ref{fig:states}(c) 中，该效应的符号在客户端外层、代理入口和代理出口均翻转。代理前的 ToP 最小编码在两个起点都倾向于较低。客户端外层的五种承载都出现翻转（附录~\ref{app:local-order}）。
-
-固定以较高编码指向 ToP 时，客户端外层的合并 AUROC 从 0.046 升至 0.998。默认零档规则在 SYN 起点的 BER 为 4.64\%，对齐后为 54.43\%。所有 ToP 的最小编码移到第 2 档或更高，纯代理保持原值。为离线检验仍可区分的程度，在对齐访问上应用 $z_L\ge2$，得到 0.63\% 的 BER。定时识别仍使用 SYN 起点和默认交换阈值。
-
-\begin{figure}[t]
-\centering
-\includegraphics[width=\columnwidth]{../figures-drawing/torclue-two-unit-states.pdf}
-\caption{RR 中 237 对匹配访问的交换排序。每对访问在两种起点及四个视角下均在 5~s 内确认两个交换单元。(a) 和 (b) 分别展示从 SYN 及应用开始观察时客户端外层的最小 DLC。(c) 比较四个视角的配对效应，并标出按站点重采样所得的 95\% 置信区间。正值表示 ToP 最小编码较大。图~\ref{fig:joint-local-states} 给出联合分布。}
-\label{fig:states}
-\end{figure}
-
 \subsubsection{前缀与交换表示的事件组成不同}
-观察窗口与应用开始对齐后，在客户端外层具有最小编码的 ToP 交换单元中，上行均长的中位数从 78.5~B 升至 558~B，下行则从 1,138.5~B 降至 735~B（图~\ref{fig:local-composition}(b)）。逐访问的未量化得分变化可分解为字节项和事件数项。
+观察窗口与应用开始对齐后，在客户端外层具有最小编码的 ToP 交换中，上行均长的中位数从 78.5~B 升至 558~B，下行则从 1,138.5~B 降至 735~B（图~\ref{fig:composition}(b)）。逐访问的未量化得分变化可分解为字节项和事件数项。
 \begin{equation}
 \begin{split}
 \Delta\operatorname{logit}(p)={}&\Delta\log B_u-\Delta\log B_d\\
@@ -125,43 +117,38 @@ LightGBM~\cite{ke2017lightgbm} & \bfseries 100.00 & \bfseries 0.00 & \bfseries 1
 \end{split}
 \label{eq:logit-change}
 \end{equation}
-这些 ToP 访问的对数几率平均增加 2.34。其中字节项为 2.07，以上行字节为主，事件数项为 0.27。代理前的两类均向较大值移动，纯代理的变化幅度更大，因此类别排序保持原样。附录~\ref{app:local-order} 将交换时间与日志中记录的启动及电路活动相对照。
+这些 ToP 访问的对数几率平均增加 2.34。其中字节项为 2.07，以上行字节为主，事件数项为 0.27。代理前的两类均向较大值移动，纯代理的变化幅度更大，因此类别排序保持原样。附录~\ref{app:exchange-order} 将交换时间与日志中记录的启动及电路活动相对照。
 
-完整前缀包含两个交换单元、所选连接的其余事件及其他连接上的事件。按这三组事件在各方向的事件数，对组内的均长加权。
+完整前缀包含两个交换、所选连接的其余事件及其他连接上的事件。按这三组事件在各方向的事件数，对组内的均长加权。
 \[
  \bar{\ell}_r=\frac{\sum_k N_{k,r}\bar{\ell}_{k,r}}{\sum_k N_{k,r}}.
 \]
-在 237 次 ToP 访问中，有 182 次访问仅汇总两个交换单元时低于前缀阈值，纳入完整 SYN 前缀后则达到阈值。图~\ref{fig:local-composition}(c) 显示，增加的事件可以使前缀更偏向 ToP，交换最小编码仍可反映较低的方向均长比。
+在 237 次 ToP 访问中，有 182 次访问仅汇总两个交换时低于前缀阈值，纳入完整 SYN 前缀后则达到阈值。图~\ref{fig:composition}(c) 显示，增加的事件可以使前缀更偏向 ToP，交换最小编码仍可反映较低的方向均长比。
 
 \begin{figure}[t]
 \centering
 \includegraphics[width=\columnwidth]{../figures-drawing/torclue-local-composition.pdf}
-\caption{237 对匹配访问的方向均长及前缀组成。(a)--(b) 最低 DLC 所对应交换单元的平均事件长度，以中位数和四分位间距表示，横轴为对数尺度。(c) 汇总两个交换单元与完整外层 SYN 前缀的对数几率中位数。点线标记前缀阈值 $\log(0.6)$。}
-\label{fig:local-composition}
+\caption{237 对匹配访问的方向均长及前缀组成。(a)--(b) 最低 DLC 所对应交换的平均事件长度，以中位数和四分位间距表示，横轴为对数尺度。(c) 汇总两个交换与完整外层 SYN 前缀的对数几率中位数。点线标记前缀阈值 $\log(0.6)$。}
+\label{fig:composition}
 \end{figure}
 
-\subsubsection{观测所得编码仍保留承载与规模信息}
-在五秒内确认两个交换单元的 950 次 RR 访问上，用无序编码识别五类承载的平衡准确率为 54.50\%，均匀类别参照为 20\%。它们还可用于预测绝对长度与事件数（附录~\ref{app:local-order}）。跨负载的五秒固定窗中，前缀编码的 15 个源侧折均选出 $z_G\ge3$。在四种共有承载的六向迁移中，平均 BER 与最差 BER 分别为 1.18\% 和 2.02\%。使用精确比值的逻辑回归排序更好，但对应的 BER 为 3.27\% 和 6.42\%。这些固定窗口纳入五秒内已核实结束的连接。RQ3 的定时比较要求观测达到截止时间才作出前缀判决。
+汇总时，每个新增事件都参与所在方向的均长计算，因此两个交换的权重随之改变。较小的交换编码仍能保留短时的方向差异。利用这种差异能否改善识别，取决于截止时前缀本身能够提供多少信息。
 
-\paragraph{RQ2 回答}
-对固定事件集合施加共同长度缩放时，DLC 保持不变。保留交换边界会改变每个编码所汇集的事件数与方向均长。移动观察起点后，编码仍可保留判别信息，但取得较低值的类别可能翻转。因此，要用编码识别流量，需明确它对应访问的哪个时段。
-
-\Needspace{6\baselineskip}
-\subsection{RQ3 有限观察下的识别}
+\subsection{RQ3 何时值得提前判决}
 \label{sec:rq3}
 
-\begin{figure*}[!t]
-\centering
-\includegraphics[width=6.4in]{../figures-drawing/torclue-decision-performance.pdf}
-\caption{RR 使用默认阈值的站点留出结果，每类 497 次访问。各预算独立回放，并统计该回放中更早作出的判决。下排放大上排框出的 3--10~s 区间。相同值采用嵌套标记，观察预算采用对数尺度。}
-\label{fig:performance}
-\end{figure*}
+\subsubsection{前缀和交换各自的贡献}
+在 RR 的 497 次 ToP 访问中，仅用两秒前缀可以识别出 391 次。TorClue 将其中 378 次判决提前，节省时间的中位数为 0.639~s。它还识别出前缀漏判的 78 次访问，确认时间中位数为 1.514~s。在 497 次纯代理访问中，同一规则将 15 次正确判决变为误报（表~\ref{tab:overlap}）。平均正确覆盖率从 87.12\% 升至 93.46\%，提高 6.34 个百分点（95\% 区间为 4.21--8.53）。
 
-\subsubsection{确认的交换可提前判决并补回漏判}
-两秒时，在每类 497 次 RR 访问上，TorClue 的召回率为 94.37\%，误报率为 6.24\%。平均正确覆盖率由仅用前缀时的 87.12\% 升至 93.46\%。表~\ref{tab:overlap} 中，交换确认使 378 次原本也能正确识别的 ToP 访问提前判决，配对节省时间的中位数为 0.639~s。它还补回 78 次 ToP 判决，中位确认时间为 1.514~s，召回率增加 15.69 个百分点。同一提前判决使 15 次原本判对的纯代理访问变为误报，FPR 增加 3.02 个百分点。
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{../figures-drawing/torclue-cumulative-decisions.pdf}
+\caption{表~\ref{tab:external} 中五种方法在两秒回放中正确识别的 ToP 访问占全部 497 次 ToP 访问的比例，每 50~ms 统计一次。NestTor 和 ET-BERT 在截止时判决。}
+\label{fig:cumulative}
+\end{figure}
 
 \begin{table}[t]
-\caption{RR 两秒时的交换状态与前缀判决，每类 497 次访问。各列给出相应真实类别内的前缀判决。}
+\caption{RR 在 2~s 时的交换状态与前缀判决，每类 497 次访问。各列给出相应真实类别内的前缀判决。}
 \label{tab:overlap}
 \centering
 \footnotesize
@@ -172,73 +159,87 @@ LightGBM~\cite{ke2017lightgbm} & \bfseries 100.00 & \bfseries 0.00 & \bfseries 1
 \cmidrule(lr){2-4}\cmidrule(lr){5-7}
 交换状态 & ToP & 纯代理 & $\bot$ & ToP & 纯代理 & $\bot$ \\
 \midrule
-正向 & 378 & 78 & 0 & 0 & 15 & 0 \\
-已确认、非正向 & 1 & 0 & 0 & 10 & 325 & 0 \\
+已确认，$D_E=1$ & 378 & 78 & 0 & 0 & 15 & 0 \\
+已确认，$D_E=0$ & 1 & 0 & 0 & 10 & 325 & 0 \\
 未确认 & 12 & 28 & 0 & 6 & 135 & 6 \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-利用交换提前判决的效果随预算变化（图~\ref{fig:performance}）。两秒时，在截止时刻使用前缀，使纯代理未决率从仅用交换的 29.58\% 降至 1.21\%。五秒时，允许提前判决的平均正确覆盖率比仅用前缀低 2.01 个百分点。提前判决一旦作出便不可撤回，因此，一些错误会在较长前缀已可支持正确判决时继续保留。比较区间见附录~\ref{app:pair-intervals}，不同时间的判决累积和未决率见附录~\ref{app:transfer}。
+反过来，在两秒内未能确认第二个交换的访问中，前缀正确识别了 135 次纯代理和 12 次 ToP，使纯代理未决率从仅用交换时的 29.58\% 降至 1.21\%。三项消融结果见表~\ref{tab:ablation}。
 
-\subsubsection{确认时检查前缀减少误报，也减少了补回的判决}
-同时检查确认帧处的前缀，使两秒时的提前判决更加严格。默认截止规则下，TorClue-Confirm 避开全部 15 次新增误报，保留 78 次补回 ToP 判决中的 4 次。在源侧 FPR 上限 5\% 时，默认提前判决规则在五折中有四折可行，确认变体在五折均可行。在同为 3.02\% 的目标侧 FPR 下，校准后的前缀规则召回率为 61.77\%，TorClue-Confirm 达到 66.80\%。两者正确 ToP 判决时间的中位数均为两秒。
-
-\begin{table}[t]
-\caption{源侧 FPR 上限为 1\% 时的两秒判决。召回率、实际 FPR 和平均正确覆盖率按全部 994 次 RR 目标访问计算。P50 为正确 ToP 判决时间的中位数。}
-\label{tab:external}
-\centering
-\footnotesize
-\setlength{\tabcolsep}{3pt}
-\begin{tabular}{@{}l S[table-format=2.2] S[table-format=1.2]
-                    S[table-format=2.2] S[table-format=1.3]@{}}
-\toprule
-方法 & {召回率} & {FPR} & {覆盖率} & {P50} \\
-& {(\%)} & {(\%)} & {(\%)} & {(s)} \\
-\midrule
-TorClue-Global（校准） & 30.38 & 2.21 & 63.48 & 2.000 \\
-TorClue-Confirm & 41.85 & 2.21 & 69.22 & 2.000 \\
-Confidence Cascade & 61.97 & 3.02 & 78.87 & 1.500 \\
-ECHO~\cite{daum2025non} & 95.37 & 2.62 & 95.98 & 1.000 \\
-NestTor~\cite{zhou2026nesttor} & 97.38 & 1.61 & 97.48 & 2.000 \\
-ET-BERT~\cite{lin2022bert} & 0.20 & 1.41 & 48.99 & 2.000 \\
-\bottomrule
-\end{tabular}
-\end{table}
-
-在更严格的源侧 FPR 上限（1\%）下，表~\ref{tab:external} 中 ECHO 和 NestTor 在相同目标访问上的召回率更高。ECHO 正确识别 ToP 的中位时间为一秒，NestTor 到截止时刻的召回率最高。置信度级联采用与 TorClue-Confirm 相同的方向输入，召回率更高、中位判决时间更短，目标侧 FPR 也更高。默认的交换提前判决在一折源数据上符合严格上限。ET-BERT 的访问分数在两类间重叠，在此阈值下的召回率较低（附录~\ref{app:etbert}）。
-
-\subsubsection{迁移表现随目标负载和承载变化}
-五秒预算下从 PL 向 RR 迁移时，前缀建模得到 97.98\% 的平均正确覆盖率，比 NestTor 高 28.97 个百分点。两者识别出几乎全部 ToP 访问，对应的 FPR 分别为 3.78\% 和 61.96\%。ECHO 在这项迁移中表现最好，召回率为 99.75\%，未观察到误报，正确判决的中位时间为一秒。图~\ref{fig:transfer}(a) 显示了不同目标的变化。以 SR 为目标时，较短的记录使更多访问在五秒截止时仍未决。
+\subsubsection{正确覆盖率的增益为何消失}
+图~\ref{fig:performance} 在七个截止时间下分别回放同一批访问。相对前缀，平均正确覆盖率增幅最大的是 1.5~s，此时 TorClue 补回 143 次 ToP，新增九次误报。三秒时两者分别为 14 和 19 次，覆盖率差值的配对区间包含零。五秒时，平均正确覆盖率已低于前缀 2.01 个百分点（附录~\ref{app:pair-intervals}）。
 
 \begin{figure*}[!t]
 \centering
-\includegraphics[width=6.4in]{../figures-drawing/torclue-transfer.pdf}
-\caption{(a) 四种共有承载上的六向跨负载比较，报告五秒平均正确覆盖率。目标集分别包含 2,521 次 SR、472 次 PL 和 794 次 RR 访问。同一目标的两根 TorClue-Global 柱均使用同一个固定前缀规则。(b) 源侧 FPR 上限为 5\% 时，在各留出 RR 承载上的两秒召回率。对每个承载，两种策略达到同样的目标侧 FPR（表~\ref{tab:all-carriers}）。}
+\includegraphics[width=\textwidth]{../figures-drawing/torclue-decision-performance.pdf}
+\caption{每类 497 次 RR 访问在七个截止时间下的结果。上排比较表~\ref{tab:external} 的五种方法。FPR 纵轴对百分数 $x$ 采用 $\log(1+x)$ 刻度。下排用 TorClue 减去仅用前缀的结果，显示提前判决的影响，误差线为按站点配对重采样的 95\% 区间，单位为百分点。时间轴采用对数刻度。}
+\label{fig:performance}
+\end{figure*}
+
+为解释这一变化，我们跟踪了两秒时两条规则判决不同的 93 次访问。新增判对的 78 次 ToP 中，前缀单独判决在三秒时已判对 72 次，四秒和五秒时均判对全部 78 次。另外 15 次纯代理在这三个截止时刻也都能被前缀正确识别。TorClue 一旦提前将其判为 ToP，后续事件便无法纠正错误。因此延长预算后，即使交换仍能节省时间，提升正确覆盖率的空间也已缩小。
+
+\subsubsection{确认时检查前缀减少误报，也减少了补回的判决}
+要求第二次交换确认时的前缀也判为 ToP，可避免两秒内新增的全部 15 次误报。采用默认截止阈值时，前缀检查保留了原本补回的 78 次 ToP 访问中的四次。源侧 FPR 上限为 5\% 时，TorClue 的提前误报在五折中的四折满足上限，加入前缀检查后五折均满足。经过校准，仅用前缀和增加前缀检查的 TorClue 在目标侧的 FPR 同为 3.02\%，召回率分别为 61.77\% 和 66.80\%，正确识别 ToP 的时间中位数均为两秒。
+
+\begin{table*}[!t]
+\caption{2~s 限时识别，每类 497 次 RR 访问。召回率、实测 FPR 和平均正确覆盖率（Cov.）均为百分数。P50 为正确识别 ToP 的时间中位数，单位为秒。若仅提前判决的误报就超过校准上限，则报告满足上限的源侧折数。}
+\label{tab:external}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.4pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}l*{3}{rrrr}@{}}
+\toprule
+& \multicolumn{4}{c}{默认规则} & \multicolumn{4}{c}{源侧 FPR 上限 5\%} & \multicolumn{4}{c}{源侧 FPR 上限 1\%} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}\cmidrule(l){10-13}
+方法 & 召回率 & FPR & Cov. & P50 & 召回率 & FPR & Cov. & P50 & 召回率 & FPR & Cov. & P50 \\
+\midrule
+\textbf{TorClue} & 94.37 & 6.24 & 93.46 & 1.382 & \multicolumn{4}{c}{4/5 折满足上限} & \multicolumn{4}{c}{1/5 折满足上限} \\
+置信度级联 & 95.17 & 7.65 & 93.16 & 1.319 & 83.90 & 4.83 & 88.93 & 1.422 & 61.97 & 3.02 & 78.87 & 1.500 \\
+NestTor~\cite{zhou2026nesttor} & 98.19 & 2.01 & 97.69 & 2.000 & 99.80 & 5.23 & 96.88 & 2.000 & 97.38 & 1.61 & 97.48 & 2.000 \\
+ET-BERT~\cite{lin2022bert} & 90.95 & 79.68 & 55.23 & 2.000 & 1.61 & 5.03 & 47.89 & 2.000 & 0.20 & 1.41 & 48.99 & 2.000 \\
+ECHO~\cite{daum2025non} & 96.98 & 0.00 & 98.09 & 1.000 & 94.77 & 3.82 & 95.07 & 1.000 & 95.37 & 2.62 & 95.98 & 1.000 \\
+\bottomrule
+\end{tabular*}
+\end{table*}
+
+\subsubsection{识别时间与准确性}
+图~\ref{fig:cumulative} 展示了五种方法在同一次回放中的判决过程。随着交换陆续得到确认，TorClue 正确识别的访问逐渐增加。其正确识别 ToP 的时间中位数为 1.382~s，召回率为 94.37\%，误报率为 6.24\%（表~\ref{tab:external}）。在 TorClue 与 NestTor 均能判对的 466 次 ToP 访问中，TorClue 提前判定了 453 次，全部 466 次访问的配对节省时间中位数为 0.619~s。NestTor 召回率最高，ECHO 平均正确覆盖率最高且判决时间中位数最短。置信度级联与 TorClue 的正确覆盖率接近，固定编码器的 ET-BERT 在两类上的得分存在重叠（附录~\ref{app:etbert}）。
+
+当源侧 FPR 上限为 1\% 时，TorClue 在四折中仅提前判决的误报就超过了限额。要求前缀同时判正后，五折均满足上限。在相同的 2.21\% 目标侧 FPR 下，召回率从仅用校准前缀时的 30.38\% 提高到加入前缀检查后的 41.85\%。置信度级联采用相同编码，召回率和目标侧 FPR 均更高。NestTor 和 ECHO 的召回率仍超过 95\%。
+
+\subsubsection{迁移表现随目标负载和承载变化}
+在五秒预算下，TorClue 的平均正确覆盖率在六个迁移方向上均高于固定编码器的 ET-BERT，在其中两个方向上高于 NestTor（图~\ref{fig:transfer}(b)）。以 PL 为源、RR 为目标，NestTor 和 TorClue 均识别出全部 397 次 ToP 访问。NestTor 还将 246 次纯代理访问误判为 ToP，TorClue 则误报 31 次，两者的平均正确覆盖率分别为 69.02\% 和 96.10\%。仅用前缀漏判一次 ToP、误报 15 次，平均正确覆盖率达到 97.98\%。ECHO 漏判一次 ToP，未出现误报。以 SR 为目标时，较短的记录使更多访问在截止时仍未决。
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{../figures-drawing/torclue-transfer.pdf}
+\caption{跨负载的平均正确覆盖率，(a) 为 2~s，(b) 为 5~s。箭头由源负载指向目标负载。五种方法使用相同的四种承载和目标访问（SR 2,521 次、PL 472 次、RR 794 次）。TorClue 的默认阈值不随源负载改变。}
 \label{fig:transfer}
 \end{figure*}
 
-使用两秒默认阈值时，跨负载迁移中基于交换的提前判决使召回率增加 6.72--15.62 个百分点，FPR 增加 2.52--6.36 个百分点。源侧 FPR 上限为 5\% 时，六个迁移方向的提前判决均至少在一折超出源侧额度。与经过校准的前缀规则相比，TorClue-Confirm 在四个方向提高召回率，在两个方向降低召回率。逐一留出承载时，Shadowsocks 的召回率增益最大，在同为 4\% 的目标侧 FPR 下从 73\% 升至 91\%（图~\ref{fig:transfer}(b)）。附录~\ref{app:transfer} 报告六向迁移的目标侧指标及严格上限下的 Shadowsocks 结果。
+使用两秒默认阈值时，跨负载迁移中基于交换的提前判决使召回率增加 6.72--15.62 个百分点，FPR 增加 2.52--6.36 个百分点。源侧 FPR 上限为 5\% 时，六个迁移方向的提前判决均至少在一折超出源侧额度。与经过校准的前缀规则相比，增加前缀检查的 TorClue 在四个方向提高召回率，在两个方向降低召回率。逐一留出承载时，Shadowsocks 的召回率增益最大，在同为 4\% 的目标侧 FPR 下从 73\% 升至 91\%（表~\ref{tab:all-carriers}）。附录~\ref{app:transfer} 报告六向迁移的目标侧指标及严格上限下的 Shadowsocks 结果。
 
 \subsubsection{观察终点改变了哪些访问能够判决}
-五秒定时规则在 2,521 次 SR 访问中留下 718 次未决和 12 次错误。已决子集的条件 BER 为 0.58\%，全部访问的平均正确覆盖率为 70.97\%。在离线比较中，仅对短记录改用记录终点，可补回 714 次正确的纯代理判决。若所有访问均改用各自记录终点，较长记录的后续流量也会进入表示，并使 96 次原本正确的 ToP 判决变为漏报。终点决定能否读出前缀，也决定前缀包含哪些流量（附录~\ref{app:w1-termination}）。
+五秒前缀规则在 2,521 次 SR 访问中留下 718 次未决和 12 次错误。已决子集的条件 BER 为 0.58\%，全部访问的平均正确覆盖率为 70.97\%。在离线比较中，仅对短记录改用记录终点，可补回 714 次正确的纯代理判决。若所有访问均改用各自记录终点，较长记录的后续流量也会进入表示，并使 96 次原本正确的 ToP 判决变为漏报。终点决定能否依据前缀判决，也决定前缀包含哪些流量（附录~\ref{app:sr-endpoints}）。
 
-\subsubsection{方向编码的处理与状态开销}
-在单个 CPU 线程上，以端点已解析的 TCP 帧为输入，TorClue 处理 100 次 RR 访问的两秒前缀的耗时中位数为 0.156~ms，ECHO 为 0.477~ms（图~\ref{fig:efficiency}(a)）。共用的 TCP 回放占 TorClue 处理时间的较大部分，置信度级联在相同编码上使用拟合打分，增加了计算开销。上述时间度量帧已到达之后的处理成本。形成判决仍要等到交换得到确认或达到定时截止时刻。
+\subsubsection{处理开销与吞吐率}
+在报文已到达的条件下，计入 TCP 回放后，TorClue 处理一次访问的两秒前缀所需时间中位数为 0.156~ms。在这 100 次 RR 访问上，TorClue 单线程每秒处理 5,752 次访问，吞吐率在五种方法中最高（图~\ref{fig:efficiency}）。置信度级联使用相同编码，还需调用训练好的分类器评分，每次访问的处理时间中位数为 0.459~ms。相比这些计算耗时，等待交换完成所需的时间长得多。
 
 \begin{figure}[t]
 \centering
 \includegraphics[width=\columnwidth]{../figures-drawing/torclue-efficiency.pdf}
-\caption{100 次 RR 访问的 2~s 前缀在单线程上的计算开销。(a) 从解码事件开始的处理时间中位数，以及计入 TCP 帧回放的中位数和第 95 百分位。(b) 行为状态（实心）或原生输入缓冲（空心）的中位数，排除 TCP 跟踪和模型权重。横轴采用对数尺度，具体耗时和吞吐见表~\ref{tab:efficiency}。}
+\caption{单线程从解码后的 TCP 帧开始处理 100 次 RR 访问的两秒前缀。(a) 每次访问耗时的中位数和第 95 百分位。(b) 访问次数除以总处理时间。两个横轴均为对数刻度，耗时不含等待流量到达的时间。}
 \label{fig:efficiency}
 \end{figure}
 
-完整规则的行为状态中位数为 872~B。单独使用前缀和交换规则时分别为 280~B 与 700~B。连接选定前，交换建模会跟踪多条候选连接，TCP 回放也需额外维护其自身状态。在受测实现中，ECHO、NestTor 和 ET-BERT 会缓冲原生输入。附录~\ref{app:efficiency} 分别报告这些缓冲、拟合产物和处理时间。
-
-\paragraph{RQ3 回答}
-确认的交换可在截止前为 ToP 提供证据，其中包括仅用前缀时漏判的访问。它能带来多少收益取决于观察预算、允许的误报和目标流量。更新方向编码的处理开销较小，判决时间则取决于交换何时得到确认或何时达到截止。
+TorClue 每次访问保留的行为状态中位数为 872~B，包括前缀计数器和并发连接上的候选交换。TCP 序列跟踪另需存储空间。表~\ref{tab:efficiency} 分别列出从已解码事件开始分类和计入 TCP 回放后的耗时。
 
 \subsection{实际部署条件}
 \label{sec:practical}
 
-TorClue 在已知代理端点、承载类型和访问连接归属的条件下，以观测到的首个客户端 SYN 开始计时。持久代理连接上的访问可能不出现新的 SYN。关闭一条 TCP 连接后，其他连接可能仍在承载同一次访问。若要将访问终点用于在线识别，需从可见流量确定该终点。站点与承载留出衡量的是采集语料内的迁移。现场评价需要带标签的访问数据和经过测量的连接归属方法~\cite{jansen2026measurement}。系统开销还包括抓包、端点归属、连接跟踪和 TCP 去重。
+TorClue 在已知代理端点、承载类型和访问连接归属的条件下，以观测到的首个客户端 SYN 开始计时。持久代理连接上的访问可能不出现新的 SYN。关闭一条 TCP 连接后，其他连接可能仍在承载同一次访问。若要将访问终点用于在线识别，需从可见流量确定该终点。在已运行的 Tor 客户端上发起新请求时，也可能观察不到本研究中支撑提前判决的引导交换。站点与承载留出衡量的是采集语料内的迁移。现场评价需要带标签的访问数据和经过测量的连接归属方法~\cite{jansen2026measurement}。系统开销还包括抓包、端点归属、连接跟踪和 TCP 去重。
+
+\paragraph{隐私影响}
+本文测量的流量由我们自己的客户端生成。观察者能从加密代理链路推断 Tor 的使用，这给用户隐私带来风险，在启动阶段尤其值得关注。误报也可能使普通代理用户被认定为 Tor 用户。按全部访问统计这两类结果，即使策略留下大量未决访问，也能反映这一代价。

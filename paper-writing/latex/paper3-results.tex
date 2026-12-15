@@ -1,52 +1,43 @@
 \section{Evaluation}
 \label{sec:evaluation}
 
-\subsection{RQ1. Discrimination Across Conditions}
+\subsection{RQ1. When the Observation Start Changes}
 \label{sec:rq1}
 
-\subsubsection{Application workload reverses the connection count ordering}
-ToP uses fewer payload-carrying connections in page loads and more in repeated requests relative to Pure Proxy. Across 42 shared blocks defined by region, carrier, and domain, the paired ToP win rate is 3.57\% in PL and 96.43\% in RR. Blocks have equal weight and ties receive half credit. In PL, Pure Proxy can open several connections for concurrent page requests. In RR, Pure Proxy typically reuses a proxy connection, while path records associate additional ToP connections with separate Tor entry endpoints. The usefulness of connection count follows from how the workload uses those connections.
-
-\subsubsection{Longer observation changes the distribution of lengths}
-Adding traffic can make absolute lengths less useful. Extending the same late windows from five to ten seconds raises Length Statistics BER from 3.22\% to 34.43\% across 646 visits. On the 409 visits with the same connections in both windows, BER rises from 3.37\% to 34.32\%, and 181 previously correct Pure Proxy visits become false positives. In Fig.~\ref{fig:conditions}(a), substituting just the directional standard deviations from the longer window reproduces most of the error increase in the same classifier (32.93\% BER). Substituting the directional means gives 5.02\%. Appendix~\ref{app:mechanism} reports the shifts by direction and the controls on single connections and across views.
-
-\begin{figure}[t]
+\begin{figure*}[!t]
 \centering
-\includegraphics[width=\columnwidth]{../figures-drawing/torclue-condition-dependence.pdf}
-\caption{(a) Length Statistics BER on 409 visits with the same connections in both windows. The middle bars replace either the directional means or the standard deviations of the 5~s input with their 10~s values. (b) Changes in BER at 2~s relative to default AnyTLS padding, with paired 95\% intervals over 355 blocks for padding off and 353 for changed size. G and LS denote TorClue-Global and Length Statistics.}
-\label{fig:conditions}
-\end{figure}
+\includegraphics[width=\textwidth]{../figures-drawing/torclue-two-unit-states.pdf}
+\caption{Changing the start reverses exchange ordering on 237 matched RR pairs. (a)--(b) Minimum exchange codes at the client's outer interface within five seconds. (c) Paired effects with 95\% site bootstrap intervals. Positive values indicate larger ToP minima. The reversal appears at the client outer interface and persists across the proxy server.}
+\label{fig:states}
+\end{figure*}
 
-\subsubsection{Padding changes the usefulness of length cues}
-Disabling AnyTLS padding lowers two-second BER for the prefix rule and ECHO, while Length Statistics worsens. Changing the padding size raises BER for all three (Fig.~\ref{fig:conditions}(b)). NestTor has AUROC above 0.99 in both settings, yet the threshold fitted on RR yields many false positives. The configuration can change the suitability of a threshold even when a classifier still orders the two classes well. Full-connection comparisons in Appendix~\ref{app:mechanism} report the changes in directional features and errors under AnyTLS and Hysteria~2 settings.
-
-\subsubsection{Two relative measures retain scale information}
-Beyond the directional mean-length share $p$, we examine the uplink byte share $p_B=B_u/(B_u+B_d)$. The two exact shares determine the ratio of directional event counts.
-\begin{equation}
- \operatorname{logit}(p_B)-\operatorname{logit}(p(S))
- =\log\frac{N_u}{N_d}.
-\label{eq:recovery}
-\end{equation}
-Quantizing both shares still constrains the ratio (Appendix~\ref{app:notation}). On held-out sites in five-second starting windows across workloads, the two codes predict the log ratio of event counts with $R^2=0.858$, compared with 0.467 for the code of $p$ alone. They also predict log total event count with $R^2=0.505$. Two relative coordinates can jointly retain substantial scale information even when their individual values are coarse.
-
-\subsubsection{Position changes ranking and threshold decisions differently}
-The prefix separates the classes at both early starts. On 495 matched RR pairs, it yields 1.82\% BER from the outer SYN and 1.72\% from the logged application start. Figure~\ref{fig:alignment}(b) shows that ECHO and NestTor have lower BER from the SYN and higher BER after offline alignment. ECHO's five-second terminal score still ranks the aligned visits perfectly. Of its 210 ToP errors, 209 occur at early exits, showing that the final score alone misses how the shift affects decisions.
-
-\begin{figure*}[t]
+\begin{figure*}[!t]
 \centering
 \includegraphics[width=6.4in]{../figures-drawing/torclue-alignment.pdf}
 \caption{BER by observation start and window position in RR. Panels (a) and (b) compare the SYN start with offline alignment to the logged application start on 489 pairs at 2~s and 495 pairs at 5~s. Panels (c) and (d) compare early, middle, and late windows at 5 and 10~s on the same 627 visits.}
 \label{fig:alignment}
 \end{figure*}
 
-Farther into the communication, the prefix relationship weakens. On 447 pairs that support both early starts and both later windows, middle and late outer BER reach 29.19\% and 28.30\%. The separate 627-visit comparison shows the same positional effect. In that comparison, extending the late window improves the prefix decisions while weakening Length Statistics (Fig.~\ref{fig:alignment}(c)--(d)).
+\subsubsection{The same code favors opposite classes}
+We shift the five-second window from the SYN to each visit's logged request start. Figure~\ref{fig:states} compares the 237 RR pairs with two confirmed exchanges at both starts in all four views. From the SYN at the client's outer interface, ToP has the smaller minimum exchange code in 215 pairs. From application start, ToP has the larger minimum in 236 pairs. All remaining pairs are ties. Every ToP minimum increases, while all 237 Pure Proxy minima remain unchanged.
 
-Table~\ref{tab:window-baselines} compares models on the same 994 fixed 10~s windows per position. The rankings of TorClue's prefix representation, NestTor, and LightGBM degrade later in communication. NestTor and LightGBM classify the early windows without errors but identify almost no late ToP visits. TFE-GNN still ranks late windows with 87.25\% AUROC, yet its early threshold identifies just 14.08\% of ToP visits.
+To locate the reversal along the path, we use the paired effect $\delta=2\theta-1$, where $\theta$ is the fraction of pairs with a larger ToP minimum, counting ties as half. Before traffic enters the proxy client, ToP tends to have the smaller code at both starts. At the outer interface, $\delta$ changes from $-0.907$ to $+0.996$. The sign also reverses at proxy ingress and egress. All five carriers exhibit the reversal at the client outer interface (Appendix~\ref{app:exchange-order}).
 
-YaTC and NetMamba improve both AUROC and BER in the middle and late windows, where their BER is below that of the prefix rule. Their improvement persists on 982 visits with unchanged connection counts. Many late ToP flows contribute fewer than five packets to the encoders. Too few ToP visits retain the same packet-count profile across windows to isolate an effect of zero padding. Appendix~\ref{app:fixed-windows} gives the late results by carrier and the comparison under ECHO's original schedule.
+Using exchanges alone gives 4.64\% BER from the SYN and 54.43\% after alignment, when every ToP minimum reaches at least 2. Yet the codes still separate the classes. Scoring higher codes as stronger ToP evidence at both starts gives pooled AUROC of 0.046 and 0.998, respectively. A post hoc threshold of $z_E\ge2$ gives 0.63\% BER on the aligned visits. We use this threshold only to measure the remaining separation offline.
+
+\subsubsection{What the two clocks capture}
+In the SYN windows, the exchange with the smallest ToP code confirms before bootstrap completes in all 237 outer traces. Across the three workloads, 1,984 of the 1,985 ToP visits with two confirmed exchanges by five seconds reach the second confirmation before bootstrap completes. Moving the start to the request excludes these startup exchanges. It can also change which connection supplies the first exchange. The timestamps locate the behavior within startup, but do not identify individual Tor messages.
+
+\subsubsection{A prefix can survive the shift}
+On 495 matched RR pairs, moving the start from the SYN to the application request changes five-second BER from 1.82\% to 1.72\% for the prefix rule, from 0.10\% to 3.64\% for NestTor, and from 0.81\% to 21.21\% for ECHO (Fig.~\ref{fig:alignment}(b)). The last change illustrates the cost of a premature decision. Of 210 missed ToP visits, 209 exited before the deadline, even though the terminal scores separated the classes perfectly.
+
+The prefix becomes less informative as the visit progresses. Among 447 pairs observable at both starts and both later positions, five-second BER reaches 29.19\% in the middle and 28.30\% late in the visit. A separate comparison of 627 visits shows the same pattern (Fig.~\ref{fig:alignment}(c)--(d)). In the late window, extending observation from five to ten seconds improves the prefix rule but raises BER for Length Statistics from 3.01\% to 34.77\%.
+
+\subsubsection{Performance across window positions}
+Table~\ref{tab:window-baselines} compares early, middle, and late 10~s windows from the same 994 RR visits. NestTor and LightGBM classify every early window correctly. In the late windows their AUROC falls to 49.80\% and 50.00\%, respectively. TFE-GNN retains an AUROC of 87.25\%, yet its threshold selected on early traffic identifies only 14.08\% of late ToP visits.
 
 \begin{table*}[!t]
-\caption{Identification in fixed 10~s windows from Repeated Requests. Each position has 497 held-out pairs (994 windows). External thresholds are selected on early source windows. TorClue-Global uses the same fixed rule at all positions. Metrics are percentages. Bold values mark the best score at each position, including ties.}
+\caption{Fixed-window representations on 497 RR pairs (994 visits) per position. Only the prefix is used for TorClue. All classifiers retain their early-window thresholds. Values are percentages. Bold marks column optima, including ties.}
 \label{tab:window-baselines}
 \centering
 \footnotesize
@@ -63,7 +54,7 @@ Method & {Recall} & {FPR} & {\shortstack{Macro-\\F1}} & {BER} & {AUROC}
        & {Recall} & {FPR} & {\shortstack{Macro-\\F1}} & {BER} & {AUROC}
        & {Recall} & {FPR} & {\shortstack{Macro-\\F1}} & {BER} & {AUROC} \\
 \midrule
-TorClue-Global & \bfseries 100.00 & 6.44 & 96.78 & 3.22 & 96.89 & 77.06 & 32.60 & 72.17 & 27.77 & 72.79 & 77.46 & 22.33 & 77.57 & 22.43 & 81.00 \\
+Prefix only & \bfseries 100.00 & 6.44 & 96.78 & 3.22 & 96.89 & 77.06 & 32.60 & 72.17 & 27.77 & 72.79 & 77.46 & 22.33 & 77.57 & 22.43 & 81.00 \\
 NestTor~\cite{zhou2026nesttor} & \bfseries 100.00 & \bfseries 0.00 & \bfseries 100.00 & \bfseries 0.00 & \bfseries 100.00 & 1.01 & 0.60 & 34.30 & 49.80 & 50.20 & 0.40 & 0.80 & 33.60 & 50.20 & 49.80 \\
 ET-BERT~\cite{lin2022bert} & 82.49 & 75.45 & 49.26 & 46.48 & 50.22 & 87.32 & 78.87 & 48.59 & 45.77 & 48.86 & 81.49 & 81.69 & 44.35 & 50.10 & 44.65 \\
 YaTC~\cite{zhao2023yet} & 77.87 & 43.66 & 66.72 & 32.90 & 76.10 & 92.96 & 26.76 & \bfseries 82.93 & \bfseries 16.90 & \bfseries 91.16 & 93.56 & 24.35 & \bfseries 84.48 & \bfseries 15.39 & \bfseries 90.81 \\
@@ -75,17 +66,30 @@ LightGBM~\cite{ke2017lightgbm} & \bfseries 100.00 & \bfseries 0.00 & \bfseries 1
 \end{tabular}
 \end{table*}
 
-\paragraph{Answer to RQ1}
-The workload changes how each class uses connections, and the observation window determines which lengths enter the representation. A cue can lose its ability to rank classes as the window moves or grows. Even where ranking holds, a threshold set at an earlier stage can lose accuracy.
+In early windows, the prefix rule has lower BER than all four frozen encoders. Moving the window reverses this ordering for two of them. BER for YaTC and NetMamba falls from 32.90\% and 32.49\% in early windows to 15.39\% and 15.59\% in late windows. Over the same interval, the prefix rule's BER rises from 3.22\% to 22.43\%. Thus a window that obscures the directional length relationship can still contain information useful to other representations. Appendix~\ref{app:fixed-windows} examines this difference by carrier and packet count.
 
-\subsection{RQ2. Behavioral Organization and Tor Representation}
+\subsubsection{Other sources of variation}
+The workload itself can reverse a cue. Across 42 matched region, carrier, and domain blocks, the ToP win rate for the number of payload-carrying connections rises from 3.57\% in PL to 96.43\% in RR. Pure Proxy can open concurrent connections for page resources and reuse a single connection for repeated requests. ToP can also open connections to distinct Tor entry endpoints.
+
+Even with connection identities fixed, extending a late window from five to ten seconds raises Length Statistics BER from 3.37\% to 34.32\% on 409 RR visits. Replacing just the directional standard deviations reproduces most of the increase (Fig.~\ref{fig:conditions}(a)). Changing AnyTLS padding also affects errors, with the direction depending on the classifier and the change in padding (Appendix~\ref{app:mechanism}).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{../figures-drawing/torclue-condition-dependence.pdf}
+\caption{(a) Length Statistics BER on 409 visits with the same connections in both windows. The middle bars replace either the directional means or the standard deviations of the 5~s input with their 10~s values. (b) Changes in BER at 2~s relative to default AnyTLS padding, with paired 95\% intervals over 355 blocks for padding off and 353 for changed size. LS denotes Length Statistics.}
+\label{fig:conditions}
+\end{figure}
+
+\subsection{RQ2. What Pooling Hides}
 \label{sec:rq2}
 
-\subsubsection{Keeping exchanges separate preserves discriminative behavior}
-Separate exchange codes preserve differences that pooling can hide. Table~\ref{tab:composition} holds the events fixed. On 807 RR visits with two confirmed exchanges by two seconds, BER falls from 32.44\% with the pooled events to 2.11\% with both codes in order and 2.25\% with the minimum alone. On the same visits, the rule using the full prefix gives 9.96\% BER. At five seconds the minimum still preserves much of the separation. Taking the maximum loses the smaller directional ratio that distinguishes the classes in these windows.
+\subsubsection{One code from the same events}
+In the example in Section~\ref{sec:exchange}, pooling erased a difference between two visits. We measure the effect on classification by comparing the pooled code and the minimum on identical events. On 807 RR visits with both exchanges confirmed within two seconds, encoding their union gives 32.44\% BER. Computing a separate code for each and keeping the smaller one gives 2.25\% (Table~\ref{tab:composition}). The reduction is 30.18 percentage points (95\% CI 26.89--33.15). Both representations use one three-bit value and become available on exactly the same frame.
+
+Retaining both codes in order gives 2.11\% BER. Keeping only the maximum raises it to 40.62\%. The minimum thus captures most of the separation in the ordered pair. The full prefix rule gives 9.96\% BER on these visits. Appendix~\ref{app:protocol} examines the classifier and a fixed event count.
 
 \begin{table}[t]
-\caption{BER (\%) for different groupings of the same two exchanges in RR. All rows use the same visits at each budget.}
+\caption{BER (\%) with LightGBM on identical exchange events. Rows share the same confirmed RR visits within each budget.}
 \label{tab:composition}
 \centering
 \small
@@ -104,20 +108,8 @@ Minimum DLC only & 2.25 & 2.41 \\
 \end{tabular}
 \end{table}
 
-\subsubsection{The smaller exchange code favors different classes at different starts}
-At the client's outer interface, changing the start reverses which class has the smaller exchange code. Among the 237 RR pairs with two exchanges confirmed within five seconds at both starts in all four views, the ToP minimum is lower in 215 pairs from the SYN and higher in 236 pairs from application start. The remaining comparisons are ties. Define the paired effect as $\delta=2\theta-1$, where $\theta$ is the ToP win rate with half credit for ties. Figure~\ref{fig:states}(c) shows that its sign reverses at the client outer interface, proxy ingress, and proxy egress. Before the proxy the ToP minimum tends to be lower at both starts. At the client outer interface all five carriers show the reversal (Appendix~\ref{app:local-order}).
-
-With higher codes interpreted as stronger ToP evidence, pooled AUROC at the client outer interface rises from 0.046 to 0.998. The default zero-code rule gives 4.64\% BER from the SYN and 54.43\% after alignment. All ToP minima move to code 2 or above, and the Pure Proxy minima stay fixed. As an offline check of how much separation remains, applying $z_L\ge2$ to the aligned visits gives 0.63\% BER. The timed identification experiments use the SYN and default exchange threshold.
-
-\begin{figure}[t]
-\centering
-\includegraphics[width=\columnwidth]{../figures-drawing/torclue-two-unit-states.pdf}
-\caption{Exchange ordering on 237 RR pairs with two exchanges confirmed within 5~s at both starts in every view. Minimum DLC at the client's outer interface from (a) the SYN and (b) application start. (c) Paired effects across four views with 95\% intervals from site resampling. Positive effects indicate larger ToP minima. See Fig.~\ref{fig:joint-local-states} for joint distributions.}
-\label{fig:states}
-\end{figure}
-
 \subsubsection{The prefix and the exchanges contain different mixtures of events}
-When the window is aligned to application start, the ToP exchange with the minimum code at the outer interface has a median uplink mean of 558~B instead of 78.5~B. The downlink mean falls from 1,138.5~B to 735~B (Fig.~\ref{fig:local-composition}(b)). The change in the unquantized statistic separates into byte and event-count terms for each visit.
+When the window is aligned to application start, the ToP exchange with the minimum code at the outer interface has a median uplink mean of 558~B instead of 78.5~B. The downlink mean falls from 1,138.5~B to 735~B (Fig.~\ref{fig:composition}(b)). The change in the unquantized statistic separates into byte and event-count terms for each visit.
 \begin{equation}
 \begin{split}
 \Delta\operatorname{logit}(p)={}&\Delta\log B_u-\Delta\log B_d\\
@@ -125,40 +117,35 @@ When the window is aligned to application start, the ToP exchange with the minim
 \end{split}
 \label{eq:logit-change}
 \end{equation}
-The mean log odds rise by 2.34 for these ToP visits. The byte terms contribute 2.07, led by uplink bytes, and the event-count terms contribute 0.27. Before the proxy, both classes shift upward and Pure Proxy shifts farther, preserving their ordering. Appendix~\ref{app:local-order} relates the exchange times to logged bootstrap and circuit activity.
+The mean log odds rise by 2.34 for these ToP visits. The byte terms contribute 2.07, led by uplink bytes, and the event-count terms contribute 0.27. Before the proxy, both classes shift upward and Pure Proxy shifts farther, preserving their ordering. Appendix~\ref{app:exchange-order} relates the exchange times to logged bootstrap and circuit activity.
 
 The full prefix contains the two exchanges, the remaining events on their connection, and the events on other connections. It weights the directional mean of each of those three groups by its event count.
 \[
  \bar{\ell}_r=\frac{\sum_k N_{k,r}\bar{\ell}_{k,r}}{\sum_k N_{k,r}}.
 \]
-In 182 of the 237 ToP visits, the pooled exchanges fall below the prefix threshold, while the entire SYN prefix reaches it. Figure~\ref{fig:local-composition}(c) illustrates how the added events can strengthen the prefix indication of ToP while the exchange minimum still records a low directional ratio.
+In 182 of the 237 ToP visits, the pooled exchanges fall below the prefix threshold, while the entire SYN prefix reaches it. Figure~\ref{fig:composition}(c) illustrates how the added events can strengthen the prefix indication of ToP while the exchange minimum still records a low directional ratio.
 
 \begin{figure}[t]
 \centering
 \includegraphics[width=\columnwidth]{../figures-drawing/torclue-local-composition.pdf}
 \caption{Directional means and prefix composition on 237 matched pairs. (a)--(b) Medians and interquartile ranges of mean event length for the exchange with the lowest DLC, on logarithmic axes. (c) Median log odds for the pooled exchanges and the full outer SYN prefix. The dotted line marks the prefix threshold $\log(0.6)$.}
-\label{fig:local-composition}
+\label{fig:composition}
 \end{figure}
 
-\subsubsection{The observed codes retain information about carrier and scale}
-On 950 RR visits with two confirmed exchanges within five seconds, the unordered codes identify the carrier with 54.50\% balanced accuracy, compared with a 20\% uniform-class reference. They also predict absolute lengths and event counts (Appendix~\ref{app:local-order}). At the prefix scale, all 15 source folds in the fixed five-second workload comparison select $z_G\ge3$. The mean and worst transfer BER are 1.18\% and 2.02\% across six transfers on four common carriers. For logistic regression on the exact ratio they are 3.27\% and 6.42\%, despite its better ranking. These windows include verified endings within five seconds. The timed comparison in RQ3 requires observation through the deadline for a prefix decision.
+Pooling changes the weight of each exchange because every additional event contributes to a directional mean. The smaller exchange code still records the local imbalance. Whether this difference helps identification depends on what the prefix would have revealed by the deadline.
 
-\paragraph{Answer to RQ2}
-The DLC is invariant to common length scaling on a fixed set of events. Preserving exchange boundaries changes the event counts and directional means that each code summarizes. Moving the observation start can leave these codes informative while reversing which class has the lower values. Using the code for identification therefore requires knowing which part of the visit it represents.
-
-\Needspace{6\baselineskip}
-\subsection{RQ3. Identification from Limited Observations}
+\subsection{RQ3. When Is an Early Decision Worthwhile?}
 \label{sec:rq3}
 
-\begin{figure*}[!t]
-\centering
-\includegraphics[width=6.4in]{../figures-drawing/torclue-decision-performance.pdf}
-\caption{RR site holdout with default thresholds and 497 visits per class. Each budget uses its own replay and includes earlier decisions within that replay. The lower row enlarges the outlined ranges for 3--10~s. Nested markers indicate equal values. Observation budgets use a logarithmic scale.}
-\label{fig:performance}
-\end{figure*}
+\subsubsection{What the two event sets contribute}
+At a two-second deadline, the prefix alone identifies 391 of the 497 RR ToP visits. TorClue advances 378 of those decisions by a median of 0.639~s. It also identifies 78 visits the prefix misses, at a median confirmation time of 1.514~s. Among the 497 Pure Proxy visits, the same rule turns 15 correct decisions into false positives (Table~\ref{tab:overlap}). Mean correct coverage rises from 87.12\% to 93.46\%, a gain of 6.34 percentage points (95\% CI 4.21--8.53).
 
-\subsubsection{Confirmed exchanges advance decisions and recover missed visits}
-At two seconds TorClue achieves 94.37\% recall and 6.24\% FPR over 497 RR visits per class. Mean correct coverage rises from 87.12\% with the prefix alone to 93.46\%. As Table~\ref{tab:overlap} shows, exchange confirmation advances 378 correctly identified ToP visits by a paired median of 0.639~s. It also recovers 78 ToP visits at a median confirmation time of 1.514~s, increasing recall by 15.69 percentage points. The same early decision turns 15 correct Pure Proxy decisions into false positives, increasing FPR by 3.02 points.
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{../figures-drawing/torclue-cumulative-decisions.pdf}
+\caption{Cumulative correct decisions for the five methods in Table~\ref{tab:external} during one two-second replay of 497 ToP visits. Curves are sampled every 50~ms. NestTor and ET-BERT decide at the deadline.}
+\label{fig:cumulative}
+\end{figure}
 
 \begin{table}[t]
 \caption{Exchange status and prefix decisions at 2~s in RR, with 497 visits per class. Columns give the prefix labels within each true class.}
@@ -172,73 +159,87 @@ At two seconds TorClue achieves 94.37\% recall and 6.24\% FPR over 497 RR visits
 \cmidrule(lr){2-4}\cmidrule(lr){5-7}
 Exchange status & ToP & Pure & $\bot$ & ToP & Pure & $\bot$ \\
 \midrule
-Positive & 378 & 78 & 0 & 0 & 15 & 0 \\
-Confirmed, nonpositive & 1 & 0 & 0 & 10 & 325 & 0 \\
+Confirmed, $D_E=1$ & 378 & 78 & 0 & 0 & 15 & 0 \\
+Confirmed, $D_E=0$ & 1 & 0 & 0 & 10 & 325 & 0 \\
 Unconfirmed & 12 & 28 & 0 & 6 & 135 & 6 \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-The effect of acting on exchanges changes with the budget (Fig.~\ref{fig:performance}). At two seconds, using the prefix at the deadline reduces the Pure Proxy unresolved rate from 29.58\% under the exchange-only policy to 1.21\%. At five seconds, the policy with early decisions has mean correct coverage 2.01 points below the prefix-only policy. Earlier decisions are final, and some errors persist even after the longer prefix would support the correct decision. Appendix~\ref{app:pair-intervals} reports the intervals for these comparisons. Appendix~\ref{app:transfer} follows decisions over time and reports unresolved rates.
+The prefix correctly classifies 135 Pure Proxy and 12 ToP visits with no second confirmation by two seconds. It reduces the unresolved fraction of Pure Proxy visits from 29.58\% with exchanges alone to 1.21\% with TorClue. Table~\ref{tab:ablation} reports the three ablations.
 
-\subsubsection{Checking the prefix at confirmation trades recall for fewer errors}
-A prefix check at confirmation makes the two-second policy more selective. With the default deadline rule, TorClue-Confirm avoids all 15 additional false positives and preserves four of the 78 additional correct ToP decisions. At an FPR limit of 5\% on source data, the default early exit fits the allowance in four of five folds and the confirmation variant fits it in all five. At the same 3.02\% target FPR, the calibrated prefix rule achieves 61.77\% recall and TorClue-Confirm reaches 66.80\%. Both have a median correct ToP decision time of two seconds.
-
-\begin{table}[t]
-\caption{Decisions at 2~s with an FPR limit of 1\% on the source data. Recall, achieved FPR, and mean correct coverage use all 994 RR target visits. P50 is the median time for correct ToP decisions.}
-\label{tab:external}
-\centering
-\footnotesize
-\setlength{\tabcolsep}{3pt}
-\begin{tabular}{@{}l S[table-format=2.2] S[table-format=1.2]
-                    S[table-format=2.2] S[table-format=1.3]@{}}
-\toprule
-Method & {Recall} & {FPR} & {Coverage} & {P50} \\
-& {(\%)} & {(\%)} & {(\%)} & {(s)} \\
-\midrule
-TorClue-Global (cal.) & 30.38 & 2.21 & 63.48 & 2.000 \\
-TorClue-Confirm & 41.85 & 2.21 & 69.22 & 2.000 \\
-Confidence Cascade & 61.97 & 3.02 & 78.87 & 1.500 \\
-ECHO~\cite{daum2025non} & 95.37 & 2.62 & 95.98 & 1.000 \\
-NestTor~\cite{zhou2026nesttor} & 97.38 & 1.61 & 97.48 & 2.000 \\
-ET-BERT~\cite{lin2022bert} & 0.20 & 1.41 & 48.99 & 2.000 \\
-\bottomrule
-\end{tabular}
-\end{table}
-
-At the stricter source FPR limit of 1\%, Table~\ref{tab:external} shows substantially higher recall for ECHO and NestTor on the same target visits. ECHO reaches a median correct ToP decision in one second, and NestTor has the highest recall at the deadline. The Confidence Cascade uses the same directional inputs as TorClue-Confirm and attains higher recall with a shorter median time, at higher target FPR. The default exchange exit meets the strict allowance on one source fold. ET-BERT's pooled scores overlap across classes, leaving little recall at this threshold (Appendix~\ref{app:etbert}).
-
-\subsubsection{Transfer depends on the target workload and carrier}
-In the five-second PL-to-RR transfer, prefix modeling gives 97.98\% mean correct coverage, 28.97 points above NestTor. Both recall nearly every ToP visit, with FPRs of 3.78\% and 61.96\%, respectively. ECHO performs best on this transfer, with 99.75\% recall, zero observed false positives, and a one-second median. As Fig.~\ref{fig:transfer}(a) shows, the target workload affects the comparison. For SR, short recordings leave more visits unresolved at the five-second timer.
+\subsubsection{Why the coverage gain disappears}
+We vary the deadline over seven replays of the same visits (Fig.~\ref{fig:performance}). The largest gain in mean correct coverage over the prefix occurs at 1.5~s, when TorClue recovers 143 ToP visits and adds nine false positives. At three seconds the counts are 14 and 19, and the paired interval for the coverage difference includes zero. At five seconds the gain has become a loss of 2.01 points (Appendix~\ref{app:pair-intervals}).
 
 \begin{figure*}[!t]
 \centering
-\includegraphics[width=6.4in]{../figures-drawing/torclue-transfer.pdf}
-\caption{(a) Mean correct coverage at 5~s across six transfers on four common carriers. The target sets contain 2,521 SR, 472 PL, and 794 RR visits. The two TorClue-Global bars for a given target repeat the result of the fixed prefix rule. (b) Recall at 2~s on held-out RR carriers with a source FPR limit of 5\%. Both policies attain the same target FPR within each carrier (Table~\ref{tab:all-carriers}).}
+\includegraphics[width=\textwidth]{../figures-drawing/torclue-decision-performance.pdf}
+\caption{Seven deadlines on 497 RR visits per class. The top row compares the five methods in Table~\ref{tab:external}. The FPR axis uses $\log(1+x)$ spacing for percentages $x$. The bottom row isolates the effect of early decisions by subtracting the prefix-only result from TorClue, with paired 95\% site bootstrap intervals in percentage points. Time is on a logarithmic scale.}
+\label{fig:performance}
+\end{figure*}
+
+To understand this change, follow the 93 visits whose labels differ at two seconds. Of the 78 additional correct ToP decisions, the prefix alone identifies 72 at three seconds and all 78 at four and five seconds. The prefix also gets all 15 Pure Proxy visits right at each of these deadlines. Once TorClue has labeled them ToP, later events cannot reverse those mistakes. A longer budget leaves less room to improve coverage even when the exchange still saves time.
+
+\subsubsection{Checking the prefix at confirmation trades recall for fewer errors}
+Requiring the prefix to agree at the second confirmation prevents all 15 additional false positives at two seconds. With the default deadline rule, this check retains four of the 78 recovered ToP visits. Under a source FPR limit of 5\%, the early decisions alone fit the allowance in four of five folds for TorClue and in all five with the prefix check. After calibration, both the prefix alone and TorClue with the prefix check yield 3.02\% target FPR. Their respective recalls are 61.77\% and 66.80\%, with a median time to a correct ToP decision of two seconds for both.
+
+\begin{table*}[!t]
+\caption{Timed identification at 2~s on 497 RR visits per class. Recall, observed FPR and mean correct coverage (Cov.) are percentages. P50 is the median time in seconds to a correct ToP decision. When early false positives alone exceed the calibration limit, we report the number of source folds meeting it.}
+\label{tab:external}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.4pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}l*{3}{rrrr}@{}}
+\toprule
+& \multicolumn{4}{c}{Default} & \multicolumn{4}{c}{Source FPR limit of 5\%} & \multicolumn{4}{c}{Source FPR limit of 1\%} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}\cmidrule(l){10-13}
+Method & Recall & FPR & Cov. & P50 & Recall & FPR & Cov. & P50 & Recall & FPR & Cov. & P50 \\
+\midrule
+\textbf{TorClue} & 94.37 & 6.24 & 93.46 & 1.382 & \multicolumn{4}{c}{4/5 folds met limit} & \multicolumn{4}{c}{1/5 folds met limit} \\
+Confidence Cascade & 95.17 & 7.65 & 93.16 & 1.319 & 83.90 & 4.83 & 88.93 & 1.422 & 61.97 & 3.02 & 78.87 & 1.500 \\
+NestTor~\cite{zhou2026nesttor} & 98.19 & 2.01 & 97.69 & 2.000 & 99.80 & 5.23 & 96.88 & 2.000 & 97.38 & 1.61 & 97.48 & 2.000 \\
+ET-BERT~\cite{lin2022bert} & 90.95 & 79.68 & 55.23 & 2.000 & 1.61 & 5.03 & 47.89 & 2.000 & 0.20 & 1.41 & 48.99 & 2.000 \\
+ECHO~\cite{daum2025non} & 96.98 & 0.00 & 98.09 & 1.000 & 94.77 & 3.82 & 95.07 & 1.000 & 95.37 & 2.62 & 95.98 & 1.000 \\
+\bottomrule
+\end{tabular*}
+\end{table*}
+
+\subsubsection{Identification time and accuracy}
+Figure~\ref{fig:cumulative} follows all five methods within a single replay. TorClue's correct decisions accumulate as exchanges finish. Its median time to a correct ToP decision is 1.382~s, with 94.37\% recall and 6.24\% FPR (Table~\ref{tab:external}). Of the 466 ToP visits that TorClue and NestTor both identify correctly, TorClue advances 453, saving a median of 0.619~s across all 466. NestTor has the highest recall, while ECHO has the highest mean correct coverage and shortest median decision time. Confidence Cascade attains similar coverage to TorClue. The frozen ET-BERT embeddings give overlapping scores (Appendix~\ref{app:etbert}).
+
+With a 1\% source FPR limit, TorClue's early decisions alone exceed the allowance in four folds. Requiring prefix agreement makes all five folds feasible. At the same 2.21\% target FPR, recall rises from 30.38\% for the calibrated prefix to 41.85\% with the prefix check. Confidence Cascade attains higher recall with the same codes at a higher target FPR. NestTor and ECHO retain over 95\% recall.
+
+\subsubsection{Transfer depends on the target workload and carrier}
+Across the six workload transfers at five seconds, TorClue has higher mean correct coverage than the frozen ET-BERT adaptation in all six and NestTor in two (Fig.~\ref{fig:transfer}(b)). On the PL-to-RR transfer, NestTor and TorClue both identify all 397 ToP visits. NestTor also labels 246 Pure Proxy visits as ToP, compared with 31 for TorClue. Mean correct coverage is 69.02\% and 96.10\%, respectively. The prefix alone misses one ToP visit and makes 15 false positives, reaching 97.98\% coverage. ECHO misses one ToP visit with no observed false positives. For SR, short recordings leave more visits unresolved at the deadline.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{../figures-drawing/torclue-transfer.pdf}
+\caption{Mean correct coverage under workload transfer at (a) 2~s and (b) 5~s. Each arrow runs from the source to the target workload. All five methods use the same four carriers and the same target visits (2,521 SR, 472 PL, 794 RR). TorClue's default thresholds do not depend on the source workload.}
 \label{fig:transfer}
 \end{figure*}
 
-With default thresholds at two seconds, acting on exchanges adds 6.72--15.62 recall points and 2.52--6.36 FPR points across workload transfers. Under a source FPR limit of 5\%, early exits exceed the allowance in at least one fold in every transfer direction. TorClue-Confirm improves recall over the calibrated prefix rule in four directions and reduces it in two. Among held-out carriers the largest recall gain is on Shadowsocks, from 73\% to 91\% at the same 4\% target FPR (Fig.~\ref{fig:transfer}(b)). Appendix~\ref{app:transfer} reports the target rates for all six transfers and the stricter Shadowsocks comparison.
+With default thresholds at two seconds, acting on exchanges adds 6.72--15.62 recall points and 2.52--6.36 FPR points across workload transfers. Under a source FPR limit of 5\%, early exits exceed the allowance in at least one fold in every transfer direction. Compared with the calibrated prefix rule, TorClue with the prefix check raises recall in four directions and lowers it in two. Among held-out carriers the largest recall gain is on Shadowsocks, from 73\% to 91\% at the same 4\% target FPR (Table~\ref{tab:all-carriers}). Appendix~\ref{app:transfer} reports the target rates for all six transfers and the stricter Shadowsocks comparison.
 
 \subsubsection{An observation endpoint changes what can be decided}
-The five-second SR timer leaves 718 of 2,521 visits unresolved and makes 12 errors. Conditional BER is 0.58\%, and mean correct coverage on all visits is 70.97\%. An offline comparison reads only short recordings at their recorded end and recovers 714 correct Pure Proxy decisions. Reading all recordings at their actual ends also admits later traffic for longer visits and turns 96 previously correct ToP decisions into false negatives. The endpoint affects both whether the representation is available and which traffic it includes (Appendix~\ref{app:w1-termination}).
+For SR, the five-second prefix rule leaves 718 of 2,521 visits unresolved and makes 12 errors. Conditional BER is 0.58\%, and mean correct coverage on all visits is 70.97\%. An offline comparison reads only short recordings at their recorded end and recovers 714 correct Pure Proxy decisions. Reading all recordings at their actual ends also admits later traffic for longer visits and turns 96 previously correct ToP decisions into false negatives. The endpoint affects both whether the representation is available and which traffic it includes (Appendix~\ref{app:sr-endpoints}).
 
-\subsubsection{Directional encoding requires little processing or state}
-On one CPU thread, TorClue takes a median of 0.156~ms to process a two-second prefix from TCP frames with resolved endpoints across 100 RR visits. ECHO takes 0.477~ms (Fig.~\ref{fig:efficiency}(a)). Shared TCP replay accounts for much of TorClue's processing time, and adding fitted scoring with the same codes increases the cost of Confidence Cascade. These times measure work on available frames. The arrival of confirming events or expiry of the timer still determines the time to a decision.
+\subsubsection{Processing cost and throughput}
+Once the frames are available, TorClue takes a median of 0.156~ms per two-second prefix, including TCP replay. It processes 5,752 visits per second on one CPU thread, the highest throughput among the five methods on these 100 RR visits (Fig.~\ref{fig:efficiency}). Confidence Cascade uses the same codes but also evaluates learned scores, taking 0.459~ms per visit at the median. The second exchange determines when TorClue can act. Its processing cost accounts for only a small fraction of the time to that decision.
 
 \begin{figure}[t]
 \centering
 \includegraphics[width=\columnwidth]{../figures-drawing/torclue-efficiency.pdf}
-\caption{Single-thread computation for 2~s prefixes from 100 RR visits. (a) Median processing time from decoded events and median and 95th percentile including TCP replay from frames. (b) Median behavioral state (filled) or native input buffer (open), excluding TCP tracking and model weights. The horizontal axes are logarithmic. Table~\ref{tab:efficiency} gives detailed timings and throughput.}
+\caption{Single-thread processing of 100 two-second RR prefixes from decoded TCP frames. (a) Median and 95th percentile per visit. (b) Visits divided by total processing time. Both axes are logarithmic and exclude waiting for traffic.}
 \label{fig:efficiency}
 \end{figure}
 
-The complete policy uses a median of 872~B of behavioral state. The standalone prefix and exchange measurements are 280 and 700~B, respectively. Before selection, exchange modeling tracks multiple connection candidates, and TCP replay maintains its own state. ECHO, NestTor, and ET-BERT buffer native inputs in these implementations. Appendix~\ref{app:efficiency} distinguishes these buffers, fitted artifacts, and processing times.
-
-\paragraph{Answer to RQ3}
-Confirmed exchanges provide evidence before the deadline, including for visits the prefix would miss. Their benefit depends on the budget, the false positive allowance, and the target traffic. Updating the directional code takes little processing time, while the timing of the decision depends on when the exchanges confirm or the deadline is reached.
+TorClue retains a median of 872~B of behavioral state per visit. This includes the prefix counters and candidate exchanges on concurrent connections. TCP sequence tracking requires additional memory. Table~\ref{tab:efficiency} separates the cost of classifying decoded events from the cost including TCP replay.
 
 \subsection{Practical Considerations}
 \label{sec:practical}
 
-TorClue starts its timer at the first observed client SYN for a visit with a known proxy endpoint, carrier, and connection assignments. Visits over persistent proxy connections may start without a new SYN. A TCP close may end one connection while others still carry the visit, so using a visit endpoint for live identification requires a way to determine it from the available traffic. The site and carrier holdouts measure transfer within the collected corpus. Field evaluation requires labeled visits and a measured procedure for associating their connections~\cite{jansen2026measurement}. System cost also includes packet capture, endpoint attribution, connection tracking, and TCP deduplication.
+TorClue starts its timer at the first observed client SYN for a visit with a known proxy endpoint, carrier, and connection assignments. Visits over persistent proxy connections may start without a new SYN. A TCP close may end one connection while others still carry the visit, so using a visit endpoint for live identification requires a way to determine it from the available traffic. Starting a new request on a running Tor client can also omit the bootstrap exchanges that drive early decisions here. The site and carrier holdouts measure transfer within the collected corpus. Field evaluation requires labeled visits and a measured procedure for associating their connections~\cite{jansen2026measurement}. System cost also includes packet capture, endpoint attribution, connection tracking, and TCP deduplication.
+
+\paragraph{Privacy implications}
+Our measurements use traffic generated by our own clients. The ability to infer Tor use from an encrypted proxy link poses a privacy risk, particularly during startup. A false positive can also attribute Tor use to an ordinary proxy user. Reporting both outcomes on the full visit population makes this cost visible even when a policy leaves many visits unresolved.
